@@ -1,0 +1,169 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Teko:wght@400;600;700&display=swap"><title>NIKKE CHRONICLE — DATA PREVIEW</title><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#fff;color:#333;font-family:Arial,'Noto Sans JP',sans-serif}body{height:100dvh;display:flex;flex-direction:column}button,select{font:inherit;color:inherit;background:#fff;border:1px solid #ddd;cursor:pointer;border-radius:3px;padding:8px 12px}button:hover{background:#f1f1f1}button.active{background:#444;color:white;border-color:#444}header,footer{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 25px;border-bottom:1px solid #e9e9e9}h1{font-size:20px;letter-spacing:.14em;margin:0;font-weight:800}small{font-size:10px;color:#888;letter-spacing:.12em}nav{display:flex;gap:5px;align-items:center}main{flex:1;min-height:0;position:relative;overflow:hidden;touch-action:none;cursor:grab}main:active{cursor:grabbing}canvas{width:100%;height:100%;display:block}footer{border:0;border-top:1px solid #e9e9e9;flex-wrap:wrap}.years{display:flex;flex:1;gap:5px}.years button{flex:1;border:0;border-top:2px solid #ddd;border-radius:0;color:#888}.years button.active{background:white;border-color:#444;color:#333;font-weight:bold}.tools{display:flex;gap:5px;align-items:center}.hint{position:absolute;bottom:12px;left:20px;font-size:10px;color:#999;pointer-events:none}.sheet{position:absolute;z-index:5;cursor:auto}.range{width:100%;accent-color:#777;height:12px;margin:0}.legend{position:absolute;top:14px;left:20px;font-size:10px;color:#999;pointer-events:none;letter-spacing:.08em} @media(max-width:650px){header,footer{padding:10px 12px;gap:7px}header{flex-wrap:wrap}h1{font-size:16px}small{font-size:8px}nav{width:100%;justify-content:space-between;gap:3px}nav button,nav select{padding:6px 7px;font-size:11px;min-width:0}button,select{padding:7px 9px;font-size:12px}.years{flex-basis:100%}.tools{width:100%;justify-content:center}.hint{left:10px;font-size:8px}.legend{left:10px;font-size:9px}}
+
+.sheet{position:fixed;inset:0;width:100%;padding:16px;display:grid;place-items:center;background:#f4f7f94d;backdrop-filter:blur(4px);border:0;box-shadow:none;overflow:auto;touch-action:pan-y}.sheet[hidden]{display:none}.detail-inner{position:relative;width:min(680px,100%);max-height:100%;overflow:auto;padding:12px 12px 24px;background:linear-gradient(145deg,#ffffffd9,#edf4f8b8);backdrop-filter:blur(5px);border:1px solid #c3d4de;border-radius:18px;box-shadow:0 18px 70px #536e8230,inset 0 0 0 3px #ffffffa8;animation:unfold .22s ease-out}.detail-inner canvas{width:100%;height:auto;max-height:44vh;object-fit:contain;border-radius:11px;margin-bottom:12px}.detail-inner #close{position:absolute;z-index:1;right:19px;top:19px;border-radius:50%;background:#fffffff0;font-size:20px;line-height:1}.detail-inner h2,.detail-inner p,.detail-inner small,.detail-inner a{margin-left:10px;margin-right:10px}.detail-inner h2{margin-top:8px;margin-bottom:8px}.detail-inner p{font-size:13px}.sheet[hidden]{display:none}@keyframes unfold{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@media(max-width:650px){.sheet{padding:8px}.detail-inner{width:100%}.detail-inner h2{font-size:22px}}
+.detail-inner.detail-paired{width:min(980px,100%)}.detail-inner canvas[hidden],#detail-pair[hidden]{display:none}#detail-pair{display:grid;grid-template-columns:529fr 428fr;gap:4px;align-items:start;margin-bottom:12px}#detail-pair img{display:block;width:100%;height:auto;border-radius:8px}@media(max-width:650px){#detail-pair{grid-template-columns:1fr;gap:8px}}
+</style></head><body><header><div><h1>NIKKE CHRONICLE</h1><small>HISTORY ARCHIVE / DATA PREVIEW</small></div><nav><button data-mode="3d" class="active">3D</button><button data-mode="normal">通常</button><button data-mode="all">全体</button><button id="order" aria-label="年代順切替">LATEST</button><select id="filter" aria-label="カテゴリー"></select></nav></header><main id="stage"><canvas id="canvas" aria-label="年表プレビュー"></canvas><div class="legend" id="legend">データ読込中…</div><div class="hint">DRAG / SCROLL　·　素材・日時未確認の記録あり</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" aria-label="閉じる">×</button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><p><span id="detail-info"></span></p><p id="detail-sameday" hidden><label for="detail-select">同日の記録　</label><select id="detail-select" style="max-width:100%;margin-top:5px"></select></p><div id="detail-sources" hidden></div><p style="font-size:10px;color:#777">© PROXIMA BETA PTE. LTD. / SHIFT UP CORP.　非公式・開発プレビュー</p></div></aside></main><footer><input class="range" id="range" type="range" min="0" max="10000" aria-label="年表の位置"><div class="years" id="years"></div><div class="tools"><button id="prev" aria-label="前へ">‹</button><button id="minus" aria-label="縮小">−</button><span id="level" style="font-size:11px;min-width:38px;text-align:center">100%</span><button id="plus" aria-label="拡大">＋</button><button id="angle">視点</button><button id="next" aria-label="次へ">›</button></div></footer><script type="module">
+const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
+const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const archiveYears=[2022,2023,2024,2025,2026];
+const catMap={launch:'event',new_character:'nikke',temporary_character:'nikke',standard_pickup:'nikke',new_costume:'costume',costume_rerun:'costume',rerun:'rerun',story_event:'event',special_event:'event',event_activity:'event',event_rerun:'event',main_story:'story',side_story:'story',collab:'collab',union:'union',solo:'solo',coop:'coop',event_minigame:'mini',collab_minigame:'mini',permanent_minigame:'mini',minigame_hub:'mini',arcade_addition:'mini',archive_addition:'update',system_update:'update'};
+const subtypeLabels={launch:'サービス開始',new_character:'新規ニケ',temporary_character:'期間限定操作キャラクター',standard_pickup:'ピックアップ',new_costume:'新規衣装',costume_rerun:'衣装復刻',rerun:'復刻募集',story_event:'ストーリーイベント',special_event:'特別イベント',event_activity:'イベントコンテンツ',event_rerun:'イベント復刻',main_story:'メインストーリー',side_story:'サイドストーリー',collab:'コラボ',union:'ユニオンレイド',solo:'ソロレイド',coop:'協同作戦',event_minigame:'ミニゲーム',collab_minigame:'コラボミニゲーム',permanent_minigame:'常設ミニゲーム',minigame_hub:'ミニゲーム機能',arcade_addition:'アーケード追加',archive_addition:'アーカイブ追加',system_update:'システム更新',event_reward:'イベント報酬'};
+const verifyLabels={date_supported:'日付の根拠資料あり',secondary_corroborated:'複数の二次資料で照合',single_secondary_source:'二次資料1件',single_contemporary_source:'当時の資料1件'};
+function officialSourceLabel(value){
+ if(typeof value!=='string')return null;
+ if(/^https:\/\/(?:www\.)?nikke-jp\.com(?:\/[^\\\s]*)?$/i.test(value))return 'NIKKE公式サイト';
+ if(/^https:\/\/(?:www\.)?(?:x\.com|twitter\.com)\/NIKKE_japan(?:\/status\/[0-9]+)?\/?(?:\?[^\\\s#]*)?$/i.test(value))return 'NIKKE公式X';
+ return null;
+}
+function categoryFor(e){if(e.subtype==='event_reward')return e.category==='NIKKE'?'nikke':'event';if(e.subtype==='system_update'&&/アリーナ|ARENA/i.test(e.name))return 'arena';return catMap[e.subtype]}
+async function loadArchive(){
+ const archives=await Promise.all(archiveYears.map(async year=>{const res=await fetch('./data/'+year+'.json',{cache:'no-cache'});if(!res.ok)throw Error(year+' HTTP '+res.status);const data=await res.json();if(data.year!==year||!Array.isArray(data.entries)||!data.sources)throw Error(year+' invalid archive');return data}));
+ const ids=new Set();let result=[];
+ for(const data of archives)for(const e of data.entries){
+  if(!e.id||ids.has(e.id)||!/^\d{4}-\d{2}-\d{2}$/.test(e.date)||typeof e.name!=='string'||!Array.isArray(e.sources)||e.sources.some(key=>!data.sources[key]))throw Error('Invalid archive entry '+e.id);
+  ids.add(e.id);
+  if(e.publishable===false||['needs_primary_verification','conflicting_source'].includes(e.verification))continue;
+  const cat=categoryFor(e);if(!categories[cat])throw Error('Unknown subtype '+e.subtype);
+  result.push({...e,cat,major:e.anniversary===true,sourceDetails:e.sources.map(key=>data.sources[key])});
+ }
+ result.sort((a,b)=>a.date.localeCompare(b.date));result=result.map((r,i)=>({...r,i}));
+ if(!result.some(r=>r.date<=today))throw Error('No displayable entries');
+ return result;
+}
+let rows;
+try{rows=await loadArchive()}catch(error){document.getElementById('legend').textContent='年表データの読込に失敗しました。ページを再読込してください。';console.error('CHRONICLE data:',error);throw error}
+let artwork=Object.create(null);
+try {
+ const response=await fetch('./data/artwork.json',{cache:'no-cache'});
+ if(!response.ok)throw Error('HTTP '+response.status);
+ const catalog=await response.json();
+ for(const [id,a] of Object.entries(catalog.assets||{})){
+  if(typeof a.url!=='string'||!/^https:\/\//i.test(a.url)||!Array.isArray(a.crop)||a.crop.length!==2||a.crop.some(v=>!Number.isFinite(v)||v<0||v>1))continue;
+  if(a.secondaryUrl!==undefined&&(typeof a.secondaryUrl!=='string'||!/^https:\/\//i.test(a.secondaryUrl)))continue;
+  artwork[id]=a;
+ }
+}catch(error){console.warn('CHRONICLE artwork:',error)}
+const $=s=>document.querySelector(s),cv=$('#canvas'),ctx=cv.getContext('2d'),stage=$('#stage');let W,H,dpr,mode='3d',zoom=1,angle=0,filter='all',order='latest',pos=0,target=0,hits=[],active=null,raf=0;const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));const layout={priority:{event:0,story:1,collab:2,union:3,solo:4,coop:5,nikke:6,costume:7,rerun:8,arena:9,mini:10,update:11},portrait:new Set(['nikke','costume','rerun'])};
+// Layout and chronological direction are independent. Same-day event left, portraits right first, balance overflow.
+function groupRows(input){const map=new Map();for(const r of input){if(!map.has(r.date))map.set(r.date,[]);map.get(r.date).push(r)}let single=0;return [...map].sort(([a],[b])=>order==='latest'?b.localeCompare(a):a.localeCompare(b)).map(([date,items])=>{items.sort((a,b)=>(layout.priority[a.cat]??99)-(layout.priority[b.cat]??99)||a.i-b.i);let l=0,rr=0;const maxL=Math.floor(items.length/2),maxR=Math.ceil(items.length/2);let members=items.map((r,i)=>{let side;if(items.length===1)side=single++%2===0?-1:1;else{const prefer=layout.portrait.has(r.cat)?1:-1;side=prefer<0?(l<maxL?-1:1):(rr<maxR?1:-1);if(side<0)l++;else rr++}return {r,side}});return {date,members}})}
+function sourceRows(){return rows.filter(r=>r.date<=today&&(filter==='all'||r.cat===filter))}
+let list=groupRows(sourceRows());pos=target=0;const colors=['#b7a7ae','#a3b3b8','#c1b7a5','#a7aab9','#b0bbb1','#b7a9a0'];
+function text(t,x,y,size=12,col='#555',align='left',weight=400,family='Arial, sans-serif'){ctx.font=`${weight} ${size}px ${family}`;ctx.fillStyle=col;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(t,x,y)}function line(x,y,X,Y,col='#aaa',w=1){ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(X,Y);ctx.strokeStyle=col;ctx.lineWidth=w;ctx.stroke()}
+function placeholder(r,x,y,w,h,opacity=1){ctx.save();ctx.globalAlpha=opacity;ctx.fillStyle=colors[r.i%colors.length];ctx.fillRect(x,y,w,h);ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();ctx.fillStyle='#ffffff35';ctx.beginPath();ctx.arc(x+w*.69,y+h*.28,h*.32,0,Math.PI*2);ctx.fill();ctx.fillStyle='#64747d65';ctx.beginPath();ctx.moveTo(x,y+h);ctx.lineTo(x+w*.32,y+h*.28);ctx.lineTo(x+w*.57,y+h*.68);ctx.lineTo(x+w*.8,y+h*.17);ctx.lineTo(x+w,y+h);ctx.fill();ctx.restore()}
+const imageCache=new Map();
+let artworkRedraw=0;
+function getArtImage(r,url=artwork[r.id]?.url){
+ if(!url)return null;
+ if(imageCache.has(url))return imageCache.get(url);
+ const im=new Image();imageCache.set(url,im);im.decoding='async';
+ const isOpen=()=>!$('#sheet').hidden&&openedRow&&(artwork[openedRow.id]?.url===url||artwork[openedRow.id]?.secondaryUrl===url);
+ im.onload=()=>{if(!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;draw();if(isOpen())paintDetail(openedRow)})};
+ im.onerror=()=>{if(isOpen())paintDetail(openedRow)};
+ im.src=url;return im
+}
+function pic(r,x,y,w,h,opacity=1,style='full',c=ctx){const art=artwork[r.id],im=getArtImage(r);if(art?.secondaryUrl){const second=getArtImage(r,art.secondaryUrl);if([im,second].every(p=>p?.complete&&p.naturalWidth)){const pages=[im,second],ratios=pages.map(p=>p.naturalWidth/p.naturalHeight),ratio=ratios[0]+ratios[1],ph=Math.min(h,w/ratio);let px=x+(w-ph*ratio)/2;const py=y+(h-ph)/2;c.save();c.globalAlpha*=opacity;c.fillStyle='#edf1f3';c.fillRect(x,y,w,h);pages.forEach((p,i)=>{const pw=ph*ratios[i];c.drawImage(p,px,py,pw,ph);px+=pw});c.restore();return true}}else if(im&&im.complete&&im.naturalWidth){c.save();c.globalAlpha*=opacity;let iw=im.naturalWidth,ih=im.naturalHeight;c.fillStyle='#edf1f3';c.fillRect(x,y,w,h);if(style==='face'){const crop=Math.min(iw,ih)*.43,fx=art.crop[0]*iw,fy=art.crop[1]*ih;c.drawImage(im,clamp(fx-crop/2,0,iw-crop),clamp(fy-crop/2,0,ih-crop),crop,crop,x,y,w,h)}else if(style==='card'&&(typeOf(r)!=='NIKKE'||Math.abs(Math.log((iw/ih)/(w/h)))<.12)){const k=Math.max(w/iw,h/ih),sw=w/k,sh=h/k;c.drawImage(im,(iw-sw)/2,(ih-sh)/2,sw,sh,x,y,w,h)}else{const k=Math.min(w/iw,h/ih);c.drawImage(im,x+(w-iw*k)/2,y+(h-ih*k)/2,iw*k,ih*k)}c.restore();return true}if(c===ctx){placeholder(r,x,y,w,h,opacity);text(art?'画像未読込':'素材未収集',x+w/2,y+h/2,Math.max(7,Math.min(10,w*.09)),'#fff','center',700)}return false}
+function framePath(x,y,w,h,shape,rad=4){ctx.beginPath();if(shape==='circle'){ctx.ellipse(x+w/2,y+h/2,w/2,h/2,0,0,Math.PI*2)}else if(shape==='hex'){ctx.moveTo(x+w*.23,y);ctx.lineTo(x+w*.77,y);ctx.lineTo(x+w,y+h/2);ctx.lineTo(x+w*.77,y+h);ctx.lineTo(x+w*.23,y+h);ctx.lineTo(x,y+h/2);ctx.closePath()}else ctx.roundRect(x,y,w,h,rad)}
+function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.min(13,th*.24)),edge=cardEdge(th);ctx.save();ctx.globalAlpha=opacity;
+ const rr=(a,b,c,d,r)=>{ctx.beginPath();ctx.roundRect(a,b,c,d,r)};
+ ctx.shadowColor='#526b802b';ctx.shadowBlur=focus?17:6;ctx.shadowOffsetY=focus?7:3;rr(x,y,w,ht,rad);let g=ctx.createLinearGradient(x,y,x+w,y+ht);g.addColorStop(0,'#ffffffd9');g.addColorStop(.43,'#e7f0f5b5');g.addColorStop(1,'#c4d5df91');ctx.fillStyle=g;ctx.fill();ctx.shadowColor='transparent';
+ ctx.save();rr(x+edge,y+edge,w-edge*2,h-edge*2,Math.max(1,rad-edge));ctx.clip();pic(r,x+edge,y+edge,w-edge*2,h-edge*2,1,'card');let shine=ctx.createLinearGradient(x,y,x+w,y+h);shine.addColorStop(0,'#ffffff64');shine.addColorStop(.34,'#ffffff00');shine.addColorStop(.75,'#ffffff00');shine.addColorStop(1,'#eaf7ff45');ctx.fillStyle=shine;ctx.fillRect(x,y,w,h);ctx.restore();
+ // The same glass surface continues beneath the image. Every card has a caption.
+ const label=categories[r.cat][0],cx=x+w/2,usable=Math.max(1,w-edge*2-6);
+ ctx.save();ctx.beginPath();ctx.rect(x+edge,y+h,w-edge*2,th);ctx.clip();
+ const caption=(str,yy,fs,color,weight)=>{ctx.font=`${weight} ${fs}px Arial, sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=color;ctx.fillText(str,cx,yy,usable)};
+ caption(label,y+h+th*.25,Math.max(5,Math.min(10,th*.21)),'#60737e',400);
+ caption(r.name,y+h+th*.67,Math.max(6,Math.min(19,th*.36)),'#273d49',700);ctx.restore();
+ rr(x+.5,y+.5,w-1,ht-1,rad);ctx.lineWidth=1;ctx.strokeStyle='#a8c0cc';ctx.stroke();rr(x+edge*.48,y+edge*.48,w-edge*.96,ht-edge*.96,Math.max(1,rad-edge*.48));ctx.strokeStyle='#ffffffdb';ctx.stroke();ctx.restore();hits.push({x,y,w,h:ht,r})}
+function project(depth,lateral=0,height=0){const narrow=W<650, tilt=angle?0.28:0.68;let k=1/(1+Math.max(-.7,depth)*.24),f=clamp(k,.09,1.25);let nearX=W*(narrow?.54:.57),nearY=H*.86,farX=W*(narrow?.40:.34),farY=H*.10;return {x:farX+(nearX-farX)*f+lateral*f,y:farY+(nearY-farY)*f+ lateral*f*(angle?-.22:-.13)-height*f*tilt,s:f}}
+function ground(t,depth,side,year=false){const p=project(depth),q=project(depth,1),v=project(depth+.015);let ax=q.x-p.x,ay=q.y-p.y,bx=(v.x-p.x)/.015,by=(v.y-p.y)/.015;let norm=Math.hypot(bx,by)||1;ctx.save();ctx.translate(p.x,p.y);ctx.transform(ax/p.s,ay/p.s,-bx/norm*.56,-by/norm*.56,0,0);text(t,side*(year?14:11)*p.s,0,(year?(W<650?Math.min(46,W*.108):Math.min(88,W*.19)):22)*p.s,year?'#929292':'#888',side<0?'right':'left',year?700:400,'Teko, Arial, sans-serif');ctx.restore()}
+// One fixed geometry per category and viewport. Only camera depth changes apparent size.
+const cardTypes={
+ EVENT:{width:1,ratio:9/16,normalWidth:2.054,normalRatio:9/16,shape:'rect'},
+ RAID:{width:.68,ratio:1,normalWidth:1.16,normalRatio:.86,shape:'hex'},
+ NIKKE:{width:.44,ratio:16/9,normalWidth:1,normalRatio:1,shape:'circle'}
+};
+const anniversaryScale=1.30;
+function typeOf(r){return layout.portrait.has(r.cat)?'NIKKE':['union','solo','coop','arena'].includes(r.cat)?'RAID':'EVENT'}
+function isAnniversary(r){return typeOf(r)==='EVENT'&&r.major}
+function cardShape(r){return cardTypes[typeOf(r)]}
+
+function cardEdge(th){return th*.085}
+function draw3(){
+ const nearest=clamp(Math.round(pos),0,list.length-1);active=list[nearest];const base=project(0),far=project(60),narrow=W<650;
+ line(far.x,far.y,base.x+(base.x-far.x)*.28,base.y+(base.y-far.y)*.28,'#aaa',1.25);
+ let visible=[];for(let i=0;i<list.length;i++){let d=(i-pos)*1.65/zoom;if(d<-.48||d>16)continue;visible.push({g:list[i],d,i})}
+ for(let o of visible.slice().reverse()){let p=project(o.d);line(p.x-5*p.s,p.y+.65*p.s,p.x+5*p.s,p.y-.65*p.s,'#aaa');if(o.i===nearest||o.d>.6)ground(o.g.date.slice(5).replace('-','.'),o.d,1)}
+ ground(active.date.slice(0,4),W<650?-.12:-.27,-1,true);
+ const size=Math.min(W*(narrow?.40:.39),H*(narrow?.62:.74),530),offsets=[.05,.83,.19,.62,.12,.94,.43,.26];
+ const band0=Math.max(15,Math.min(57,size*.18)),edge0=cardEdge(band0);
+ const unit=Math.max(16,Math.min(size,(W*(narrow?.84:.75)-edge0*2)/anniversaryScale,(H*.62-band0-edge0*2)/(anniversaryScale*cardTypes.EVENT.ratio),(H*.62-band0-edge0*2)/(cardTypes.NIKKE.width*cardTypes.NIKKE.ratio)));
+ const geometry=r=>{const t=cardShape(r),iw=unit*t.width*(isAnniversary(r)?anniversaryScale:1);return {w:iw+2*edge0,h:iw*t.ratio+2*edge0,th:band0}};
+ for(const o of visible.slice().reverse()){
+ const p=project(o.d),near=o.i===nearest,items=o.g.members,placements=[],multi=items.length>1;
+ const gap=Math.max(7,W*.032*p.s),gapY=Math.max(5,12*p.s),bottom=Math.min(H*.76,p.y-H*.10*p.s);
+ for(const side of [-1,1]){
+ const members=items.filter(m=>m.side===side),n=members.length;if(!n)continue;
+ const avail=Math.max(15,side<0?p.x-gap-8:W-p.x-gap-8);
+ const dims=members.map(m=>{const g=geometry(m.r);return {w:g.w*p.s,h:g.h*p.s,th:g.th*p.s}});
+ const rowWidth=dims.reduce((sum,g)=>sum+g.w,0)+gapY*(n-1),row=n>1&&rowWidth<=avail;
+ const stackHeight=dims.reduce((sum,g)=>sum+g.h+g.th,0)+gapY*(n-1);
+ // Adjust positions only. If a small screen cannot fit the whole stack, fan the cards.
+ const maxHeight=Math.max(1,...dims.map(g=>g.h+g.th));
+ const spread=n>1?Math.max(0,Math.min(1,(bottom-6-maxHeight)/Math.max(1,stackHeight-maxHeight))):1;
+ let cursorY=bottom,cursorX=0;
+ for(let j=0;j<n;j++){
+ const r=members[j].r,focus=near&&r===items[0].r,v=offsets[r.i%offsets.length],{w,h,th}=dims[j];
+ const stagger=row?cursorX:n>1?Math.min(Math.max(0,avail-w),j*W*.065*p.s):Math.min(Math.max(0,avail-w),W*.06*p.s*v);
+ let x=side<0?p.x-gap-w-stagger:p.x+gap+stagger;
+ if(!multi&&near)x=side<0?p.x-gap-w*.78:p.x+gap-w*.22;
+ x=clamp(x,8,W-w-8);
+ const baseY=n>1?(row?bottom:cursorY):Math.min(H*.76,p.y-(near?H*.10:H*(.05+v*.13))*p.s);
+ const y=clamp(baseY-h-th,6,Math.max(6,H-h-th-7));
+ cursorY-=(h+th+gapY)*spread;cursorX+=w+gapY;
+ placements.push({r,x,y,w,h,th,focus,opacity:near?1:Math.max(.30,Math.min(.91,p.s*.94))});
+ }
+ }
+ for(const a of placements){const ax=a.x+a.w/2,ay=p.y;line(p.x,p.y,ax,ay,'#c8cfd2',.75);line(ax,ay,ax,a.y+a.h+a.th,'#a9b5bc',.8)}
+ placements.sort((a,b)=>Number(a.focus)-Number(b.focus));for(const a of placements)card(a.r,a.x,a.y,a.w,a.h,a.th,a.focus,a.opacity);
+ }
+}
+function normalGeometry(r,unit){const t=cardShape(r),factor=isAnniversary(r)?anniversaryScale:1,w=unit*t.normalWidth*factor,h=w*t.normalRatio;return {w,h,th:42,shape:t.shape}}
+function normalCard(r,x,y,g){const {w,h,th,shape}=g,edge=3;ctx.save();framePath(x,y,w,h,shape);let fill=ctx.createLinearGradient(x,y,x+w,y+h);fill.addColorStop(0,'#fff');fill.addColorStop(1,'#b4c9d5');ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle='#a9bec9';ctx.lineWidth=1;ctx.stroke();ctx.save();framePath(x+edge,y+edge,w-2*edge,h-2*edge,shape,2);ctx.clip();pic(r,x+edge,y+edge,w-2*edge,h-2*edge,1,typeOf(r)==='NIKKE'?'face':'card');ctx.restore();ctx.restore();ctx.save();ctx.font='700 11px Arial, sans-serif';const lines=[''];for(const ch of r.name){const n=lines.length-1;if(lines[n]&&ctx.measureText(lines[n]+ch).width>w-4)lines.push(ch);else lines[n]+=ch}if(lines.length>2){lines.length=2;while(lines[1]&&ctx.measureText(lines[1]+'…').width>w-4)lines[1]=lines[1].slice(0,-1);lines[1]+='…'}lines.forEach((t,i)=>text(t,x+w/2,y+h+10+i*13,11,'#344653','center',700));text(categories[r.cat][0],x+w/2,y+h+36,9,'#89939b','center');ctx.restore();hits.push({x,y,w,h:h+th,r})}
+function normalLayout(){const vertical=W<650,span=vertical?H:W,cross=vertical?W:H;
+ // The anniversary is the widest shape; reserve room globally, never shrink individual cards.
+ const unit=Math.max(18,Math.min((vertical?W*.18:122)*Math.min(1.15,Math.max(.75,zoom)),vertical?105:(H*.5-56)/(cardTypes.EVENT.normalWidth*cardTypes.EVENT.normalRatio*anniversaryScale),vertical?(cross*.5-49)/(cardTypes.EVENT.normalWidth*anniversaryScale):150));
+ const groups=list.map(g=>{const sides={};const mixed=g.members.some(m=>typeOf(m.r)==='EVENT')&&g.members.some(m=>typeOf(m.r)==='NIKKE');for(const side of [-1,1]){const items=g.members.filter(m=>(mixed&&typeOf(m.r)==='EVENT'?-1:mixed&&typeOf(m.r)==='NIKKE'?1:m.side)===side).map(m=>({r:m.r,...normalGeometry(m.r,unit)}));const rows=[];const split=!vertical&&side===1&&mixed&&items.length>2&&items.every(m=>typeOf(m.r)==='NIKKE')&&items[0]&&2*(items[0].h+items[0].th)+12+22<=cross/2;const n=split?Math.ceil(items.length/2):items.length;for(let k=0;k<items.length;k+=Math.max(1,n))rows.push(items.slice(k,k+Math.max(1,n)));let depth=0,length=0,placed=[];for(const row of rows){const len=row.reduce((sum,m)=>sum+(vertical?m.h+m.th:m.w),0)+Math.max(0,row.length-1)*12;length=Math.max(length,len);let cursor=-len/2;for(const m of row){const size=vertical?m.h+m.th:m.w;placed.push({...m,offset:cursor+size/2,depth});cursor+=size+12}depth+=Math.max(...row.map(m=>m.h+m.th))+12}sides[side]={length,items:placed}}return {g,sides}});
+ const centers=[0],last={"-1":null,"1":null};for(let i=0;i<groups.length;i++){let center=i?centers[i-1]+(vertical?100:128):0;for(const side of [-1,1]){const len=groups[i].sides[side].length;if(len&&last[side]!==null)center=Math.max(center,last[side]+len/2+26)}centers[i]=center;for(const side of [-1,1]){const len=groups[i].sides[side].length;if(len)last[side]=center+len/2}}
+ return {vertical,span,cross,groups,centers};}
+function drawNormal(){const {vertical,span,cross,groups,centers}=normalLayout(),mid=span/2,at=clamp(pos,0,groups.length-1),lo=Math.floor(at),hi=Math.min(groups.length-1,lo+1),origin=centers[lo]+(centers[hi]-centers[lo])*(at-lo);line(vertical?cross/2:0,vertical?0:cross/2,vertical?cross/2:W,vertical?H:cross/2,'#aaa',1.2);for(let i=0;i<groups.length;i++){const a=mid+centers[i]-origin,{g,sides}=groups[i];if(a< -500||a>span+500)continue;for(const side of [-1,1]){for(const m of sides[side].items){const {r,w,h,th,offset}=m;const x=vertical?(side<0?cross/2-44-w:cross/2+44):a+offset-w/2,y=vertical?a+offset-(h+th)/2:(side<0?cross/2-h-th-22:cross/2+22+m.depth);if(vertical)line(cross/2+side*39,a,side<0?x+w:x,y+h/2,'#c0c8cb');else line(a,cross/2+side*12,x+w/2,side<0?y+h+th:y,'#c0c8cb');normalCard(r,x,y,m)}}ctx.fillStyle='#fff';ctx.fillRect(vertical?cross/2-39:a-43,vertical?a-9:cross/2-10,vertical?78:86,20);text(g.date.replaceAll('-','.'),vertical?cross/2:a,vertical?a:cross/2,11,'#68747c','center',700)}active=list[clamp(Math.round(pos),0,list.length-1)]}
+function drawAll(){let years=[...archiveYears].sort((a,b)=>order==='latest'?b-a:a-b),vertical=W<650;let span=vertical?H:W;let gap=span/5;line(vertical?W/2:gap*.5,vertical?gap*.5:H*.55,vertical?W/2:W-gap*.5,vertical?H-gap*.5:H*.55,'#aaa');years.forEach((yr,i)=>{let r=rows.find(r=>r.date<=today&&r.date.startsWith(yr)&&r.major)||rows.find(r=>r.date<=today&&r.date.startsWith(yr));if(!r)return;let w=Math.min(vertical?W*.30:gap*.76,150),h=Math.min(w*.6,gap*.55),x=vertical?W*.12:gap*(i+.5)-w/2,y=vertical?gap*(i+.5)-h/2:H*.55-h-36;pic(r,x,y,w,h);text(String(yr),vertical?W*.56:gap*(i+.5),vertical?gap*(i+.5):H*.55+25,vertical?25:Math.min(32,gap*.23),'#777',vertical?'left':'center',800);hits.push({x:vertical?0:gap*i,y:vertical?gap*i:0,w:vertical?W:gap,h:vertical?gap:H,r,year:yr})})}
+function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);hits=[];if(mode==='3d')draw3();else if(mode==='normal')drawNormal();else drawAll();$('#range').value=list.length>1?pos/(list.length-1)*10000:0;let yr=(active||list[0]).date.slice(0,4);document.querySelectorAll('[data-year]').forEach(b=>b.classList.toggle('active',b.dataset.year===yr));$('#level').textContent=Math.round(zoom*100)+'%';$('#legend').textContent=mode==='all'?'ARCHIVE / '+rows.filter(r=>r.date<=today).length+'件': 'HISTORY / '+(active||list[0]).date.replaceAll('-','.')+'　'+(active||list[0]).members.length+'件'}
+function frame(){pos+=(target-pos)*.16;if(Math.abs(target-pos)<.002)pos=target;draw();if(pos!==target)raf=requestAnimationFrame(frame);else raf=0}function go(p){if(!$('#sheet').hidden)return;target=clamp(p,0,list.length-1);if(!raf)raf=requestAnimationFrame(frame)}function resize(){let r=stage.getBoundingClientRect();W=r.width;H=r.height;dpr=Math.min(devicePixelRatio||1,2);cv.width=W*dpr;cv.height=H*dpr;draw()}new ResizeObserver(resize).observe(stage);
+function setMode(m){if(!$('#sheet').hidden)return;mode=m;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===m));$('#angle').disabled=m!=='3d';draw()}document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));$('#filter').innerHTML='<option value="all">ALL</option>'+Object.entries(categories).filter(([k])=>rows.some(r=>r.cat===k&&r.date<=today)).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');$('#filter').onchange=e=>{if(!$('#sheet').hidden){e.target.value=filter;return}let old=(active||list[0]).date;filter=e.target.value;list=groupRows(sourceRows());pos=target=list.reduce((best,r,i)=>Math.abs(Date.parse(r.date)-Date.parse(old))<Math.abs(Date.parse(list[best].date)-Date.parse(old))?i:best,0);active=list[Math.round(pos)];draw()};function renderYears(){ $('#years').innerHTML=[...archiveYears].sort((a,b)=>order==='latest'?b-a:a-b).map(y=>`<button data-year="${y}">${y}</button>`).join('');document.querySelectorAll('[data-year]').forEach(b=>b.onclick=()=>jump(b.dataset.year))}renderYears();$('#order').onclick=()=>{if(!$('#sheet').hidden)return;let date=(active||list[0]).date;order=order==='latest'?'origin':'latest';$('#order').textContent=order.toUpperCase();if(raf){cancelAnimationFrame(raf);raf=0}list=groupRows(sourceRows());pos=target=Math.max(0,list.findIndex(g=>g.date===date));active=list[Math.round(pos)];renderYears();draw()};function jump(y){let i=list.findIndex(r=>r.date.startsWith(y));if(i<0){i=list.reduce((best,r,j)=>Math.abs(+r.date.slice(0,4)-y)<Math.abs(+list[best].date.slice(0,4)-y)?j:best,0)}if(mode==='all')setMode('3d');go(i)}document.querySelectorAll('[data-year]').forEach(b=>b.onclick=()=>jump(b.dataset.year));$('#range').oninput=e=>go(+e.target.value/10000*(list.length-1));$('#prev').onclick=()=>go(Math.round(target)-1);$('#next').onclick=()=>go(Math.round(target)+1);$('#minus').onclick=()=>{if(!$('#sheet').hidden)return;zoom=clamp(zoom-.25,.5,2);draw()};$('#plus').onclick=()=>{if(!$('#sheet').hidden)return;zoom=clamp(zoom+.25,.5,2);draw()};$('#angle').onclick=()=>{if(!$('#sheet').hidden)return;angle=1-angle;draw()};$('#close').onclick=()=>$('#sheet').hidden=true;let openedRow=null;
+function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(entry?.secondaryUrl);art.hidden=paired;pair.hidden=!paired;art.closest('.detail-inner').classList.toggle('detail-paired',paired);if(paired){const urls=[entry.url,entry.secondaryUrl];if(pair.dataset.record!==r.id){pair.replaceChildren(...urls.map((url,i)=>{const img=document.createElement('img');img.src=url;img.alt=i===0?'ユニオンレイドの参加方法・遊び方':'ユニオンレイドの戦闘方法・コツ';return img}));pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d'),im=getArtImage(r);if(im&&im.naturalWidth){art.width=Math.min(900,im.naturalWidth);art.height=Math.round(art.width*im.naturalHeight/im.naturalWidth);ac.drawImage(im,0,0,art.width,art.height)}else{art.width=760;art.height=430;ac.fillStyle='#d8e1e7';ac.fillRect(0,0,art.width,art.height);ac.fillStyle='#586a78';ac.font='24px Arial';ac.textAlign='center';ac.fillText(artwork[r.id]?(im&&!im.complete?'画像読込中…':'画像を読み込めません'):'素材未収集',380,215)}}
+function formatTime(value){if(!value)return '';return value.slice(0,10).replaceAll('-','.')+' '+value.slice(11,16)+' JST'}
+function open(r){
+ if(raf){cancelAnimationFrame(raf);raf=0}target=pos;openedRow=r;
+ $('#kind').textContent=categories[r.cat][0]+' / '+(subtypeLabels[r.subtype]||r.subtype);
+ $('#name').textContent=r.name;
+ $('#date').textContent=r.datePrecision==='month_only'?r.date.slice(0,7).replace('-','.')+'（月のみ確認）':r.date.replaceAll('-','.')+(r.datePrecision==='update_window_only'?'（更新期間の目安）':'');
+ const details=[];
+ if(r.startAt)details.push('開始：'+formatTime(r.startAt));else if(r.startRule==='after_maintenance')details.push('開始：メンテナンス終了後');else details.push('開始時刻：未確認');
+ if(r.endAt)details.push('終了：'+formatTime(r.endAt));else if(r.announcedEndAt)details.push('告知終了：'+formatTime(r.announcedEndAt));else details.push('終了日時：記録なし');
+ if(r.parentEventName)details.push('関連：'+r.parentEventName);
+ details.push(verifyLabels[r.verification]||'確認状態：未分類');
+ if(r.notes)details.push(r.notes);
+ $('#detail-info').textContent=details.join('　/　');
+ const sourceBox=$('#detail-sources');
+ sourceBox.replaceChildren();
+ const urls=[...new Set([...r.sourceDetails.map(src=>src.url),artwork[r.id]?.source].filter(url=>officialSourceLabel(url)))];
+ sourceBox.hidden=urls.length===0;
+ urls.forEach((url,i)=>{const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=officialSourceLabel(url)+' ↗';if(i)sourceBox.appendChild(document.createTextNode('　'));sourceBox.appendChild(a)});
+ const day=rows.filter(x=>x.date===r.date&&x.date<=today),select=$('#detail-select');$('#detail-sameday').hidden=day.length<2;select.replaceChildren();
+ for(const item of day){const option=document.createElement('option');option.value=item.id;option.textContent=(subtypeLabels[item.subtype]||item.cat)+'：'+item.name;select.appendChild(option)}select.value=r.id;
+ select.onchange=()=>{const next=day.find(item=>item.id===select.value);if(next)open(next)};
+ paintDetail(r);$('#sheet').hidden=false
+}
+function normalDragGap(){const {centers}=normalLayout();const i=clamp(Math.floor(pos),0,Math.max(0,centers.length-2));return centers[i+1]-centers[i]||128}let down=null,pointers=new Map(),pinch=null;cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);if(pointers.size===2){let a=[...pointers.values()];pinch={dist:Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]),zoom};down=null;return}down={x:e.clientX,y:e.clientY,p:target,moved:false}});cv.addEventListener('pointermove',e=>{if(!pointers.has(e.pointerId))return;pointers.set(e.pointerId,[e.clientX,e.clientY]);if(pinch&&pointers.size===2){let a=[...pointers.values()];zoom=clamp(pinch.zoom*Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1])/Math.max(1,pinch.dist),.5,2);draw();return}if(!down||mode==='all')return;let dx=e.clientX-down.x,dy=e.clientY-down.y;if(Math.hypot(dx,dy)>7)down.moved=true;if(down.moved)go(down.p-(mode==='normal'&&W>=650?dx:Math.abs(dx)>Math.abs(dy)?dx:dy)/(mode==='normal'?Math.max(100,normalDragGap()):75*zoom))});function release(e){pointers.delete(e.pointerId);if(pinch){if(!pointers.size)pinch=null;down=null;return}if(down&&!down.moved&&e.type==='pointerup'){let b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,hit=hits.slice().reverse().find(h=>x>=h.x&&x<=h.x+h.w&&y>=h.y&&y<=h.y+h.h);if(hit){if(hit.year)jump(hit.year);else open(hit.r)}}else if(down&&mode!=='all')go(Math.round(target));down=null}cv.addEventListener('pointerup',release);cv.addEventListener('pointercancel',release);cv.addEventListener('wheel',e=>{e.preventDefault();if(mode==='all'||!$('#sheet').hidden)return;if(e.ctrlKey){zoom=clamp(zoom-e.deltaY*.003,.5,2);draw()}else{let delta=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;go(target+clamp(delta/100,-2,2))}},{passive:false});window.addEventListener('keydown',e=>{if(e.target.matches('select,input,button'))return;if(!$('#sheet').hidden&&e.key!=='Escape')return;if(['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)){e.preventDefault();go(Math.round(target)+(['ArrowRight','ArrowDown'].includes(e.key)?1:-1))}if(e.key==='Escape')$('#sheet').hidden=true});resize();if(document.fonts)document.fonts.load('700 48px Teko').then(()=>draw()).catch(()=>{});
+</script></body></html>

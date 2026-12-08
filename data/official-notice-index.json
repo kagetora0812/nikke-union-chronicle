@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "region": "JP",
+  "checkedOn": "2026-12-04",
+  "listing": "https://nikke-jp.com/news_m.html",
+  "listingPagesObserved": 57,
+  "listingNote": "検索取得版の重要タブで57ページを観測。全期間・全タブの網羅性は未確認。詳細ページは動的本文のため取得できない場合あり。検索見出しのみでは本文照合済みとしない。",
+  "policy": "公式アップデート告知・改訂告知を優先し、同じ更新日でも改善事項は区別。本文取得不可時は公式発表転載等と照合。候補のまま公開しない。",
+  "entries": [
+    {
+      "updateDate": "2023-03-02",
+      "url": "https://nikke-jp.com/newsdetail_m.html?content_id=8820dd5ba7caea4a67ab707a46ed4fac0e44",
+      "status": "search_index_found"
+    },
+    {
+      "updateDate": "2023-09-21",
+      "url": "https://nikke-jp.com/newsdetail.html?col_name=&content_id=42075112ad61ca4bdba88c4a1b7dd165c2bc&from=index&sid=",
+      "status": "linked_body_unavailable"
+    },
+    {
+      "updateDate": "2024-05-30",
+      "url": "https://nikke-jp.com/newsdetail.html?content_id=35660204a3112a446fa8ce3acce29bddd79c",
+      "status": "body_not_extracted"
+    },
+    {
+      "updateDate": "2024-07-12",
+      "url": "https://nikke-jp.com/newsdetail.html?content_id=9994f7b0a3beea414eaadaea804f91b791a1",
+      "status": "search_index_found"
+    },
+    {
+      "updateDate": "2024-12-26",
+      "url": "https://nikke-jp.com/newsdetail.html?content_id=ce37404eab7dda4285aba7ea7fb7445ca4ff",
+      "status": "search_index_found"
+    },
+    {
+      "updateDate": "2025-02-20",
+      "url": "https://nikke-jp.com/newsdetail.html?content_id=7e456b54ade8ba4f52aa524a427d1d853de3",
+      "status": "linked_body_unavailable"
+    },
+    {
+      "updateDate": "2025-06-12",
+      "url": "https://nikke-jp.com/newsdetail.html?content_id=09fbc512a4823a4a46a9d4fa9b387131d415",
+      "status": "search_index_found"
+    },
+    {
+      "updateDate": "2025-12-30",
+      "url": "https://nikke-jp.com/newsdetail.html?col_name=%E9%87%8D%E8%A6%81&content_id=102caad0abe69a4c8da9c52a3de8c8015603&father_content_id=102caad0abe69a4c8da9c52a3de8c8015603&from=list&sid=494",
+      "status": "search_index_found"
+    }
+  ]
+}

@@ -1,0 +1,1876 @@
+{
+  "schemaVersion": 1,
+  "region": "JP",
+  "timezone": "Asia/Tokyo",
+  "year": 2022,
+  "coverage": {
+    "status": "partial",
+    "months": {
+      "11": "partial",
+      "12": "partial"
+    },
+    "note": "一次資料または当時の報道で開始日を確認した作業データ。月全体の完全性・画像利用条件・終了実績は未確定。現行HTMLには未接続。"
+  },
+  "sources": {
+    "launch": {
+      "kind": "official",
+      "date": "2022-11-14"
+    },
+    "helm": {
+      "kind": "media"
+    },
+    "noCaller": {
+      "kind": "secondary"
+    },
+    "firstCoop": {
+      "kind": "media_with_official_post"
+    },
+    "postpone": {
+      "kind": "media_with_official_post"
+    },
+    "nov24": {
+      "kind": "official"
+    },
+    "nov24detail": {
+      "kind": "media"
+    },
+    "nov24famitsu": {
+      "kind": "media_with_official_post"
+    },
+    "dec8": {
+      "kind": "official"
+    },
+    "dec8detail": {
+      "kind": "media_with_official_post"
+    },
+    "dec20": {
+      "kind": "media"
+    },
+    "dec29": {
+      "kind": "official"
+    },
+    "dec29detail": {
+      "kind": "media_with_official_post"
+    },
+    "julia": {
+      "kind": "media"
+    },
+    "timeline": {
+      "kind": "community"
+    },
+    "wiki": {
+      "kind": "community"
+    },
+    "noCaller2": {
+      "kind": "community"
+    },
+    "maxwell": {
+      "kind": "media_with_official_post"
+    },
+    "diesel": {
+      "kind": "secondary"
+    },
+    "costumes": {
+      "kind": "secondary"
+    },
+    "launchRoster": {
+      "kind": "media"
+    },
+    "miniWiki": {
+      "kind": "community"
+    },
+    "timelineAudit": {
+      "kind": "community",
+      "note": "更新履歴の8月10日版を閲覧。衣装は更新期間のみ記載される場合がある。"
+    },
+    "miniGuideAudit": {
+      "kind": "secondary"
+    },
+    "earlyWiki": {
+      "kind": "community"
+    },
+    "launchRosterDates": {
+      "kind": "secondary"
+    },
+    "launchCount": {
+      "kind": "contemporary_media"
+    },
+    "launchOfficial": {
+      "kind": "official"
+    },
+    "launchCostumeArchive": {
+      "kind": "secondary"
+    },
+    "heroPatch": {
+      "kind": "patch_note_republication"
+    }
+  },
+  "entries": [
+    {
+      "id": "2022-1104-audit-001",
+      "date": "2022-11-04",
+      "name": "ラピ：ホワイトプロミス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "timelineAudit",
+        "launchCostumeArchive"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "初期実装期の衣装と入手方法を複数の二次資料で確認。正確な配布・販売開始時刻と終了日は未確認。",
+      "acquisition": "event_reward"
+    },
+    {
+      "id": "2022-1104-audit-002",
+      "date": "2022-11-04",
+      "name": "ネオン：ブリングバレット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "timelineAudit",
+        "launchCostumeArchive"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "初期実装期の衣装と入手方法を複数の二次資料で確認。正確な配布・販売開始時刻と終了日は未確認。",
+      "acquisition": "cash_shop"
+    },
+    {
+      "id": "2022-1104-audit-003",
+      "date": "2022-11-04",
+      "name": "メインストーリー CHAPTER 1〜16",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2022-1104-launch",
+      "date": "2022-11-04",
+      "name": "サービス開始",
+      "category": "EVENT",
+      "subtype": "launch",
+      "anniversary": false,
+      "sources": [
+        "launch",
+        "launchRoster"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "初期キャラ・衣装とメインチャプター1〜16の内訳は別途照合する。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-1",
+      "date": "2022-11-04",
+      "name": "アドミ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-10",
+      "date": "2022-11-04",
+      "name": "エマ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-11",
+      "date": "2022-11-04",
+      "name": "エピネル",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-12",
+      "date": "2022-11-04",
+      "name": "ウンファ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-13",
+      "date": "2022-11-04",
+      "name": "エクシア",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-14",
+      "date": "2022-11-04",
+      "name": "フォルクヴァン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-15",
+      "date": "2022-11-04",
+      "name": "プリム",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-16",
+      "date": "2022-11-04",
+      "name": "ギロチン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-17",
+      "date": "2022-11-04",
+      "name": "ハラン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-18",
+      "date": "2022-11-04",
+      "name": "イサベル",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-19",
+      "date": "2022-11-04",
+      "name": "ジュリア",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-2",
+      "date": "2022-11-04",
+      "name": "アリス",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-20",
+      "date": "2022-11-04",
+      "name": "リター",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-21",
+      "date": "2022-11-04",
+      "name": "ルドミラ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-22",
+      "date": "2022-11-04",
+      "name": "メイデン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-23",
+      "date": "2022-11-04",
+      "name": "メアリー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-24",
+      "date": "2022-11-04",
+      "name": "マクスウェル",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-25",
+      "date": "2022-11-04",
+      "name": "ミルク",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-26",
+      "date": "2022-11-04",
+      "name": "ミランダ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-27",
+      "date": "2022-11-04",
+      "name": "ノア",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-28",
+      "date": "2022-11-04",
+      "name": "ノイズ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-29",
+      "date": "2022-11-04",
+      "name": "ノベル",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-3",
+      "date": "2022-11-04",
+      "name": "アリア",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-30",
+      "date": "2022-11-04",
+      "name": "ペッパー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-31",
+      "date": "2022-11-04",
+      "name": "ポリ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-32",
+      "date": "2022-11-04",
+      "name": "プリバティ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-33",
+      "date": "2022-11-04",
+      "name": "ラプンツェル",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-34",
+      "date": "2022-11-04",
+      "name": "ルピー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-35",
+      "date": "2022-11-04",
+      "name": "紅蓮",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-36",
+      "date": "2022-11-04",
+      "name": "シグナル",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-37",
+      "date": "2022-11-04",
+      "name": "スノーホワイト",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-38",
+      "date": "2022-11-04",
+      "name": "ソリン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-39",
+      "date": "2022-11-04",
+      "name": "シュガー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-4",
+      "date": "2022-11-04",
+      "name": "ブリッド",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-40",
+      "date": "2022-11-04",
+      "name": "ベスティー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-41",
+      "date": "2022-11-04",
+      "name": "ボリューム",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-42",
+      "date": "2022-11-04",
+      "name": "ヤン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-43",
+      "date": "2022-11-04",
+      "name": "ユルハ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-44",
+      "date": "2022-11-04",
+      "name": "ユニ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-45",
+      "date": "2022-11-04",
+      "name": "アニス",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-46",
+      "date": "2022-11-04",
+      "name": "ベロータ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-47",
+      "date": "2022-11-04",
+      "name": "デルタ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-48",
+      "date": "2022-11-04",
+      "name": "エーテル",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount",
+        "launchOfficial"
+      ],
+      "rarity": "SR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-49",
+      "date": "2022-11-04",
+      "name": "ミカ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-5",
+      "date": "2022-11-04",
+      "name": "センチ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-50",
+      "date": "2022-11-04",
+      "name": "ミハラ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-51",
+      "date": "2022-11-04",
+      "name": "N102",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-52",
+      "date": "2022-11-04",
+      "name": "ネオン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-53",
+      "date": "2022-11-04",
+      "name": "ラピ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-54",
+      "date": "2022-11-04",
+      "name": "iDOLL・フラワー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "R",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-55",
+      "date": "2022-11-04",
+      "name": "iDOLL・オーシャン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "R",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-56",
+      "date": "2022-11-04",
+      "name": "iDOLL・サン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "R",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-57",
+      "date": "2022-11-04",
+      "name": "プロダクト08",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "R",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-58",
+      "date": "2022-11-04",
+      "name": "プロダクト12",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "R",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-59",
+      "date": "2022-11-04",
+      "name": "プロダクト23",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "R",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-6",
+      "date": "2022-11-04",
+      "name": "クロウ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-60",
+      "date": "2022-11-04",
+      "name": "ソルジャーEG",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "R",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-61",
+      "date": "2022-11-04",
+      "name": "ソルジャーFA",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "R",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-62",
+      "date": "2022-11-04",
+      "name": "ソルジャーOW",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "R",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-7",
+      "date": "2022-11-04",
+      "name": "ディーゼル",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount",
+        "launchOfficial"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-8",
+      "date": "2022-11-04",
+      "name": "ドラー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "20221104-new_character-roster-audit-9",
+      "date": "2022-11-04",
+      "name": "ドレイク",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "launchRosterDates",
+        "launchCount"
+      ],
+      "rarity": "SSR",
+      "launchRoster": true,
+      "notes": "初期実装日を英語版日付付きデータベースで確認。レアリティ別の初期総数と整合。個別の公式資料、日本語表記は別途確認。"
+    },
+    {
+      "id": "2022-1110-helm",
+      "date": "2022-11-10",
+      "name": "ヘルム",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "launch",
+        "helm"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2022-11-24T04:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "notes": "終了時刻は分精度。"
+    },
+    {
+      "id": "2022-1110-no-caller-id",
+      "date": "2022-11-10",
+      "name": "NO CALLER ID",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "noCaller",
+        "noCaller2",
+        "postpone",
+        "earlyWiki"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": "2022-11-10T19:00:00+09:00",
+      "endAt": "2022-11-24T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "startVerification": "single_secondary_source"
+    },
+    {
+      "id": "2022-1118-coop-alteisen",
+      "date": "2022-11-18",
+      "name": "アルトアイゼンMK.VI",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "firstCoop",
+        "postpone",
+        "wiki"
+      ],
+      "verification": "date_supported",
+      "startAt": "2022-11-18T12:00:00+09:00",
+      "endAt": "2022-11-20T23:59+09:00",
+      "assetStatus": "pending",
+      "originalPlannedDate": "2022-11-11",
+      "notes": "延期後の日付を採用。秒は未確認。"
+    },
+    {
+      "id": "2022-1124-audit-005",
+      "date": "2022-11-24",
+      "name": "HERO ROAD",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "nov24detail",
+        "dec8detail",
+        "heroPatch"
+      ],
+      "parentEventName": "HIGHTECH TOY",
+      "displayStatus": "undecided",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "announcedEndAt": "2022-12-08T04:59:59+09:00",
+      "playableUntilExclusive": "2022-12-08T00:00:00+09:00",
+      "notes": "告知転載では12月8日メンテ開始後終了。実際の終了秒は不明。"
+    },
+    {
+      "id": "2022-1124-chapters17-18",
+      "date": "2022-11-24",
+      "name": "メインストーリー CHAPTER 17・18",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "sources": [
+        "nov24",
+        "nov24famitsu"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "chapters": [
+        17,
+        18
+      ]
+    },
+    {
+      "id": "2022-1124-hightech-toy",
+      "date": "2022-11-24",
+      "name": "HIGHTECH TOY",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "nov24",
+        "nov24detail",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "announcedEndAt": "2022-12-08T04:59:59+09:00",
+      "playableUntilExclusive": "2022-12-08T00:00:00+09:00",
+      "notes": "12月6日公式投稿の転載によるとメンテ開始後終了。正確なサーバー上の終了秒は不明。HERO ROADは関連コンテンツ。",
+      "related": [
+        {
+          "name": "HERO ROAD",
+          "kind": "minigame",
+          "date": "2022-11-24",
+          "sources": [
+            "miniWiki",
+            "nov24detail",
+            "dec8detail",
+            "heroPatch"
+          ],
+          "verification": "date_supported"
+        }
+      ]
+    },
+    {
+      "id": "2022-1124-laplace",
+      "date": "2022-11-24",
+      "name": "ラプラス",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "nov24",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "announcedEndAt": "2022-12-08T04:59:59+09:00",
+      "playableUntilExclusive": "2022-12-08T00:00:00+09:00",
+      "notes": "メンテ開始で募集終了。"
+    },
+    {
+      "id": "2022-1201-maxwell-mechanic-white",
+      "date": "2022-12-01",
+      "name": "マクスウェル：メカニックホワイト",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "nov24detail",
+        "maxwell"
+      ],
+      "verification": "date_supported",
+      "startAt": "2022-12-01T00:00:00+09:00",
+      "endAt": "2022-12-31T23:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "mission_pass",
+      "notes": "11月24日告知の実装日ではなく12月1日パス更新日を採用。"
+    },
+    {
+      "id": "2022-1208-audit-006",
+      "date": "2022-12-08",
+      "name": "Gift Factory",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "miniGuideAudit"
+      ],
+      "parentEventName": "MIRACLE SNOW",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2022-1208-brid-costume",
+      "date": "2022-12-08",
+      "name": "ブリッド：クラシックワーカー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2022-1208-emma-darling-red",
+      "date": "2022-12-08",
+      "name": "エマ：ダーリンレッド",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": "2022-12-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "winter_pass"
+    },
+    {
+      "id": "2022-1208-exia-costume",
+      "date": "2022-12-08",
+      "name": "エクシア：メリー・ナードデー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2022-1208-maiden-costume",
+      "date": "2022-12-08",
+      "name": "メイデン：シークレットナース",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2022-1208-miracle-snow",
+      "date": "2022-12-08",
+      "name": "MIRACLE SNOW",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "dec8",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2022-12-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "related": [
+        {
+          "name": "Eternal Memory",
+          "kind": "event_story_part",
+          "date": "2022-12-15",
+          "startAt": "2022-12-15T05:00:00+09:00"
+        },
+        {
+          "name": "Gift Factory",
+          "kind": "minigame",
+          "date": "2022-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2022-1208-neve",
+      "date": "2022-12-08",
+      "name": "ネヴェ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "dec8",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2022-12-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "event_acquisition",
+      "acquisition": "event_reward"
+    },
+    {
+      "id": "2022-1208-poli-costume",
+      "date": "2022-12-08",
+      "name": "ポリ：スイートホリック",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2022-1208-rupee-winter-shopper",
+      "date": "2022-12-08",
+      "name": "ルピー：ウィンターショッパー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "dec8",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2022-12-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "limited": true
+    },
+    {
+      "id": "2022-1209-coop-grave-digger",
+      "date": "2022-12-09",
+      "name": "グレイブディガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "wiki"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": "2022-12-09T12:00:00+09:00",
+      "endAt": "2022-12-11T23:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2022-1215-anne-miracle-fairy",
+      "date": "2022-12-15",
+      "name": "エヌ：ミラクルフェアリー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "dec8",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2022-12-15T05:00:00+09:00",
+      "endAt": "2022-12-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup",
+      "limited": true
+    },
+    {
+      "id": "2022-1222-audit-004",
+      "date": "2022-12-22",
+      "name": "スペシャルアリーナ実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2022-1223-coop-storm-bringer",
+      "date": "2022-12-23",
+      "name": "ストームブリンガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "dec20"
+      ],
+      "verification": "single_contemporary_source",
+      "startAt": "2022-12-23T12:00:00+09:00",
+      "endAt": "2022-12-25T23:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2022-1229-brand-new-year",
+      "date": "2022-12-29",
+      "name": "BRAND NEW YEAR",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-01-11T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2022-1229-julia-mild-nocturne",
+      "date": "2022-12-29",
+      "name": "ジュリア：マイルドノクターン",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "julia"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    }
+  ],
+  "reviewQueue": [
+    {
+      "topic": "ディーゼル：ブラックホリデー",
+      "sources": [
+        "diesel",
+        "costumes",
+        "timeline"
+      ],
+      "reason": "11月ミッションパス報酬は確認。開始日未確認、年表サイト間で名称・日付が一致しない。"
+    },
+    {
+      "topic": "11月〜12月の全協同作戦、復刻有無",
+      "sources": [
+        "wiki",
+        "timeline"
+      ],
+      "reason": "3回確認済み、網羅性を別資料で照合する。"
+    },
+    {
+      "topic": "アリーナ12月8日、スペシャルアリーナ12月22日5時",
+      "sources": [
+        "dec8detail",
+        "dec20"
+      ],
+      "reason": "新コンテンツ実装として記録候補。3種カードへの表示分類は未決定。"
+    },
+    {
+      "topic": "2023年1月1日 モダニア・ヘルム：シャンデリアライト・シュガー：コールミー・ハードボイルド、1月6日協同作戦ランドイーター",
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "reason": "12月告知だが実装は2023年。2023年ファイルに収録する。"
+    },
+    {
+      "topic": "2022年12月8日更新によるラプラス/HIGHTECH TOY終了",
+      "sources": [
+        "nov24detail",
+        "dec8detail"
+      ],
+      "reason": "告知上の終了日時とメンテ開始時刻を区別した。正確な終了秒は未確認。"
+    },
+    {
+      "topic": "画像素材",
+      "sources": [
+        "launch",
+        "nov24",
+        "dec8",
+        "dec29"
+      ],
+      "reason": "プレス記事を素材探索の出発点として記録。再利用条件・縦長素材・実ファイルは未確認。"
+    },
+    {
+      "topic": "初期実装62体の日本語表記・画像・初期衣装の入手条件",
+      "reason": "SSR44・SR9・R9を登録済み。公式個別資料および画像権利は未確認。",
+      "sources": [
+        "launchRosterDates",
+        "launchCount",
+        "launchOfficial"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3575 @@
+{
+  "schemaVersion": 1,
+  "region": "JP",
+  "timezone": "Asia/Tokyo",
+  "year": 2023,
+  "coverage": {
+    "status": "partial",
+    "months": {
+      "10": "partial",
+      "11": "partial",
+      "12": "partial",
+      "01": "partial",
+      "02": "partial",
+      "03": "partial",
+      "04": "partial",
+      "05": "partial",
+      "06": "partial",
+      "07": "partial",
+      "08": "partial",
+      "09": "partial"
+    },
+    "note": "年別の主要イベント・キャラクターを中心とする初期収集。needs_primary_verification は一次告知照合前の候補で公開用確定データではない。開催終了・画像・全レイド・衣装・ミニゲームの網羅性は未確定。現行HTML未接続。"
+  },
+  "sources": {
+    "dec29": {
+      "kind": "official"
+    },
+    "dec29detail": {
+      "kind": "media_with_official_post"
+    },
+    "jan12": {
+      "kind": "official",
+      "note": "本文冒頭に2022年と誤記。掲載日・募集日・曜日・当時報道から2023年と確認。"
+    },
+    "jan12detail": {
+      "kind": "media"
+    },
+    "jan12report": {
+      "kind": "media"
+    },
+    "janUnion": {
+      "kind": "media_with_official_post"
+    },
+    "timeline": {
+      "kind": "community"
+    },
+    "feb1official": {
+      "kind": "official"
+    },
+    "feb1detail": {
+      "kind": "media"
+    },
+    "feb22detail": {
+      "kind": "media"
+    },
+    "feb22famitsu": {
+      "kind": "media"
+    },
+    "feb22release": {
+      "kind": "media"
+    },
+    "pcRelease": {
+      "kind": "media_with_official_post"
+    },
+    "mar2": {
+      "kind": "media"
+    },
+    "mar15": {
+      "kind": "media"
+    },
+    "mar30": {
+      "kind": "media"
+    },
+    "mar30report": {
+      "kind": "media"
+    },
+    "mar30famitsu": {
+      "kind": "media"
+    },
+    "mar30en": {
+      "kind": "secondary"
+    },
+    "eventsArchive": {
+      "kind": "secondary"
+    },
+    "coopCollab": {
+      "kind": "secondary"
+    },
+    "eventOverview": {
+      "kind": "secondary"
+    },
+    "game8Events": {
+      "kind": "secondary"
+    },
+    "raidArchive": {
+      "kind": "secondary"
+    },
+    "minigameIndex": {
+      "kind": "secondary"
+    },
+    "miniWiki": {
+      "kind": "community"
+    },
+    "raidSupplement_april": {
+      "kind": "patch_note_republication"
+    },
+    "raidSupplement_dec13": {
+      "kind": "patch_note_republication"
+    },
+    "raidSupplement_dec28": {
+      "kind": "patch_note_republication"
+    },
+    "costumeHistory": {
+      "kind": "community"
+    },
+    "verifiedPatch_may18": {
+      "kind": "patch_note_republication"
+    },
+    "verifiedPatch_aug3": {
+      "kind": "patch_note_republication"
+    },
+    "verifiedPatch_anniv23": {
+      "kind": "patch_note_republication"
+    },
+    "archiveChronology": {
+      "kind": "secondary",
+      "note": "アーカイブ実装日とメモリーフィルム開催期間表を参照。元イベントの別表には年・日付誤記があるため採用しない。"
+    },
+    "timelineAudit": {
+      "kind": "community",
+      "note": "更新履歴の8月10日版を閲覧。衣装は更新期間のみ記載される場合がある。"
+    },
+    "audit_jun23": {
+      "kind": "media"
+    },
+    "audit_jul23": {
+      "kind": "media"
+    },
+    "audit_jul23b": {
+      "kind": "media"
+    },
+    "audit_sep23": {
+      "kind": "media"
+    },
+    "audit_oct23": {
+      "kind": "media"
+    },
+    "audit_oct23b": {
+      "kind": "media"
+    },
+    "audit_dec23": {
+      "kind": "media"
+    },
+    "summer23": {
+      "kind": "media_with_official_notice"
+    },
+    "modernia23": {
+      "kind": "media_with_official_notice"
+    },
+    "tove23": {
+      "kind": "official"
+    },
+    "gapAudit_sep23": {
+      "kind": "official"
+    },
+    "costumeAudit_pass": {
+      "kind": "secondary"
+    },
+    "costumeAudit_list": {
+      "kind": "secondary"
+    },
+    "nierOfficial": {
+      "kind": "official"
+    },
+    "nierPatch": {
+      "kind": "patch_note_republication"
+    },
+    "nierJP": {
+      "kind": "contemporary_media"
+    },
+    "dec7Patch": {
+      "kind": "patch_note_republication"
+    },
+    "dec13Prydwen": {
+      "kind": "patch_note_republication"
+    },
+    "soloPostponement": {
+      "kind": "media_with_official_post"
+    },
+    "audit26_apr13": {
+      "kind": "patch_note_republication"
+    },
+    "audit26_apr27": {
+      "kind": "patch_note_republication"
+    },
+    "audit26_apr27JP": {
+      "kind": "contemporary_media"
+    },
+    "audit26_may18": {
+      "kind": "patch_note_republication"
+    },
+    "audit26_may18JP": {
+      "kind": "contemporary_media"
+    },
+    "audit26_july6": {
+      "kind": "patch_note_republication"
+    },
+    "audit26_aug3": {
+      "kind": "patch_note_republication"
+    },
+    "audit26_aug3JP": {
+      "kind": "contemporary_media"
+    },
+    "audit26_sep21": {
+      "kind": "patch_note_republication"
+    },
+    "audit26_oct19": {
+      "kind": "patch_note_republication"
+    },
+    "audit26_nov2": {
+      "kind": "patch_note_republication"
+    },
+    "audit26_nov2JP": {
+      "kind": "contemporary_media"
+    },
+    "audit26_nov23": {
+      "kind": "patch_note_republication"
+    },
+    "audit26_dec7JP": {
+      "kind": "contemporary_media"
+    },
+    "audit26_dec7Official": {
+      "kind": "official"
+    },
+    "audit26_dec28Patch": {
+      "kind": "patch_note_republication"
+    },
+    "audit26_mar30": {
+      "kind": "patch_note_republication"
+    },
+    "audit26_aprFool": {
+      "kind": "contemporary_media"
+    },
+    "audit26_aprFoolWiki": {
+      "kind": "community"
+    },
+    "audit26_jun1": {
+      "kind": "official"
+    },
+    "audit26_jun15": {
+      "kind": "official"
+    },
+    "audit26_jul20": {
+      "kind": "official"
+    },
+    "audit26_oct5": {
+      "kind": "official"
+    },
+    "audit26_oct19Official": {
+      "kind": "official"
+    }
+  },
+  "entries": [
+    {
+      "id": "2023-0101-helm-chandelier-light",
+      "date": "2023-01-01",
+      "name": "ヘルム：シャンデリアライト",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-01-01T00:00:00+09:00",
+      "endAt": "2023-01-19T04:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "new_year_pass"
+    },
+    {
+      "id": "2023-0101-modernia",
+      "date": "2023-01-01",
+      "name": "モダニア",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-01-01T00:00:00+09:00",
+      "endAt": "2023-01-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup"
+    },
+    {
+      "id": "2023-0101-sugar-call-me-hard-boiled",
+      "date": "2023-01-01",
+      "name": "シュガー：コールミー・ハードボイルド",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-01-01T00:00:00+09:00",
+      "endAt": "2023-01-31T23:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "mission_pass"
+    },
+    {
+      "id": "2023-0106-coop-land-eater",
+      "date": "2023-01-06",
+      "name": "ランドイーター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-01-06T12:00:00+09:00",
+      "endAt": "2023-01-08T23:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0112-audit-011",
+      "date": "2023-01-12",
+      "name": "解放システム実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-0112-audit-012",
+      "date": "2023-01-12",
+      "name": "ロストセクター12・13・EX-03追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-0112-chapters19-20",
+      "date": "2023-01-12",
+      "name": "メインストーリー CHAPTER 19・20",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "sources": [
+        "jan12detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "chapters": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": "2023-0112-d-outsiders",
+      "date": "2023-01-12",
+      "name": "D-OUTSIDERS",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail",
+        "jan12report"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-01-25T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2023-0112-guilty",
+      "date": "2023-01-12",
+      "name": "ギルティ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail",
+        "timeline"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "liberation",
+      "notes": "解放システム開始日。個々の指揮官の獲得日は異なる。"
+    },
+    {
+      "id": "2023-0112-jackal",
+      "date": "2023-01-12",
+      "name": "ジャッカル",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-01-25T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
+    },
+    {
+      "id": "2023-0112-quency",
+      "date": "2023-01-12",
+      "name": "クエンシー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail",
+        "timeline"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "liberation",
+      "notes": "解放システム開始日。個々の指揮官の獲得日は異なる。"
+    },
+    {
+      "id": "2023-0112-sin",
+      "date": "2023-01-12",
+      "name": "シン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail",
+        "timeline"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "liberation",
+      "notes": "解放システム開始日。個々の指揮官の獲得日は異なる。"
+    },
+    {
+      "id": "2023-0119-viper",
+      "date": "2023-01-19",
+      "name": "バイパー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-01-19T05:00:00+09:00",
+      "endAt": "2023-01-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup"
+    },
+    {
+      "id": "2023-0120-coop-nihilister",
+      "date": "2023-01-20",
+      "name": "ニヒリスター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "jan12detail"
+      ],
+      "verification": "single_contemporary_source",
+      "startAt": "2023-01-20T12:00:00+09:00",
+      "endAt": "2023-01-22T23:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0127-union-01",
+      "date": "2023-01-27",
+      "name": "第1回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "janUnion",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": "2023-01-27T12:00:00+09:00",
+      "endAt": "2023-02-03T04:59+09:00",
+      "assetStatus": "pending",
+      "season": 1,
+      "notes": "公式デベロッパーノートの当時報道と年表で照合。開催終了の実績およびボス一覧は要確認。"
+    },
+    {
+      "id": "2023-0201-cocoa",
+      "date": "2023-02-01",
+      "name": "ココア",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "feb1official",
+        "feb1detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-02-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
+    },
+    {
+      "id": "2023-0201-maid-in-valentine",
+      "date": "2023-02-01",
+      "name": "Maid in Valentine",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "feb1official",
+        "feb1detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-02-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2023-0201-privaty-government-normal",
+      "date": "2023-02-01",
+      "name": "プリバティ：ガバメントノーマル",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "feb1official",
+        "feb1detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2023-0201-signal-dramatic-choco",
+      "date": "2023-02-01",
+      "name": "シグナル：ドラマチックチョコ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "feb1official",
+        "feb1detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-02-01T00:00:00+09:00",
+      "endAt": "2023-02-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "mission_pass"
+    },
+    {
+      "id": "2023-0203-coop-modernia",
+      "date": "2023-02-03",
+      "name": "モダニア",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "feb1official",
+        "feb1detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-02-03T12:00:00+09:00",
+      "endAt": "2023-02-05T23:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0208-soda",
+      "date": "2023-02-08",
+      "name": "ソーダ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "feb1official",
+        "feb1detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-02-08T05:00:00+09:00",
+      "endAt": "2023-02-21T23:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup"
+    },
+    {
+      "id": "2023-0215-pc-release",
+      "date": "2023-02-15",
+      "name": "PC版リリース",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "sources": [
+        "pcRelease",
+        "timeline"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "10時ダウンロード開始。プレイ開始時刻はメンテ終了後のため未確定。",
+      "downloadStartAt": "2023-02-15T10:00:00+09:00",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-0222-bullet-x-chainsaw",
+      "date": "2023-02-22",
+      "name": "BULLET X CHAINSAW",
+      "category": "EVENT",
+      "subtype": "collab",
+      "anniversary": false,
+      "sources": [
+        "feb22detail",
+        "feb22famitsu",
+        "feb22release"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-03-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "related": [
+        {
+          "name": "STORY I",
+          "kind": "event_story_part",
+          "date": "2023-02-22"
+        },
+        {
+          "name": "STORY II",
+          "kind": "event_story_part",
+          "date": "2023-03-01",
+          "startAt": "2023-03-01T05:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "2023-0222-himeno",
+      "date": "2023-02-22",
+      "name": "姫野",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "feb22detail",
+        "feb22famitsu",
+        "feb22release"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-03-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "event_acquisition",
+      "limited": true
+    },
+    {
+      "id": "2023-0222-makima",
+      "date": "2023-02-22",
+      "name": "マキマ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "feb22detail",
+        "feb22famitsu",
+        "feb22release"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-03-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "limited": true
+    },
+    {
+      "id": "2023-0222-milk-extreme-fighter",
+      "date": "2023-02-22",
+      "name": "ミルク：エクストリームファイター",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "feb22detail",
+        "feb22famitsu",
+        "feb22release"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2023-0222-power",
+      "date": "2023-02-22",
+      "name": "パワー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "feb22detail",
+        "feb22famitsu",
+        "feb22release"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-03-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "limited": true
+    },
+    {
+      "id": "2023-0224-coop-gatekeeper",
+      "date": "2023-02-24",
+      "name": "ゲートキーパー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "feb22detail",
+        "feb22famitsu",
+        "coopCollab"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-02-24T12:00:00+09:00",
+      "endAt": "2023-02-26T23:59:59+09:00",
+      "assetStatus": "pending",
+      "part": 1,
+      "relatedEventId": "2023-0222-bullet-x-chainsaw"
+    },
+    {
+      "id": "2023-0224-union-02",
+      "date": "2023-02-24",
+      "name": "第2回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "feb22detail",
+        "feb22famitsu"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-02-24T12:00:00+09:00",
+      "endAt": "2023-03-02T04:59:59+09:00",
+      "assetStatus": "pending",
+      "season": 2,
+      "notes": "通算回数は第1回からの順序。ボス一覧未確認。"
+    },
+    {
+      "id": "2023-0301-dolla-dark-rose",
+      "date": "2023-03-01",
+      "name": "ドラー：ダークローズ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "feb22detail",
+        "feb22famitsu",
+        "feb22release"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-03-01T00:00:00+09:00",
+      "endAt": "2023-03-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "mission_pass"
+    },
+    {
+      "id": "2023-0302-makima-coat-off",
+      "date": "2023-03-02",
+      "name": "マキマ：コートオフ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "mar2",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": "2023-03-15T04:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "event_acquisition"
+    },
+    {
+      "id": "2023-0303-coop-gatekeeper",
+      "date": "2023-03-03",
+      "name": "ゲートキーパー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "feb22detail",
+        "feb22famitsu",
+        "coopCollab"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-03-03T12:00:00+09:00",
+      "endAt": "2023-03-05T23:59:59+09:00",
+      "assetStatus": "pending",
+      "part": 2,
+      "relatedEventId": "2023-0222-bullet-x-chainsaw"
+    },
+    {
+      "id": "2023-0310-coop-gatekeeper",
+      "date": "2023-03-10",
+      "name": "ゲートキーパー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "feb22detail",
+        "feb22famitsu",
+        "coopCollab"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-03-10T12:00:00+09:00",
+      "endAt": "2023-03-12T23:59:59+09:00",
+      "assetStatus": "pending",
+      "part": 3,
+      "relatedEventId": "2023-0222-bullet-x-chainsaw"
+    },
+    {
+      "id": "2023-0315-biscuit",
+      "date": "2023-03-15",
+      "name": "ビスケット",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "mar15"
+      ],
+      "verification": "single_contemporary_source",
+      "startAt": null,
+      "endAt": "2023-03-30T04:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "notes": "年表の3月29日表記と異なる。当時告知を採用。"
+    },
+    {
+      "id": "2023-0315-bow-wow-paradise",
+      "date": "2023-03-15",
+      "name": "BOW-WOW PARADISE",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "mar15",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": "2023-03-29T04:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2023-0315-centi-mighty-holiday",
+      "date": "2023-03-15",
+      "name": "センチ：マイティホリデー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "mar15",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2023-0330-cherry-blossom",
+      "date": "2023-03-30",
+      "name": "CHERRY BLOSSOM",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "mar30",
+        "mar30en",
+        "eventsArchive",
+        "mar30famitsu"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-04-13T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "notes": "ファミ通記事の4月27日表記と相違。電撃・英語告知転載・イベント履歴の一致する4月13日を採用。4月27日は21日ログインイベントの終了。"
+    },
+    {
+      "id": "2023-0330-nihilister",
+      "date": "2023-03-30",
+      "name": "ニヒリスター",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "mar30",
+        "mar30report"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "liberation",
+      "notes": "第2期解放の開始日。個々の獲得日は異なる。"
+    },
+    {
+      "id": "2023-0330-novel-penguin-holmes",
+      "date": "2023-03-30",
+      "name": "ノベル：ペンギンホームズ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "mar30",
+        "mar30famitsu"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2023-0330-sakura",
+      "date": "2023-03-30",
+      "name": "サクラ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "mar30",
+        "mar30report"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-04-13T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
+    },
+    {
+      "id": "2023-0330-yuni-lovely-pink",
+      "date": "2023-03-30",
+      "name": "ユニ：ラブリーピンク",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "mar30",
+        "mar30famitsu"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-04-27T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "login_event",
+      "notes": "21日ログイン報酬。日付は獲得キャンペーン開始日。"
+    },
+    {
+      "id": "2023-0331-union-03",
+      "date": "2023-03-31",
+      "name": "第3回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "mar30",
+        "mar30report"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-03-31T12:00:00+09:00",
+      "endAt": "2023-04-06T04:59:59+09:00",
+      "assetStatus": "pending",
+      "season": 3,
+      "notes": "ボス一覧未確認。"
+    },
+    {
+      "id": "2023-0330-audit-001",
+      "date": "2023-04-01",
+      "name": "ノイズ：チェリーブロッサム",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2023-04-01T00:00:00+09:00",
+      "endAt": "2023-04-30T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "audit26_mar30"
+      ],
+      "datePrecision": "exact",
+      "notes": "4月ミッションパス。告知日から販売月に修正。",
+      "endKind": "mission_pass"
+    },
+    {
+      "id": "2023-0401-seed-1",
+      "date": "2023-04-01",
+      "name": "FULL FOOL DAY",
+      "category": "EVENT",
+      "subtype": "special_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "audit26_aprFool",
+        "audit26_aprFoolWiki"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "notes": "4月1日限定イベントの当時報道とコミュニティ記録を照合。開始終了の正確な時刻は未確定。"
+    },
+    {
+      "id": "2023-0401-seed-2",
+      "date": "2023-04-01",
+      "name": "シフティー",
+      "category": "NIKKE",
+      "subtype": "temporary_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_aprFool",
+        "audit26_aprFoolWiki"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "notes": "4月1日限定イベントの当時報道とコミュニティ記録を照合。開始終了の正確な時刻は未確定。"
+    },
+    {
+      "id": "2023-0413-seed-3",
+      "date": "2023-04-13",
+      "name": "LICENSE TO KILL",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "audit26_apr13"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-04-27T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "playableUntilExclusive": "2023-04-27T00:00:00+09:00"
+    },
+    {
+      "id": "2023-0413-seed-4",
+      "date": "2023-04-13",
+      "name": "D",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_apr13"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-04-27T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "playableUntilExclusive": "2023-04-27T00:00:00+09:00"
+    },
+    {
+      "id": "2023-0413-seed-5",
+      "date": "2023-04-13",
+      "name": "アリス",
+      "category": "NIKKE",
+      "subtype": "standard_pickup",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_apr13"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-04-27T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "playableUntilExclusive": "2023-04-27T00:00:00+09:00"
+    },
+    {
+      "id": "2023-0427-audit-013",
+      "date": "2023-04-27",
+      "name": "ロストセクター14・15・EX-04・EX-05追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-0427-seed-6",
+      "date": "2023-04-27",
+      "name": "OVER ZONE",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": true,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "audit26_apr27",
+        "audit26_apr27JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-05-18T04:59:59+09:00",
+      "assetStatus": "pending",
+      "anniversaryYear": 0.5,
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-0427-seed-7",
+      "date": "2023-04-27",
+      "name": "メインストーリー CHAPTER 21・22",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_apr27",
+        "audit26_apr27JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-0427-seed-8",
+      "date": "2023-04-27",
+      "name": "ドロシー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_apr27",
+        "audit26_apr27JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-05-18T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "2023-0427-seed-9",
+      "date": "2023-04-27",
+      "name": "ライ",
+      "category": "NIKKE",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_apr27",
+        "audit26_apr27JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-05-18T04:59:59+09:00",
+      "assetStatus": "pending",
+      "acquisition": "event_reward",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "rarity": "SSR"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2023-05-18T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2023-0427-supplement-1",
+      "date": "2023-04-27",
+      "name": "WHITE MEMORY",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki",
+        "audit26_apr27",
+        "audit26_apr27JP"
+      ],
+      "parentEventName": "OVER ZONE",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-costume-window-0427-1",
+      "date": "2023-04-27",
+      "datePrecision": "exact",
+      "sourceWindow": {
+        "from": "2023-04-27",
+        "to": "2023-05-18"
+      },
+      "name": "アリス：スイートホーム",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit26_apr27",
+        "audit26_apr27JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-05-18T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。",
+      "startRule": "after_maintenance",
+      "endKind": "event_pass"
+    },
+    {
+      "id": "2023-0428-union-supp",
+      "date": "2023-04-28",
+      "name": "第4回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_april"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2023-04-28T12:00:00+09:00",
+      "endAt": "2023-05-04T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-costume-window-0427-2",
+      "date": "2023-05-01",
+      "datePrecision": "month_only",
+      "name": "バイパー：トキシックラビット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "costumeAudit_pass"
+      ],
+      "verification": "single_secondary_source",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
+      "endKind": "mission_pass",
+      "publishable": false
+    },
+    {
+      "id": "2023-0511-seed-10",
+      "date": "2023-05-11",
+      "name": "第1回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "raidSupplement_april"
+      ],
+      "verification": "single_contemporary_source",
+      "startAt": "2023-05-11T12:00:00+09:00",
+      "endAt": "2023-05-18T04:59+09:00",
+      "assetStatus": "pending",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-0518-seed-11",
+      "date": "2023-05-18",
+      "name": "Bunny X 777",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "audit26_may18",
+        "audit26_may18JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-06-01T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-0518-seed-12",
+      "date": "2023-05-18",
+      "name": "ブラン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_may18",
+        "audit26_may18JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-06-01T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "2023-costume-window-0518-3",
+      "date": "2023-05-18",
+      "datePrecision": "exact",
+      "sourceWindow": {
+        "from": "2023-05-18",
+        "to": "2023-06-01"
+      },
+      "name": "ルピー：ラグジュアリーラビット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit26_may18",
+        "audit26_may18JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-06-01T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。",
+      "startRule": "after_maintenance",
+      "endKind": "costume_gacha"
+    },
+    {
+      "id": "2023-0519-coop-patch",
+      "date": "2023-05-19",
+      "name": "ニヒリスター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-05-19T12:00:00+09:00",
+      "endAt": "2023-05-21T23:59:59+09:00",
+      "sources": [
+        "verifiedPatch_may18"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "2023-0525-seed-13",
+      "date": "2023-05-25",
+      "name": "ノワール",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_may18",
+        "audit26_may18JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-06-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "2023-0526-union-patch",
+      "date": "2023-05-26",
+      "name": "第5回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-05-26T12:00:00+09:00",
+      "endAt": "2023-06-01T04:59:59+09:00",
+      "sources": [
+        "verifiedPatch_may18"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "2023-0601-seed-14",
+      "date": "2023-06-01",
+      "name": "Queen's Order",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "audit26_jun1"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-06-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-0601-seed-15",
+      "date": "2023-06-01",
+      "name": "ロザンナ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_jun1"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-06-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "2023-costume-window-0601-4",
+      "date": "2023-06-01",
+      "datePrecision": "exact",
+      "sourceWindow": {
+        "from": "2023-06-01",
+        "to": "2023-06-15"
+      },
+      "name": "サクラ：黒夜密行",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit26_jun1"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2023-costume-window-0601-5",
+      "date": "2023-06-01",
+      "datePrecision": "month_only",
+      "name": "エマ：オフィスセラピー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "costumeAudit_pass"
+      ],
+      "verification": "single_secondary_source",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
+      "endKind": "mission_pass",
+      "publishable": false
+    },
+    {
+      "id": "2023-0602-coop-media-audit",
+      "date": "2023-06-02",
+      "name": "アルトアイゼン",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-06-02T12:00:00+09:00",
+      "endAt": "2023-06-04T23:59+09:00",
+      "sources": [
+        "audit_jun23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-0608-solo-media-audit",
+      "date": "2023-06-08",
+      "name": "第2回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "season": 2,
+      "startAt": "2023-06-08T12:00:00+09:00",
+      "endAt": "2023-06-15T04:59+09:00",
+      "sources": [
+        "audit_jun23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-0615-seed-16",
+      "date": "2023-06-15",
+      "name": "BLUEWATER ISLAND",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "summer23"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-07-06T04:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0615-seed-17",
+      "date": "2023-06-15",
+      "name": "メアリー：ベイゴッデス",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_jun15"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-07-06T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true
+    },
+    {
+      "id": "2023-costume-window-0615-6",
+      "date": "2023-06-15",
+      "datePrecision": "exact",
+      "sourceWindow": {
+        "from": "2023-06-15",
+        "to": "2023-07-06"
+      },
+      "name": "ペッパー：オーシャンビタミン",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit26_jun15"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-07-06T23:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。",
+      "startRule": "after_maintenance",
+      "endKind": "event_pass"
+    },
+    {
+      "id": "20230615-event_minigame-dec04-6",
+      "date": "2023-06-15",
+      "name": "volt Road",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2023-07-06T04:59:59+09:00",
+      "assetStatus": "pending",
+      "parentEventName": "BLUEWATER ISLAND",
+      "startRule": "after_maintenance",
+      "displayStatus": "undecided",
+      "verification": "date_supported",
+      "sources": [
+        "summer23"
+      ]
+    },
+    {
+      "id": "20230616-coop-dec04-1",
+      "date": "2023-06-16",
+      "name": "ストームブリンガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-06-16T12:00:00+09:00",
+      "endAt": "2023-06-18T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "summer23"
+      ]
+    },
+    {
+      "id": "2023-0622-seed-18",
+      "date": "2023-06-22",
+      "name": "ネオン：ブルーオーシャン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "summer23"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-06-22T05:00:00+09:00",
+      "endAt": "2023-07-13T04:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "20230630-coop-dec04-2",
+      "date": "2023-06-30",
+      "name": "トーカティブ",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-06-30T12:00:00+09:00",
+      "endAt": "2023-07-02T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "summer23"
+      ]
+    },
+    {
+      "id": "20230630-union-dec04-3",
+      "date": "2023-06-30",
+      "name": "第6回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-06-30T12:00:00+09:00",
+      "endAt": "2023-07-06T04:59:59+09:00",
+      "assetStatus": "pending",
+      "season": 6,
+      "verification": "date_supported",
+      "sources": [
+        "summer23"
+      ]
+    },
+    {
+      "id": "2023-costume-window-0615-7",
+      "date": "2023-07-01",
+      "datePrecision": "month_only",
+      "name": "プリム：レイジーサマー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "costumeAudit_pass"
+      ],
+      "verification": "single_secondary_source",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
+      "endKind": "mission_pass",
+      "publishable": false
+    },
+    {
+      "id": "2023-0706-seed-19",
+      "date": "2023-07-06",
+      "name": "NYA NYA PARADISE",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "audit26_july6"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-07-20T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-0706-seed-20",
+      "date": "2023-07-06",
+      "name": "ネロ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_july6"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-07-20T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "2023-costume-window-0706-8",
+      "date": "2023-07-06",
+      "datePrecision": "exact",
+      "sourceWindow": {
+        "from": "2023-07-06",
+        "to": "2023-07-20"
+      },
+      "name": "ドレイク：ヴィランレーサー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit26_july6"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-07-20T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。",
+      "startRule": "after_maintenance",
+      "endKind": "costume_gacha"
+    },
+    {
+      "id": "2023-costume-window-0706-9",
+      "date": "2023-07-06",
+      "datePrecision": "exact",
+      "sourceWindow": {
+        "from": "2023-07-06",
+        "to": "2023-07-20"
+      },
+      "name": "ラピ：クラシックバカンス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit26_july6"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-08-03T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "21日ログイン報酬。7月6日はログインイベント開始日。",
+      "startRule": "after_maintenance",
+      "endKind": "login_reward"
+    },
+    {
+      "id": "2023-0713-solo-media-audit",
+      "date": "2023-07-13",
+      "name": "第3回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "season": 3,
+      "startAt": "2023-07-13T12:00:00+09:00",
+      "endAt": "2023-07-19T04:59+09:00",
+      "sources": [
+        "audit_jul23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-0714-coop-media-audit",
+      "date": "2023-07-14",
+      "name": "モダニア",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-07-14T12:00:00+09:00",
+      "endAt": "2023-07-16T23:59+09:00",
+      "sources": [
+        "audit_jul23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-0720-audit-014",
+      "date": "2023-07-20",
+      "name": "ロストセクター16・17追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-0720-seed-21",
+      "date": "2023-07-20",
+      "name": "GOLDEN SHIP",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "audit26_jul20"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-08-03T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-0720-seed-22",
+      "date": "2023-07-20",
+      "name": "メインストーリー CHAPTER 23・24",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_jul20"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-0720-seed-23",
+      "date": "2023-07-20",
+      "name": "マスト",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_jul20"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-08-03T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "2023-0728-union-media-audit",
+      "date": "2023-07-28",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-07-28T12:00:00+09:00",
+      "endAt": "2023-08-03T04:59+09:00",
+      "sources": [
+        "audit_jul23b"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-costume-window-0720-10",
+      "date": "2023-08-01",
+      "datePrecision": "month_only",
+      "name": "ヤン：サンライズマーケット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "costumeAudit_pass"
+      ],
+      "verification": "single_secondary_source",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
+      "endKind": "mission_pass",
+      "publishable": false
+    },
+    {
+      "id": "2023-0803-seed-24",
+      "date": "2023-08-03",
+      "name": "SEA, YOU, AGAIN",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "audit26_aug3",
+        "audit26_aug3JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-08-24T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-0803-seed-25",
+      "date": "2023-08-03",
+      "name": "アニス：スパークリングサマー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_aug3",
+        "audit26_aug3JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "limited": true,
+      "endKind": "pickup"
+    },
+    {
+      "id": "2023-0803-seed-26",
+      "date": "2023-08-03",
+      "name": "アンカー",
+      "category": "NIKKE",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_aug3",
+        "audit26_aug3JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-08-24T04:59:59+09:00",
+      "assetStatus": "pending",
+      "acquisition": "event_reward",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "rarity": "SR"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2023-0803-supplement-2",
+      "date": "2023-08-03",
+      "name": "BBQ MASTER",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki",
+        "audit26_aug3",
+        "audit26_aug3JP"
+      ],
+      "parentEventName": "SEA, YOU, AGAIN",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-costume-window-0803-11",
+      "date": "2023-08-03",
+      "datePrecision": "exact",
+      "sourceWindow": {
+        "from": "2023-08-03",
+        "to": "2023-08-24"
+      },
+      "name": "リター：フィッシュガード",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit26_aug3",
+        "audit26_aug3JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-08-24T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。",
+      "startRule": "after_maintenance",
+      "endKind": "event_pass"
+    },
+    {
+      "id": "2023-costume-window-0803-12",
+      "date": "2023-08-03",
+      "datePrecision": "exact",
+      "sourceWindow": {
+        "from": "2023-08-03",
+        "to": "2023-08-24"
+      },
+      "name": "マスト：パイレーツハート",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit26_aug3",
+        "audit26_aug3JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2023-0810-seed-27",
+      "date": "2023-08-10",
+      "name": "ヘルム：アクアマリン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_aug3",
+        "audit26_aug3JP"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-08-10T05:00:00+09:00",
+      "endAt": "2023-08-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "limited": true,
+      "rarity": "SSR"
+    },
+    {
+      "id": "2023-0810-solo-patch",
+      "date": "2023-08-10",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2023-08-10T12:00:00+09:00",
+      "endAt": "2023-08-17T04:59:59+09:00",
+      "sources": [
+        "verifiedPatch_aug3"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "2023-0824-seed-28",
+      "date": "2023-08-24",
+      "name": "First Affection",
+      "category": "EVENT",
+      "subtype": "special_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "modernia23"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-08-31T23:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0824-seed-29",
+      "date": "2023-08-24",
+      "name": "モダニア：ファースト・アフェクション",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "modernia23"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-09-27T04:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "20230825-union-dec04-4",
+      "date": "2023-08-25",
+      "name": "第8回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-08-25T12:00:00+09:00",
+      "endAt": "2023-08-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "season": 8,
+      "verification": "date_supported",
+      "sources": [
+        "modernia23"
+      ]
+    },
+    {
+      "id": "2023-0901-seed-30",
+      "date": "2023-09-01",
+      "name": "OuteR:Automata",
+      "category": "EVENT",
+      "subtype": "collab",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "notes": "当時の公式発表とパッチノートで照合。",
+      "related": [
+        {
+          "name": "STORY I",
+          "kind": "event_story_part",
+          "date": "2023-09-01",
+          "startRule": "after_maintenance",
+          "endAt": "2023-09-28T04:59:59+09:00"
+        },
+        {
+          "name": "STORY II",
+          "kind": "event_story_part",
+          "date": "2023-09-08",
+          "startAt": "2023-09-08T05:00:00+09:00",
+          "endAt": "2023-09-28T04:59:59+09:00"
+        },
+        {
+          "name": "Memories of:Automata",
+          "kind": "login_reward",
+          "date": "2023-09-01",
+          "startRule": "after_maintenance",
+          "endAt": "2023-09-28T04:59:59+09:00"
+        }
+      ]
+    },
+    {
+      "id": "2023-0901-seed-31",
+      "date": "2023-09-01",
+      "name": "2B",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true,
+      "datePrecision": "exact",
+      "notes": "当時の公式発表とパッチノートで照合。"
+    },
+    {
+      "id": "2023-0901-seed-32",
+      "date": "2023-09-01",
+      "name": "パスカル",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "acquisition": "event_reward",
+      "startRule": "after_maintenance",
+      "endKind": "event_acquisition",
+      "rarity": "SR",
+      "limited": true,
+      "datePrecision": "exact",
+      "notes": "当時の公式発表とパッチノートで照合。"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2023-0901-supplement-3",
+      "date": "2023-09-01",
+      "name": "HACKING GAME",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "parentEventName": "OuteR:Automata",
+      "displayStatus": "undecided",
+      "notes": "当時の公式発表とパッチノートで照合。",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-costume-window-0901-13",
+      "date": "2023-09-01",
+      "datePrecision": "exact",
+      "name": "2B：中破状態",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "対象キャラ所持・チャレンジ条件が必要。日付は最速取得可能となる実装日、個人の達成日は異なる。",
+      "endKind": "event_acquisition",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2023-costume-window-0901-14",
+      "date": "2023-09-01",
+      "datePrecision": "exact",
+      "name": "2B：ヨルハ制式装束・壱",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "当時の公式発表とパッチノートで照合。",
+      "endKind": "costume_gacha",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20230901-coop-nier-2",
+      "date": "2023-09-01",
+      "name": "ゲートキーパー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-09-01T12:00:00+09:00",
+      "endAt": "2023-09-03T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "part": 1,
+      "relatedEventId": "2023-0901-seed-30"
+    },
+    {
+      "id": "20230901-new_costume-nier-1",
+      "date": "2023-09-01",
+      "name": "ブリッド：ブラックムーン",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2023-09-30T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "mission_pass"
+    },
+    {
+      "id": "20230901-system_update-nier-5",
+      "date": "2023-09-01",
+      "name": "ニケのボイス閲覧機能追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "startRule": "after_maintenance",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-0908-seed-33",
+      "date": "2023-09-08",
+      "name": "A2",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-09-08T05:00:00+09:00",
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true,
+      "datePrecision": "exact",
+      "notes": "当時の公式発表とパッチノートで照合。"
+    },
+    {
+      "id": "2023-costume-window-0901-15",
+      "date": "2023-09-08",
+      "datePrecision": "exact",
+      "name": "A2：中破状態",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-09-08T05:00:00+09:00",
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "対象キャラ所持・チャレンジ条件が必要。日付は最速取得可能となる実装日、個人の達成日は異なる。",
+      "endKind": "event_acquisition"
+    },
+    {
+      "id": "2023-costume-window-0901-16",
+      "date": "2023-09-08",
+      "datePrecision": "exact",
+      "name": "A2：ヨルハ制式装束・試作",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-09-08T05:00:00+09:00",
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "当時の公式発表とパッチノートで照合。",
+      "endKind": "event_pass"
+    },
+    {
+      "id": "20230908-coop-nier-3",
+      "date": "2023-09-08",
+      "name": "ゲートキーパー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-09-08T12:00:00+09:00",
+      "endAt": "2023-09-10T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "part": 2,
+      "relatedEventId": "2023-0901-seed-30"
+    },
+    {
+      "id": "2023-0914-solo-media-audit",
+      "date": "2023-09-14",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2023-09-14T12:00:00+09:00",
+      "endAt": "2023-09-21T04:59:59+09:00",
+      "sources": [
+        "audit_sep23",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "verification": "date_supported",
+      "assetStatus": "pending",
+      "notes": "当時の公式発表とパッチノートで照合。",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "20230915-coop-nier-4",
+      "date": "2023-09-15",
+      "name": "ゲートキーパー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-09-15T12:00:00+09:00",
+      "endAt": "2023-09-17T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "part": 3,
+      "relatedEventId": "2023-0901-seed-30"
+    },
+    {
+      "id": "2023-0921-archive-1",
+      "date": "2023-09-21",
+      "name": "NO CALLER ID（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "NO CALLER ID",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-0921-archive-2",
+      "date": "2023-09-21",
+      "name": "OVER ZONE（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "OVER ZONE",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-0921-seed-34",
+      "date": "2023-09-21",
+      "name": "SCHOOL OF LOCK",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "archiveChronology",
+        "audit26_sep21"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-10-05T04:59:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-0921-seed-35",
+      "date": "2023-09-21",
+      "name": "マルチャーナ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_sep21"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "endKind": "pickup"
+    },
+    {
+      "id": "2023-0921-seed-36",
+      "date": "2023-09-21",
+      "name": "イベントアーカイブ実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_sep21"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "20230929-union-gapaudit-1",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2023-09-29T12:00:00+09:00",
+      "endAt": "2023-10-05T04:59:59+09:00",
+      "verification": "date_supported",
+      "date": "2023-09-29",
+      "name": "第9回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "season": 9,
+      "sources": [
+        "gapAudit_sep23"
+      ]
+    },
+    {
+      "id": "2023-costume-window-0921-17",
+      "date": "2023-10-01",
+      "datePrecision": "exact",
+      "sourceWindow": {
+        "from": "2023-09-21",
+        "to": "2023-10-05"
+      },
+      "name": "ノベル：ディテクティブナース",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit26_sep21"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-10-01T00:00:00+09:00",
+      "endAt": "2023-10-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。",
+      "endKind": "mission_pass"
+    },
+    {
+      "id": "2023-1005-audit-002",
+      "date": "2023-10-05",
+      "name": "ディーゼル：ストロベリーフラワー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2023-10-05T12:00:00+09:00",
+      "endAt": "2023-11-01T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "audit26_oct5"
+      ],
+      "datePrecision": "exact",
+      "notes": "21日ログイン報酬。10月5日はイベント開始日。",
+      "endKind": "login_reward"
+    },
+    {
+      "id": "2023-1005-seed-37",
+      "date": "2023-10-05",
+      "name": "DAZZLING CUPID",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "archiveChronology",
+        "audit26_oct5"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-10-05T12:00:00+09:00",
+      "endAt": "2023-10-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-1005-seed-38",
+      "date": "2023-10-05",
+      "name": "ナガ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_oct5"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-10-05T12:00:00+09:00",
+      "endAt": "2023-10-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "2023-1006-coop-media-audit",
+      "date": "2023-10-06",
+      "name": "ハーベスター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-10-06T12:00:00+09:00",
+      "endAt": "2023-10-08T23:59+09:00",
+      "sources": [
+        "audit_oct23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-1012-seed-39",
+      "date": "2023-10-12",
+      "name": "ティア",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_oct5"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-10-12T05:00:00+09:00",
+      "endAt": "2023-10-26T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "2023-1012-solo-media-audit",
+      "date": "2023-10-12",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2023-10-12T12:00:00+09:00",
+      "endAt": "2023-10-19T04:59+09:00",
+      "sources": [
+        "audit_oct23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-1019-archive-3",
+      "date": "2023-10-19",
+      "name": "BOW-WOW PARADISE（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "BOW-WOW PARADISE",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-1019-seed-40",
+      "date": "2023-10-19",
+      "name": "A.C.P.U.! FREEZE!",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "archiveChronology",
+        "audit26_oct19"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-11-01T23:59:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-1019-seed-41",
+      "date": "2023-10-19",
+      "name": "キリ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_oct19",
+        "audit26_oct19Official"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-11-01T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "2023-1020-coop-media-audit",
+      "date": "2023-10-20",
+      "name": "アルトアイゼン「P.S.I.D.」",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-10-20T12:00:00+09:00",
+      "endAt": "2023-10-22T23:59+09:00",
+      "sources": [
+        "audit_oct23b"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-1025-union-media-audit",
+      "date": "2023-10-25",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-10-25T12:00:00+09:00",
+      "endAt": null,
+      "sources": [
+        "audit_oct23b"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の終了日が開始日より前の誤記。終了は未確定。"
+    },
+    {
+      "id": "2023-1019-audit-003",
+      "date": "2023-11-01",
+      "name": "プリバティ：バンケット・プリンセス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2023-11-01T00:00:00+09:00",
+      "endAt": "2023-11-30T23:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "timelineAudit",
+        "audit_oct23b"
+      ],
+      "datePrecision": "exact",
+      "notes": "10月19日告知の11月ミッションパス。",
+      "endKind": "mission_pass"
+    },
+    {
+      "id": "2023-1102-archive-4",
+      "date": "2023-11-02",
+      "name": "LICENSE TO KILL（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "LICENSE TO KILL",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-1102-audit-004",
+      "date": "2023-11-02",
+      "name": "ドロシー：ノスタルジア",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "audit26_nov2",
+        "audit26_nov2JP"
+      ],
+      "datePrecision": "exact",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。",
+      "startRule": "after_maintenance",
+      "endKind": "costume_gacha"
+    },
+    {
+      "id": "2023-1102-audit-005",
+      "date": "2023-11-02",
+      "name": "ハラン：バンケット・ウィッチ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "audit26_nov2",
+        "audit26_nov2JP"
+      ],
+      "datePrecision": "exact",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。",
+      "startRule": "after_maintenance",
+      "endKind": "event_pass"
+    },
+    {
+      "id": "2023-1102-audit-015",
+      "date": "2023-11-02",
+      "name": "ロストセクター18・EX-06追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-1102-audit-016",
+      "date": "2023-11-02",
+      "name": "ニケ臨時合流機能実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-1102-seed-42",
+      "date": "2023-11-02",
+      "name": "RED ASH",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": true,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "archiveChronology",
+        "audit26_nov2",
+        "audit26_nov2JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-11-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "anniversaryYear": 1,
+      "endVerification": "single_secondary_source",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-1102-seed-43",
+      "date": "2023-11-02",
+      "name": "メインストーリー CHAPTER 25・26",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_nov2",
+        "audit26_nov2JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-1102-seed-44",
+      "date": "2023-11-02",
+      "name": "レッドフード",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_nov2",
+        "audit26_nov2JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-11-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "2023-1102-seed-45",
+      "date": "2023-11-02",
+      "name": "スノーホワイト：イノセントデイズ",
+      "category": "NIKKE",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_nov2",
+        "audit26_nov2JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-11-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "acquisition": "event_reward",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "rarity": "SSR"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2023-11-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2023-1102-supplement-4",
+      "date": "2023-11-02",
+      "name": "Memory of Goddess",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki",
+        "audit26_nov2",
+        "audit26_nov2JP"
+      ],
+      "parentEventName": "RED ASH",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-1109-solo-patch",
+      "date": "2023-11-09",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2023-11-09T12:00:00+09:00",
+      "endAt": "2023-11-16T04:59:59+09:00",
+      "sources": [
+        "verifiedPatch_anniv23"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "2023-1123-archive-5",
+      "date": "2023-11-23",
+      "name": "MIRACLE SNOW（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "MIRACLE SNOW",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-1123-seed-46",
+      "date": "2023-11-23",
+      "name": "ALONE SURVIVOR",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "archiveChronology",
+        "audit26_nov23"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-12-07T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-1123-seed-47",
+      "date": "2023-11-23",
+      "name": "トーブ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_nov23"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "endKind": "pickup"
+    },
+    {
+      "id": "20231124-union-dec04-5",
+      "date": "2023-11-24",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-11-24T12:00:00+09:00",
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "tove23"
+      ]
+    },
+    {
+      "id": "2023-1123-audit-006",
+      "date": "2023-12-01",
+      "name": "ノワール：ブラックラビット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit",
+        "costumeAudit_list"
+      ],
+      "datePrecision": "month_only",
+      "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
+      "endKind": "mission_pass",
+      "publishable": false
+    },
+    {
+      "id": "2023-1207-archive-6",
+      "date": "2023-12-07",
+      "name": "Queen's Order（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "Queen's Order",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-1207-audit-007",
+      "date": "2023-12-07",
+      "name": "ブラン：ホワイトラビット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2023-12-28T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "timelineAudit",
+        "audit_dec23"
+      ],
+      "datePrecision": "exact",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。",
+      "startRule": "after_maintenance",
+      "endKind": "event_pass"
+    },
+    {
+      "id": "2023-1207-seed-48",
+      "date": "2023-12-07",
+      "name": "NEVERLAND",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "archiveChronology",
+        "audit26_dec7JP",
+        "audit26_dec7Official"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-12-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-1207-seed-49",
+      "date": "2023-12-07",
+      "name": "ルドミラ：ウィンターオーナー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_dec7JP",
+        "audit26_dec7Official"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-12-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true
+    },
+    {
+      "id": "2023-1207-seed-50",
+      "date": "2023-12-07",
+      "name": "ルピー：ウィンターショッパー",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_dec7Official"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-12-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true,
+      "notes": "ルドミラ・ミカの期間限定募集内で復刻。専用ピックアップではなく各0.5%。"
+    },
+    {
+      "id": "2023-1207-seed-51",
+      "date": "2023-12-07",
+      "name": "エヌ：ミラクルフェアリー",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_dec7Official"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-12-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true,
+      "notes": "ルドミラ・ミカの期間限定募集内で復刻。専用ピックアップではなく各0.5%。"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2023-12-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2023-1207-supplement-5",
+      "date": "2023-12-07",
+      "name": "Snowfall Oasis",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki",
+        "audit26_dec7JP",
+        "audit26_dec7Official"
+      ],
+      "parentEventName": "NEVERLAND",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-1214-seed-52",
+      "date": "2023-12-14",
+      "name": "ミカ：スノーバディ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit26_dec7JP",
+        "audit26_dec7Official"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-12-14T05:00:00+09:00",
+      "endAt": "2023-12-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true,
+      "notes": "日本語公式プレス記載時刻を採用。先行記事の終了時刻と差異あり。"
+    },
+    {
+      "id": "2023-1214-solo-supp",
+      "date": "2023-12-14",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_dec13",
+        "audit_dec23",
+        "dec7Patch",
+        "dec13Prydwen",
+        "soloPostponement"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2023-12-14T12:00:00+09:00",
+      "endAt": "2023-12-21T04:59:59+09:00",
+      "verification": "date_supported",
+      "notes": "12月8日予定は延期。12月13日更新告知の新日程を採用。",
+      "originalPlannedDate": "2023-12-08",
+      "announcedOriginalPeriod": {
+        "startAt": "2023-12-08T12:00:00+09:00",
+        "endAt": "2023-12-15T04:59+09:00"
+      }
+    },
+    {
+      "id": "2023-1215-coop-media-audit",
+      "date": "2023-12-15",
+      "name": "ランドイーター[P.S.I.D.]",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-12-15T12:00:00+09:00",
+      "endAt": "2023-12-17T23:59+09:00",
+      "sources": [
+        "audit_dec23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-1228-archive-7",
+      "date": "2023-12-28",
+      "name": "NYA NYA PARADISE（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "NYA NYA PARADISE",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-1228-seed-53",
+      "date": "2023-12-28",
+      "name": "NEW YEAR, NEW SWORD",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events",
+        "archiveChronology",
+        "audit26_dec28Patch"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2024-01-11T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2023-1229-coop-supp",
+      "date": "2023-12-29",
+      "name": "アルトアイゼン",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_dec28"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2023-12-29T12:00:00+09:00",
+      "endAt": "2023-12-31T23:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-1229-union-supp",
+      "date": "2023-12-29",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_dec13",
+        "audit_dec23",
+        "dec7Patch",
+        "dec13Prydwen",
+        "raidSupplement_dec28"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2023-12-29T12:00:00+09:00",
+      "endAt": "2024-01-04T04:59:59+09:00",
+      "verification": "date_supported",
+      "notes": "12月7日の当初告知と異なり、12月13日・28日の後続告知で12月29日開始を確認。実開催の独立記録は未確認。",
+      "originalPlannedDate": "2023-12-22",
+      "announcedOriginalPeriod": {
+        "startAt": "2023-12-22T12:00:00+09:00",
+        "endAt": "2023-12-28T04:59+09:00"
+      }
+    }
+  ],
+  "reviewQueue": [
+    {
+      "topic": "1月の追加開催・復刻・衣装の掲載漏れ",
+      "reason": "主要告知の照合済み。追加告知と開催実績の再照合が必要。",
+      "sources": [
+        "timeline",
+        "jan12detail"
+      ]
+    },
+    {
+      "topic": "ユニオンレイド第1回のボス一覧と実績",
+      "reason": "開始・終了の告知と年表は確認。結果およびボス個別情報は未収集。",
+      "sources": [
+        "janUnion",
+        "timeline"
+      ]
+    },
+    {
+      "topic": "解放システム・ロストセクターの追加",
+      "reason": "1月12日実装。システム情報の表示範囲は後で確定。",
+      "sources": [
+        "jan12",
+        "jan12detail"
+      ]
+    },
+    {
+      "topic": "画像素材",
+      "reason": "利用条件、正式な画像の選定は未確認。",
+      "sources": [
+        "jan12",
+        "dec29"
+      ]
+    },
+    {
+      "topic": "2〜3月の未確認協同作戦・ユニオンレイドボス・復刻",
+      "reason": "主要告知は収集。個別の開催告知を再調査。",
+      "sources": [
+        "timeline",
+        "feb22detail",
+        "mar30"
+      ]
+    },
+    {
+      "topic": "2023年4月1日 ノイズ：チェリーブロッサムステージ、FULL FOOL DAY（シフティー）",
+      "reason": "4月分として追加予定。シフティー期間限定プレイアブルとミニゲームの有無を区別。",
+      "sources": [
+        "mar30",
+        "timeline"
+      ]
+    },
+    {
+      "topic": "ミニゲーム・常設化・復刻・新コンテンツ",
+      "reason": "各月公式告知を照合し、親イベントID・開始終了・初回/復刻/常設化を記録。表示は後で決定。2〜3月は独立ミニゲーム未確認であり、存在しなかったと断定しない。",
+      "sources": [
+        "feb1detail",
+        "feb22detail",
+        "mar15",
+        "mar30"
+      ]
+    },
+    {
+      "topic": "各月の公式パッチ告知照合・全衣装・復刻・協同作戦・ソロレイド・ユニオンレイド・ミニゲーム・システム更新",
+      "reason": "日付が明示されていない素材・内容は未登録。各項目の個別日付と終了日時・画像利用条件の確認を優先。",
+      "sources": [
+        "timeline",
+        "raidArchive",
+        "minigameIndex"
+      ]
+    }
+  ]
+}
