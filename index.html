@@ -1,6 +1,6 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Teko:wght@400;600;700&display=swap"><title>NIKKE CHRONICLE | NIKKE UNION MATCH</title><meta name="theme-color" content="#080b12"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/shared/navigation.css?v=20261203-nav-single-source-v3"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.css?v=20261121-visual-align-v2"><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Teko:wght@400;600;700&family=Zen+Maru+Gothic:wght@700&display=swap"><title>NIKKE CHRONICLE | NIKKE UNION MATCH</title><meta name="theme-color" content="#080b12"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/subpage-nav.css?v=20261203-showcase-width-v2"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/shared/navigation.css?v=20261203-nav-single-source-v3"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.css?v=20261121-visual-align-v2"><style>
 *{box-sizing:border-box}
-html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#f8fafb;color:#344653;font-family:Arial,'Noto Sans JP',sans-serif}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#f8fafb;color:#344653;font-family:'Noto Sans JP',sans-serif}
 body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px)}
 /* Desktop never displays the shared mobile footer, even in a narrow window. */
 html.chronicle-desktop{--um-nav-footer-space:0px}html.chronicle-desktop .um-shared-footer{display:none}
@@ -10,27 +10,18 @@ html.chronicle-desktop{--um-nav-footer-space:0px}html.chronicle-desktop .um-shar
 .chronicle-bar nav{padding:5px 9px}
 .chronicle-bar button.settings-toggle{display:none;width:44px;height:44px;min-height:44px;padding:0;place-items:center;border:1px solid #c4d0d8;border-radius:12px;background:linear-gradient(135deg,#fff,#edf3f7)}
 .settings-toggle svg{width:23px;height:23px}
-.chronicle-controls{flex:none;position:relative;z-index:1;align-self:center;color:#344653}
 .chronicle-bar nav,.tools,.view-switch{display:flex;align-items:center;gap:4px}
 .chronicle-bar nav{width:max-content;max-width:100%;justify-content:center;gap:6px;flex-wrap:wrap}
 .view-switch{padding:2px;border-radius:8px;background:#dce7ed99;border:1px solid #bfcfd8}
-.chronicle-bar button,.chronicle-bar select,.chronicle-controls button{font:inherit;font-size:13px;color:#344653;background:transparent;border:0;cursor:pointer;border-radius:6px;padding:6px 10px;min-height:32px}
+.chronicle-bar button,.chronicle-bar select{font:700 13px/1.4 'Zen Maru Gothic','Noto Sans JP',sans-serif;color:#193c53;background:transparent;border:0;cursor:pointer;border-radius:6px;padding:6px 10px;min-height:32px}
 .chronicle-bar button.active{background:#526d7d;color:white;box-shadow:inset 0 0 0 1px #ffffff44}
 .chronicle-bar select{max-width:138px;border-bottom:1px solid #aebfc9;border-radius:0;padding:5px 4px}
-.chronicle-bar button:hover:not(.active),.chronicle-controls button:hover{background:#c6d7e18a}
-.chronicle-bar button:focus-visible,.chronicle-bar select:focus-visible,.chronicle-controls button:focus-visible,.range:focus-visible{outline:2px solid #527d94;outline-offset:2px}
+.chronicle-bar button:hover:not(.active){background:#c6d7e18a}
+.chronicle-bar button:focus-visible,.chronicle-bar select:focus-visible{outline:2px solid #527d94;outline-offset:2px}
 #stage{flex:1;min-height:0;position:relative;overflow:hidden;touch-action:pinch-zoom;cursor:grab;background:radial-gradient(ellipse at 50% 25%,white 0%,#f5f8fa 65%,#edf2f5 100%)}
 #stage:active{cursor:grabbing}#canvas{width:100%;height:100%;display:block}
-/* MARKET dot lower edge: 14px + (40px - 26px)/2 + 9px = 30px. */
-.chronicle-controls{display:grid;width:min(440px,88%);grid-template-columns:26px minmax(0,1fr) 26px;gap:0 6px;align-items:center;margin:0 auto 26px;padding:0;background:none;border:0;box-shadow:none}
-.meter{min-width:0;display:flex;flex-direction:column;gap:0}
-.years{display:flex;justify-content:space-between;gap:4px}.years button{flex:1;min-width:0;min-height:21px;padding:1px 0;color:#667782;font-family:Teko,Arial,sans-serif;font-size:17px;font-weight:600;line-height:1}.years button.active{color:#344e5e;background:none;font-weight:700}
-.range{appearance:none;-webkit-appearance:none;width:100%;height:20px;margin:0;background:transparent;cursor:pointer;--progress:0%}
-.range::-webkit-slider-runnable-track{height:2px;background:linear-gradient(to right,#607d8e 0%,#607d8e var(--progress),#b9cbd5 var(--progress),#b9cbd5 100%);border-radius:4px}
-.range::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:#526d7d;border:2px solid white;box-shadow:0 0 0 1px #829cae;margin-top:-5px}
-.range::-moz-range-track{height:2px;background:#b9cbd5;border-radius:4px}.range::-moz-range-progress{height:2px;background:#607d8e}.range::-moz-range-thumb{width:10px;height:10px;border-radius:50%;background:#526d7d;border:2px solid white}
-.chronicle-controls>button{font-size:23px;line-height:1;padding:5px 0;min-height:40px}
-.chronicle-controls button:disabled,.range:disabled{opacity:.35;cursor:default}
+/* The same responsive width token used by MARKET and CREATOR. */
+#card-width-reference{position:absolute;top:0;left:0;width:var(--um-showcase-card-width);height:0;visibility:hidden;pointer-events:none}
 .legend{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);padding:12px;color:#657885;font-size:13px;text-align:center;pointer-events:none;white-space:nowrap}.legend[hidden]{display:none}
 .detail-inner button,.detail-inner select{font:inherit;color:inherit;background:#fff;border:1px solid #d4dfe5;cursor:pointer;border-radius:5px;padding:6px 10px}
 #sheet{z-index:1300}.detail-inner small{font-size:11px;color:#657885}#detail-info{white-space:pre-line;line-height:1.7}
@@ -44,13 +35,13 @@ html.tablet-device .chronicle-bar[data-open] nav{display:flex}
  .chronicle-bar nav{display:none;position:absolute;top:calc(100% + 8px);left:0;width:max-content;max-width:calc(100vw - 28px);justify-content:flex-start;padding:8px}
  .chronicle-bar[data-open] nav{display:flex}
 }
-@media(max-width:600px){.chronicle-controls{width:88%;margin-bottom:27px;grid-template-columns:24px minmax(0,1fr) 24px}.years button{font-size:15px}.chronicle-bar button,.chronicle-bar select{font-size:12px;padding:5px;min-height:32px}.chronicle-bar select{max-width:112px}}
-@media(max-height:500px){.chronicle-bar,html.tablet-device .chronicle-bar{margin-top:5px;margin-bottom:2px}.chronicle-bar nav{padding:3px 6px}.chronicle-bar button.settings-toggle{height:34px;min-height:34px;width:34px}.chronicle-bar button,.chronicle-bar select{min-height:27px;padding:3px 7px}.chronicle-controls{margin-bottom:12px}.range{height:18px}.years button{min-height:16px}.chronicle-controls>button{min-height:30px}}
+@media(max-width:600px){.chronicle-bar button,.chronicle-bar select{font-size:12px;padding:5px;min-height:32px}.chronicle-bar select{max-width:112px}}
+@media(max-height:500px){.chronicle-bar,html.tablet-device .chronicle-bar{margin-top:5px;margin-bottom:2px}.chronicle-bar nav{padding:3px 6px}.chronicle-bar button.settings-toggle{height:34px;min-height:34px;width:34px}.chronicle-bar button,.chronicle-bar select{min-height:27px;padding:3px 7px}}
 
-.sheet{position:fixed;inset:0;width:100%;padding:16px;display:grid;place-items:center;background:#f4f7f94d;backdrop-filter:blur(4px);border:0;box-shadow:none;overflow:auto;touch-action:pan-y}.sheet[hidden]{display:none}.detail-inner{position:relative;width:min(680px,100%);max-height:100%;overflow:auto;padding:12px 12px 24px;background:linear-gradient(145deg,#ffffffd9,#edf4f8b8);backdrop-filter:blur(5px);border:1px solid #c3d4de;border-radius:18px;box-shadow:0 18px 70px #536e8230,inset 0 0 0 3px #ffffffa8;animation:unfold .22s ease-out}.detail-inner canvas{width:100%;height:auto;max-height:52vh;object-fit:contain;border-radius:11px;margin-bottom:12px}.detail-inner #close{position:absolute;z-index:1;right:19px;top:19px;border-radius:50%;background:#fffffff0;font-size:20px;line-height:1}.detail-inner h2,.detail-inner p,.detail-inner small,.detail-inner a{margin-left:10px;margin-right:10px}.detail-inner h2{margin-top:8px;margin-bottom:8px}.detail-inner p{font-size:13px}.sheet[hidden]{display:none}@keyframes unfold{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@media(max-width:650px){.sheet{padding:8px}.detail-inner{width:100%}.detail-inner h2{font-size:22px}}
-.detail-inner.detail-paired{width:min(980px,100%)}.detail-inner canvas[hidden],#detail-pair[hidden]{display:none}#detail-pair{display:grid;grid-template-columns:529fr 428fr;gap:4px;align-items:start;margin-bottom:12px}#detail-pair img{display:block;width:100%;height:auto;border-radius:8px}@media(max-width:650px){#detail-pair{grid-template-columns:1fr;gap:8px}}
+.sheet{position:fixed;inset:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px);width:100%;padding:77px 0 62px;display:grid;place-items:center;background:#f4f7f94d;backdrop-filter:blur(4px);border:0;box-shadow:none;overflow:auto;touch-action:pan-y}.sheet[hidden]{display:none}.detail-inner{position:relative;width:var(--um-showcase-card-width);max-height:100%;overflow:auto;padding:12px 12px 24px;background:linear-gradient(145deg,#ffffffd9,#edf4f8b8);backdrop-filter:blur(5px);border:1px solid #c3d4de;border-radius:18px;box-shadow:0 18px 70px #536e8230,inset 0 0 0 3px #ffffffa8;animation:unfold .22s ease-out}.detail-inner canvas{width:100%;height:auto;max-height:52vh;object-fit:contain;border-radius:11px;margin-bottom:12px}.detail-inner #close{position:absolute;z-index:1;right:19px;top:19px;border-radius:50%;background:#fffffff0;font-size:20px;line-height:1}.detail-inner h2,.detail-inner p,.detail-inner small,.detail-inner a{margin-left:10px;margin-right:10px}.detail-inner h2{margin-top:8px;margin-bottom:8px}.detail-inner p{font-size:13px}.sheet[hidden]{display:none}@keyframes unfold{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@media(max-width:600px){.sheet{padding:65px 0 57px}.detail-inner h2{font-size:22px}}@media(max-height:500px){.sheet{padding:10px 0}}
+.detail-inner canvas[hidden],#detail-pair[hidden]{display:none}#detail-pair{display:grid;grid-template-columns:529fr 428fr;gap:4px;align-items:start;margin-bottom:12px}#detail-pair img{display:block;width:100%;height:auto;border-radius:8px}@media(max-width:650px){#detail-pair{grid-template-columns:1fr;gap:8px}}
 #sheet{z-index:1300}@media(prefers-reduced-motion:reduce){.detail-inner{animation:none}}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><script>(()=>{const ua=navigator.userAgent||'',phone=/iPhone|iPod|Windows Phone|Android.*Mobile/i.test(ua)||navigator.userAgentData?.mobile===true;document.documentElement.classList.toggle('chronicle-desktop',!phone&&!document.documentElement.classList.contains('tablet-device'));})();</script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" aria-label="閉じる">×</button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><p><span id="detail-info"></span></p><p id="detail-sameday" hidden><label for="detail-select">同日の記録　</label><select id="detail-select" style="max-width:100%;margin-top:5px"></select></p><div id="detail-sources" hidden></div><p style="font-size:10px;color:#777">© PROXIMA BETA PTE. LTD. / SHIFT UP CORP.　非公式ファンアーカイブ</p></div></aside></main><div class="chronicle-controls" aria-label="年表の移動"><button id="prev" aria-label="前へ">‹</button><div class="meter"><input class="range" id="range" type="range" min="0" max="10000" aria-label="年表の位置"><div class="years" id="years"></div></div><button id="next" aria-label="次へ">›</button></div><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><script>(()=>{const ua=navigator.userAgent||'',phone=/iPhone|iPod|Windows Phone|Android.*Mobile/i.test(ua)||navigator.userAgentData?.mobile===true;document.documentElement.classList.toggle('chronicle-desktop',!phone&&!document.documentElement.classList.contains('tablet-device'));})();</script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" aria-label="閉じる">×</button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><p><span id="detail-info"></span></p><p id="detail-sameday" hidden><label for="detail-select">同日の記録　</label><select id="detail-select" style="max-width:100%;margin-top:5px"></select></p><div id="detail-sources" hidden></div><p style="font-size:10px;color:#777">© PROXIMA BETA PTE. LTD. / SHIFT UP CORP.　非公式ファンアーカイブ</p></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
@@ -91,7 +82,7 @@ try {
   artwork[id]=a;
  }
 }catch(error){console.warn('CHRONICLE artwork:',error)}
-const $=s=>document.querySelector(s),cv=$('#canvas'),ctx=cv.getContext('2d'),stage=$('#stage');let W,H,dpr,mode='3d',filter='all',yearFilter='all',order='latest',pos=0,target=0,hits=[],active=null,raf=0;
+const $=s=>document.querySelector(s),cv=$('#canvas'),ctx=cv.getContext('2d'),stage=$('#stage');let W,H,dpr,showcaseWidth=0,mode='3d',filter='all',yearFilter='all',order='latest',pos=0,target=0,hits=[],active=null,raf=0;
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const priority={event:0,story:1,collab:2,nikke:3,union:4,solo:5,coop:6,costume:7,rerun:8,arena:9,mini:10,update:11};
@@ -162,6 +153,12 @@ function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.mi
  caption(r.name,y+h+th*.67,Math.max(7,Math.min(19,th*.39)),'#273d49',700);ctx.restore();
  rr(x+.5,y+.5,w-1,ht-1,rad);ctx.lineWidth=1;ctx.strokeStyle='#a8c0cc';ctx.stroke();rr(x+edge*.48,y+edge*.48,w-edge*.96,ht-edge*.96,Math.max(1,rad-edge*.48));ctx.strokeStyle='#ffffffdb';ctx.stroke();ctx.restore();hits.push({x,y,w,h:ht,r})}
 const anniversaryScale=1.30,extraScale=.8;
+function compactDevice(){return W<=600||document.documentElement.classList.contains('tablet-device')||matchMedia('(pointer:coarse)').matches}
+function cardFactor(r){return (isAnniversary(r)&&!compactDevice()?anniversaryScale:1)*(mode==='3d'&&!compactDevice()&&['union','solo'].includes(r.cat)?1.10:1)}
+function cardLimit(){return Math.max(40,Math.min(W-12,showcaseWidth||W*.9))}
+function arrowWidth(){return W<=600?22:30}
+function pagingLimit(limit){return Math.max(40,Math.min(limit,W-2*(arrowWidth()+5)))}
+
 function cardEdge(th){return Math.max(1,Math.min(4,th*.085))}
 function isAnniversary(r){return r.major&&['event','story','collab'].includes(r.cat)}
 function cardLabel(r){
@@ -172,13 +169,17 @@ function cardLabel(r){
  return n+suffix+' ANNIVERSARY';
 }
 function geometry(r,total,maxWidth,scale=1){
- const ratio=ratioOf(r),raid=mode==='3d'&&['union','solo'].includes(r.cat)?1.10:1;
- let h=Math.max(8,total*scale*(isAnniversary(r)?anniversaryScale:1)*raid);
+ const ratio=ratioOf(r);
+ let h=Math.max(8,total*scale*cardFactor(r));
  // Wide banners get their own width ceiling, rather than forcing other cards to shrink.
  const wideCap=Math.max(34,(h*.8-2*cardEdge(h*.2))*2.12+2*cardEdge(h*.2));
  if(mode==='3d'&&ratio>2.35)h=Math.max(8,h*2.12/ratio);
- const th=h*.20,edge=cardEdge(th),imageH=Math.max(2,h-th-2*edge);
- const w=Math.min(maxWidth,wideCap,Math.max(34,imageH*ratio+2*edge));
+ const naturalWidth=t=>Math.max(34,(t*.8-2*cardEdge(t*.2))*ratio+2*cardEdge(t*.2));
+ if(mode==='3d'&&naturalWidth(h)>maxWidth){
+  let lo=8,hi=h;for(let i=0;i<16;i++){const mid=(lo+hi)/2;if(naturalWidth(mid)<=maxWidth)lo=mid;else hi=mid}h=lo;
+ }
+ const th=h*.20;
+ const w=Math.min(maxWidth,wideCap,naturalWidth(h));
  return {r,w,h:h-th,th,total:h};
 }
 const rowPages=new Map(),rowAnimations=new Map(),rowZones=[];
@@ -186,7 +187,11 @@ let hoveredRow=null;
 function resetPages(){rowPages.clear();rowAnimations.clear();hoveredRow=null}
 function keyFor(g,kind){return mode+':'+g.date+':'+kind}
 function rowPack(g,kind,items,height,limit,gap,allowPage=true,scale=1){
- const key=keyFor(g,kind),dims=items.map(r=>geometry(r,height,limit,scale));
+ const key=keyFor(g,kind);
+ let dims=items.map(r=>geometry(r,height,limit,scale));
+ if(allowPage&&dims.reduce((sum,d)=>sum+d.w,0)+gap*Math.max(0,dims.length-1)>limit+.1){
+  limit=pagingLimit(limit);dims=items.map(r=>geometry(r,height,limit,scale));
+ }
  if(!dims.length)return {cards:[],width:0,height:0,start:0,end:0,count:0,maxStart:0,key,extent:0};
  // Stop at the last full window; a single forward action changes the start by one.
  let maxStart=dims.length-1,tail=dims[maxStart].w;
@@ -200,15 +205,15 @@ function rowPack(g,kind,items,height,limit,gap,allowPage=true,scale=1){
  const current=windowAt(start);
  // Keep date spacing and row height fixed as a carousel moves.
  let extent=current.width;
- if(mode==='normal')for(let i=0;i<=maxStart;i++)extent=Math.max(extent,windowAt(i).width);
+ for(let i=0;i<=maxStart;i++)extent=Math.max(extent,windowAt(i).width);
  return {...current,height:Math.max(...dims.map(d=>d.total)),start,end:start+current.cards.length,count:dims.length,maxStart,key,gap,items,baseHeight:height,limit,scale,extent,windowAt};
 }
-function pageTo(zone,next){
+function pageTo(zone,next,direction){
  const {pack}=zone,start=clamp(next,0,pack.maxStart);if(start===pack.start)return;
- if(!reducedMotion)rowAnimations.set(pack.key,{old:pack.windowAt(pack.start),dir:Math.sign(start-pack.start),at:performance.now()});
+ if(!reducedMotion)rowAnimations.set(pack.key,{old:pack.windowAt(pack.start),dir:direction||Math.sign(start-pack.start),at:performance.now()});
  rowPages.set(pack.key,start);invalidateLayout();requestDraw();
 }
-function pageBy(zone,direction){pageTo(zone,zone.pack.start+direction)}
+function pageBy(zone,direction){const n=zone.pack.maxStart+1;pageTo(zone,(zone.pack.start+direction+n)%n,direction)}
 function drawPack(pack,cx,bottom,options={}){
  if(!pack.cards.length)return;
  const {opacity=1,focus=false,group,kind,interactive=false}=options;
@@ -224,31 +229,33 @@ function drawPack(pack,cx,bottom,options={}){
   ctx.restore();
  }else for(const {d,x} of current.values())card(d.r,x,bottom-d.total,d.w,d.h,d.th,focus,opacity);
  if(!interactive||!pack.maxStart)return;
- const y=bottom-pack.height/2,arrowWidth=W<650?24:30;
- const zone={x:cx-pack.width/2-30,y:bottom-pack.height,w:pack.width+60,h:pack.height+22,pack,group,kind};
+ const y=bottom-pack.height/2,aw=arrowWidth(),extent=pack.extent;
+ const zone={x:cx-extent/2-aw-4,y:bottom-pack.height,w:extent+2*(aw+4),h:pack.height+22,pack,group,kind};
  rowZones.push(zone);
- const arrow=(dir,enabled)=>{
-  if(!enabled)return;
-  const ax=dir<0?cx-pack.width/2-arrowWidth/2-3:cx+pack.width/2+arrowWidth/2+3;
-  ctx.save();ctx.globalAlpha=hoveredRow===pack.key||W<650?1:.72;
-  ctx.beginPath();ctx.roundRect(ax-arrowWidth/2,y-19,arrowWidth,38,8);ctx.fillStyle='#ffffffeb';ctx.fill();ctx.strokeStyle='#c0d0d9';ctx.stroke();
+ for(const dir of [-1,1]){
+  const ax=cx+dir*(extent/2+aw/2+3);
+  ctx.save();ctx.globalAlpha=hoveredRow===pack.key||compactDevice()?1:.88;
+  ctx.beginPath();ctx.roundRect(ax-aw/2,y-19,aw,38,8);ctx.fillStyle='#ffffffeb';ctx.fill();ctx.strokeStyle='#c0d0d9';ctx.stroke();
   text(dir<0?'‹':'›',ax,y,25,'#476577','center',600);ctx.restore();
-  hits.push({x:ax-arrowWidth/2,y:y-22,w:arrowWidth,h:44,page:()=>pageBy(zone,dir)});
- };
- arrow(-1,pack.start>0);arrow(1,pack.start<pack.maxStart);
- // Keep the indicator compact on days with dozens of cards. Every visible dot is selectable.
- const count=pack.maxStart+1,cap=W<650?11:19;
+  hits.push({x:ax-aw/2,y:y-22,w:aw,h:44,page:()=>pageBy(zone,dir)});
+ }
+ const dy=bottom+10;
+ if(mode==='3d'){
+  const label=(pack.start+1)+(pack.end>pack.start+1?'–'+pack.end:'')+' / '+pack.count;
+  text(label,cx,dy,12,'#435965','center',600,'Noto Sans JP, sans-serif');return;
+ }
+ // Normal view uses MARKET's round dots, not an elongated active pill.
+ const count=pack.maxStart+1,cap=Math.max(3,Math.min(19,Math.floor((Math.min(W,pack.limit)-12)/23)));
  let indices=count<=cap?Array.from({length:count},(_,i)=>i):[0,...Array.from({length:cap-2},(_,i)=>clamp(pack.start-Math.floor((cap-2)/2),1,count-cap+1)+i),count-1];
  indices=[...new Set(indices)].sort((a,b)=>a-b);
- const widths=indices.map(i=>i===pack.start?17:6),gap=6,total=widths.reduce((a,b)=>a+b,0)+gap*(widths.length-1);
- let dx=cx-total/2;const dy=bottom+10;
- for(let i=0;i<indices.length;i++){
-  const wi=widths[i],idx=indices[i];ctx.beginPath();ctx.roundRect(dx,dy-3,wi,6,3);ctx.fillStyle=idx===pack.start?'#526d7d':'#b5c6d0';ctx.fill();
-  hits.push({x:dx-gap/2,y:dy-8,w:wi+gap,h:16,page:()=>pageTo(zone,idx)});dx+=wi+gap;
+ const step=23;let dx=cx-(indices.length-1)*step/2;
+ for(const idx of indices){
+  ctx.save();ctx.globalAlpha=idx===pack.start?1:.45;ctx.beginPath();ctx.arc(dx,dy,3.5,0,Math.PI*2);ctx.fillStyle=idx===pack.start?'#193c53':'#435965';ctx.fill();ctx.restore();
+  hits.push({x:dx-11.5,y:dy-12,w:23,h:24,page:()=>pageTo(zone,idx)});dx+=step;
  }
 }
 function frontRows(g){
- const items=g.members.map(m=>m.r),event=g.core.find(r=>['event','collab'].includes(r.cat)),nikke=g.core.find(r=>r.cat==='nikke');
+ const items=g.members.map(m=>m.r),event=g.core.find(r=>['event','story','collab'].includes(r.cat)),nikke=g.core.find(r=>r.cat==='nikke');
  const core=event?[event,...(nikke?[nikke]:[])]:nikke?g.core.filter(r=>r.cat==='nikke').slice(0,2):[g.core[0]];
  return {core,extras:items.filter(r=>!core.includes(r))};
 }
@@ -265,41 +272,47 @@ function project(depth){
 let expansion=1;
 function draw3(){
  const nearest=clamp(Math.round(pos),0,list.length-1),g=list[nearest];active=g;
- const far=project(30),base=project(0),limit=Math.max(40,W-(W<650?58:90)),gap=W<650?7:13;
- line(W/2,far.y,W/2,Math.min(H-6,base.y+H*.06),'#bccbd3',1.3);
- const frontBottom=Math.min(H*.83,H-60),total=Math.min(420,H*.465,W<650?(limit-gap)/1.95:Infinity);
+ const far=project(30),limit=cardLimit(),gap=compactDevice()?7:13;
+ const dateBottom=H-Math.min(30,H*.1),yearSize=Math.min(W*.15,H*.16,86),daySize=Math.min(W*.11,H*.12,60);
+ const frontBottom=Math.max(30,dateBottom-yearSize*.76-16);
+ const topPad=Math.min(12,H*.025),between=Math.min(31,H*.065);
+ const frontSpace=Math.max(16,frontBottom-topPad);
+ line(W/2,far.y,W/2,frontBottom+8,'#bccbd3',1.3);
  const metrics=(group,depth)=>{
   const p=project(depth),scale=Math.min(1,p.s),span=limit*scale,spacing=gap*scale;
   const {core,extras}=frontRows(group);
-  const baseH=Math.min(total,(frontBottom-18)/(core.some(isAnniversary)?anniversaryScale:core.some(r=>['union','solo'].includes(r.cat))?1.1:1));
-  const pair=pairHeight({core},baseH,limit,gap);
-  const factor=Math.max(...core.map(r=>isAnniversary(r)?anniversaryScale:['union','solo'].includes(r.cat)?1.10:1));
-  const upperFactor=extras.length?Math.max(...extras.map(r=>isAnniversary(r)?anniversaryScale:['union','solo'].includes(r.cat)?1.10:1)):0;
-  const fit=extras.length?Math.min(pair,Math.max(8,(frontBottom-40)/(factor+extraScale*upperFactor))):pair;
-  return {p,height:fit*scale,span,spacing,core,extras,bottom:Math.min(frontBottom,p.y-H*.07*scale)};
+  const factor=Math.max(...core.map(cardFactor)),upperFactor=extras.length?Math.max(...extras.map(cardFactor)):1;
+  const baseH=Math.min(540,extras.length?(frontSpace-between)/(factor+extraScale*upperFactor):frontSpace*(core.length===1?.72:1)/factor);
+  const pair=pairHeight({core},Math.max(8,baseH),limit,gap);
+  return {p,height:pair*scale,baseH,span,spacing,core,extras,bottom:Math.min(frontBottom,depth>0?frontBottom*p.s:frontBottom)};
  };
- // Raise the vanishing path and space distant rows farther above the foreground.
+ // Distant groups remain a subtle guide instead of competing with current cards.
  for(let i=Math.min(list.length-1,nearest+4);i>nearest;i--){
-  const depth=(i-pos)*1.38,behind=list[i],m=metrics(behind,depth);
-  const pack=rowPack(behind,'core',m.core.slice(0,2),m.height,m.span,m.spacing,false);
-  drawPack(pack,m.p.x,m.bottom,{opacity:Math.max(.13,.63-depth*.10)});
-  line(m.p.x-5*m.p.s,m.p.y,m.p.x+5*m.p.s,m.p.y,'#b3c2ca');
+  const depth=Math.max(.1,(i-pos)*1.6),behind=list[i],m=metrics(behind,depth);
+  const pack=rowPack(behind,'core',m.core,m.height,m.span,m.spacing,false);
+  drawPack(pack,m.p.x,m.bottom,{opacity:Math.max(.12,.43-depth*.065)});
  }
  const center=W/2,m=metrics(g,(nearest-pos)*1.38);
- const rowHeight=m.height,main=rowPack(g,'core',m.core,rowHeight,m.span,m.spacing),bottom=m.bottom;
- const upperMax=Math.max(5,bottom-main.height-32);
- const extraFactor=m.extras.length?Math.max(...m.extras.map(r=>isAnniversary(r)?anniversaryScale:['union','solo'].includes(r.cat)?1.10:1)):1;
- const extraH=Math.min(rowHeight*extraScale,main.height*extraScale/extraFactor,upperMax/extraFactor);
- const upper=rowPack(g,'extra',m.extras,extraH,limit,gap);
+ const main=rowPack(g,'core',m.core,m.height,m.span,m.spacing),bottom=m.bottom;
+ const upperLimit=compactDevice()?limit:Math.min(limit,W*.68);
+ const extraFactor=m.extras.length?Math.max(...m.extras.map(cardFactor)):1;
+ const upperMax=Math.max(8,bottom-main.height-between-topPad);
+ let extraH=Math.max(8,Math.min(m.baseH*extraScale,upperMax/extraFactor));
+ if(m.extras.length===2)extraH=pairHeight({core:m.extras},extraH,upperLimit,gap);
+ const upper=rowPack(g,'extra',m.extras,extraH,upperLimit,gap);
  if(expansion>.001&&upper.cards.length){
-  const anchor=bottom-main.height-25,lifted=anchor+(1-expansion)*(upper.height+25);
+  const anchor=bottom-main.height-between,lifted=anchor+(1-expansion)*(upper.height+between);
   drawPack(upper,center,lifted,{opacity:expansion,focus:true,group:g,kind:'extra',interactive:expansion>.9});
  }
  drawPack(main,center,bottom,{focus:true,group:g,kind:'core',interactive:true});
- const dateY=Math.min(H-18,Math.max(bottom+28,H*.955)),year=g.date.slice(0,4),md=g.date.slice(5).replace('-','.');
- line(center-9,dateY,center+9,dateY,'#90a9b9',1.5);
- text(year,center-17,dateY,Math.min(W*.15,H*.15,86),'#536975','right',600,'Teko, Arial, sans-serif');
- dateText(md,center+17,dateY,Math.min(W*.11,H*.11,60),'#536975','left',500);
+ const year=g.date.slice(0,4),md=g.date.slice(5).replace('-','.');
+ line(center-9,dateBottom-daySize*.34,center+9,dateBottom-daySize*.34,'#90a9b9',1.5);
+ dateBottomText(year,center-17,dateBottom,yearSize,'right',600);
+ dateBottomText(md,center+17,dateBottom,daySize,'left',500);
+}
+function dateBottomText(value,x,bottom,size,align,weight){
+ ctx.save();ctx.font=weight+' '+size+'px Teko, Arial, sans-serif';ctx.textBaseline='alphabetic';ctx.textAlign=align;ctx.fillStyle='#536975';
+ const metrics=ctx.measureText(value);ctx.fillText(value,x,bottom-(metrics.actualBoundingBoxDescent??0));ctx.restore();
 }
 function dateText(value,x,y,size,color,align='center',weight=600,measureOnly=false){
  ctx.save();ctx.font=weight+' '+size+'px Teko, Arial, sans-serif';const width=ctx.measureText(value).width;
@@ -308,30 +321,30 @@ function dateText(value,x,y,size,color,align='center',weight=600,measureOnly=fal
 }
 function normalLayout(){
  if(normalCache?.version===layoutVersion&&normalCache.list===list&&normalCache.W===W&&normalCache.H===H)return normalCache;
- const vertical=W<650,span=vertical?H:W,cross=vertical?W:H;
- const gap=vertical?7:13,axisGap=vertical?30:32,limit=vertical?Math.max(40,W-58):Math.max(40,Math.min(W-90,900));
- const baseHeight=Math.min(vertical?H*.30:((H/2-26-20)/anniversaryScale),vertical?160:235);
+ const span=W,cross=H;
+ const gap=compactDevice()?7:13,axisGap=compactDevice()?28:32,limit=cardLimit();
+ const baseHeight=Math.max(8,Math.min((H/2-axisGap-24)/(compactDevice()?1:anniversaryScale),compactDevice()?360:300));
  const groups=list.map(g=>{
   let a=g.core,b=g.extras;
   if(!b.length&&a.length>2){const split=Math.ceil(a.length/2);b=a.slice(split);a=a.slice(0,split)}
-  const height=Math.max(8,Math.min(baseHeight,vertical?(H*.37)/anniversaryScale:(H/2-26-20)/anniversaryScale));
-  const top=rowPack(g,'normalTop',a,height,limit,gap),bottom=rowPack(g,'normalBottom',b,height,limit,gap);
-  const yearLabel=vertical?136:156;
-  const extent=vertical?{before:top.height+axisGap+14,after:bottom.height+axisGap+20}:{before:Math.max(yearLabel,top.extent,bottom.extent)/2+40,after:Math.max(yearLabel,top.extent,bottom.extent)/2+40};
+  const height=baseHeight;
+  const fit=items=>items.length===2?pairHeight({core:items},height,limit,gap):height;
+  const top=rowPack(g,'normalTop',a,fit(a),limit,gap),bottom=rowPack(g,'normalBottom',b,fit(b),limit,gap);
+  const extent={before:Math.max(156,top.extent,bottom.extent)/2+40,after:Math.max(156,top.extent,bottom.extent)/2+40};
   return {g,top,bottom,...extent};
  });
- const centers=[0];for(let i=1;i<groups.length;i++)centers[i]=centers[i-1]+groups[i-1].after+groups[i].before+(vertical?26:42);
- return normalCache={version:layoutVersion,list,W,H,vertical,span,cross,groups,centers,axisGap};
+ const centers=[0];for(let i=1;i<groups.length;i++)centers[i]=centers[i-1]+groups[i-1].after+groups[i].before+42;
+ return normalCache={version:layoutVersion,list,W,H,span,cross,groups,centers,axisGap};
 }
 function drawNormal(){
- const layout=normalLayout(),{vertical,span,cross,groups,centers,axisGap}=layout,mid=span/2,origin=normalOffset(pos,layout);
- line(vertical?cross/2:0,vertical?0:cross/2,vertical?cross/2:W,vertical?H:cross/2,'#a4b6c1',1.25);
+ const layout=normalLayout(),{span,cross,groups,centers,axisGap}=layout,mid=span/2,origin=normalOffset(pos,layout);
+ line(0,cross/2,W,cross/2,'#a4b6c1',1.25);
  for(let i=0;i<groups.length;i++){
   const {g,top,bottom,before,after}=groups[i],a=mid+centers[i]-origin;if(a+after<0||a-before>span)continue;
-  const cx=vertical?W/2:a,cy=vertical?a:H/2,focus=i===Math.round(pos);
+  const cx=a,cy=H/2,focus=i===Math.round(pos);
   drawPack(top,cx,cy-axisGap,{group:g,kind:'normalTop',interactive:true,focus});
   drawPack(bottom,cx,cy+axisGap+bottom.height,{group:g,kind:'normalBottom',interactive:true,focus});
-  const date=g.date.replaceAll('-','.'),fs=vertical?19:23,width=dateText(date,0,0,fs,'#344e5e','center',600,true)+22;
+  const date=g.date.replaceAll('-','.'),fs=23,width=dateText(date,0,0,fs,'#344e5e','center',600,true)+22;
   ctx.fillStyle='#f6f9fa';ctx.fillRect(cx-width/2,cy-15,width,30);
   dateText(date,cx,cy,fs,'#344e5e');
  }
@@ -340,14 +353,10 @@ function drawNormal(){
 function draw(){
  if(!W||!H)return;
  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);hits=[];rowZones.length=0;
- const legend=$('#legend'),range=$('#range');
+ const legend=$('#legend');
  if(list.length){if(mode==='3d')draw3();else drawNormal();legend.hidden=true}
  else{active=null;legend.textContent='条件に一致する記録がありません';legend.hidden=false}
- range.value=list.length>1?pos/(list.length-1)*10000:0;
- range.style.setProperty('--progress',(Number(range.value)/100)+'%');
- range.disabled=list.length<2;$('#prev').disabled=!list.length||target<=0;$('#next').disabled=!list.length||target>=list.length-1;
- const yr=active?.date.slice(0,4);
- document.querySelectorAll('[data-year]').forEach(b=>b.classList.toggle('active',b.dataset.year===yr));
+
 }
 let snapTimer=0,lastFrame=0,draggingTime=false;
 function stopMotion(){if(pendingNormalLayout){pendingNormalLayout=false;invalidateLayout()}rowAnimations.clear();if(raf){cancelAnimationFrame(raf);raf=0}clearTimeout(snapTimer);snapTimer=0;lastFrame=0}
@@ -370,11 +379,11 @@ function go(p,snap=true){
  if(snap){target=Math.round(target)}else if(mode==='3d'&&!draggingTime){snapTimer=setTimeout(()=>{snapTimer=0;go(target)},95)}
  requestDraw()
 }
-function resize(){const r=stage.getBoundingClientRect();W=r.width;H=r.height;if(W<1||H<1)return;dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);invalidateLayout();draw()}
+function resize(){const r=stage.getBoundingClientRect();W=r.width;H=r.height;if(W<1||H<1)return;showcaseWidth=$('#card-width-reference').getBoundingClientRect().width;dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);invalidateLayout();draw()}
 new ResizeObserver(resize).observe(stage);
 function setMode(m){
  if(!$('#sheet').hidden||!['3d','normal'].includes(m))return;
- stopMotion();pos=target=Math.round(pos);mode=m;resetPages();invalidateLayout();expansion=1;
+ stopMotion();pos=target=Math.round(pos);mode=m;cv.setAttribute('aria-label',m==='normal'?'NIKKE年表。横スクロールで日付移動、カードを選択して詳細表示':'NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示');resetPages();invalidateLayout();expansion=1;
  document.querySelectorAll('[data-mode]').forEach(b=>{b.classList.toggle('active',b.dataset.mode===m);b.setAttribute('aria-pressed',String(b.dataset.mode===m))});draw()
 }
 const settingsBar=$('.chronicle-bar'),settingsToggle=$('#settings-toggle');
@@ -384,26 +393,16 @@ document.addEventListener('pointerdown',e=>{if(settingsBar.hasAttribute('data-op
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{setMode(b.dataset.mode);setSettings(false)});
 $('#year-filter').innerHTML='<option value="all">全年代</option>'+archiveYears.slice().reverse().map(y=>`<option value="${y}">${y}年</option>`).join('');
 $('#filter').innerHTML='<option value="all">ALL</option>'+Object.entries(categories).filter(([k])=>rows.some(r=>r.cat===k&&r.date<=today)).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
-function renderYears(){
- const years=[...new Set(list.map(g=>g.date.slice(0,4)))];
- $('#years').innerHTML=years.map(y=>`<button data-year="${y}">${y}</button>`).join('');
- document.querySelectorAll('[data-year]').forEach(b=>b.onclick=()=>jump(b.dataset.year));
-}
 function rebuild(keepDate){
  stopMotion();resetPages();invalidateLayout();expansion=1;
  list=groupRows(sourceRows());
  pos=target=0;
  if(keepDate&&list.length)pos=target=list.reduce((best,r,i)=>Math.abs(Date.parse(r.date)-Date.parse(keepDate))<Math.abs(Date.parse(list[best].date)-Date.parse(keepDate))?i:best,0);
- active=list[pos]||null;renderYears();draw();
+ active=list[pos]||null;draw();
 }
 $('#filter').onchange=e=>{if(!$('#sheet').hidden){e.target.value=filter;return}const old=active?.date;filter=e.target.value;rebuild(old)};
 $('#year-filter').onchange=e=>{if(!$('#sheet').hidden){e.target.value=yearFilter;return}yearFilter=e.target.value;rebuild(null)};
 $('#order').onclick=()=>{if(!$('#sheet').hidden)return;order=order==='latest'?'origin':'latest';$('#order').textContent=order==='latest'?'新しい順 ↕':'古い順 ↕';rebuild(null)};
-function jump(y){const i=list.findIndex(r=>r.date.startsWith(y));if(i<0||!$('#sheet').hidden)return;stopMotion();pos=target=i;expansion=1;draw()}
-renderYears();
-$('#range').oninput=e=>go(+e.target.value/10000*(list.length-1),false);
-$('#prev').onclick=()=>go(Math.round(target)-1);
-$('#next').onclick=()=>go(Math.round(target)+1);
 $('#close').onclick=()=>$('#sheet').hidden=true;
 function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(entry?.secondaryUrl);art.hidden=paired;pair.hidden=!paired;art.closest('.detail-inner').classList.toggle('detail-paired',paired);if(paired){const urls=[entry.url,entry.secondaryUrl];if(pair.dataset.record!==r.id){pair.replaceChildren(...urls.map((url,i)=>{const img=document.createElement('img');img.src=url;img.alt=i===0?'ユニオンレイドの参加方法・遊び方':'ユニオンレイドの戦闘方法・コツ';return img}));pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
  const detail=entry?.detailUrl?getArtImage(r,entry.detailUrl):null;
@@ -457,7 +456,7 @@ cv.addEventListener('pointermove',e=>{
  if(!down.axis&&Math.hypot(dx,dy)>9){down.moved=true;down.axis=Math.abs(dx)>Math.abs(dy)?'x':'y'}
  if(!down.moved)return;
  if(down.zone&&down.axis==='x')return;
- draggingTime=true;const delta=mode==='normal'&&W>=650?(down.axis==='x'?dx:dy):dy;
+ draggingTime=true;const delta=mode==='normal'?(down.axis==='x'?dx:dy):dy;
  if(mode!=='normal'&&down.axis==='x'){draggingTime=false;return}
  if(mode==='normal')go(normalPosition(normalOffset(down.p)-delta),false);else go(down.p-delta/75,false);
 });
