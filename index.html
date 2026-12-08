@@ -4,9 +4,15 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#f8fafb;col
 body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px)}
 /* Desktop never displays the shared mobile footer, even in a narrow window. */
 html.chronicle-desktop{--um-nav-footer-space:0px}html.chronicle-desktop .um-shared-footer{display:none}
-.chronicle-bar,.chronicle-controls{flex:none;position:relative;z-index:1;align-self:center;width:min(600px,90%);padding:6px 10px;margin:5px auto;display:flex;align-items:center;justify-content:center;gap:8px;color:#344653;border:1px solid #b7cad5;border-radius:12px;background:linear-gradient(145deg,#ffffffed 0%,#edf4f7c4 50%,#d2e0e8ad 100%);box-shadow:inset 0 0 0 2px #ffffffb5,0 3px 12px #526b8014}
+/* Match the MARKET period control. Keep its closed layout outside the canvas. */
+.chronicle-bar{flex:none;position:relative;z-index:2;align-self:flex-start;margin:24px 0 4px max(24px,calc(50% - 560px));max-width:calc(100% - 48px);color:#344653}
+.chronicle-bar nav,.settings-toggle{border:1px solid #c4d0d8;border-radius:12px;background:linear-gradient(135deg,rgba(255,255,255,.98),rgba(237,243,247,.91))}
+.chronicle-bar nav{padding:5px 9px}
+.chronicle-bar button.settings-toggle{display:none;width:44px;height:44px;min-height:44px;padding:0;place-items:center;border:1px solid #c4d0d8;border-radius:12px;background:linear-gradient(135deg,#fff,#edf3f7)}
+.settings-toggle svg{width:23px;height:23px}
+.chronicle-controls{flex:none;position:relative;z-index:1;align-self:center;color:#344653}
 .chronicle-bar nav,.tools,.view-switch{display:flex;align-items:center;gap:4px}
-.chronicle-bar nav{width:100%;justify-content:center;gap:10px;flex-wrap:wrap}
+.chronicle-bar nav{width:max-content;max-width:100%;justify-content:center;gap:6px;flex-wrap:wrap}
 .view-switch{padding:2px;border-radius:8px;background:#dce7ed99;border:1px solid #bfcfd8}
 .chronicle-bar button,.chronicle-bar select,.chronicle-controls button{font:inherit;font-size:13px;color:#344653;background:transparent;border:0;cursor:pointer;border-radius:6px;padding:6px 10px;min-height:32px}
 .chronicle-bar button.active{background:#526d7d;color:white;box-shadow:inset 0 0 0 1px #ffffff44}
@@ -15,10 +21,11 @@ html.chronicle-desktop{--um-nav-footer-space:0px}html.chronicle-desktop .um-shar
 .chronicle-bar button:focus-visible,.chronicle-bar select:focus-visible,.chronicle-controls button:focus-visible,.range:focus-visible{outline:2px solid #527d94;outline-offset:2px}
 #stage{flex:1;min-height:0;position:relative;overflow:hidden;touch-action:pinch-zoom;cursor:grab;background:radial-gradient(ellipse at 50% 25%,white 0%,#f5f8fa 65%,#edf2f5 100%)}
 #stage:active{cursor:grabbing}#canvas{width:100%;height:100%;display:block}
-.chronicle-controls{display:grid;grid-template-columns:32px minmax(0,1fr) 32px;gap:3px 8px;align-items:center;margin-bottom:7px}
-.meter{min-width:0;display:flex;flex-direction:column;gap:2px}
-.years{display:flex;justify-content:space-between;gap:4px}.years button{flex:1;min-width:0;min-height:21px;padding:1px 0;color:#667782;font-family:Teko,Arial,sans-serif;font-size:17px;font-weight:600;line-height:1}.years button.active{color:#344e5e;background:#d9e7ed}
-.range{appearance:none;-webkit-appearance:none;width:100%;height:24px;margin:0;background:transparent;cursor:pointer;--progress:0%}
+/* MARKET dot lower edge: 14px + (40px - 26px)/2 + 9px = 30px. */
+.chronicle-controls{display:grid;width:min(440px,88%);grid-template-columns:26px minmax(0,1fr) 26px;gap:0 6px;align-items:center;margin:0 auto 26px;padding:0;background:none;border:0;box-shadow:none}
+.meter{min-width:0;display:flex;flex-direction:column;gap:0}
+.years{display:flex;justify-content:space-between;gap:4px}.years button{flex:1;min-width:0;min-height:21px;padding:1px 0;color:#667782;font-family:Teko,Arial,sans-serif;font-size:17px;font-weight:600;line-height:1}.years button.active{color:#344e5e;background:none;font-weight:700}
+.range{appearance:none;-webkit-appearance:none;width:100%;height:20px;margin:0;background:transparent;cursor:pointer;--progress:0%}
 .range::-webkit-slider-runnable-track{height:2px;background:linear-gradient(to right,#607d8e 0%,#607d8e var(--progress),#b9cbd5 var(--progress),#b9cbd5 100%);border-radius:4px}
 .range::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:#526d7d;border:2px solid white;box-shadow:0 0 0 1px #829cae;margin-top:-5px}
 .range::-moz-range-track{height:2px;background:#b9cbd5;border-radius:4px}.range::-moz-range-progress{height:2px;background:#607d8e}.range::-moz-range-thumb{width:10px;height:10px;border-radius:50%;background:#526d7d;border:2px solid white}
@@ -27,14 +34,23 @@ html.chronicle-desktop{--um-nav-footer-space:0px}html.chronicle-desktop .um-shar
 .legend{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);padding:12px;color:#657885;font-size:13px;text-align:center;pointer-events:none;white-space:nowrap}.legend[hidden]{display:none}
 .detail-inner button,.detail-inner select{font:inherit;color:inherit;background:#fff;border:1px solid #d4dfe5;cursor:pointer;border-radius:5px;padding:6px 10px}
 #sheet{z-index:1300}.detail-inner small{font-size:11px;color:#657885}#detail-info{white-space:pre-line;line-height:1.7}
-@media(min-width:651px) and (max-width:1100px){.chronicle-bar{width:min(600px,90%)}.chronicle-controls{width:min(600px,65%)}}
-@media(max-width:650px){.chronicle-bar,.chronicle-controls{padding:4px 6px;gap:4px;margin:4px auto;width:94%}.chronicle-bar nav{gap:4px}.chronicle-bar button,.chronicle-bar select{font-size:11px;padding:5px;min-height:30px}.chronicle-bar select{max-width:99px}.view-switch{gap:0}.years button{font-size:15px}.chronicle-controls>button{min-height:34px}.chronicle-controls{grid-template-columns:25px minmax(0,1fr) 25px}}
-@media(max-height:500px){.chronicle-bar,.chronicle-controls{margin:2px auto;padding:2px 6px}.chronicle-bar button,.chronicle-bar select{min-height:26px;padding:3px 7px}.range{height:18px}.years button{min-height:16px}.chronicle-controls>button{min-height:30px}}
+html.tablet-device .chronicle-bar{margin:12px 0 4px 14px;max-width:calc(100% - 28px)}
+html.tablet-device .chronicle-bar button.settings-toggle{display:grid}
+html.tablet-device .chronicle-bar nav{display:none;position:absolute;top:calc(100% + 8px);left:0;width:max-content;max-width:calc(100vw - 28px);justify-content:flex-start;padding:8px}
+html.tablet-device .chronicle-bar[data-open] nav{display:flex}
+@media(max-width:900px),(pointer:coarse){
+ .chronicle-bar{margin:12px 0 4px 14px;max-width:calc(100% - 28px)}
+ .chronicle-bar button.settings-toggle{display:grid}
+ .chronicle-bar nav{display:none;position:absolute;top:calc(100% + 8px);left:0;width:max-content;max-width:calc(100vw - 28px);justify-content:flex-start;padding:8px}
+ .chronicle-bar[data-open] nav{display:flex}
+}
+@media(max-width:600px){.chronicle-controls{width:88%;margin-bottom:27px;grid-template-columns:24px minmax(0,1fr) 24px}.years button{font-size:15px}.chronicle-bar button,.chronicle-bar select{font-size:12px;padding:5px;min-height:32px}.chronicle-bar select{max-width:112px}}
+@media(max-height:500px){.chronicle-bar,html.tablet-device .chronicle-bar{margin-top:5px;margin-bottom:2px}.chronicle-bar nav{padding:3px 6px}.chronicle-bar button.settings-toggle{height:34px;min-height:34px;width:34px}.chronicle-bar button,.chronicle-bar select{min-height:27px;padding:3px 7px}.chronicle-controls{margin-bottom:12px}.range{height:18px}.years button{min-height:16px}.chronicle-controls>button{min-height:30px}}
 
 .sheet{position:fixed;inset:0;width:100%;padding:16px;display:grid;place-items:center;background:#f4f7f94d;backdrop-filter:blur(4px);border:0;box-shadow:none;overflow:auto;touch-action:pan-y}.sheet[hidden]{display:none}.detail-inner{position:relative;width:min(680px,100%);max-height:100%;overflow:auto;padding:12px 12px 24px;background:linear-gradient(145deg,#ffffffd9,#edf4f8b8);backdrop-filter:blur(5px);border:1px solid #c3d4de;border-radius:18px;box-shadow:0 18px 70px #536e8230,inset 0 0 0 3px #ffffffa8;animation:unfold .22s ease-out}.detail-inner canvas{width:100%;height:auto;max-height:52vh;object-fit:contain;border-radius:11px;margin-bottom:12px}.detail-inner #close{position:absolute;z-index:1;right:19px;top:19px;border-radius:50%;background:#fffffff0;font-size:20px;line-height:1}.detail-inner h2,.detail-inner p,.detail-inner small,.detail-inner a{margin-left:10px;margin-right:10px}.detail-inner h2{margin-top:8px;margin-bottom:8px}.detail-inner p{font-size:13px}.sheet[hidden]{display:none}@keyframes unfold{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@media(max-width:650px){.sheet{padding:8px}.detail-inner{width:100%}.detail-inner h2{font-size:22px}}
 .detail-inner.detail-paired{width:min(980px,100%)}.detail-inner canvas[hidden],#detail-pair[hidden]{display:none}#detail-pair{display:grid;grid-template-columns:529fr 428fr;gap:4px;align-items:start;margin-bottom:12px}#detail-pair img{display:block;width:100%;height:auto;border-radius:8px}@media(max-width:650px){#detail-pair{grid-template-columns:1fr;gap:8px}}
 #sheet{z-index:1300}@media(prefers-reduced-motion:reduce){.detail-inner{animation:none}}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><script>(()=>{const ua=navigator.userAgent||'',phone=/iPhone|iPod|Windows Phone|Android.*Mobile/i.test(ua)||navigator.userAgentData?.mobile===true;document.documentElement.classList.toggle('chronicle-desktop',!phone&&!document.documentElement.classList.contains('tablet-device'));})();</script><div class="chronicle-bar"><nav aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" aria-label="閉じる">×</button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><p><span id="detail-info"></span></p><p id="detail-sameday" hidden><label for="detail-select">同日の記録　</label><select id="detail-select" style="max-width:100%;margin-top:5px"></select></p><div id="detail-sources" hidden></div><p style="font-size:10px;color:#777">© PROXIMA BETA PTE. LTD. / SHIFT UP CORP.　非公式ファンアーカイブ</p></div></aside></main><div class="chronicle-controls" aria-label="年表の移動"><button id="prev" aria-label="前へ">‹</button><div class="meter"><input class="range" id="range" type="range" min="0" max="10000" aria-label="年表の位置"><div class="years" id="years"></div></div><button id="next" aria-label="次へ">›</button></div><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><script>(()=>{const ua=navigator.userAgent||'',phone=/iPhone|iPod|Windows Phone|Android.*Mobile/i.test(ua)||navigator.userAgentData?.mobile===true;document.documentElement.classList.toggle('chronicle-desktop',!phone&&!document.documentElement.classList.contains('tablet-device'));})();</script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" aria-label="閉じる">×</button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><p><span id="detail-info"></span></p><p id="detail-sameday" hidden><label for="detail-select">同日の記録　</label><select id="detail-select" style="max-width:100%;margin-top:5px"></select></p><div id="detail-sources" hidden></div><p style="font-size:10px;color:#777">© PROXIMA BETA PTE. LTD. / SHIFT UP CORP.　非公式ファンアーカイブ</p></div></aside></main><div class="chronicle-controls" aria-label="年表の移動"><button id="prev" aria-label="前へ">‹</button><div class="meter"><input class="range" id="range" type="range" min="0" max="10000" aria-label="年表の位置"><div class="years" id="years"></div></div><button id="next" aria-label="次へ">›</button></div><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
@@ -99,7 +115,7 @@ function text(t,x,y,size=12,col='#555',align='left',weight=400,family='Arial, sa
 function placeholder(r,x,y,w,h,opacity=1){ctx.save();ctx.globalAlpha*=opacity;ctx.fillStyle=colors[r.i%colors.length];ctx.fillRect(x,y,w,h);ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();ctx.fillStyle='#ffffff35';ctx.beginPath();ctx.arc(x+w*.69,y+h*.28,h*.32,0,Math.PI*2);ctx.fill();ctx.fillStyle='#64747d65';ctx.beginPath();ctx.moveTo(x,y+h);ctx.lineTo(x+w*.32,y+h*.28);ctx.lineTo(x+w*.57,y+h*.68);ctx.lineTo(x+w*.8,y+h*.17);ctx.lineTo(x+w,y+h);ctx.fill();ctx.restore()}
 let openedRow=null;
 const imageCache=new Map(),imageRatios=new Map();
-let artworkRedraw=0,layoutVersion=0,normalCache=null;
+let artworkRedraw=0,layoutVersion=0,normalCache=null,pendingNormalLayout=false;
 function invalidateLayout(){layoutVersion++;normalCache=null}
 function getArtImage(r,url=artwork[r.id]?.url){
  if(!url)return null;
@@ -110,11 +126,11 @@ function getArtImage(r,url=artwork[r.id]?.url){
  const isOpen=()=>{if($('#sheet').hidden||!openedRow)return false;const entry=artwork[openedRow.id];return [entry?.url,entry?.secondaryUrl,entry?.detailUrl].includes(url)};
  im.onload=()=>{
   const ratio=im.naturalWidth/im.naturalHeight;
-  if(imageRatios.get(url)!==ratio){imageRatios.set(url,ratio);invalidateLayout()}
+  if(imageRatios.get(url)!==ratio){imageRatios.set(url,ratio);if(mode==='normal'&&(draggingTime||pos!==target))pendingNormalLayout=true;else invalidateLayout()}
   if(isOpen())paintDetail(openedRow);
-  if(!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;draw()});
+  if(!raf&&!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;draw()});
  };
- im.onerror=()=>{if(isOpen())paintDetail(openedRow);if(!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;draw()})};
+ im.onerror=()=>{if(isOpen())paintDetail(openedRow);if(!raf&&!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;draw()})};
  im.src=url;return im
 }
 function ratioOf(r){
@@ -231,8 +247,13 @@ function drawPack(pack,cx,bottom,options={}){
   hits.push({x:dx-gap/2,y:dy-8,w:wi+gap,h:16,page:()=>pageTo(zone,idx)});dx+=wi+gap;
  }
 }
+function frontRows(g){
+ const items=g.members.map(m=>m.r),event=g.core.find(r=>['event','collab'].includes(r.cat)),nikke=g.core.find(r=>r.cat==='nikke');
+ const core=event?[event,...(nikke?[nikke]:[])]:nikke?g.core.filter(r=>r.cat==='nikke').slice(0,2):[g.core[0]];
+ return {core,extras:items.filter(r=>!core.includes(r))};
+}
 function pairHeight(g,total,limit,gap){
- if(g.core.length<2||!['event','story','collab'].includes(g.core[0].cat)||g.core[1].cat!=='nikke')return total;
+ if(g.core.length<2)return total;
  let lo=0,hi=total;
  for(let i=0;i<16;i++){let t=(lo+hi)/2;const sum=geometry(g.core[0],t,limit).w+geometry(g.core[1],t,limit).w+gap;if(sum<=limit)lo=t;else hi=t}
  return Math.max(8,lo);
@@ -249,11 +270,9 @@ function draw3(){
  const frontBottom=Math.min(H*.83,H-60),total=Math.min(420,H*.465,W<650?(limit-gap)/1.95:Infinity);
  const metrics=(group,depth)=>{
   const p=project(depth),scale=Math.min(1,p.s),span=limit*scale,spacing=gap*scale;
-  let core=group.core,extras=group.extras;
+  const {core,extras}=frontRows(group);
   const baseH=Math.min(total,(frontBottom-18)/(core.some(isAnniversary)?anniversaryScale:core.some(r=>['union','solo'].includes(r.cat))?1.1:1));
-  const pair=pairHeight(group,baseH,limit,gap),all=[...core,...extras];
-  // Few cards can be seen immediately, if they fit without shrinking the main row.
-  if(all.length<=3&&all.reduce((sum,r)=>sum+geometry(r,pair,limit).w,0)+gap*(all.length-1)<=limit){core=all;extras=[]}
+  const pair=pairHeight({core},baseH,limit,gap);
   const factor=Math.max(...core.map(r=>isAnniversary(r)?anniversaryScale:['union','solo'].includes(r.cat)?1.10:1));
   const upperFactor=extras.length?Math.max(...extras.map(r=>isAnniversary(r)?anniversaryScale:['union','solo'].includes(r.cat)?1.10:1)):0;
   const fit=extras.length?Math.min(pair,Math.max(8,(frontBottom-40)/(factor+extraScale*upperFactor))):pair;
@@ -269,26 +288,22 @@ function draw3(){
  const center=W/2,m=metrics(g,(nearest-pos)*1.38);
  const rowHeight=m.height,main=rowPack(g,'core',m.core,rowHeight,m.span,m.spacing),bottom=m.bottom;
  const upperMax=Math.max(5,bottom-main.height-32);
- const extraH=Math.min(rowHeight*extraScale,upperMax);
+ const extraFactor=m.extras.length?Math.max(...m.extras.map(r=>isAnniversary(r)?anniversaryScale:['union','solo'].includes(r.cat)?1.10:1)):1;
+ const extraH=Math.min(rowHeight*extraScale,main.height*extraScale/extraFactor,upperMax/extraFactor);
  const upper=rowPack(g,'extra',m.extras,extraH,limit,gap);
  if(expansion>.001&&upper.cards.length){
   const anchor=bottom-main.height-25,lifted=anchor+(1-expansion)*(upper.height+25);
   drawPack(upper,center,lifted,{opacity:expansion,focus:true,group:g,kind:'extra',interactive:expansion>.9});
  }
  drawPack(main,center,bottom,{focus:true,group:g,kind:'core',interactive:true});
- const dateY=Math.min(H-20,Math.max(bottom+28,H*.93)),year=g.date.slice(0,4),md=g.date.slice(5).replace('-','.');
+ const dateY=Math.min(H-18,Math.max(bottom+28,H*.955)),year=g.date.slice(0,4),md=g.date.slice(5).replace('-','.');
  line(center-9,dateY,center+9,dateY,'#90a9b9',1.5);
  text(year,center-17,dateY,Math.min(W*.15,H*.15,86),'#536975','right',600,'Teko, Arial, sans-serif');
  dateText(md,center+17,dateY,Math.min(W*.11,H*.11,60),'#536975','left',500);
 }
-function dateGlyphs(value,size){
- return [...value].map((c,i)=>({c,size:c==='0'&&((value.length===5&&(i===0||i===3))||(value.length===10&&(i===5||i===8)))?size*.65:size}));
-}
 function dateText(value,x,y,size,color,align='center',weight=600,measureOnly=false){
- const glyphs=dateGlyphs(value,size),family='Teko, Arial, sans-serif';
- ctx.save();let width=0;for(const g of glyphs){ctx.font=weight+' '+g.size+'px '+family;g.w=ctx.measureText(g.c).width;width+=g.w}
- if(!measureOnly){let dx=x-(align==='center'?width/2:align==='right'?width:0);ctx.fillStyle=color;ctx.textAlign='left';ctx.textBaseline='alphabetic';
- for(const g of glyphs){ctx.font=weight+' '+g.size+'px '+family;ctx.fillText(g.c,dx,y+size*.34);dx+=g.w}}
+ ctx.save();ctx.font=weight+' '+size+'px Teko, Arial, sans-serif';const width=ctx.measureText(value).width;
+ if(!measureOnly){ctx.fillStyle=color;ctx.textAlign=align;ctx.textBaseline='alphabetic';ctx.fillText(value,x,y+size*.34)}
  ctx.restore();return width;
 }
 function normalLayout(){
@@ -309,7 +324,7 @@ function normalLayout(){
  return normalCache={version:layoutVersion,list,W,H,vertical,span,cross,groups,centers,axisGap};
 }
 function drawNormal(){
- const {vertical,span,cross,groups,centers,axisGap}=normalLayout(),mid=span/2,at=clamp(pos,0,groups.length-1),lo=Math.floor(at),hi=Math.min(groups.length-1,lo+1),origin=centers[lo]+(centers[hi]-centers[lo])*(at-lo);
+ const layout=normalLayout(),{vertical,span,cross,groups,centers,axisGap}=layout,mid=span/2,origin=normalOffset(pos,layout);
  line(vertical?cross/2:0,vertical?0:cross/2,vertical?cross/2:W,vertical?H:cross/2,'#a4b6c1',1.25);
  for(let i=0;i<groups.length;i++){
   const {g,top,bottom,before,after}=groups[i],a=mid+centers[i]-origin;if(a+after<0||a-before>span)continue;
@@ -335,20 +350,24 @@ function draw(){
  document.querySelectorAll('[data-year]').forEach(b=>b.classList.toggle('active',b.dataset.year===yr));
 }
 let snapTimer=0,lastFrame=0,draggingTime=false;
-function stopMotion(){rowAnimations.clear();if(raf){cancelAnimationFrame(raf);raf=0}clearTimeout(snapTimer);snapTimer=0;lastFrame=0}
+function stopMotion(){if(pendingNormalLayout){pendingNormalLayout=false;invalidateLayout()}rowAnimations.clear();if(raf){cancelAnimationFrame(raf);raf=0}clearTimeout(snapTimer);snapTimer=0;lastFrame=0}
 function requestDraw(){if(!raf)raf=requestAnimationFrame(frame)}
 function frame(now){
  raf=0;for(const [key,a] of rowAnimations)if(now-a.at>=200)rowAnimations.delete(key);const dt=lastFrame?Math.min(50,now-lastFrame):16;lastFrame=now;
- pos=reducedMotion?target:pos+(target-pos)*(1-Math.exp(-dt/47));
- if(Math.abs(target-pos)<.012)pos=target;
+ if(reducedMotion)pos=target;
+ else if(mode==='normal'&&list.length){
+  const layout=normalLayout(),from=normalOffset(pos,layout),to=normalOffset(target,layout);
+  pos=Math.abs(to-from)<.45?target:normalPosition(from+(to-from)*(1-Math.exp(-dt/38)),layout);
+ }else{pos+=(target-pos)*(1-Math.exp(-dt/47));if(Math.abs(target-pos)<.012)pos=target}
  const want=mode==='3d'&&!draggingTime&&!snapTimer&&pos===target?1:0;
  expansion=reducedMotion?want:expansion+(want-expansion)*(1-Math.exp(-dt/(want?55:32)));
  if(Math.abs(expansion-want)<.015)expansion=want;
+ if(pendingNormalLayout&&!draggingTime&&pos===target){pendingNormalLayout=false;invalidateLayout()}
  draw();if(pos!==target||expansion!==want||rowAnimations.size)requestDraw();else lastFrame=0;
 }
 function go(p,snap=true){
  if(!$('#sheet').hidden||!list.length)return;target=clamp(p,0,list.length-1);clearTimeout(snapTimer);snapTimer=0;
- if(snap){target=Math.round(target)}else if(!draggingTime){snapTimer=setTimeout(()=>{snapTimer=0;go(target)},95)}
+ if(snap){target=Math.round(target)}else if(mode==='3d'&&!draggingTime){snapTimer=setTimeout(()=>{snapTimer=0;go(target)},95)}
  requestDraw()
 }
 function resize(){const r=stage.getBoundingClientRect();W=r.width;H=r.height;if(W<1||H<1)return;dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);invalidateLayout();draw()}
@@ -358,7 +377,11 @@ function setMode(m){
  stopMotion();pos=target=Math.round(pos);mode=m;resetPages();invalidateLayout();expansion=1;
  document.querySelectorAll('[data-mode]').forEach(b=>{b.classList.toggle('active',b.dataset.mode===m);b.setAttribute('aria-pressed',String(b.dataset.mode===m))});draw()
 }
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+const settingsBar=$('.chronicle-bar'),settingsToggle=$('#settings-toggle');
+function setSettings(open){settingsBar.toggleAttribute('data-open',open);settingsToggle.setAttribute('aria-expanded',String(open));settingsToggle.setAttribute('aria-label',open?'年表の表示設定を閉じる':'年表の表示設定を開く')}
+settingsToggle.onclick=()=>setSettings(!settingsBar.hasAttribute('data-open'));
+document.addEventListener('pointerdown',e=>{if(settingsBar.hasAttribute('data-open')&&!settingsBar.contains(e.target))setSettings(false)});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{setMode(b.dataset.mode);setSettings(false)});
 $('#year-filter').innerHTML='<option value="all">全年代</option>'+archiveYears.slice().reverse().map(y=>`<option value="${y}">${y}年</option>`).join('');
 $('#filter').innerHTML='<option value="all">ALL</option>'+Object.entries(categories).filter(([k])=>rows.some(r=>r.cat===k&&r.date<=today)).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
 function renderYears(){
@@ -410,14 +433,22 @@ function open(r){
  select.onchange=()=>{const next=day.find(item=>item.id===select.value);if(next)open(next)};
  paintDetail(r);$('#sheet').hidden=false
 }
-function normalDragGap(){const {centers}=normalLayout(),i=clamp(Math.floor(pos),0,Math.max(0,centers.length-2));return centers[i+1]-centers[i]||128}
+function normalOffset(p,layout=normalLayout()){
+ const centers=layout.centers,at=clamp(p,0,centers.length-1),i=Math.floor(at);
+ return centers[i]+((centers[i+1]??centers[i])-centers[i])*(at-i);
+}
+function normalPosition(offset,layout=normalLayout()){
+ const c=layout.centers;if(c.length<2)return 0;const x=clamp(offset,0,c.at(-1));let lo=0,hi=c.length-1;
+ while(hi-lo>1){const mid=(lo+hi)>>1;if(c[mid]<=x)lo=mid;else hi=mid}
+ return lo+(x-c[lo])/(c[hi]-c[lo]);
+}
 let down=null,pointers=new Set(),multiTouch=false;
 function localPoint(e){const b=cv.getBoundingClientRect();return {x:e.clientX-b.left,y:e.clientY-b.top}}
 function findZone(x,y){return rowZones.slice().reverse().find(z=>x>=z.x&&x<=z.x+z.w&&y>=z.y&&y<=z.y+z.h)}
 cv.addEventListener('pointerdown',e=>{
  cv.setPointerCapture(e.pointerId);pointers.add(e.pointerId);
  if(pointers.size>1){multiTouch=true;down=null;draggingTime=false;return}
- const {x,y}=localPoint(e);down={x:e.clientX,y:e.clientY,p:target,moved:false,axis:null,zone:findZone(x,y)}
+ const {x,y}=localPoint(e);down={x:e.clientX,y:e.clientY,p:mode==='normal'?pos:target,moved:false,axis:null,zone:findZone(x,y)}
 });
 cv.addEventListener('pointermove',e=>{
  if(e.pointerType==='mouse'&&!down){const {x,y}=localPoint(e),key=findZone(x,y)?.pack.key||null;if(hoveredRow!==key){hoveredRow=key;draw()}}
@@ -428,7 +459,7 @@ cv.addEventListener('pointermove',e=>{
  if(down.zone&&down.axis==='x')return;
  draggingTime=true;const delta=mode==='normal'&&W>=650?(down.axis==='x'?dx:dy):dy;
  if(mode!=='normal'&&down.axis==='x'){draggingTime=false;return}
- go(down.p-delta/(mode==='normal'?Math.max(80,normalDragGap()):75),false);
+ if(mode==='normal')go(normalPosition(normalOffset(down.p)-delta),false);else go(down.p-delta/75,false);
 });
 cv.addEventListener('pointerleave',()=>{if(hoveredRow){hoveredRow=null;draw()}});
 function release(e){
@@ -439,7 +470,7 @@ function release(e){
   const {x,y}=localPoint(e),hit=hits.slice().reverse().find(h=>x>=h.x&&x<=h.x+h.w&&y>=h.y&&y<=h.y+h.h);
   if(hit){if(hit.page)hit.page();else if(hit.r)open(hit.r)}
  }else if(down.zone&&down.axis==='x'&&e.type==='pointerup'){const dx=e.clientX-down.x;if(Math.abs(dx)>22)pageBy(down.zone,dx<0?1:-1)}
- else if(draggingTime){draggingTime=false;go(target)}
+ else if(draggingTime){draggingTime=false;go(target,mode!=='normal')}
  draggingTime=false;down=null;
 }
 cv.addEventListener('pointerup',release);cv.addEventListener('pointercancel',release);
@@ -452,13 +483,13 @@ cv.addEventListener('wheel',e=>{
  let delta=mode==='normal'&&Math.abs(dx)>Math.abs(dy)?dx:dy;
  if(e.deltaMode===1)delta*=16;if(e.deltaMode===2)delta*=Math.max(100,H);
  if(!delta)return;
- go(target+clamp(delta/(mode==='normal'?Math.max(100,normalDragGap()):90),-3,3),false);
+ if(mode==='normal')go(normalPosition(normalOffset(target)+delta),false);else go(target+clamp(delta/90,-3,3),false);
 },{passive:false});
 window.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){$('#sheet').hidden=true;setSettings(false);return}
  if(e.target.matches('select,input,button,a')||document.body.classList.contains('menu-open'))return;
  if(!$('#sheet').hidden&&e.key!=='Escape')return;
  if(['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)){e.preventDefault();go(Math.round(target)+(['ArrowRight','ArrowDown'].includes(e.key)?1:-1))}
- if(e.key==='Escape')$('#sheet').hidden=true
 });
 resize();if(document.fonts)document.fonts.load('600 48px Teko').then(()=>draw()).catch(()=>{});
 
