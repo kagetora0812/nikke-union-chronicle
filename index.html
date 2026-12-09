@@ -17,7 +17,7 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
 .chronicle-bar button:hover:not(.active){background:#c6d7e18a}
 .chronicle-bar button:focus-visible,.chronicle-bar select:focus-visible{outline:2px solid #527d94;outline-offset:2px}
 #stage{flex:1;min-height:0;position:relative;overflow:hidden;touch-action:pinch-zoom;cursor:grab;background:radial-gradient(ellipse at 50% 25%,white 0%,#f5f8fa 65%,#edf2f5 100%)}
-#canvas,#detail-art,#detail-pair img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+#canvas,.time-arrow,#detail-art,#detail-pair img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 #stage:active{cursor:grabbing}#canvas{width:100%;height:100%;display:block}
 /* The same responsive width token used by MARKET and CREATOR. */
 #card-width-reference{position:absolute;top:0;left:0;width:var(--um-showcase-card-width);height:0;visibility:hidden;pointer-events:none}
@@ -40,9 +40,11 @@ html.tablet-device .chronicle-bar[data-open] nav{display:flex}
 .sheet{position:fixed;inset:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px);width:100%;padding:77px 0 62px;display:grid;place-items:center;background:#f4f7f94d;backdrop-filter:blur(4px);border:0;box-shadow:none;overflow:auto;touch-action:pan-y pinch-zoom}.sheet[hidden]{display:none}.detail-inner{position:relative;width:var(--um-showcase-card-width);max-height:100%;overflow:auto;padding:12px 12px 24px;background:linear-gradient(145deg,#ffffffd9,#edf4f8b8);backdrop-filter:blur(5px);border:1px solid #c3d4de;border-radius:18px;box-shadow:0 18px 70px #536e8230,inset 0 0 0 3px #ffffffa8;animation:unfold .22s ease-out}.detail-inner canvas{width:100%;height:auto;max-height:52vh;object-fit:contain;border-radius:11px;margin-bottom:12px}.detail-inner #close{position:absolute;z-index:1;right:19px;top:19px;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:#fffffff0}.detail-inner h2,.detail-inner p,.detail-inner small,.detail-inner a{margin-left:10px;margin-right:10px}.detail-inner h2{margin-top:8px;margin-bottom:8px}.detail-inner p{font-size:13px}.sheet[hidden]{display:none}@keyframes unfold{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@media(max-width:600px){.sheet{padding:65px 0 57px}.detail-inner h2{font-size:22px}}@media(max-height:500px){.sheet{padding:10px 0}}
 .detail-inner canvas[hidden],#detail-pair[hidden]{display:none}#detail-pair{display:grid;grid-template-columns:529fr 428fr;gap:4px;align-items:start;margin-bottom:12px}#detail-pair img{display:block;width:100%;height:auto;border-radius:8px}@media(max-width:650px){#detail-pair{grid-template-columns:1fr;gap:8px}}
 #sheet{z-index:1300}@media(prefers-reduced-motion:reduce){.detail-inner{animation:none}}
-.time-arrow{position:absolute;z-index:1;display:grid;place-items:center;border:0;border-radius:8px;background:#f8fafbde;color:#58717e;touch-action:none;user-select:none;cursor:pointer;padding:0;opacity:.84}
+.time-arrow{position:absolute;z-index:1;display:grid;place-items:center;border:0;border-radius:8px;background:#f8fafbde;color:#58717e;touch-action:pinch-zoom;cursor:pointer;padding:0;opacity:.84}
 .time-arrow[hidden]{display:none}.time-arrow:focus-visible{outline:2px solid #527d94;outline-offset:1px}.time-arrow:active{background:#dbe6ed;opacity:1}.time-arrow:disabled{opacity:.25;cursor:default}
 .time-arrow svg{width:19px;height:19px;pointer-events:none}
+.time-arrow.inset{border-radius:50%;background:#d8e4eb9c;box-shadow:inset 0 0 0 1px #acbec99c}
+.time-arrow.inset:active{background:#bfd0dc}
 #timeline-mini{position:absolute;top:0;left:0;object-fit:contain;object-position:center bottom;pointer-events:none;-webkit-user-select:none;user-select:none}
 </style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" alt="" draggable="false" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
@@ -176,7 +178,7 @@ function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.mi
 const anniversaryScale=1.30,upperScale=.8;
 const anniversaryDates=new Set(rows.filter(r=>r.major&&['event','story','collab'].includes(r.cat)).map(r=>r.date));
 function compactDevice(){return W<=1024||document.documentElement.classList.contains('tablet-device')||matchMedia('(pointer:coarse)').matches}
-function cardFactor(r){return (isAnniversary(r)&&!compactDevice()?anniversaryScale:1)*(mode==='3d'&&!compactDevice()&&['union','solo'].includes(r.cat)?1.10:1)}
+function cardFactor(r){return isAnniversary(r)&&!compactDevice()?anniversaryScale:1}
 function cardLimit(){return Math.max(40,Math.min(W-12,showcaseWidth||W*.9))}
 function arrowWidth(){return W<=600?22:30}
 let menuInset=0;
@@ -201,10 +203,12 @@ function ratioOf(r){
  return imageRatios.get(a?.url)||(a?.dimensions?.[0]/a?.dimensions?.[1])||(hint?+hint[1]/+hint[2]:portrait.has(r.cat)?9/16:squareCards.has(r.cat)?1:16/9);
 }
 function geometry(r,height,scale,limit,gap){
- const ratio=ratioOf(r),total=height*cardFactor(r)*scale,th=total*.20,edge=cardEdge(th);
+ const ratio=ratioOf(r);
+ const bannerScale=ratio>2.35&&!isAnniversary(r)?0.6:1;
+ const total=height*cardFactor(r)*scale*bannerScale,th=total*.20,edge=cardEdge(th);
  // Reserve the same width for a normal event + portrait pair on every day.
  // Use the real image aspect ratio: no internal letterboxing, no stretching.
- const maxWidth=r.cat==='nikke'?(limit-gap)*.245:ratio>1.2?(limit-gap)*.755:limit;
+ const maxWidth=(r.cat==='nikke'?(limit-gap)*.245:ratio>1.2?(limit-gap)*.755:limit)*bannerScale;
  const h=Math.max(2*edge+1,Math.min(total-th,(Math.max(2*edge+1,maxWidth)-2*edge)/ratio+2*edge));
  const w=Math.max(2*edge+1,(h-2*edge)*ratio+2*edge);
  return {r,w,h,th,total:h+th};
@@ -414,11 +418,13 @@ const timeArrows=[...document.querySelectorAll('.time-arrow')];
 let timeHold=null,heldDirection=0;
 function placeTimeArrows(frontBottom=0,dateBottom=H/2){
  const normal=mode==='normal',width=normal?40:32,height=normal?40:Math.min(30,Math.max(18,(H-frontBottom-6)/2));
- const right=normal?W-width-4:Math.min(W-width-3,miniAnchor.center+miniMaxRight*miniAnchor.size+3);
+ const inset=normal&&!compactDevice()?clamp(W*.05,40,88):4;
+ const right=normal?W-width-inset:Math.min(W-width-3,miniAnchor.center+miniMaxRight*miniAnchor.size+3);
  const middle=normal?H/2:clamp(dateBottom-miniAnchor.size*.42,frontBottom+height+2,H-height-2);
  for(const button of timeArrows){
-  const dir=Number(button.dataset.timeDir),x=normal?(dir<0?4:right):right,y=normal?middle-height/2:middle+(dir<0?-height:0);
+  const dir=Number(button.dataset.timeDir),x=normal&&dir<0?inset:right,y=normal?middle-height/2:middle+(dir<0?-height:0);
   button.hidden=false;
+  button.classList.toggle('inset',inset>4);
   button.style.cssText='left:'+x+'px;top:'+y+'px;width:'+width+'px;height:'+height+'px';
   button.querySelector('svg').style.transform='rotate('+(normal?(dir<0?0:180):(dir<0?90:-90))+'deg)';
   const unavailable=dir<0?pos<=0:pos>=list.length-1;
@@ -444,7 +450,6 @@ for(const button of timeArrows){
  });
  for(const type of ['pointerup','pointercancel','lostpointercapture'])button.addEventListener(type,e=>{if(timeHold?.button===button&&timeHold.pointer===e.pointerId)stopTimeHold(true)});
  button.addEventListener('click',e=>{if(e.detail===0&&$('#sheet').hidden&&!timeHold)snapTo(Math.round(target)+Number(button.dataset.timeDir))});
- button.addEventListener('contextmenu',e=>e.preventDefault());
 }
 let lastFrame=0,draggingTime=false;
 function stopMotion(){stopTimeHold();miniDirection=0;updateMiniMotion();rowAnimations.clear();if(raf){cancelAnimationFrame(raf);raf=0}lastFrame=0}
@@ -557,8 +562,8 @@ function clearGesture(){
  if(down)clearTimeout(down.timer);
  down=null;draggingTime=false;
 }
-for(const event of ['contextmenu','dragstart'])stage.addEventListener(event,e=>{
- if(e.target.matches('#canvas,#detail-art,#detail-pair img'))e.preventDefault();
+for(const event of ['contextmenu','dragstart','selectstart'])stage.addEventListener(event,e=>{
+ if(e.target.closest('#canvas,.time-arrow,#detail-art,#detail-pair img'))e.preventDefault();
 });
 cv.addEventListener('pointerdown',e=>{
  if(!$('#sheet').hidden||!list.length||timeHold||(e.pointerType==='mouse'&&e.button!==0))return;

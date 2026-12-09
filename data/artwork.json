@@ -493,7 +493,12 @@
       ],
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
-      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
+      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。",
+      "detailUrl": "./assets/anniversary-2026/1029-seed-38-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1105-seed-40": {
       "name": "紅蓮：神殺",
