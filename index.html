@@ -42,7 +42,8 @@ html.tablet-device .chronicle-bar[data-open] nav{display:flex}
 .sheet{position:fixed;inset:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px);width:100%;padding:77px 0 62px;display:grid;place-items:center;background:#f4f7f94d;backdrop-filter:blur(4px);border:0;box-shadow:none;overflow:auto;touch-action:pan-y pinch-zoom}.sheet[hidden]{display:none}.detail-inner{position:relative;width:var(--um-showcase-card-width);max-height:100%;overflow:auto;padding:12px 12px 24px;background:linear-gradient(145deg,#ffffffd9,#edf4f8b8);backdrop-filter:blur(5px);border:1px solid #c3d4de;border-radius:18px;box-shadow:0 18px 70px #536e8230,inset 0 0 0 3px #ffffffa8;animation:unfold .22s ease-out}.detail-inner canvas{width:100%;height:auto;max-height:52vh;object-fit:contain;border-radius:11px;margin-bottom:12px}.detail-inner #close{position:absolute;z-index:1;right:19px;top:19px;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:#fffffff0}.detail-inner h2,.detail-inner p,.detail-inner small,.detail-inner a{margin-left:10px;margin-right:10px}.detail-inner h2{margin-top:8px;margin-bottom:8px}.detail-inner p{font-size:13px}.sheet[hidden]{display:none}@keyframes unfold{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@media(max-width:600px){.sheet{padding:65px 0 57px}.detail-inner h2{font-size:22px}}@media(max-height:500px){.sheet{padding:10px 0}}
 .detail-inner canvas[hidden],#detail-pair[hidden]{display:none}#detail-pair{display:grid;grid-template-columns:529fr 428fr;gap:4px;align-items:start;margin-bottom:12px}#detail-pair img{display:block;width:100%;height:auto;border-radius:8px}@media(max-width:650px){#detail-pair{grid-template-columns:1fr;gap:8px}}
 #sheet{z-index:1300}@media(prefers-reduced-motion:reduce){.detail-inner{animation:none}}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><script>(()=>{const ua=navigator.userAgent||'',phone=/iPhone|iPod|Windows Phone|Android.*Mobile/i.test(ua)||navigator.userAgentData?.mobile===true;document.documentElement.classList.toggle('chronicle-desktop',!phone&&!document.documentElement.classList.contains('tablet-device'));})();</script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><p><span id="detail-info"></span></p><p id="detail-sameday" hidden><label for="detail-select">同日の記録　</label><select id="detail-select" style="max-width:100%;margin-top:5px"></select></p><div id="detail-sources" hidden></div><p style="font-size:10px;color:#777">© PROXIMA BETA PTE. LTD. / SHIFT UP CORP.　非公式ファンアーカイブ</p></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+#mini-view{width:min(360px,90vw);border:1px solid #bbcbd4;border-radius:14px;padding:18px;color:#344653;background:#f7fafc}#mini-view::backdrop{background:#24344466}#mini-view form{float:right}#mini-view h2{margin:0 0 18px;font-size:18px}#mini-view button,#mini-view select{font:inherit;padding:5px 9px;border:1px solid #b7c7d1;border-radius:6px;background:white;color:inherit}#mini-preview{display:block;margin:14px auto;object-fit:contain}#mini-play{display:block;margin:auto}.mini-controls{display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><script>(()=>{const ua=navigator.userAgent||'',phone=/iPhone|iPod|Windows Phone|Android.*Mobile/i.test(ua)||navigator.userAgentData?.mobile===true;document.documentElement.classList.toggle('chronicle-desktop',!phone&&!document.documentElement.classList.contains('tablet-device'));})();</script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select><button id="mini-open" type="button" aria-haspopup="dialog">ミニキャラ</button></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><p><span id="detail-info"></span></p><p id="detail-sameday" hidden><label for="detail-select">同日の記録　</label><select id="detail-select" style="max-width:100%;margin-top:5px"></select></p><div id="detail-sources" hidden></div><p style="font-size:10px;color:#777">© PROXIMA BETA PTE. LTD. / SHIFT UP CORP.　非公式ファンアーカイブ</p></div></aside><dialog id="mini-view" aria-labelledby="mini-title"><form method="dialog"><button autofocus>閉じる</button></form><h2 id="mini-title">ミニキャラ</h2><div class="mini-controls"><label>キャラクター <select id="mini-name"><option value="rapi">ラピ</option><option value="anisu">アニス</option><option value="neon">ネオン</option><option value="marian">マリアン</option></select></label><label>モーション <select id="mini-motion"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label></div><img id="mini-preview" width="180" height="200" alt=""><button type="button" id="mini-play">再生</button></dialog></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
@@ -76,10 +77,11 @@ try {
  const response=await fetch('./data/artwork.json',{cache:'no-cache'});
  if(!response.ok)throw Error('HTTP '+response.status);
  const catalog=await response.json();
+ const validArt=url=>typeof url==="string"&&(/^https:\/\//i.test(url)||/^\.\/assets\/anniversary-2026\/[a-z0-9-]+\.webp$/.test(url));
  for(const [id,a] of Object.entries(catalog.assets||{})){
-  if(typeof a.url!=='string'||!/^https:\/\//i.test(a.url)||!Array.isArray(a.crop)||a.crop.length!==2||a.crop.some(v=>!Number.isFinite(v)||v<0||v>1))continue;
-  if(a.secondaryUrl!==undefined&&(typeof a.secondaryUrl!=='string'||!/^https:\/\//i.test(a.secondaryUrl)))continue;
-  if(a.detailUrl!==undefined&&(typeof a.detailUrl!=='string'||!/^https:\/\//i.test(a.detailUrl)))delete a.detailUrl;
+  if(!validArt(a.url)||!Array.isArray(a.crop)||a.crop.length!==2||a.crop.some(v=>!Number.isFinite(v)||v<0||v>1))continue;
+  if(a.secondaryUrl!==undefined&&(!validArt(a.secondaryUrl)))continue;
+  if(a.detailUrl!==undefined&&(!validArt(a.detailUrl)))delete a.detailUrl;
   artwork[id]=a;
  }
 }catch(error){console.warn('CHRONICLE artwork:',error)}
@@ -89,6 +91,8 @@ const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const priority={event:0,story:1,collab:2,nikke:3,union:4,solo:5,coop:6,costume:7,rerun:8,arena:9,mini:10,update:11};
 const portrait=new Set(['nikke','costume','rerun']);
 function primary(r){return ['new_character','temporary_character','launch','story_event','special_event','main_story','side_story','collab','union','solo','coop'].includes(r.subtype)}
+const pairedDates=new Set(['2026-11-05','2026-12-08']);
+function pairedGroup(g){return pairedDates.has(g.date)&&g.members.length===2}
 function groupRows(input){
  const map=new Map();for(const r of input){if(!map.has(r.date))map.set(r.date,[]);map.get(r.date).push(r)}
  return [...map].sort(([a],[b])=>order==='latest'?b.localeCompare(a):a.localeCompare(b)).map(([date,items])=>{
@@ -129,7 +133,7 @@ function ratioOf(r){
  const a=artwork[r.id];
  if(a?.secondaryUrl)return (imageRatios.get(a.url)||529/955)+(imageRatios.get(a.secondaryUrl)||428/954);
  const hint=a?.url?.match(/(\d{2,5})x(\d{2,5})\.(?:jpg|jpeg|png|webp)/i);
- return imageRatios.get(a?.url)||(hint?+hint[1]/+hint[2]:portrait.has(r.cat)?9/16:['union','solo','coop','arena'].includes(r.cat)?1:16/9);
+ return imageRatios.get(a?.url)||(a?.dimensions?.[0]/a?.dimensions?.[1])||(hint?+hint[1]/+hint[2]:portrait.has(r.cat)?9/16:['union','solo','coop','arena'].includes(r.cat)?1:16/9);
 }
 function pic(r,x,y,w,h){
  const art=artwork[r.id],im=getArtImage(r),second=art?.secondaryUrl?getArtImage(r,art.secondaryUrl):null;
@@ -158,7 +162,8 @@ function compactDevice(){return W<=600||document.documentElement.classList.conta
 function cardFactor(r){return (isAnniversary(r)&&!compactDevice()?anniversaryScale:1)*(mode==='3d'&&!compactDevice()&&['union','solo'].includes(r.cat)?1.10:1)}
 function cardLimit(){return Math.max(40,Math.min(W-12,showcaseWidth||W*.9))}
 function arrowWidth(){return W<=600?22:30}
-function pagingLimit(limit){return Math.max(40,Math.min(limit,W-2*(arrowWidth()+5)))}
+let menuInset=0;
+function pagingLimit(limit){return Math.max(40,Math.min(limit,W-2*(menuInset+arrowWidth()+5)))}
 
 function cardEdge(th){return Math.max(1,Math.min(4,th*.085))}
 function isAnniversary(r){return r.major&&['event','story','collab'].includes(r.cat)}
@@ -181,7 +186,9 @@ function geometry(r,total,maxWidth,scale=1){
  }
  const th=h*.20;
  const w=Math.min(maxWidth,wideCap,naturalWidth(h));
- return {r,w,h:h-th,th,total:h};
+ const compactBanner=ratio>2.35&&['event','mini','update'].includes(r.cat)&&!isAnniversary(r);
+ const size=compactBanner ? .60 : 1;
+ return {r,w:w*size,h:(h-th)*size,th:th*size,total:h*size};
 }
 const rowPages=new Map(),rowAnimations=new Map(),rowZones=[];
 let hoveredRow=null;
@@ -236,10 +243,11 @@ function drawPack(pack,cx,bottom,options={}){
  }else for(const {d,x} of current.values())card(d.r,x,bottom-d.total,d.w,d.h,d.th,focus,opacity);
  if(!interactive||!pack.maxStart)return;
  const y=bottom-pack.height/2,aw=arrowWidth(),extent=pack.extent;
- const zone={x:cx-extent/2-aw-4,y:bottom-pack.height,w:extent+2*(aw+4),h:pack.height+(mode==='normal'?22:0),pack};
+ const reach=menuInset?W/2-menuInset-aw/2:extent/2+aw/2+3;
+ const zone={x:cx-reach-aw/2-1,y:bottom-pack.height,w:reach*2+aw+2,h:pack.height+(mode==='normal'?22:0),pack};
  rowZones.push(zone);
  for(const dir of [-1,1]){
-  const ax=cx+dir*(extent/2+aw/2+3);
+  const ax=cx+dir*reach;
   ctx.save();ctx.globalAlpha=hoveredRow===pack.key||compactDevice()?1:.88;
   ctx.beginPath();ctx.roundRect(ax-aw/2,y-19,aw,38,8);ctx.fillStyle='#ffffffeb';ctx.fill();ctx.strokeStyle='#c0d0d9';ctx.stroke();
   text(dir<0?'‹':'›',ax,y,25,'#476577','center',600);ctx.restore();
@@ -258,9 +266,13 @@ function drawPack(pack,cx,bottom,options={}){
  }
 }
 function frontRows(g){
- const items=g.members.map(m=>m.r),event=g.core.find(r=>['event','story','collab'].includes(r.cat)),nikke=g.core.find(r=>r.cat==='nikke');
+ const items=g.members.map(m=>m.r);
+ if(pairedGroup(g))return {core:items,extras:[]};
+ const event=g.core.find(r=>['event','story','collab'].includes(r.cat)),nikke=g.core.find(r=>r.cat==='nikke');
  const core=event?[event,...(nikke?[nikke]:[])]:nikke?g.core.filter(r=>r.cat==='nikke').slice(0,2):[g.core[0]];
- return {core,extras:items.filter(r=>!core.includes(r))};
+ const extras=items.filter(r=>!core.includes(r));
+ if(event?.major)extras.sort((a,b)=>Number(b.subtype==='main_story')-Number(a.subtype==='main_story'));
+ return {core,extras};
 }
 function pairHeight(g,total,limit,gap){
  if(g.core.length<2)return total;
@@ -329,11 +341,16 @@ function normalLayout(){
  const baseHeight=Math.max(8,Math.min((H/2-axisGap-24)/(compactDevice()?1:anniversaryScale),compactDevice()?360:300));
  const groups=list.map(g=>{
   let a=g.core,b=g.extras;
+  if(pairedGroup(g)){a=g.members.map(m=>m.r);b=[]}
+  else if(g.core.some(r=>r.major)&&g.core.some(r=>r.subtype==='main_story')){
+   a=g.core.filter(r=>r.subtype==='main_story');b=g.members.map(m=>m.r).filter(r=>!a.includes(r));
+  }
   if(!b.length&&a.length>2){const split=Math.ceil(a.length/2);b=a.slice(split);a=a.slice(0,split)}
   const height=baseHeight;
   const fit=items=>items.length===2?pairHeight({core:items},height,limit,gap):height;
   const top=rowPack(g,'normalTop',a,fit(a),limit,gap),bottom=rowPack(g,'normalBottom',b,fit(b),limit,gap);
-  const extent={before:Math.max(156,top.extent,bottom.extent)/2+40,after:Math.max(156,top.extent,bottom.extent)/2+40};
+  const half=Math.max(156,top.extent,bottom.extent,menuInset&&(top.maxStart||bottom.maxStart)?W-2*menuInset:0)/2+40;
+  const extent={before:half,after:half};
   return {g,top,bottom,...extent};
  });
  const centers=[0];for(let i=1;i<groups.length;i++)centers[i]=centers[i-1]+groups[i-1].after+groups[i].before+42;
@@ -382,7 +399,7 @@ function snapTo(index){
  target=clamp(Math.round(index),0,list.length-1);
  requestDraw();
 }
-function resize(){const r=stage.getBoundingClientRect();W=r.width;H=r.height;if(W<1||H<1)return;showcaseWidth=$('#card-width-reference').getBoundingClientRect().width;dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);invalidateLayout();draw()}
+function resize(){const r=stage.getBoundingClientRect();W=r.width;H=r.height;if(W<1||H<1)return;const toggle=$('#settings-toggle').getBoundingClientRect();menuInset=toggle.width?Math.max(0,toggle.left-r.left):0;showcaseWidth=$('#card-width-reference').getBoundingClientRect().width;dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);invalidateLayout();draw()}
 new ResizeObserver(resize).observe(stage);
 function setMode(m){
  if(!$('#sheet').hidden||!['3d','normal'].includes(m))return;
@@ -391,6 +408,11 @@ function setMode(m){
 }
 const settingsBar=$('.chronicle-bar'),settingsToggle=$('#settings-toggle');
 function setSettings(open){settingsBar.toggleAttribute('data-open',open);settingsToggle.setAttribute('aria-expanded',String(open));settingsToggle.setAttribute('aria-label',open?'年表の表示設定を閉じる':'年表の表示設定を開く')}
+const mini=$('#mini-view');let miniPlaying=false;
+function showMini(){const name=$('#mini-name'),motion=$('#mini-motion').value,img=$('#mini-preview');img.src='./assets/mini/'+name.value+motion+(miniPlaying?'':'-still')+'.webp';img.alt=name.selectedOptions[0].text+' モーション '+motion;$('#mini-play').textContent=miniPlaying?'停止':'再生'}
+$('#mini-open').onclick=()=>{setSettings(false);miniPlaying=false;showMini();mini.showModal()};
+mini.onclose=()=>{$('#mini-preview').removeAttribute('src');if(menuInset)settingsToggle.focus()};
+$('#mini-name').onchange=$('#mini-motion').onchange=showMini;$('#mini-play').onclick=()=>{miniPlaying=!miniPlaying;showMini()};
 settingsToggle.onclick=()=>setSettings(!settingsBar.hasAttribute('data-open'));
 document.addEventListener('pointerdown',e=>{if(settingsBar.hasAttribute('data-open')&&!settingsBar.contains(e.target))setSettings(false)});
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{setMode(b.dataset.mode);setSettings(false)});
@@ -559,6 +581,7 @@ cv.addEventListener('wheel',e=>{
  if(zone)pageBy(zone,direction);else snapTo(target+direction);
 },{passive:false});
 window.addEventListener('keydown',e=>{
+ if(mini.open)return;
  if(e.key==='Escape'){$('#sheet').hidden=true;setSettings(false);return}
  if(e.target.matches('select,input,button,a')||document.body.classList.contains('menu-open'))return;
  if(!$('#sheet').hidden&&e.key!=='Escape')return;

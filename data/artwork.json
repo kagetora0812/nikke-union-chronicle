@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。",
+  "updatedAt": "2026-12-09",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供の告知画像や衣装画像の一部はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -471,14 +471,18 @@
     },
     "2026-1029-seed-37": {
       "name": "MARIA-n",
-      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/11/020318-99c08aaa/01%EF%BC%86Cover.jpg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=65e8f78b10c85433be3dfd84af0e58051f545aa2069388a0428cd137906d3357&w=600",
+      "url": "./assets/anniversary-2026/1029-seed-37.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
-      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
+      "note": "ユーザー指定の4周年イベント「MARIA-n」キーアート。原寸・全景。",
+      "dimensions": [
+        2560,
+        1440
+      ]
     },
     "2026-1029-seed-38": {
       "name": "マリアン：クイーン",
@@ -493,25 +497,34 @@
     },
     "2026-1105-seed-40": {
       "name": "紅蓮：神殺",
-      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/11/020318-99c08aaa/05.jpg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=a1178846625b50f77a280dd2f4b6484c3671ad9339fb32a05b00147b02a5f860&w=600",
+      "url": "./assets/anniversary-2026/1105-seed-40.webp",
       "crop": [
-        0.69,
-        0.34
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
-      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "detailUrl": "./assets/anniversary-2026/1105-seed-40-detail.webp",
+      "dimensions": [
+        600,
+        1067
+      ]
     },
     "2026-1029-seed-39": {
       "name": "ラプンツェル：サンクチュアリ",
-      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/11/020318-99c08aaa/10.jpg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=afa1144073fa366996a1df14e66671fad74d67575684544647b79532c1206882&w=600",
+      "url": "./assets/anniversary-2026/1029-seed-39.webp",
       "crop": [
         0.5,
-        0.26
+        0.5
       ],
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
-      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1119-seed-41": {
       "name": "SKY ON THE ROCK",
@@ -574,14 +587,18 @@
     },
     "2026-1203-seed-50": {
       "name": "ロザンナ：ヴェイルド・ピオニー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_189.jpg",
+      "url": "./assets/anniversary-2026/1203-seed-50.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "20241031-solo-oldtales-1": {
       "name": "第19回 ソロレイド（ベヒモス）",
@@ -4196,47 +4213,63 @@
     },
     "2026-1029-audit-006": {
       "name": "スノーホワイト：ヘビーアームズ：ラクリモーサ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_184.jpg",
+      "url": "./assets/anniversary-2026/1029-audit-006.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-1029-audit-007": {
       "name": "マリアン：クイーン：ラスト・アフェクション",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_186.jpg",
+      "url": "./assets/anniversary-2026/1029-audit-007.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-1029-audit-008": {
       "name": "ナユタ：三毒",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_185.jpg",
+      "url": "./assets/anniversary-2026/1029-audit-008.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-1101-audit-009": {
       "name": "ネオン：ビジョン・アイ：ディアグレイス",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_187.jpg",
+      "url": "./assets/anniversary-2026/1101-audit-009.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20221104-new_character-roster-audit-38": {
       "name": "ソリン",
@@ -4349,14 +4382,18 @@
     },
     "2026-1119-seed-43": {
       "name": "モダニア：セカンド・アフェクション",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_61.jpg",
+      "url": "./assets/anniversary-2026/1119-seed-43.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        680,
+        383
+      ]
     },
     "2024-0307-seed-13": {
       "name": "KILL THE LORD",
@@ -5406,14 +5443,19 @@
     },
     "2026-1119-seed-44": {
       "name": "クラウン：ネイキッドキング",
-      "url": "https://img.game8.jp/9960737/19f0a816f1aa562225229ef1d8c5c75b.jpeg/show",
+      "url": "./assets/anniversary-2026/1119-seed-44.webp",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "detailUrl": "./assets/anniversary-2026/1119-seed-44-detail.webp",
+      "dimensions": [
+        720,
+        1280
+      ]
     },
     "2024-costume-window-0725-10": {
       "name": "ナガ：エレガンスデート",
@@ -6447,27 +6489,34 @@
     },
     "2026-1201-seed-45": {
       "name": "デルタ：ニンジャシーフ：アンダーカバーサンタ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_188.jpg",
+      "url": "./assets/anniversary-2026/1201-seed-45.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。 詳細はユーザー提供の英語版衣装比較画像。出典リンクは同衣装の日本語公式紹介。",
-      "detailUrl": "https://pbs.twimg.com/media/HYXNRoIaYAAR56A?format=jpg&name=orig",
-      "source": "https://x.com/NIKKE_japan/status/2127327697135407482"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "source": "https://x.com/NIKKE_japan/status/2127327697135407482",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-1203-seed-51": {
       "name": "ポリ：ヒドゥン・バッジ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_191.jpg",
+      "url": "./assets/anniversary-2026/1203-seed-51.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-1203-seed-54": {
       "name": "ブレッディ：フロスティバイト",
@@ -6483,14 +6532,18 @@
     },
     "2026-1208-seed-58": {
       "name": "アンカー：イノセントメイド：スクイシーマフラー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_190.jpg",
+      "url": "./assets/anniversary-2026/1208-seed-58.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2022-1104-audit-003": {
       "name": "メインストーリー CHAPTER 1〜16",
@@ -7066,58 +7119,75 @@
     },
     "2026-1029-audit-003": {
       "name": "メインストーリー CHAPTER 49・50",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter49.webp",
+      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/11/020318-99c08aaa/01%EF%BC%86Cover.jpg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=65e8f78b10c85433be3dfd84af0e58051f545aa2069388a0428cd137906d3357&w=600",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "対象範囲内のCHAPTER 49のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー確認に基づき周年カードからメインストーリーの告知画像を移動。詳細はCHAPTER 49・50公開記念イラスト。",
+      "detailUrl": "./assets/anniversary-2026/1029-audit-003-detail.webp"
     },
     "2026-1029-audit-004": {
       "name": "FADING AFFECTION",
-      "url": "https://img.gamewith.jp/img/5bbd6895441445a6f9c462f206acbc17.png",
+      "url": "./assets/anniversary-2026/1029-audit-004.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        940,
+        231
+      ]
     },
     "2026-1203-seed-55": {
       "name": "MECHA PATROL DRIFT",
-      "url": "https://img.gamewith.jp/img/d9e3c0fcfea376e5198f1fa4d7b3c0a3.png",
+      "url": "./assets/anniversary-2026/1203-seed-55.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1204-seed-57": {
       "name": "クリスタルチャンバー",
-      "url": "https://img.gamewith.jp/img/0cfa182c086e929c9976de4336fda4bf.png",
+      "url": "./assets/anniversary-2026/1204-seed-57.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "クリスタルチャンバーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+      "usage": "rights_not_confirmed",
+      "note": "日本語版12月3日アップデート告知から対象の欄を原寸抽出。見出しと開催期間を保持。",
+      "dimensions": [
+        532,
+        144
+      ]
     },
     "2026-1218-seed-61": {
       "name": "クラーケン",
-      "url": "https://img.gamewith.jp/img/b874d032e92d64a1a2fafc3eec7c0df0.png",
+      "url": "./assets/anniversary-2026/1218-seed-61.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "クラーケンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+      "usage": "rights_not_confirmed",
+      "note": "日本語版12月3日アップデート告知から対象の欄を原寸抽出。見出しと開催期間を保持。",
+      "dimensions": [
+        532,
+        145
+      ]
     },
     "2024-0321-seed-17": {
       "name": "ラム",
@@ -8040,25 +8110,33 @@
     },
     "2026-1029-audit-005": {
       "name": "VOLT TRIP",
-      "url": "https://img.gamewith.jp/img/1356ce4059c09d236873aff082338a05.PNG",
+      "url": "./assets/anniversary-2026/1029-audit-005.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1029-audit-010": {
       "name": "チャンピオンアリーナ正式オープン",
-      "url": "https://img.gamewith.jp/img/5505b72e624ac8c2b7ca041b256f6ccf.png",
+      "url": "./assets/anniversary-2026/1029-audit-010.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "20240517-coop-dec04-3": {
       "name": "トーカティブ「H.S.T.A.」",
@@ -8216,14 +8294,18 @@
     },
     "2026-1029-audit-011": {
       "name": "ジオラマロビー追加",
-      "url": "https://nikke.gg/wp-content/uploads/sites/111/2026/10/image-43-1024x576.webp",
+      "url": "./assets/anniversary-2026/1029-audit-011.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "4周年公式生放送のジオラマおよびロビーデザイン枠追加の紹介スライド（英語版、転載）。画像本体を目視確認。"
+      "usage": "rights_not_confirmed",
+      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0926-coop-supp": {
       "name": "ゲートキーパー I Z.E.U.S.",
@@ -8282,25 +8364,33 @@
     },
     "2026-1208-winter-audit-10": {
       "name": "COZY ROZY X-MAS",
-      "url": "https://img.gamewith.jp/img/0ddd62801ab63d379800e392f7deff38.jpeg",
+      "url": "./assets/anniversary-2026/1208-winter-audit-10.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026年12月8日開始予定の21日ログインイベント専用バナー。イベント名・開催期間・画像本体を目視確認。"
+      "usage": "rights_not_confirmed",
+      "note": "日本語版12月3日アップデート告知から対象の欄を原寸抽出。見出しと開催期間を保持。",
+      "dimensions": [
+        532,
+        153
+      ]
     },
     "2026-1203-winter-audit-9": {
       "name": "CHRISTMAS VILLAGE MAP",
-      "url": "https://img.gamewith.jp/img/dbc9b316da961920ab182ebb459b967a.jpeg",
+      "url": "./assets/anniversary-2026/1203-winter-audit-9.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026年12月3日開始の21日ログインイベント専用バナー。イベント名・開催期間・画像本体を目視確認。"
+      "usage": "rights_not_confirmed",
+      "note": "日本語版12月3日アップデート告知から対象の欄を原寸抽出。見出しと開催期間を保持。",
+      "dimensions": [
+        532,
+        153
+      ]
     },
     "2024-0620-clay-audit-login": {
       "name": "THE DAILY FIGHT",
