@@ -90,6 +90,7 @@ const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const priority={event:0,story:1,collab:2,nikke:3,union:4,solo:5,coop:6,costume:7,rerun:8,arena:9,mini:10,update:11};
 const portrait=new Set(['nikke','costume','rerun']);
+const squareCards=new Set(['union','solo','coop','arena']);
 function primary(r){return ['new_character','temporary_character','launch','story_event','special_event','main_story','side_story','collab','union','solo','coop'].includes(r.subtype)}
 const pairedDates=new Set(['2026-11-05','2026-12-08']);
 function pairedGroup(g){return pairedDates.has(g.date)&&g.members.length===2}
@@ -110,8 +111,8 @@ let list=groupRows(sourceRows());pos=target=0;const colors=['#b7a7ae','#a3b3b8',
 function text(t,x,y,size=12,col='#555',align='left',weight=400,family='Arial, sans-serif'){ctx.font=`${weight} ${size}px ${family}`;ctx.fillStyle=col;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(t,x,y)}function line(x,y,X,Y,col='#aaa',w=1){ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(X,Y);ctx.strokeStyle=col;ctx.lineWidth=w;ctx.stroke()}
 function placeholder(r,x,y,w,h,opacity=1){ctx.save();ctx.globalAlpha*=opacity;ctx.fillStyle=colors[r.i%colors.length];ctx.fillRect(x,y,w,h);ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();ctx.fillStyle='#ffffff35';ctx.beginPath();ctx.arc(x+w*.69,y+h*.28,h*.32,0,Math.PI*2);ctx.fill();ctx.fillStyle='#64747d65';ctx.beginPath();ctx.moveTo(x,y+h);ctx.lineTo(x+w*.32,y+h*.28);ctx.lineTo(x+w*.57,y+h*.68);ctx.lineTo(x+w*.8,y+h*.17);ctx.lineTo(x+w,y+h);ctx.fill();ctx.restore()}
 let openedRow=null;
-const imageCache=new Map(),imageRatios=new Map();
-let artworkRedraw=0,layoutVersion=0,normalCache=null,pendingNormalLayout=false;
+const imageCache=new Map();
+let artworkRedraw=0,layoutVersion=0,normalCache=null;
 function invalidateLayout(){layoutVersion++;normalCache=null}
 function getArtImage(r,url=artwork[r.id]?.url){
  if(!url)return null;
@@ -121,19 +122,11 @@ function getArtImage(r,url=artwork[r.id]?.url){
  if(imageCache.size>120)for(const [old,entry] of imageCache){if(old!==url&&entry.complete){imageCache.delete(old);break}}
  const isOpen=()=>{if($('#sheet').hidden||!openedRow)return false;const entry=artwork[openedRow.id];return [entry?.url,entry?.secondaryUrl,entry?.detailUrl].includes(url)};
  im.onload=()=>{
-  const ratio=im.naturalWidth/im.naturalHeight;
-  if(imageRatios.get(url)!==ratio){imageRatios.set(url,ratio);if(mode==='normal'&&(draggingTime||pos!==target))pendingNormalLayout=true;else invalidateLayout()}
   if(isOpen())paintDetail(openedRow);
   if(!raf&&!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;draw()});
  };
  im.onerror=()=>{if(isOpen())paintDetail(openedRow);if(!raf&&!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;draw()})};
  im.src=url;return im
-}
-function ratioOf(r){
- const a=artwork[r.id];
- if(a?.secondaryUrl)return (imageRatios.get(a.url)||529/955)+(imageRatios.get(a.secondaryUrl)||428/954);
- const hint=a?.url?.match(/(\d{2,5})x(\d{2,5})\.(?:jpg|jpeg|png|webp)/i);
- return imageRatios.get(a?.url)||(a?.dimensions?.[0]/a?.dimensions?.[1])||(hint?+hint[1]/+hint[2]:portrait.has(r.cat)?9/16:['union','solo','coop','arena'].includes(r.cat)?1:16/9);
 }
 function pic(r,x,y,w,h){
  const art=artwork[r.id],im=getArtImage(r),second=art?.secondaryUrl?getArtImage(r,art.secondaryUrl):null;
@@ -157,7 +150,7 @@ function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.mi
  caption(label,y+h+th*.25,Math.max(6,Math.min(12,th*.24,usable/(label.length*.59))),'#60737e',400);
  caption(r.name,y+h+th*.67,Math.max(7,Math.min(19,th*.39)),'#273d49',700);ctx.restore();
  rr(x+.5,y+.5,w-1,ht-1,rad);ctx.lineWidth=1;ctx.strokeStyle='#a8c0cc';ctx.stroke();rr(x+edge*.48,y+edge*.48,w-edge*.96,ht-edge*.96,Math.max(1,rad-edge*.48));ctx.strokeStyle='#ffffffdb';ctx.stroke();ctx.restore();hits.push({x,y,w,h:ht,r})}
-const anniversaryScale=1.30,extraScale=.8;
+const anniversaryScale=1.30;
 function compactDevice(){return W<=600||document.documentElement.classList.contains('tablet-device')||matchMedia('(pointer:coarse)').matches}
 function cardFactor(r){return (isAnniversary(r)&&!compactDevice()?anniversaryScale:1)*(mode==='3d'&&!compactDevice()&&['union','solo'].includes(r.cat)?1.10:1)}
 function cardLimit(){return Math.max(40,Math.min(W-12,showcaseWidth||W*.9))}
@@ -174,21 +167,13 @@ function cardLabel(r){
  const suffix=Number.isInteger(n)?(n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th')):'';
  return n+suffix+' ANNIVERSARY';
 }
-function geometry(r,total,maxWidth,scale=1){
- const ratio=ratioOf(r);
- let h=Math.max(8,total*scale*cardFactor(r));
- // Wide banners get their own width ceiling, rather than forcing other cards to shrink.
- const wideCap=Math.max(34,(h*.8-2*cardEdge(h*.2))*2.12+2*cardEdge(h*.2));
- if(mode==='3d'&&ratio>2.35)h=Math.max(8,h*2.12/ratio);
- const naturalWidth=t=>Math.max(34,(t*.8-2*cardEdge(t*.2))*ratio+2*cardEdge(t*.2));
- if(mode==='3d'&&naturalWidth(h)>maxWidth){
-  let lo=8,hi=h;for(let i=0;i<16;i++){const mid=(lo+hi)/2;if(naturalWidth(mid)<=maxWidth)lo=mid;else hi=mid}h=lo;
- }
- const th=h*.20;
- const w=Math.min(maxWidth,wideCap,naturalWidth(h));
- const compactBanner=ratio>2.35&&['event','mini','update'].includes(r.cat)&&!isAnniversary(r);
- const size=compactBanner ? .60 : 1;
- return {r,w:w*size,h:(h-th)*size,th:th*size,total:h*size};
+function geometry(r,height,pairWidth,scale){
+ const tall=portrait.has(r.cat);
+ const ratio=tall?9/16:squareCards.has(r.cat)?1:16/9;
+ const share=tall?.31:pairedDates.has(r.date)?.5:.69;
+ const total=height*cardFactor(r)*scale,th=total*.20,h=total-th;
+ const edge=cardEdge(th),w=Math.min(pairWidth*share*scale,(h-2*edge)*ratio+2*edge);
+ return {r,w,h,th,total};
 }
 const rowPages=new Map(),rowAnimations=new Map(),rowZones=[];
 let hoveredRow=null;
@@ -196,9 +181,11 @@ function resetPages(){rowPages.clear();rowAnimations.clear();hoveredRow=null}
 function keyFor(g,kind){return mode+':'+g.date+':'+kind}
 function rowPack(g,kind,items,height,limit,gap,allowPage=true,scale=1){
  const key=keyFor(g,kind);
- let dims=items.map(r=>geometry(r,height,limit,scale));
+ // The card dimensions also reserve space for controls on days that need paging.
+ const pairWidth=pagingLimit(cardLimit())-(compactDevice()?7:13);
+ const dims=items.map(r=>geometry(r,height,pairWidth,scale));
  if(allowPage&&dims.reduce((sum,d)=>sum+d.w,0)+gap*Math.max(0,dims.length-1)>limit+.1){
-  limit=pagingLimit(limit);dims=items.map(r=>geometry(r,height,limit,scale));
+  limit=pagingLimit(cardLimit())*scale;
  }
  if(!dims.length)return {cards:[],width:0,height:0,start:0,maxStart:0,key,extent:0};
  // Stop at the last full window; a single forward action changes the start by one.
@@ -274,12 +261,6 @@ function frontRows(g){
  if(event?.major)extras.sort((a,b)=>Number(b.subtype==='main_story')-Number(a.subtype==='main_story'));
  return {core,extras};
 }
-function pairHeight(g,total,limit,gap){
- if(g.core.length<2)return total;
- let lo=0,hi=total;
- for(let i=0;i<16;i++){let t=(lo+hi)/2;const sum=geometry(g.core[0],t,limit).w+geometry(g.core[1],t,limit).w+gap;if(sum<=limit)lo=t;else hi=t}
- return Math.max(8,lo);
-}
 function project(depth){
  const f=clamp(1/(1+Math.max(-.4,depth)*.48),.12,1.18);
  return {x:W/2,y:H*(.065+.835*Math.pow(f,1.4)),s:f};
@@ -292,29 +273,23 @@ function draw3(){
  const frontBottom=Math.max(30,dateBottom-yearSize*.76-16);
  const topPad=Math.min(12,H*.025),between=Math.min(31,H*.065);
  const frontSpace=Math.max(16,frontBottom-topPad);
+ const height=Math.max(8,Math.min(270,(frontSpace-between)/(2*(compactDevice()?1:anniversaryScale))));
  line(W/2,far.y,W/2,frontBottom+8,'#bccbd3',1.3);
- const metrics=(group,depth)=>{
-  const p=project(depth),scale=Math.min(1,p.s),span=limit*scale,spacing=gap*scale;
-  const {core,extras}=frontRows(group);
-  const factor=Math.max(...core.map(cardFactor)),upperFactor=extras.length?Math.max(...extras.map(cardFactor)):1;
-  const baseH=Math.min(540,extras.length?(frontSpace-between)/(factor+extraScale*upperFactor):frontSpace*(core.length===1?.72:1)/factor);
-  const pair=pairHeight({core},Math.max(8,baseH),limit,gap);
-  return {p,height:pair*scale,baseH,span,spacing,core,extras,bottom:Math.min(frontBottom,depth>0?frontBottom*p.s:frontBottom)};
+ const metrics=depth=>{
+  const p=project(depth),scale=Math.min(1,p.s);
+  return {p,scale,span:limit*scale,spacing:gap*scale,bottom:frontBottom*scale};
  };
  // Distant groups remain a subtle guide instead of competing with current cards.
  for(let i=Math.min(list.length-1,nearest+4);i>nearest;i--){
-  const depth=Math.max(.1,(i-pos)*1.6),behind=list[i],m=metrics(behind,depth);
-  const pack=rowPack(behind,'core',m.core,m.height,m.span,m.spacing,false);
+  const depth=Math.max(.1,(i-pos)*1.6),behind=list[i],m=metrics(depth);
+  const {core}=frontRows(behind);
+  const pack=rowPack(behind,'core',core,height,m.span,m.spacing,false,m.scale);
   drawPack(pack,m.p.x,m.bottom,{opacity:Math.max(.12,.43-depth*.065)});
  }
- const center=W/2,m=metrics(g,(nearest-pos)*1.38);
- const main=rowPack(g,'core',m.core,m.height,m.span,m.spacing),bottom=m.bottom;
- const upperLimit=compactDevice()?limit:Math.min(limit,W*.68);
- const extraFactor=m.extras.length?Math.max(...m.extras.map(cardFactor)):1;
- const upperMax=Math.max(8,bottom-main.height-between-topPad);
- let extraH=Math.max(8,Math.min(m.baseH*extraScale,upperMax/extraFactor));
- if(m.extras.length===2)extraH=pairHeight({core:m.extras},extraH,upperLimit,gap);
- const upper=rowPack(g,'extra',m.extras,extraH,upperLimit,gap);
+ const center=W/2,m=metrics((nearest-pos)*1.38),bottom=m.bottom;
+ const {core,extras}=frontRows(g);
+ const main=rowPack(g,'core',core,height,m.span,m.spacing,true,m.scale);
+ const upper=rowPack(g,'extra',extras,height,m.span,m.spacing,true,m.scale);
  if(expansion>.001&&upper.cards.length){
   const anchor=bottom-main.height-between,lifted=anchor+(1-expansion)*(upper.height+between);
   drawPack(upper,center,lifted,{opacity:expansion,focus:true,interactive:expansion>.9});
@@ -346,9 +321,7 @@ function normalLayout(){
    a=g.core.filter(r=>r.subtype==='main_story');b=g.members.map(m=>m.r).filter(r=>!a.includes(r));
   }
   if(!b.length&&a.length>2){const split=Math.ceil(a.length/2);b=a.slice(split);a=a.slice(0,split)}
-  const height=baseHeight;
-  const fit=items=>items.length===2?pairHeight({core:items},height,limit,gap):height;
-  const top=rowPack(g,'normalTop',a,fit(a),limit,gap),bottom=rowPack(g,'normalBottom',b,fit(b),limit,gap);
+  const top=rowPack(g,'normalTop',a,baseHeight,limit,gap),bottom=rowPack(g,'normalBottom',b,baseHeight,limit,gap);
   const half=Math.max(156,top.extent,bottom.extent,menuInset&&(top.maxStart||bottom.maxStart)?W-2*menuInset:0)/2+40;
   const extent={before:half,after:half};
   return {g,top,bottom,...extent};
@@ -379,7 +352,7 @@ function draw(){
 
 }
 let lastFrame=0,draggingTime=false;
-function stopMotion(){if(pendingNormalLayout){pendingNormalLayout=false;invalidateLayout()}rowAnimations.clear();if(raf){cancelAnimationFrame(raf);raf=0}lastFrame=0}
+function stopMotion(){rowAnimations.clear();if(raf){cancelAnimationFrame(raf);raf=0}lastFrame=0}
 function requestDraw(){if(!raf)raf=requestAnimationFrame(frame)}
 function frame(now){
  raf=0;for(const [key,a] of rowAnimations)if(now-a.at>=a.duration)rowAnimations.delete(key);const dt=lastFrame?Math.min(50,now-lastFrame):16;lastFrame=now;
@@ -391,7 +364,6 @@ function frame(now){
  const want=mode==='3d'&&!draggingTime&&pos===target?1:0;
  expansion=reducedMotion?want:expansion+(want-expansion)*(1-Math.exp(-dt/(want?55:32)));
  if(Math.abs(expansion-want)<.015)expansion=want;
- if(pendingNormalLayout&&!draggingTime&&pos===target){pendingNormalLayout=false;invalidateLayout()}
  draw();if(pos!==target||expansion!==want||rowAnimations.size)requestDraw();else lastFrame=0;
 }
 function snapTo(index){
