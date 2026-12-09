@@ -2,8 +2,6 @@
 *{box-sizing:border-box}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#f8fafb;color:#344653;font-family:'Noto Sans JP',sans-serif}
 body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px)}
-/* Desktop never displays the shared mobile footer, even in a narrow window. */
-html.chronicle-desktop{--um-nav-footer-space:0px}html.chronicle-desktop .um-shared-footer{display:none}
 /* Match the MARKET period control. Keep its closed layout outside the canvas. */
 .chronicle-bar{flex:none;position:relative;z-index:2;align-self:flex-start;margin:24px 0 4px max(24px,calc(50% - 560px));max-width:calc(100% - 48px);color:#344653}
 .chronicle-bar nav,.settings-toggle{border:1px solid #c4d0d8;border-radius:12px;background:linear-gradient(135deg,rgba(255,255,255,.98),rgba(237,243,247,.91))}
@@ -25,12 +23,12 @@ html.chronicle-desktop{--um-nav-footer-space:0px}html.chronicle-desktop .um-shar
 #card-width-reference{position:absolute;top:0;left:0;width:var(--um-showcase-card-width);height:0;visibility:hidden;pointer-events:none}
 .legend{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);padding:12px;color:#657885;font-size:13px;text-align:center;pointer-events:none;white-space:nowrap}.legend[hidden]{display:none}
 .detail-inner button,.detail-inner select{font:inherit;color:inherit;background:#fff;border:1px solid #d4dfe5;cursor:pointer;border-radius:5px;padding:6px 10px}
-#sheet{z-index:1300}.detail-inner small{font-size:11px;color:#657885}#detail-info{white-space:pre-line;line-height:1.7}
+#sheet{z-index:1300}.detail-inner small{font-size:11px;color:#657885}
 html.tablet-device .chronicle-bar{margin:12px 0 4px 14px;max-width:calc(100% - 28px)}
 html.tablet-device .chronicle-bar button.settings-toggle{display:grid}
 html.tablet-device .chronicle-bar nav{display:none;position:absolute;top:calc(100% + 8px);left:0;width:max-content;max-width:calc(100vw - 28px);justify-content:flex-start;padding:8px}
 html.tablet-device .chronicle-bar[data-open] nav{display:flex}
-@media(max-width:900px),(pointer:coarse){
+@media(max-width:1024px),(pointer:coarse){
  .chronicle-bar{margin:12px 0 4px 14px;max-width:calc(100% - 28px)}
  .chronicle-bar button.settings-toggle{display:grid}
  .chronicle-bar nav{display:none;position:absolute;top:calc(100% + 8px);left:0;width:max-content;max-width:calc(100vw - 28px);justify-content:flex-start;padding:8px}
@@ -43,7 +41,7 @@ html.tablet-device .chronicle-bar[data-open] nav{display:flex}
 .detail-inner canvas[hidden],#detail-pair[hidden]{display:none}#detail-pair{display:grid;grid-template-columns:529fr 428fr;gap:4px;align-items:start;margin-bottom:12px}#detail-pair img{display:block;width:100%;height:auto;border-radius:8px}@media(max-width:650px){#detail-pair{grid-template-columns:1fr;gap:8px}}
 #sheet{z-index:1300}@media(prefers-reduced-motion:reduce){.detail-inner{animation:none}}
 #timeline-mini{position:absolute;top:0;left:0;object-fit:contain;object-position:center bottom;pointer-events:none;-webkit-user-select:none;user-select:none}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><script>(()=>{const ua=navigator.userAgent||'',phone=/iPhone|iPod|Windows Phone|Android.*Mobile/i.test(ua)||navigator.userAgentData?.mobile===true;document.documentElement.classList.toggle('chronicle-desktop',!phone&&!document.documentElement.classList.contains('tablet-device'));})();</script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" alt="" draggable="false" hidden><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><p><span id="detail-info"></span></p><p id="detail-sameday" hidden><label for="detail-select">同日の記録　</label><select id="detail-select" style="max-width:100%;margin-top:5px"></select></p><div id="detail-sources" hidden></div><p style="font-size:10px;color:#777">© PROXIMA BETA PTE. LTD. / SHIFT UP CORP.　非公式ファンアーカイブ</p></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" alt="" draggable="false" hidden><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
@@ -158,13 +156,12 @@ function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.mi
  caption(label,y+h+th*.25,Math.max(6,Math.min(12,th*.24,usable/(label.length*.59))),'#60737e',400);
  caption(r.name,y+h+th*.67,Math.max(7,Math.min(19,th*.39)),'#273d49',700);ctx.restore();
  rr(x+.5,y+.5,w-1,ht-1,rad);ctx.lineWidth=1;ctx.strokeStyle='#a8c0cc';ctx.stroke();rr(x+edge*.48,y+edge*.48,w-edge*.96,ht-edge*.96,Math.max(1,rad-edge*.48));ctx.strokeStyle='#ffffffdb';ctx.stroke();ctx.restore();hits.push({x,y,w,h:ht,r})}
-const anniversaryScale=1.30;
-function compactDevice(){return W<=600||document.documentElement.classList.contains('tablet-device')||matchMedia('(pointer:coarse)').matches}
+const anniversaryScale=1.30,upperScale=.75;
+function compactDevice(){return W<=1024||document.documentElement.classList.contains('tablet-device')||matchMedia('(pointer:coarse)').matches}
 function cardFactor(r){return (isAnniversary(r)&&!compactDevice()?anniversaryScale:1)*(mode==='3d'&&!compactDevice()&&['union','solo'].includes(r.cat)?1.10:1)}
 function cardLimit(){return Math.max(40,Math.min(W-12,showcaseWidth||W*.9))}
 function arrowWidth(){return W<=600?22:30}
 let menuInset=0;
-function pagingLimit(limit){return Math.max(40,Math.min(limit,W-2*(menuInset+arrowWidth()+5)))}
 
 function cardEdge(th){return Math.max(1,Math.min(4,th*.085))}
 function isAnniversary(r){return r.major&&['event','story','collab'].includes(r.cat)}
@@ -175,12 +172,14 @@ function cardLabel(r){
  const suffix=Number.isInteger(n)?(n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th')):'';
  return n+suffix+' ANNIVERSARY';
 }
-function geometry(r,height,pairWidth,scale){
- const tall=portrait.has(r.cat);
- const ratio=tall?9/16:squareCards.has(r.cat)?1:16/9;
- const share=tall?.31:pairedDates.has(r.date)?.5:.69;
+function maxCardHeight(limit,gap){
+ const factor=compactDevice()?1:anniversaryScale;
+ return Math.max(8,(limit-gap-8)/(.8*((16/9)*factor+9/16)));
+}
+function geometry(r,height,scale){
+ const ratio=portrait.has(r.cat)?9/16:squareCards.has(r.cat)?1:16/9;
  const total=height*cardFactor(r)*scale,th=total*.20,h=total-th;
- const edge=cardEdge(th),w=Math.min(pairWidth*share*scale,(h-2*edge)*ratio+2*edge);
+ const edge=cardEdge(th),w=Math.max(4,(h-2*edge)*ratio+2*edge);
  return {r,w,h,th,total};
 }
 const rowPages=new Map(),rowAnimations=new Map(),rowZones=[];
@@ -189,12 +188,7 @@ function resetPages(){rowPages.clear();rowAnimations.clear();hoveredRow=null}
 function keyFor(g,kind){return mode+':'+g.date+':'+kind}
 function rowPack(g,kind,items,height,limit,gap,allowPage=true,scale=1){
  const key=keyFor(g,kind);
- // The card dimensions also reserve space for controls on days that need paging.
- const pairWidth=pagingLimit(cardLimit())-(compactDevice()?7:13);
- const dims=items.map(r=>geometry(r,height,pairWidth,scale));
- if(allowPage&&dims.reduce((sum,d)=>sum+d.w,0)+gap*Math.max(0,dims.length-1)>limit+.1){
-  limit=pagingLimit(cardLimit())*scale;
- }
+ const dims=items.map(r=>geometry(r,height,scale));
  if(!dims.length)return {cards:[],width:0,height:0,start:0,maxStart:0,key,extent:0};
  // Stop at the last full window; a single forward action changes the start by one.
  let maxStart=dims.length-1,tail=dims[maxStart].w;
@@ -238,7 +232,7 @@ function drawPack(pack,cx,bottom,options={}){
  }else for(const {d,x} of current.values())card(d.r,x,bottom-d.total,d.w,d.h,d.th,focus,opacity);
  if(!interactive||!pack.maxStart)return;
  const y=bottom-pack.height/2,aw=arrowWidth(),extent=pack.extent;
- const reach=menuInset?W/2-menuInset-aw/2:extent/2+aw/2+3;
+ const reach=Math.max(0,Math.min(W/2-aw/2-2,extent/2+aw/2+3));
  const zone={x:cx-reach-aw/2-1,y:bottom-pack.height,w:reach*2+aw+2,h:pack.height+(mode==='normal'?22:0),pack};
  rowZones.push(zone);
  for(const dir of [-1,1]){
@@ -276,13 +270,13 @@ function project(depth){
 let expansion=1;
 function draw3(){
  const nearest=clamp(Math.round(pos),0,list.length-1),g=list[nearest];active=g;
- const far=project(30),limit=cardLimit(),gap=compactDevice()?7:13;
+ const limit=cardLimit(),gap=compactDevice()?7:13;
  const dateBottom=H-Math.min(30,H*.1),yearSize=Math.min(W*.15,H*.16,86),daySize=Math.min(W*.11,H*.12,60);
  const frontBottom=Math.max(30,dateBottom-yearSize*.76-16);
  const topPad=Math.min(12,H*.025),between=Math.min(31,H*.065);
  const frontSpace=Math.max(16,frontBottom-topPad);
- const height=Math.max(8,Math.min(270,(frontSpace-between)/(2*(compactDevice()?1:anniversaryScale))));
- line(W/2,far.y,W/2,frontBottom+8,'#bccbd3',1.3);
+ const factor=compactDevice()?1:anniversaryScale;
+ const height=Math.max(8,Math.min(460,maxCardHeight(limit,gap),(frontSpace-between)/((1+upperScale)*factor)));
  const metrics=depth=>{
   const p=project(depth),scale=Math.min(1,p.s);
   return {p,scale,span:limit*scale,spacing:gap*scale,bottom:frontBottom*scale};
@@ -297,7 +291,7 @@ function draw3(){
  const center=W/2,m=metrics((nearest-pos)*1.38),bottom=m.bottom;
  const {core,extras}=frontRows(g);
  const main=rowPack(g,'core',core,height,m.span,m.spacing,true,m.scale);
- const upper=rowPack(g,'extra',extras,height,m.span,m.spacing,true,m.scale);
+ const upper=rowPack(g,'extra',extras,height*upperScale,m.span,m.spacing,true,m.scale);
  if(expansion>.001&&upper.cards.length){
   const anchor=bottom-main.height-between,lifted=anchor+(1-expansion)*(upper.height+between);
   drawPack(upper,center,lifted,{opacity:expansion,focus:true,interactive:expansion>.9});
@@ -306,12 +300,12 @@ function draw3(){
  const year=g.date.slice(0,4),md=g.date.slice(5).replace('-','.');
  line(center-9,dateBottom-daySize*.34,center+9,dateBottom-daySize*.34,'#90a9b9',1.5);
  dateBottomText(year,center-17,dateBottom,yearSize,'right',600);
- const dayWidth=dateBottomText(md,center+17,dateBottom,daySize,'left',500);
- placeMini(center+17+dayWidth+8,dateBottom,Math.min(80,yearSize,H*.16));
+ dateBottomText(md,center+17,dateBottom,daySize,'left',500);
+ placeMini(center+25+daySize*2.6,dateBottom,Math.min(100,W*.14,H*.20));
 }
 function dateBottomText(value,x,bottom,size,align,weight){
  ctx.save();ctx.font=weight+' '+size+'px Teko, Arial, sans-serif';ctx.textBaseline='alphabetic';ctx.textAlign=align;ctx.fillStyle='#536975';
- const metrics=ctx.measureText(value);ctx.fillText(value,x,bottom-(metrics.actualBoundingBoxDescent??0));ctx.restore();return metrics.width;
+ const metrics=ctx.measureText(value);ctx.fillText(value,x,bottom-(metrics.actualBoundingBoxDescent??0));ctx.restore();
 }
 function dateText(value,x,y,size,color,align='center',weight=600,measureOnly=false){
  ctx.save();ctx.font=weight+' '+size+'px Teko, Arial, sans-serif';const width=ctx.measureText(value).width;
@@ -321,8 +315,8 @@ function dateText(value,x,y,size,color,align='center',weight=600,measureOnly=fal
 function normalLayout(){
  if(normalCache?.version===layoutVersion&&normalCache.list===list&&normalCache.W===W&&normalCache.H===H)return normalCache;
  const span=W,cross=H;
- const gap=compactDevice()?7:13,axisGap=compactDevice()?40:42,limit=cardLimit();
- const baseHeight=Math.max(8,Math.min((H/2-axisGap-24)/(compactDevice()?1:anniversaryScale),compactDevice()?360:300));
+ const gap=compactDevice()?7:13,axisGap=compactDevice()?50:60,limit=cardLimit();
+ const baseHeight=Math.max(8,Math.min((H/2-axisGap-24)/(compactDevice()?1:anniversaryScale),maxCardHeight(limit,gap),420));
  const groups=list.map(g=>{
   let a=g.core,b=g.extras;
   if(pairedGroup(g)){a=g.members.map(m=>m.r);b=[]}
@@ -352,7 +346,7 @@ function drawNormal(){
  }
  active=list[clamp(Math.round(pos),0,list.length-1)];
  const labelWidth=dateText(active.date.replaceAll('-','.'),0,0,23,'#344e5e','center',600,true)+22;
- placeMini(mid+labelWidth/2+7,cross/2,Math.min(40,axisGap,H*.12));
+ placeMini(mid+labelWidth/2+7,cross/2,Math.min(60,axisGap,W*.14,H*.15));
 }
 function placeMini(x,bottom,size){
  mini.style.width=mini.style.height=size+'px';
@@ -426,31 +420,31 @@ $('#year-filter').onchange=e=>{if(!$('#sheet').hidden){e.target.value=yearFilter
 $('#order').onclick=()=>{if(!$('#sheet').hidden)return;order=order==='latest'?'origin':'latest';$('#order').textContent=order==='latest'?'新しい順 ↕':'古い順 ↕';rebuild(null)};
 $('#close').onclick=()=>$('#sheet').hidden=true;
 function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(entry?.secondaryUrl);art.hidden=paired;pair.hidden=!paired;art.closest('.detail-inner').classList.toggle('detail-paired',paired);if(paired){const urls=[entry.url,entry.secondaryUrl];if(pair.dataset.record!==r.id){pair.replaceChildren(...urls.map((url,i)=>{const img=document.createElement('img');img.src=url;img.alt=i===0?'ユニオンレイドの参加方法・遊び方':'ユニオンレイドの戦闘方法・コツ';return img}));pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
- const detail=entry?.detailUrl?getArtImage(r,entry.detailUrl):null;
- const im=detail&&(!detail.complete||detail.naturalWidth)?detail:getArtImage(r);if(im&&im.naturalWidth){art.width=Math.min(1800,im.naturalWidth);art.height=Math.round(art.width*im.naturalHeight/im.naturalWidth);ac.drawImage(im,0,0,art.width,art.height)}else{art.width=760;art.height=430;ac.fillStyle='#d8e1e7';ac.fillRect(0,0,art.width,art.height);ac.fillStyle='#586a78';ac.font='24px Arial';ac.textAlign='center';ac.fillText(artwork[r.id]?(im&&!im.complete?'画像読込中…':'画像を読み込めません'):'素材未収集',380,215)}}
-function formatTime(value){if(!value)return '';return value.slice(0,10).replaceAll('-','.')+' '+value.slice(11,16)+' JST'}
+ const detailUrl=entry?.detailUrl||entry?.url;
+ let im=detailUrl?getArtImage(r,detailUrl):null;
+ if(im?.complete&&!im.naturalWidth&&detailUrl!==entry?.url)im=getArtImage(r,entry?.url);if(im&&im.naturalWidth){art.width=Math.min(1800,im.naturalWidth);art.height=Math.round(art.width*im.naturalHeight/im.naturalWidth);ac.drawImage(im,0,0,art.width,art.height)}else{art.width=760;art.height=430;ac.fillStyle='#d8e1e7';ac.fillRect(0,0,art.width,art.height);ac.fillStyle='#586a78';ac.font='24px Arial';ac.textAlign='center';ac.fillText(artwork[r.id]?(im&&!im.complete?'画像読込中…':'画像を読み込めません'):'素材未収集',380,215)}}
+function formatTime(value){
+ if(!value)return '';
+ const date=value.slice(0,10).replaceAll('-','.');
+ return value.length>=16?date+' '+value.slice(11,16)+' JST':date;
+}
 function open(r){
  stopMotion();target=pos;openedRow=r;
  $('#kind').textContent=cardLabel(r)+' / '+(subtypeLabels[r.subtype]||r.subtype);
  $('#name').textContent=r.name;
- $('#date').textContent=r.datePrecision==='month_only'?r.date.slice(0,7).replace('-','.')+'（月のみ確認）':r.date.replaceAll('-','.')+(r.datePrecision==='update_window_only'?'（更新期間の目安）':'');
- const start=r.startAt?formatTime(r.startAt):r.startRule==='after_maintenance'?'メンテナンス終了後':'';
+ const date=r.datePrecision==='month_only'?r.date.slice(0,7).replace('-','.'):r.date.replaceAll('-','.');
+ const start=r.startAt?formatTime(r.startAt):date+(r.startRule==='after_maintenance'?' メンテナンス終了後':'');
  const end=formatTime(r.endAt||r.announcedEndAt);
- const details=[];
- if(start&&end)details.push(start+' 〜 '+end+(r.endAt?'':'（告知上の終了）'));
- else if(start)details.push('開始：'+start);
- else if(end)details.push((r.endAt?'終了：':'告知終了：')+end);
- if(r.parentEventName)details.push('関連イベント：'+r.parentEventName);
- if(r.verification!=='date_supported'||r.datePrecision==='month_only'||r.datePrecision==='update_window_only')details.push('開催日・期間は参考情報です。');
- $('#detail-info').textContent=details.join('\n');
+ $('#date').textContent=end?start+' 〜 '+end:start;
  const sourceBox=$('#detail-sources');
  sourceBox.replaceChildren();
- const urls=[...new Set([...r.sourceDetails.map(src=>src.url),artwork[r.id]?.source].filter(url=>officialSourceLabel(url)))];
- sourceBox.hidden=urls.length===0;
- urls.forEach((url,i)=>{const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=officialSourceLabel(url)+' ↗';if(i)sourceBox.appendChild(document.createTextNode('　'));sourceBox.appendChild(a)});
- const day=sourceRows().filter(x=>x.date===r.date),select=$('#detail-select');$('#detail-sameday').hidden=day.length<2;select.replaceChildren();
- for(const item of day){const option=document.createElement('option');option.value=item.id;option.textContent=(subtypeLabels[item.subtype]||item.cat)+'：'+item.name;select.appendChild(option)}select.value=r.id;
- select.onchange=()=>{const next=day.find(item=>item.id===select.value);if(next)open(next)};
+ const url=[artwork[r.id]?.source,...r.sourceDetails.map(src=>src.url)].find(officialSourceLabel);
+ sourceBox.hidden=!url;
+ if(url){
+  const a=document.createElement('a');
+  a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+  a.textContent=officialSourceLabel(url)+' ↗';sourceBox.appendChild(a);
+ }
  paintDetail(r);$('#sheet').hidden=false
 }
 function normalOffset(p,layout=normalLayout()){
