@@ -61,7 +61,7 @@ html.tablet-device .chronicle-bar[data-open] nav{display:flex}
 .row-arrow{top:0;left:0;height:38px;border-radius:9px}
 #time-controls[hidden],.row-arrow[hidden]{display:none}
 .timeline-mini{position:absolute;top:0;left:0;object-fit:contain;object-position:center bottom;pointer-events:none;-webkit-user-select:none;user-select:none}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select><select id="mini-mode" aria-label="ミニキャラ表示"><option value="single">ランダム1人</option><option value="squad">全員集合</option></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select><select id="mini-mode" aria-label="ミニキャラ表示"><option value="auto">ランダム（5候補）</option><option value="squad">全員集合</option><option value="single">ランダム1人</option></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
@@ -121,7 +121,6 @@ const miniPoseMetrics={
  neon:[[145,131,77,2,128],[145,168,87,2,157],[145,171,62,1,160],[129,172,77,2,164],[137,172,50,5,152]],
  marian:[[115,172,57,32,151],[107,172,55,28,149],[139,172,66,5,144],[117,172,58,31,147],[107,172,55,32,149]],
 };
-const miniCharacter=miniCharacters[Math.floor(Math.random()*miniCharacters.length)];
 const miniBodyScale=.92,miniEnlargement=1.3;
 function maxMiniExtents(poses){
  const extents=poses.map(([w,h,cx,top,feet])=>{
@@ -137,10 +136,38 @@ const mini3DExtents=maxMiniExtents(miniCharacters.flatMap(character=>
 const miniSlotLeft=.6453731343283582,miniSlotWidth=1.3524101713653953;
 const miniSlotAbove=1.1116666666666668,miniSlotBelow=.207;
 const miniMode=$('#mini-mode'),miniModeKey='chronicle.mini-mode';
-let miniDirection=0,miniAnchor=null,miniSquad=false;
-try{miniSquad=localStorage.getItem(miniModeKey)==='squad'}catch{}
-miniMode.value=miniSquad?'squad':'single';
+let miniDirection=0,miniAnchor=null,miniSquad=false,miniCharacter=null;
+const miniSelections={};
+function nextMiniSelection(preference){
+ const choices=miniCharacters.map(character=>character.name);
+ if(preference==='auto')choices.push('squad');
+ const key='chronicle.mini-rotation.'+preference;
+ let state={};
+ try{state=JSON.parse(sessionStorage.getItem(key))||{}}catch{}
+ let remaining=Array.isArray(state.remaining)?choices.filter(name=>state.remaining.includes(name)):[];
+ let candidates=remaining.filter(name=>name!==state.last);
+ if(!candidates.length){
+  remaining=choices;
+  candidates=choices.filter(name=>name!==state.last);
+ }
+ const selected=candidates[Math.floor(Math.random()*candidates.length)];
+ try{sessionStorage.setItem(key,JSON.stringify({
+  last:selected,remaining:remaining.filter(name=>name!==selected)
+ }))}catch{}
+ return selected;
+}
+function setMiniSelection(preference){
+ const selected=preference==='squad'?'squad':(miniSelections[preference]??=nextMiniSelection(preference));
+ miniSquad=selected==='squad';
+ miniCharacter=miniCharacters.find(character=>character.name===selected)??null;
+}
+try{
+ const saved=localStorage.getItem(miniModeKey);
+ miniMode.value=saved==='squad'||saved==='single'?saved:'auto';
+}catch{}
+setMiniSelection(miniMode.value);
 const miniImages=[mini];
+mini.addEventListener('load',updateMiniMotion);
 const miniActorExtents=miniCharacters.map(c=>maxMiniExtents(miniPoseMetrics[c.name]));
 // Rapi leads toward the depth of the screen, with three staggered followers.
 const squadFormation=[
@@ -157,6 +184,7 @@ function miniImageAt(i){
  if(!miniImages[i]){
   const img=document.createElement('img');
   img.className='timeline-mini';img.alt='';img.draggable=false;img.hidden=true;
+  img.addEventListener('load',updateMiniMotion);
   miniImages[i]=img;stage.insertBefore(img,$('#row-arrow-layer'));
  }
  return miniImages[i];
@@ -422,13 +450,10 @@ function draw3(){
  // Center a lower-only row within the usual two-row area without resizing its cards.
  const mainBottom=upper.cards.length?bottom:bottom-Math.max(0,((height*(1+upperScale)+between)*m.scale-main.height)/2);
  drawPack(main,center,mainBottom,{focus:true,interactive:true});
- if(compact){
-  const reachesUpper=frontBottom-main.height/m.scale-between>bottomIndicatorEdge()-wanted*miniSlotAbove;
-  const deckWidth=(reachesUpper?Math.max(main.extent,upper.extent):main.extent)/m.scale;
-  drawCompact3Date(g.date,yearSize,daySize,frontBottom,deckWidth,wanted);
- }else drawDesktop3Date(g.date,yearSize,daySize,frontBottom,height,between,limit,gap,wanted);
+ if(compact)drawCompact3Date(g.date,yearSize,daySize,frontBottom,limit,wanted);
+ else drawDesktop3Date(g.date,yearSize,daySize,frontBottom,height,between,limit,gap,wanted);
 }
-function drawCompact3Date(date,yearSize,daySize,frontBottom,deckWidth,wanted){
+function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wanted){
  const inset=Math.max(8,menuInset);
  const dateBottom=bottomIndicatorEdge();
  const yearGap=W<=600?10:17,miniGap=8,buttonGap=7;
@@ -440,8 +465,8 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,deckWidth,wanted){
  const heightFit=(dateBottom-frontBottom-3)/miniSlotAbove;
  const bottomFit=(H-dateBottom-2)/miniSlotBelow;
  let size=Math.max(0,Math.min(wanted,widthFit,heightFit,bottomFit));
- // On wide screens the mascot can use open space alongside the deck.
- const besideDeck=(W+deckWidth)/2+6;
+ // Use the same space on every date. Only use the side if the widest deck leaves it clear.
+ const besideDeck=(W+cardWidthLimit)/2+6;
  const sideFit=Math.max(0,Math.min(wanted,widthFit,bottomFit,(W-inset-stackWidth-buttonGap-besideDeck)/miniSlotWidth));
  const useSide=W>600&&sideFit>size;
  if(useSide)size=sideFit;
@@ -454,13 +479,7 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,deckWidth,wanted){
  const railLeft=useSide?besideDeck:centeredLeft+textWidth+2;
  const railRight=stackLeft-3;
  const [left,right,above,below]=miniSquad?squadExtents:mini3DExtents;
- let railTop=frontBottom+3;
- if(useSide){
-  railTop=2;
-  for(const card of hits){
-   if(card.r&&card.x<railRight&&card.x+card.w>railLeft)railTop=Math.max(railTop,card.y+card.h+3);
-  }
- }
+ const railTop=useSide?2:frontBottom+3;
  const railBottom=H-2;
  const fit=Math.max(0,Math.min(miniSquad?wanted*.78:size*1.2,
   (railRight-railLeft)/(left+right),(railBottom-railTop)/(above+below)));
@@ -693,13 +712,16 @@ function updateMiniMotion(){
  }
  miniAnchor.forEach(({character,center,bottom,size},i)=>{
   const img=miniImageAt(i),id=character[pose];
-  const [w,h,cx,top,feet]=miniPoseMetrics[character.name][id-1];
+  const src='./assets/mini/'+character.name+id+(reducedMotion?'-still':'')+'.webp';
+  if(img.getAttribute('src')!==src)img.src=src;
+  // A pending pose can leave the previous image on screen until the new one loads.
+  const displayed=img.currentSrc.match(/\/([a-z]+)([1-5])(?:-still)?\.webp$/);
+  const current=displayed&&miniPoseMetrics[displayed[1]]?.[Number(displayed[2])-1];
+  const [w,h,cx,top,feet]=current||miniPoseMetrics[character.name][id-1];
   const scale=miniBodyScale*size/(feet-top);
   img.style.width=w*scale+'px';
   img.style.height=h*scale+'px';
   img.style.transform='translate('+(center-cx*scale)+'px,'+(bottom-feet*scale)+'px)';
-  const src='./assets/mini/'+character.name+id+(reducedMotion?'-still':'')+'.webp';
-  if(img.getAttribute('src')!==src)img.src=src;
   img.hidden=false;
  });
  for(let i=miniAnchor.length;i<miniImages.length;i++)hideMiniImage(miniImages[i]);
@@ -819,7 +841,7 @@ settingsToggle.onclick=()=>setSettings(!settingsBar.hasAttribute('data-open'));
 document.addEventListener('pointerdown',e=>{if(settingsBar.hasAttribute('data-open')&&!settingsBar.contains(e.target))setSettings(false)});
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{setMode(b.dataset.mode);setSettings(false)});
 miniMode.onchange=e=>{
- stopMotion();desktopMiniX=null;miniSquad=e.target.value==='squad';
+ stopMotion();desktopMiniX=null;setMiniSelection(e.target.value);
  try{localStorage.setItem(miniModeKey,e.target.value)}catch{}
  pos=target=Math.round(pos);expansion=1;invalidateLayout();draw();setSettings(false);
 };
