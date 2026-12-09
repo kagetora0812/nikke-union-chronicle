@@ -169,6 +169,10 @@ setMiniSelection(miniMode.value);
 const miniImages=[mini];
 mini.addEventListener('load',updateMiniMotion);
 const miniActorExtents=miniCharacters.map(c=>maxMiniExtents(miniPoseMetrics[c.name]));
+const normalMiniExtents=miniCharacters.map(character=>maxMiniExtents(
+ ['idle','left','right'].map(pose=>miniPoseMetrics[character.name][character[pose]-1])));
+const normalMiniAbove=Math.max(...normalMiniExtents.map(extents=>extents[2]));
+const normalMiniBelow=Math.max(...normalMiniExtents.map(extents=>extents[3]));
 // Rapi leads toward the depth of the screen, with three staggered followers.
 const squadFormation=[
  {actor:0,x:-.13,y:-1.23},
@@ -627,6 +631,8 @@ function normalLayout(){
  ));
  const miniStart=W/2+labelWidth/2+6;
  const miniCenter=Math.min(miniStart,W-railInset-miniSize*miniSlotWidth)+miniSlotLeft*miniSize;
+ const pagerY=bottomIndicatorEdge()-dotRadius;
+ let lowerEdge=H;
  const groups=list.map(g=>{
   let a=g.core,b=g.extras;
   if(pairedGroup(g)){a=g.members.map(m=>m.r);b=[]}
@@ -635,32 +641,33 @@ function normalLayout(){
   }
   if(!b.length&&a.length>2){const split=Math.ceil(a.length/2);b=a.slice(split);a=a.slice(0,split)}
   const top=rowPack(g,'normalTop',a,baseHeight,limit,gap),bottom=rowPack(g,'normalBottom',b,baseHeight,limit,gap);
-  const half=Math.max(156,top.extent,bottom.extent,menuInset&&(top.maxStart||bottom.maxStart)?W-2*menuInset:0)/2+40;
-  const extent={before:half,after:half};
-  return {g,top,bottom,...extent};
- });
- const centers=[0];for(let i=1;i<groups.length;i++)centers[i]=centers[i-1]+groups[i-1].after+groups[i].before+42;
- return normalCache={version:layoutVersion,list,W,H,span,groups,centers,baseAxisY,axisY,axisGap,contentLift,lowerLift,labelWidth,miniCenter,miniSize};
-}
-function drawNormal(){
- const layout=normalLayout(),{span,groups,centers,baseAxisY,axisY,axisGap,contentLift,lowerLift,labelWidth,miniCenter,miniSize}=layout;
- const mid=span/2,origin=normalOffset(pos,layout),pagerY=bottomIndicatorEdge()-dotRadius;
- line(0,axisY,W,axisY,'#a4b6c1',1.25);
- for(let i=0;i<groups.length;i++){
-  const {g,top,bottom,before,after}=groups[i],a=mid+centers[i]-origin;if(a+after<0||a-before>span)continue;
-  const cx=a,cy=axisY,focus=i===Math.round(pos);
-  drawPack(top,cx,cy-axisGap,{interactive:true,focus});
   const lowerBottom=baseAxisY+axisGap+bottom.height;
   const previousBottom=bottom.maxStart?Math.min(lowerBottom,pagerY-dotRadius-4):lowerBottom;
   const lowerClearance=Math.max(0,previousBottom-bottom.height-baseAxisY-24);
   const cardBottom=previousBottom-contentLift-Math.min(lowerLift,lowerClearance);
+  if(bottom.cards.length)lowerEdge=Math.min(lowerEdge,cardBottom-bottom.height);
+  const half=Math.max(156,top.extent,bottom.extent,menuInset&&(top.maxStart||bottom.maxStart)?W-2*menuInset:0)/2+40;
+  const extent={before:half,after:half};
+  return {g,top,bottom,cardBottom,...extent};
+ });
+ const centers=[0];for(let i=1;i<groups.length;i++)centers[i]=centers[i-1]+groups[i-1].after+groups[i].before+42;
+ return normalCache={version:layoutVersion,list,W,H,span,groups,centers,axisY,axisGap,pagerY,lowerEdge,labelWidth,miniCenter,miniSize};
+}
+function drawNormal(){
+ const layout=normalLayout(),{span,groups,centers,axisY,axisGap,pagerY,lowerEdge,labelWidth,miniCenter,miniSize}=layout;
+ const mid=span/2,origin=normalOffset(pos,layout);
+ line(0,axisY,W,axisY,'#a4b6c1',1.25);
+ for(let i=0;i<groups.length;i++){
+  const {g,top,bottom,cardBottom,before,after}=groups[i],a=mid+centers[i]-origin;if(a+after<0||a-before>span)continue;
+  const cx=a,cy=axisY,focus=i===Math.round(pos);
+  drawPack(top,cx,cy-axisGap,{interactive:true,focus});
   drawPack(bottom,cx,cardBottom,{interactive:true,focus,pagerY});
   const date=g.date.replaceAll('-','.'),fs=23,width=labelWidth+22;
   ctx.fillStyle='#f6f9fa';ctx.fillRect(cx-width/2,cy-15,width,30);
   dateText(date,cx,cy,fs,'#344e5e');
  }
  active=list[clamp(Math.round(pos),0,list.length-1)];
- if(miniSquad)placeNormalSquad(axisY,miniSize,labelWidth);
+ if(miniSquad)placeNormalSquad(axisY,miniSize,labelWidth,axisY-axisGap,lowerEdge);
  else placeMini(miniCenter,axisY,miniSize);
  placeTimeArrows(axisY);
 }
@@ -669,20 +676,23 @@ function placeMini(center,bottom,size){
   character:miniCharacters[actor],center:center+x*size,bottom:bottom+y*size,size
  })):[{character:miniCharacter,center,bottom,size}]);
 }
-function placeNormalSquad(axisY,miniSize,labelWidth){
+function placeNormalSquad(axisY,miniSize,labelWidth,upperEdge,lowerEdge){
  const inset=dateArrowInset()+normalArrowWidth+5;
  const dateEdge=labelWidth/2+11+5;
  const sideWidth=Math.max(0,W/2-dateEdge-inset),gap=2;
- const pairWidth=pair=>pair.reduce((sum,i)=>sum+miniActorExtents[i][0]+miniActorExtents[i][1],0);
+ const pairWidth=pair=>pair.reduce((sum,i)=>sum+normalMiniExtents[i][0]+normalMiniExtents[i][1],0);
  const pairs=[[0,1],[2,3]];
- const size=Math.max(0,Math.min(miniSize*.75,(sideWidth-gap)/Math.max(...pairs.map(pairWidth))));
+ const widthFit=(sideWidth-gap)/Math.max(...pairs.map(pairWidth));
+ const heightFit=(lowerEdge-upperEdge-4)/(normalMiniAbove+normalMiniBelow);
+ const size=Math.max(0,Math.min(miniSize,widthFit,heightFit));
+ const baseline=clamp(axisY,upperEdge+2+normalMiniAbove*size,lowerEdge-2-normalMiniBelow*size);
  const actors=[];
  pairs.forEach((pair,i)=>{
   const width=pairWidth(pair)*size+gap;
   let x=i===0?W/2-dateEdge-width:W/2+dateEdge;
   for(const actor of pair){
-   const [l,r]=miniActorExtents[actor];
-   actors.push({character:miniCharacters[actor],center:x+l*size,bottom:axisY,size});
+   const [l,r]=normalMiniExtents[actor];
+   actors.push({character:miniCharacters[actor],center:x+l*size,bottom:baseline,size});
    x+=(l+r)*size+gap;
   }
  });
