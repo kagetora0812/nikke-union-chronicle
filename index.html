@@ -131,9 +131,12 @@ function maxMiniExtents(poses){
  return [0,1,2,3].map(i=>Math.max(...extents.map(extent=>extent[i])));
 }
 const [miniLeft,miniRight,miniAbove,miniBelow]=maxMiniExtents(Object.values(miniPoseMetrics).flat());
-const mini3DExtents=maxMiniExtents(['idle','front','back'].map(pose=>miniPoseMetrics[miniCharacter.name][miniCharacter[pose]-1]));
+const characterPoses=miniPoseMetrics[miniCharacter.name];
+const mini3DExtents=maxMiniExtents(['idle','front','back'].map(pose=>characterPoses[miniCharacter[pose]-1]));
+const miniWalkExtents=maxMiniExtents(characterPoses);
 const miniWidth=miniLeft+miniRight;
 let miniDirection=0,miniAnchor=null;
+let desktopMiniX=null,miniWalk=null,miniWalkDirection=0;
 const priority={event:0,story:1,collab:2,nikke:3,union:4,solo:5,coop:6,costume:7,rerun:8,arena:9,mini:10,update:11};
 const portrait=new Set(['nikke','costume','rerun']);
 const squareCards=new Set(['union','solo','coop','arena']);
@@ -354,7 +357,7 @@ function project(depth){
  const f=clamp(1/(1+Math.max(-.4,depth)*.48),.12,1.18);
  return {x:W/2,y:H*(.065+.835*Math.pow(f,1.4)),s:f};
 }
-let expansion=1;
+let expansion=1,desktopDeckCache=null;
 function draw3(){
  const nearest=clamp(Math.round(pos),0,list.length-1),g=list[nearest];active=g;
  const compact=compactDevice(),limit=cardLimit(),gap=compact?7:13;
@@ -392,12 +395,14 @@ function draw3(){
   drawPack(upper,center,lifted,{opacity:expansion,focus:true,interactive:expansion>.9});
  }
  drawPack(main,center,bottom,{focus:true,interactive:true});
- const reachesUpper=frontBottom-main.height/m.scale-between>bottomIndicatorEdge()-wanted*miniAbove;
- const deckWidth=(reachesUpper?Math.max(main.extent,upper.extent):main.extent)/m.scale;
- draw3Date(g.date,yearSize,daySize,frontBottom,deckWidth,wanted);
+ if(compact){
+  const reachesUpper=frontBottom-main.height/m.scale-between>bottomIndicatorEdge()-wanted*miniAbove;
+  const deckWidth=(reachesUpper?Math.max(main.extent,upper.extent):main.extent)/m.scale;
+  drawCompact3Date(g.date,yearSize,daySize,frontBottom,deckWidth,wanted);
+ }else drawDesktop3Date(g.date,yearSize,daySize,frontBottom,height,between,limit,gap,wanted);
 }
-function draw3Date(date,yearSize,daySize,frontBottom,deckWidth,wanted){
- const compact=compactDevice(),inset=compact?Math.max(8,menuInset):12;
+function drawCompact3Date(date,yearSize,daySize,frontBottom,deckWidth,wanted){
+ const inset=Math.max(8,menuInset);
  const dateBottom=bottomIndicatorEdge();
  const yearGap=W<=600?10:17,miniGap=8,buttonGap=7;
  const yearWidth=dateText('8888',0,0,yearSize,'#536975','right',600,true);
@@ -416,9 +421,7 @@ function draw3Date(date,yearSize,daySize,frontBottom,deckWidth,wanted){
  const centeredLeft=(W-controlsWidth-miniWidth*size)/2;
  const miniX=useSide?Math.max(besideDeck,centeredLeft+textWidth+miniGap):centeredLeft+textWidth+miniGap;
  const dateCenter=centeredLeft+yearWidth+yearGap;
- line(dateCenter-yearGap*.53,dateBottom-daySize*.34,dateCenter+yearGap*.53,dateBottom-daySize*.34,'#90a9b9',1.5);
- dateBottomText(date.slice(0,4),dateCenter-yearGap,dateBottom,yearSize,'right',600);
- dateBottomText(date.slice(5).replace('-','.'),dateCenter+yearGap,dateBottom,daySize,'left',500);
+ paintSplitDate(date,dateCenter,dateBottom,yearSize,daySize,yearGap);
  const stackLeft=miniX+miniWidth*size+buttonGap;
  const center=miniX+miniLeft*size;
  const railLeft=useSide?besideDeck:centeredLeft+textWidth+2;
@@ -441,6 +444,111 @@ function draw3Date(date,yearSize,daySize,frontBottom,deckWidth,wanted){
  }else placeMini(center,dateBottom,size);
  placeTimeArrows(dateBottom,stackLeft);
 }
+function desktopDeckWidth(height,frontBottom,between,limit,gap,miniTop,busy){
+ const cache=desktopDeckCache;
+ if(cache&&cache.W===W&&cache.H===H&&cache.limit===limit&&(busy||cache.version===layoutVersion))return cache.width;
+ let width=0;
+ const include=pack=>{
+  width=Math.max(width,pack.width);
+  for(let i=1;i<=pack.maxStart;i++)width=Math.max(width,pack.windowAt(i).width);
+ };
+ for(const g of list){
+  const {core,extras}=frontRows(g);
+  const main=rowPack(g,'core',core,height,limit,gap,false);
+  include(main);
+  if(extras.length&&frontBottom-main.height-between>miniTop){
+   const secondaryScale=anniversaryDates.has(g.date)?upperScale-(anniversaryScale-1):upperScale;
+   include(rowPack(g,'extra',extras,height*secondaryScale,limit,gap,false));
+  }
+ }
+ desktopDeckCache={W,H,limit,version:layoutVersion,width};
+ return width;
+}
+function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit,gap,wanted){
+ const dateBottom=bottomIndicatorEdge(),yearGap=17;
+ const yearWidth=dateText('8888',0,0,yearSize,'#536975','right',600,true);
+ const dayWidth=dateText('88.88',0,0,daySize,'#536975','left',500,true);
+ const textWidth=yearWidth+2*yearGap+dayWidth;
+ const dateLeft=(W-textWidth-miniWidth*wanted-stackWidth-15)/2;
+ paintSplitDate(date,dateLeft+yearWidth+yearGap,dateBottom,yearSize,daySize,yearGap);
+
+ // Keep the previous enlarged scale where the viewport has room.
+ const [left,right,above,below]=miniWalkExtents;
+ const targetSize=Math.min(wanted*1.2,(miniWidth*wanted+4)/(mini3DExtents[0]+mini3DExtents[1]));
+ const stackLeft=Math.min(W-stackWidth-12,(W+limit)/2+miniWidth*wanted*1.2+12);
+ const railLeft=dateLeft+textWidth+6,railRight=stackLeft-6;
+ const bottom=H-2;
+ const busy=pos!==target||draggingTime||timeHold||pointers.size||expansion!==1||rowAnimations.size||!$('#sheet').hidden;
+ let deckWidth=limit;
+ if(railRight-(W+limit)/2-6<(left+right)*targetSize){
+  const miniTop=Math.min(dateBottom,bottom-below*targetSize)-above*targetSize-3;
+  deckWidth=desktopDeckWidth(height,frontBottom,between,limit,gap,miniTop,busy);
+ }
+ const sideFit=(railRight-(W+deckWidth)/2-6)/(left+right);
+ const belowFit=(bottom-frontBottom-4)/(above+below);
+ const size=Math.max(0,Math.min(targetSize,(railRight-railLeft)/(left+right),
+  (H-4)/(above+below),Math.max(sideFit,belowFit)));
+ const footY=clamp(dateBottom,(size<=belowFit?frontBottom+4:2)+above*size,bottom-below*size);
+ const minX=railLeft+left*size,maxX=railRight-right*size;
+ const blocked=[];
+ if(!busy||desktopMiniX===null){
+  for(const card of hits){
+   if(card.r&&card.y<footY+below*size&&card.y+card.h>footY-above*size-3){
+    blocked.push([card.x-right*size-6,card.x+card.w+left*size+6]);
+   }
+  }
+ }
+ const x=moveDesktopMini(minX,maxX,blocked,busy);
+ placeMini(x,footY,size);
+ placeTimeArrows(dateBottom,stackLeft);
+}
+function safeMiniX(x,min,max,blocked){
+ const at=clamp(x,min,max);
+ const clear=p=>blocked.every(([lo,hi])=>p<=lo||p>=hi);
+ if(clear(at))return at;
+ let best=max,distance=Infinity;
+ for(const edges of blocked)for(const p of edges){
+  if(p<min||p>max||!clear(p))continue;
+  const delta=Math.abs(p-at);
+  if(delta<distance){best=p;distance=delta}
+ }
+ return best;
+}
+function stopMiniWalk(){
+ miniWalk=null;
+ miniWalkDirection=0;
+}
+function moveDesktopMini(min,max,blocked,busy){
+ if(desktopMiniX===null)desktopMiniX=safeMiniX(min,min,max,blocked);
+ if(busy){
+  stopMiniWalk();
+  return desktopMiniX;
+ }
+ const goal=safeMiniX(miniWalk?.from??desktopMiniX,min,max,blocked);
+ if(reducedMotion||Math.abs(goal-desktopMiniX)<.5){
+  stopMiniWalk();
+  desktopMiniX=goal;
+  return desktopMiniX;
+ }
+ const now=performance.now();
+ if(!miniWalk||Math.abs(miniWalk.to-goal)>.5){
+  miniWalk={from:desktopMiniX,to:goal,at:now,duration:clamp(Math.abs(goal-desktopMiniX)*4,160,680)};
+ }
+ const {from,to,at,duration}=miniWalk;
+ const t=clamp((now-at)/duration,0,1);
+ desktopMiniX=from+(to-from)*t*t*(3-2*t);
+ if(t===1)stopMiniWalk();
+ else{
+  miniWalkDirection=Math.sign(to-from);
+  requestDraw();
+ }
+ return desktopMiniX;
+}
+function paintSplitDate(date,center,bottom,yearSize,daySize,gap){
+ line(center-gap*.53,bottom-daySize*.34,center+gap*.53,bottom-daySize*.34,'#90a9b9',1.5);
+ dateBottomText(date.slice(0,4),center-gap,bottom,yearSize,'right',600);
+ dateBottomText(date.slice(5).replace('-','.'),center+gap,bottom,daySize,'left',500);
+}
 function dateBottomText(value,x,bottom,size,align,weight){
  ctx.save();ctx.font=weight+' '+size+'px Teko, Arial, sans-serif';ctx.textBaseline='alphabetic';ctx.textAlign=align;ctx.fillStyle='#536975';
  const metrics=ctx.measureText(value);ctx.fillText(value,x,bottom-(metrics.actualBoundingBoxDescent??0));ctx.restore();
@@ -456,15 +564,20 @@ function normalLayout(){
  const gap=compact?7:13,axisGap=compact?50:60,limit=cardLimit();
  const baseHeight=Math.max(8,Math.min((H/2-axisGap-24)/(compact?1:anniversaryScale),maxCardHeight(limit,gap),compact?360:300));
  const lift=compact?Math.min(28,H*.045,Math.max(0,H/2-axisGap-baseHeight-8)):0;
- const axisY=H/2-lift;
+ const baseAxisY=H/2-lift;
  const labelWidth=dateText('8888.88.88',0,0,23,'#344e5e','center',600,true);
  const railInset=dateArrowInset()+normalArrowWidth+5;
  const wanted=miniEnlargement*Math.min(66,axisGap+4,W*.14,H*.15);
  const widthFit=(W-2*railInset-labelWidth-17)/miniWidth;
  // Preserve the enlarged mascot's sizing budget independently of the timeline position.
  const maxHeight=baseHeight*(compact?1:anniversaryScale);
- const sizeGap=Math.min(axisY+axisGap,bottomIndicatorEdge()-17-maxHeight)
-  -Math.min(axisY-axisGap,maxHeight+5);
+ const sizeGap=Math.min(baseAxisY+axisGap,bottomIndicatorEdge()-17-maxHeight)
+  -Math.min(baseAxisY-axisGap,maxHeight+5);
+ const landscapeTablet=document.documentElement.classList.contains('tablet-device')&&matchMedia('(orientation: landscape)').matches;
+ const plannedLift=compact?(landscapeTablet?14:0):20;
+ const contentLift=Math.min(plannedLift,Math.max(0,baseAxisY-axisGap-maxHeight-4));
+ const axisY=baseAxisY-contentLift;
+ const lowerLift=compact?Math.max(0,12-contentLift):0;
  const miniSize=Math.max(0,Math.min(wanted,widthFit,
   (sizeGap-6)/(miniAbove+miniBelow),
   (sizeGap-normalArrowWidth/2-2)/miniAbove
@@ -484,18 +597,20 @@ function normalLayout(){
   return {g,top,bottom,...extent};
  });
  const centers=[0];for(let i=1;i<groups.length;i++)centers[i]=centers[i-1]+groups[i-1].after+groups[i].before+42;
- return normalCache={version:layoutVersion,list,W,H,span,groups,centers,axisY,axisGap,labelWidth,miniCenter,miniSize};
+ return normalCache={version:layoutVersion,list,W,H,span,groups,centers,baseAxisY,axisY,axisGap,contentLift,lowerLift,labelWidth,miniCenter,miniSize};
 }
 function drawNormal(){
- const layout=normalLayout(),{span,groups,centers,axisY,axisGap,labelWidth,miniCenter,miniSize}=layout;
+ const layout=normalLayout(),{span,groups,centers,baseAxisY,axisY,axisGap,contentLift,lowerLift,labelWidth,miniCenter,miniSize}=layout;
  const mid=span/2,origin=normalOffset(pos,layout),pagerY=bottomIndicatorEdge()-dotRadius;
  line(0,axisY,W,axisY,'#a4b6c1',1.25);
  for(let i=0;i<groups.length;i++){
   const {g,top,bottom,before,after}=groups[i],a=mid+centers[i]-origin;if(a+after<0||a-before>span)continue;
   const cx=a,cy=axisY,focus=i===Math.round(pos);
   drawPack(top,cx,cy-axisGap,{interactive:true,focus});
-  const lowerBottom=cy+axisGap+bottom.height;
-  const cardBottom=bottom.maxStart?Math.min(lowerBottom,pagerY-dotRadius-4):lowerBottom;
+  const lowerBottom=baseAxisY+axisGap+bottom.height;
+  const previousBottom=bottom.maxStart?Math.min(lowerBottom,pagerY-dotRadius-4):lowerBottom;
+  const lowerClearance=Math.max(0,previousBottom-bottom.height-baseAxisY-24);
+  const cardBottom=previousBottom-contentLift-Math.min(lowerLift,lowerClearance);
   drawPack(bottom,cx,cardBottom,{interactive:true,focus,pagerY});
   const date=g.date.replaceAll('-','.'),fs=23,width=labelWidth+22;
   ctx.fillStyle='#f6f9fa';ctx.fillRect(cx-width/2,cy-15,width,30);
@@ -513,9 +628,12 @@ function placeMini(center,bottom,size){
 function updateMiniMotion(){
  if(mini.hidden||!miniAnchor)return;
  let pose='idle';
- if(!reducedMotion&&miniDirection){
-  if(mode==='normal')pose=miniDirection>0?'right':'left';
-  else pose=(miniDirection>0)===(order==='origin')?'front':'back';
+ if(!reducedMotion){
+  if(miniWalkDirection)pose=miniWalkDirection>0?'right':'left';
+  else if(miniDirection){
+   if(mode==='normal')pose=miniDirection>0?'right':'left';
+   else pose=(miniDirection>0)===(order==='origin')?'front':'back';
+  }
  }
  const id=miniCharacter[pose];
  const [w,h,cx,top,feet]=miniPoseMetrics[miniCharacter.name][id-1];
@@ -533,7 +651,7 @@ function draw(){
  ctx.clearRect(0,0,W,H);hits=[];rowZones.length=0;usedRowArrows=0;
  const legend=$('#legend');
  if(list.length){if(mode==='3d')draw3();else drawNormal();legend.hidden=true}
- else{active=null;mini.hidden=true;timeControls.hidden=true;mini.removeAttribute('src');legend.textContent='条件に一致する記録がありません';legend.hidden=false}
+ else{active=null;desktopMiniX=null;stopMiniWalk();mini.hidden=true;timeControls.hidden=true;mini.removeAttribute('src');legend.textContent='条件に一致する記録がありません';legend.hidden=false}
  for(let i=usedRowArrows;i<rowArrows.length;i++)rowArrows[i].hidden=true;
 }
 const timeControls=$('#time-controls'),timeArrows=[...timeControls.querySelectorAll('.time-arrow')];
@@ -573,6 +691,7 @@ function stopTimeHold(snap=false){
  timeHold=null;
  if(hold.button.hasPointerCapture(hold.pointer))hold.button.releasePointerCapture(hold.pointer);
  if(snap&&hold.travel)snapTo(pos);
+ else if(snap&&mode==='3d'&&!compactDevice())requestDraw();
 }
 for(const button of timeArrows){
  button.addEventListener('pointerdown',e=>{
@@ -592,7 +711,7 @@ for(const button of timeArrows){
  button.addEventListener('click',e=>{if(e.detail===0&&$('#sheet').hidden&&!timeHold)snapTo(Math.round(target)+Number(button.dataset.timeDir))});
 }
 let lastFrame=0,draggingTime=false;
-function stopMotion(){stopTimeHold();miniDirection=0;updateMiniMotion();rowAnimations.clear();if(raf){cancelAnimationFrame(raf);raf=0}lastFrame=0}
+function stopMotion(){stopTimeHold();stopMiniWalk();miniDirection=0;updateMiniMotion();rowAnimations.clear();if(raf){cancelAnimationFrame(raf);raf=0}lastFrame=0}
 function requestDraw(){if(!raf)raf=requestAnimationFrame(frame)}
 function frame(now){
  raf=0;for(const [key,a] of rowAnimations)if(now-a.at>=a.duration)rowAnimations.delete(key);const dt=lastFrame?Math.min(50,now-lastFrame):16;lastFrame=now;
@@ -616,7 +735,9 @@ function snapTo(index){
  requestDraw();
 }
 function resize(){
- const r=stage.getBoundingClientRect();W=r.width;H=r.height;
+ const r=stage.getBoundingClientRect();
+ if(W!==r.width||H!==r.height){desktopMiniX=null;stopMiniWalk()}
+ W=r.width;H=r.height;
  if(W<1||H<1)return;
  const toggle=$('#settings-toggle').getBoundingClientRect();
  menuInset=toggle.width?Math.max(0,toggle.left-r.left):0;
@@ -629,7 +750,7 @@ function resize(){
 new ResizeObserver(resize).observe(stage);
 function setMode(m){
  if(!$('#sheet').hidden||!['3d','normal'].includes(m))return;
- stopMotion();pos=target=Math.round(pos);mode=m;cv.setAttribute('aria-label',m==='normal'?'NIKKE年表。縦横のスワイプで日付移動、カードを選択して詳細表示':'NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示');resetPages();invalidateLayout();expansion=1;
+ stopMotion();desktopMiniX=null;pos=target=Math.round(pos);mode=m;cv.setAttribute('aria-label',m==='normal'?'NIKKE年表。縦横のスワイプで日付移動、カードを選択して詳細表示':'NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示');resetPages();invalidateLayout();expansion=1;
  document.querySelectorAll('[data-mode]').forEach(b=>{b.classList.toggle('active',b.dataset.mode===m);b.setAttribute('aria-pressed',String(b.dataset.mode===m))});draw()
 }
 const settingsBar=$('.chronicle-bar'),settingsToggle=$('#settings-toggle');
