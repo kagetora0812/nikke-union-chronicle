@@ -91,9 +91,21 @@ const miniCharacters=[
  {name:'rapi',idle:5,left:3,right:4,front:1,back:2},
  {name:'anisu',idle:5,left:2,right:1,front:3,back:4},
  {name:'neon',idle:1,left:3,right:2,front:4,back:5},
+ {name:'marian',idle:1,left:4,right:5,front:2,back:3},
 ];
+// Source pixel measurements for poses 1–5: image width, height, body center, head top, foot line.
+// The body measurements exclude floating weapons and decorations.
+const miniPoseMetrics={
+ rapi:[[139,172,66,6,164],[137,172,67,7,163],[119,172,56,4,163],[126,172,58,4,162],[120,172,61,2,172]],
+ anisu:[[145,166,94,16,150],[145,159,54,12,143],[142,172,68,16,161],[145,138,62,14,122],[145,120,72,15,118]],
+ neon:[[145,131,88,2,129],[145,168,86,4,159],[145,171,64,1,165],[129,172,69,2,167],[137,172,53,4,153]],
+ marian:[[115,172,58,25,145],[107,172,54,23,145],[139,172,69,5,145],[117,172,59,24,146],[107,172,54,24,146]],
+};
 const miniCharacter=miniCharacters[Math.floor(Math.random()*miniCharacters.length)];
-let miniDirection=0;
+const miniBodyScale=.92;
+const miniMaxRight=Math.max(...Object.values(miniPoseMetrics).flat().map(([w,h,cx,top,feet])=>(w-cx)*miniBodyScale/(feet-top)));
+const miniMaxLeft=Math.max(...Object.values(miniPoseMetrics).flat().map(([w,h,cx,top,feet])=>cx*miniBodyScale/(feet-top)));
+let miniDirection=0,miniAnchor=null;
 const priority={event:0,story:1,collab:2,nikke:3,union:4,solo:5,coop:6,costume:7,rerun:8,arena:9,mini:10,update:11};
 const portrait=new Set(['nikke','costume','rerun']);
 const squareCards=new Set(['union','solo','coop','arena']);
@@ -156,7 +168,7 @@ function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.mi
  caption(label,y+h+th*.25,Math.max(6,Math.min(12,th*.24,usable/(label.length*.59))),'#60737e',400);
  caption(r.name,y+h+th*.67,Math.max(7,Math.min(19,th*.39)),'#273d49',700);ctx.restore();
  rr(x+.5,y+.5,w-1,ht-1,rad);ctx.lineWidth=1;ctx.strokeStyle='#a8c0cc';ctx.stroke();rr(x+edge*.48,y+edge*.48,w-edge*.96,ht-edge*.96,Math.max(1,rad-edge*.48));ctx.strokeStyle='#ffffffdb';ctx.stroke();ctx.restore();hits.push({x,y,w,h:ht,r})}
-const anniversaryScale=1.30,upperScale=.75;
+const anniversaryScale=1.30,upperScale=.8;
 function compactDevice(){return W<=1024||document.documentElement.classList.contains('tablet-device')||matchMedia('(pointer:coarse)').matches}
 function cardFactor(r){return (isAnniversary(r)&&!compactDevice()?anniversaryScale:1)*(mode==='3d'&&!compactDevice()&&['union','solo'].includes(r.cat)?1.10:1)}
 function cardLimit(){return Math.max(40,Math.min(W-12,showcaseWidth||W*.9))}
@@ -276,7 +288,8 @@ function draw3(){
  const topPad=Math.min(12,H*.025),between=Math.min(31,H*.065);
  const frontSpace=Math.max(16,frontBottom-topPad);
  const factor=compactDevice()?1:anniversaryScale;
- const height=Math.max(8,Math.min(460,maxCardHeight(limit,gap),(frontSpace-between)/((1+upperScale)*factor)));
+ // Use the former anniversary and secondary-row scale as a fixed baseline for every date.
+ const height=Math.max(8,Math.min(540,maxCardHeight(limit,gap),(frontSpace-between)/(factor+upperScale)));
  const metrics=depth=>{
   const p=project(depth),scale=Math.min(1,p.s);
   return {p,scale,span:limit*scale,spacing:gap*scale,bottom:frontBottom*scale};
@@ -316,7 +329,7 @@ function normalLayout(){
  if(normalCache?.version===layoutVersion&&normalCache.list===list&&normalCache.W===W&&normalCache.H===H)return normalCache;
  const span=W,cross=H;
  const gap=compactDevice()?7:13,axisGap=compactDevice()?50:60,limit=cardLimit();
- const baseHeight=Math.max(8,Math.min((H/2-axisGap-24)/(compactDevice()?1:anniversaryScale),maxCardHeight(limit,gap),420));
+ const baseHeight=Math.max(8,Math.min((H/2-axisGap-24)/(compactDevice()?1:anniversaryScale),maxCardHeight(limit,gap),compactDevice()?360:300));
  const groups=list.map(g=>{
   let a=g.core,b=g.extras;
   if(pairedGroup(g)){a=g.members.map(m=>m.r);b=[]}
@@ -349,19 +362,25 @@ function drawNormal(){
  placeMini(mid+labelWidth/2+7,cross/2,Math.min(60,axisGap,W*.14,H*.15));
 }
 function placeMini(x,bottom,size){
- mini.style.width=mini.style.height=size+'px';
- mini.style.transform='translate('+Math.min(x,W-size-4)+'px,'+(bottom-size)+'px)';
+ const center=clamp(x+size/2,miniMaxLeft*size+4,W-miniMaxRight*size-4);
+ miniAnchor={center,bottom,size};
  mini.hidden=false;
  updateMiniMotion();
 }
 function updateMiniMotion(){
- if(mini.hidden)return;
+ if(mini.hidden||!miniAnchor)return;
  let pose='idle';
  if(!reducedMotion&&miniDirection){
   if(mode==='normal')pose=miniDirection>0?'right':'left';
   else pose=(miniDirection>0)===(order==='origin')?'front':'back';
  }
- const src='./assets/mini/'+miniCharacter.name+miniCharacter[pose]+(reducedMotion?'-still':'')+'.webp';
+ const id=miniCharacter[pose];
+ const [w,h,cx,top,feet]=miniPoseMetrics[miniCharacter.name][id-1];
+ const {center,bottom,size}=miniAnchor,scale=miniBodyScale*size/(feet-top);
+ mini.style.width=w*scale+'px';
+ mini.style.height=h*scale+'px';
+ mini.style.transform='translate('+(center-cx*scale)+'px,'+(bottom-feet*scale)+'px)';
+ const src='./assets/mini/'+miniCharacter.name+id+(reducedMotion?'-still':'')+'.webp';
  if(mini.getAttribute('src')!==src)mini.src=src;
 }
 function draw(){
