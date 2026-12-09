@@ -394,7 +394,9 @@ function draw3(){
   const anchor=bottom-main.height-between,lifted=anchor+(1-expansion)*(upper.height+between);
   drawPack(upper,center,lifted,{opacity:expansion,focus:true,interactive:expansion>.9});
  }
- drawPack(main,center,bottom,{focus:true,interactive:true});
+ // Center a lower-only row within the usual two-row area without resizing its cards.
+ const mainBottom=upper.cards.length?bottom:bottom-Math.max(0,((height*(1+upperScale)+between)*m.scale-main.height)/2);
+ drawPack(main,center,mainBottom,{focus:true,interactive:true});
  if(compact){
   const reachesUpper=frontBottom-main.height/m.scale-between>bottomIndicatorEdge()-wanted*miniAbove;
   const deckWidth=(reachesUpper?Math.max(main.extent,upper.extent):main.extent)/m.scale;
