@@ -434,13 +434,22 @@ function draw3(){
   const p=project(depth),scale=Math.min(1,p.s);
   return {p,scale,span:limit*scale,spacing:gap*scale,bottom:frontBottom*scale};
  };
- // On smaller displays only the incoming group is visible during movement.
- const depthCount=compact?(pos!==target||timeHold?.travel||draggingTime?1:0):4;
+ // Anchor the previews to the full two-row stack, even on dates with one row.
+ const depthCount=compact?1:4,stackTop=frontBottom-height*(1+upperScale)-between;
+ const topRoom=Math.max(0,stackTop);
+ const firstPeek=Math.min(22,topRoom*(compact?1:.6));
+ const deeperStep=Math.min(22,(topRoom-firstPeek)/Math.max(1,depthCount-1));
+ const sideways=compact&&W<=600?0:Math.min(10,W*.008);
  for(let i=Math.min(list.length-1,nearest+depthCount);i>nearest;i--){
-  const depth=Math.max(.1,(i-pos)*1.6),behind=list[i],m=metrics(depth);
+  const distance=i-pos,depth=distance*1.6,behind=list[i],m=metrics(depth);
   const {core}=frontRows(behind);
   const pack=rowPack(behind,'core',core,height,m.span,m.spacing,false,m.scale);
-  drawPack(pack,m.p.x,m.bottom,{opacity:Math.max(.12,.43-depth*.065)});
+  const previewTop=Math.max(0,stackTop-firstPeek-Math.max(0,distance-1)*deeperStep);
+  const previewHeight=Math.max(...pack.cards.map(card=>card.total));
+  // Blend back into the incoming position as the next date approaches.
+  const reveal=clamp((distance-.5)*2,0,1);
+  const bottom=m.bottom+(previewTop+previewHeight-m.bottom)*reveal;
+  drawPack(pack,m.p.x+sideways*distance*reveal,bottom,{opacity:Math.max(.12,.43-depth*.065)});
  }
  const center=W/2,m=metrics((nearest-pos)*1.38),bottom=m.bottom;
  const {core,extras}=frontRows(g);
@@ -747,8 +756,7 @@ function draw(){
  for(let i=usedRowArrows;i<rowArrows.length;i++)rowArrows[i].hidden=true;
 }
 const timeControls=$('#time-controls'),timeArrows=[...timeControls.querySelectorAll('.time-arrow')];
-// Steps per second. Normal is calibrated to a typical desktop interval at the previous speed.
-const holdStepsPerSecond={normal:2,'3d':1300/440};
+const normalHoldDatesPerSecond=2,depthHoldDatesPerSecond=1300/440;
 let timeHold=null;
 function placeTimeArrows(anchorY,stackLeft){
  const normal=mode==='normal',inset=dateArrowInset(),width=normalArrowWidth;
@@ -772,8 +780,15 @@ function placeTimeArrows(anchorY,stackLeft){
 }
 function advanceTimeHold(now){
  const {direction,travel}=timeHold;
- const elapsed=Math.max(0,now-travel.at);
- pos=target=clamp(travel.start+direction*holdStepsPerSecond[mode]*elapsed/1000,0,list.length-1);
+ const elapsed=Math.max(0,now-travel.at)/1000;
+ if(mode==='normal'){
+  // A fixed distance per second keeps narrow and wide date groups moving at the same speed.
+  const layout=normalLayout();
+  pos=target=normalPosition(normalOffset(pos,layout)+direction*travel.speed*elapsed,layout);
+  travel.at=Math.max(travel.at,now);
+  return;
+ }
+ pos=target=clamp(travel.start+direction*depthHoldDatesPerSecond*elapsed,0,list.length-1);
 }
 function stopTimeHold(snap=false){
  if(!timeHold)return;
@@ -796,6 +811,7 @@ for(const button of timeArrows){
   hold.timer=setTimeout(()=>{
    if(timeHold!==hold)return;
    hold.travel={start:pos,at:performance.now()};
+   if(mode==='normal')hold.travel.speed=normalHoldDatesPerSecond*normalLayout().centers.at(-1)/Math.max(1,list.length-1);
    requestDraw();
   },300);
  });
