@@ -40,13 +40,28 @@ html.tablet-device .chronicle-bar[data-open] nav{display:flex}
 .sheet{position:fixed;inset:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px);width:100%;padding:77px 0 62px;display:grid;place-items:center;background:#f4f7f94d;backdrop-filter:blur(4px);border:0;box-shadow:none;overflow:auto;touch-action:pan-y pinch-zoom}.sheet[hidden]{display:none}.detail-inner{position:relative;width:var(--um-showcase-card-width);max-height:100%;overflow:auto;padding:12px 12px 24px;background:linear-gradient(145deg,#ffffffd9,#edf4f8b8);backdrop-filter:blur(5px);border:1px solid #c3d4de;border-radius:18px;box-shadow:0 18px 70px #536e8230,inset 0 0 0 3px #ffffffa8;animation:unfold .22s ease-out}.detail-inner canvas{width:100%;height:auto;max-height:52vh;object-fit:contain;border-radius:11px;margin-bottom:12px}.detail-inner #close{position:absolute;z-index:1;right:19px;top:19px;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:#fffffff0}.detail-inner h2,.detail-inner p,.detail-inner small,.detail-inner a{margin-left:10px;margin-right:10px}.detail-inner h2{margin-top:8px;margin-bottom:8px}.detail-inner p{font-size:13px}.sheet[hidden]{display:none}@keyframes unfold{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@media(max-width:600px){.sheet{padding:65px 0 57px}.detail-inner h2{font-size:22px}}@media(max-height:500px){.sheet{padding:10px 0}}
 .detail-inner canvas[hidden],#detail-pair[hidden]{display:none}#detail-pair{display:grid;grid-template-columns:529fr 428fr;gap:4px;align-items:start;margin-bottom:12px}#detail-pair img{display:block;width:100%;height:auto;border-radius:8px}@media(max-width:650px){#detail-pair{grid-template-columns:1fr;gap:8px}}
 #sheet{z-index:1300}@media(prefers-reduced-motion:reduce){.detail-inner{animation:none}}
-.time-arrow{position:absolute;z-index:1;display:grid;place-items:center;border:0;border-radius:8px;background:#f8fafbde;color:#58717e;touch-action:pinch-zoom;cursor:pointer;padding:0;opacity:.84}
-.time-arrow[hidden]{display:none}.time-arrow:focus-visible{outline:2px solid #527d94;outline-offset:1px}.time-arrow:active{background:#dbe6ed;opacity:1}.time-arrow:disabled{opacity:.25;cursor:default}
-.time-arrow svg{width:19px;height:19px;pointer-events:none}
-.time-arrow.inset{border-radius:50%;background:#d8e4eb9c;box-shadow:inset 0 0 0 1px #acbec99c}
-.time-arrow.inset:active{background:#bfd0dc}
+#time-controls,#row-arrow-layer{position:absolute;inset:0;pointer-events:none}
+#time-controls{z-index:1}
+.time-arrow,.row-arrow{position:absolute;display:grid;place-items:center;padding:0;color:#34596d}
+.time-arrow,.row-arrow,#time-controls.stacked{
+ border:1px solid #9ebdcd;
+ background:linear-gradient(153deg,#fff 0%,#f5fcffeb 30%,#c7e6f2ad 53%,#a1bed4b8 100%);
+ box-shadow:inset 0 0 0 1px #fffd,0 2px 4px #43697c21;
+}
+.time-arrow{pointer-events:auto;touch-action:pinch-zoom;cursor:pointer;border-radius:50%}
+.time-arrow:focus-visible{outline:2px solid #527d94;outline-offset:1px}
+.time-arrow:disabled{color:#58717e;opacity:.45;cursor:default}
+.time-arrow svg,.row-arrow svg{width:18px;height:18px;pointer-events:none}
+.time-arrow:active,.row-arrow.pressed{background:linear-gradient(153deg,#f8feff,#b6e9f7);color:#234c61}
+#time-controls.stacked{right:auto;bottom:auto;display:grid;grid-template-rows:repeat(2,minmax(0,1fr));border-radius:10px;overflow:hidden}
+#time-controls.stacked .time-arrow{position:relative;border:0;border-radius:0;background:none;box-shadow:none}
+#time-controls.stacked .time-arrow+.time-arrow{border-top:1px solid #a0bfcebd}
+#time-controls.stacked .time-arrow:active{background:#b6e9f7a8}
+#time-controls.stacked .time-arrow:focus-visible{outline-offset:-3px}
+.row-arrow{top:0;left:0;height:38px;border-radius:9px}
+#time-controls[hidden],.row-arrow[hidden]{display:none}
 #timeline-mini{position:absolute;top:0;left:0;object-fit:contain;object-position:center bottom;pointer-events:none;-webkit-user-select:none;user-select:none}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" alt="" draggable="false" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
@@ -88,7 +103,7 @@ try {
   artwork[id]=a;
  }
 }catch(error){console.warn('CHRONICLE artwork:',error)}
-const $=s=>document.querySelector(s),cv=$('#canvas'),ctx=cv.getContext('2d'),stage=$('#stage');let W,H,dpr,showcaseWidth=0,mode='3d',filter='all',yearFilter='all',order='latest',pos=0,target=0,hits=[],active=null,raf=0;
+const $=s=>document.querySelector(s),cv=$('#canvas'),ctx=cv.getContext('2d'),stage=$('#stage');let W,H,showcaseWidth=0,mode='3d',filter='all',yearFilter='all',order='latest',pos=0,target=0,hits=[],active=null,raf=0;
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mini=$('#timeline-mini');
@@ -166,7 +181,7 @@ function pic(r,x,y,w,h){
 }
 function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.min(13,th*.24)),edge=cardEdge(th);ctx.save();ctx.globalAlpha=opacity;
  const rr=(a,b,c,d,r)=>{ctx.beginPath();ctx.roundRect(a,b,c,d,r)};
- ctx.shadowColor='#526b802b';ctx.shadowBlur=focus?17:6;ctx.shadowOffsetY=focus?7:3;rr(x,y,w,ht,rad);let g=ctx.createLinearGradient(x,y,x+w,y+ht);g.addColorStop(0,'#ffffffd9');g.addColorStop(.43,'#e7f0f5b5');g.addColorStop(1,'#c4d5df91');ctx.fillStyle=g;ctx.fill();ctx.shadowColor='transparent';
+ ctx.shadowColor='#526b802b';ctx.shadowBlur=focus?17:6;ctx.shadowOffsetY=focus?7:3;rr(x,y,w,ht,rad);let g=ctx.createLinearGradient(x,y,x+w,y+ht);g.addColorStop(0,'#ffffffef');g.addColorStop(.42,'#ebf8ffc2');g.addColorStop(.59,'#dbedf6ad');g.addColorStop(1,'#b2cbdc99');ctx.fillStyle=g;ctx.fill();ctx.shadowColor='transparent';
  ctx.save();rr(x+edge,y+edge,w-edge*2,h-edge*2,Math.max(1,rad-edge));ctx.clip();pic(r,x+edge,y+edge,w-edge*2,h-edge*2);ctx.restore();
  // The same glass surface continues beneath the image. Every card has a caption.
  const label=cardLabel(r),cx=x+w/2,usable=Math.max(1,w-edge*2-6);
@@ -180,7 +195,7 @@ const anniversaryDates=new Set(rows.filter(r=>r.major&&['event','story','collab'
 function compactDevice(){return W<=1024||document.documentElement.classList.contains('tablet-device')||matchMedia('(pointer:coarse)').matches}
 function cardFactor(r){return isAnniversary(r)&&!compactDevice()?anniversaryScale:1}
 function cardLimit(){return Math.max(40,Math.min(W-12,showcaseWidth||W*.9))}
-function arrowWidth(){return W<=600?22:30}
+function arrowWidth(){return compactDevice()?32:30}
 let menuInset=0;
 
 function cardEdge(th){return Math.max(1,Math.min(4,th*.085))}
@@ -214,20 +229,51 @@ function geometry(r,height,scale,limit,gap){
  return {r,w,h,th,total:h+th};
 }
 const rowPages=new Map(),rowAnimations=new Map(),rowZones=[];
-let hoveredRow=null;
-function resetPages(){rowPages.clear();rowAnimations.clear();hoveredRow=null}
+const rowArrowLayer=$('#row-arrow-layer'),rowArrows=[];
+let usedRowArrows=0;
+function drawRowArrow(x,y,width,dir,key){
+ if(x+width<=0||x>=W||y+38<=0||y>=H)return;
+ const index=usedRowArrows++;
+ let el=rowArrows[index];
+ if(!el){
+  el=document.createElement('span');
+  el.className='row-arrow';
+  el.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg>';
+  rowArrows.push(el);
+  rowArrowLayer.append(el);
+ }
+ el.hidden=false;
+ el.style.width=width+'px';
+ el.style.transform='translate('+x+'px,'+y+'px)';
+ el.firstElementChild.style.transform=dir>0?'rotate(180deg)':'none';
+ el.classList.toggle('pressed',down?.action==='arrow'&&down.arrow.key===key&&down.arrow.dir===dir);
+}
+function resetPages(){rowPages.clear();rowAnimations.clear()}
 function keyFor(g,kind){return mode+':'+g.date+':'+kind}
 function rowPack(g,kind,items,height,limit,gap,allowPage=true,scale=1){
  const key=keyFor(g,kind);
  const dims=items.map(r=>geometry(r,height,scale,limit,gap));
  if(!dims.length)return {cards:[],width:0,height:0,start:0,maxStart:0,key,extent:0};
- // Stop at the last full window; a single forward action changes the start by one.
- let maxStart=dims.length-1,tail=dims[maxStart].w;
- while(maxStart>0&&tail+gap+dims[maxStart-1].w<=limit+.1){tail+=gap+dims[--maxStart].w}
+ // Keep the event and character pair together when it already fits.
+ const compact=compactDevice();
+ const fullWidth=dims.reduce((sum,d)=>sum+d.w,0)+gap*(dims.length-1);
+ const hasPager=compact&&(dims.length>2||fullWidth>limit+.1);
+ const pageLimit=hasPager?W-2*(menuInset+arrowWidth()+5):limit;
+ const visibleLimit=Math.min(limit,pageLimit);
+ const maxCards=compact?2:Infinity;
+ // Stop at the last full window; each forward action shifts by one card.
+ let maxStart=dims.length-1,tail=dims[maxStart].w,count=1;
+ while(maxStart>0&&count<maxCards&&tail+gap+dims[maxStart-1].w<=visibleLimit+.1){
+  tail+=gap+dims[--maxStart].w;count++;
+ }
  const start=allowPage?clamp(rowPages.get(key)||0,0,maxStart):0;
  const windowAt=(at)=>{
   let width=0;const cards=[];
-  for(let i=at;i<dims.length;i++){const d=dims[i];if(cards.length&&width+gap+d.w>limit+.1)break;cards.push(d);width+=d.w+(cards.length>1?gap:0)}
+  for(let i=at;i<dims.length&&cards.length<maxCards;i++){
+   const d=dims[i];
+   if(cards.length&&width+gap+d.w>visibleLimit+.1)break;
+   cards.push(d);width+=d.w+(cards.length>1?gap:0)
+  }
   return {cards,width};
  };
  const current=windowAt(start);
@@ -263,15 +309,13 @@ function drawPack(pack,cx,bottom,options={}){
  }else for(const {d,x} of current.values())card(d.r,x,bottom-d.total,d.w,d.h,d.th,focus,opacity);
  if(!interactive||!pack.maxStart)return;
  const y=bottom-pack.height/2,aw=arrowWidth(),extent=pack.extent;
- const reach=Math.max(0,Math.min(W/2-aw/2-2,extent/2+aw/2+3));
+ const reach=compactDevice()?Math.max(0,W/2-aw/2-menuInset):Math.max(0,Math.min(W/2-aw/2-2,extent/2+aw/2+3));
  const zone={x:cx-reach-aw/2-1,y:bottom-pack.height,w:reach*2+aw+2,h:pack.height+(mode==='normal'?22:0),pack};
  rowZones.push(zone);
  for(const dir of [-1,1]){
-  const ax=cx+dir*reach;
-  ctx.save();ctx.globalAlpha=hoveredRow===pack.key||compactDevice()?1:.88;
-  ctx.beginPath();ctx.roundRect(ax-aw/2,y-19,aw,38,8);ctx.fillStyle='#ffffffeb';ctx.fill();ctx.strokeStyle='#c0d0d9';ctx.stroke();
-  text(dir<0?'‹':'›',ax,y,25,'#476577','center',600);ctx.restore();
-  hits.push({x:ax-aw/2,y:y-22,w:aw,h:44,key:pack.key,dir});
+  const x=Math.round(cx+dir*reach-aw/2),top=Math.round(y-19);
+  drawRowArrow(x,top,aw,dir,pack.key);
+  hits.push({x,y:top-3,w:aw,h:44,key:pack.key,dir});
  }
  if(mode==='3d')return;
  const dy=bottom+10;
@@ -301,18 +345,22 @@ function project(depth){
 let expansion=1;
 function draw3(){
  const nearest=clamp(Math.round(pos),0,list.length-1),g=list[nearest];active=g;
- const limit=cardLimit(),gap=compactDevice()?7:13;
- const dateBottom=H-Math.min(30,H*.1),yearSize=Math.min(W*.13,H*.16,86),daySize=Math.min(W*.09,H*.12,60);
- const frontBottom=Math.max(30,dateBottom-yearSize*.76-16);
- const topPad=Math.min(12,H*.025),between=Math.min(31,H*.065);
- const frontSpace=Math.max(16,frontBottom-topPad);
- const height=Math.max(8,Math.min(540,maxCardHeight(limit,gap),(frontSpace-between)/(1+upperScale)));
+ const compact=compactDevice(),limit=cardLimit(),gap=compact?7:13;
+ const baseDateBottom=H-Math.min(30,H*.1),yearSize=Math.min(W*.13,H*.16,86),daySize=Math.min(W*.09,H*.12,60);
+ const baseFrontBottom=Math.max(30,baseDateBottom-yearSize*.76-16);
+ const topPad=Math.min(12,H*.025),baseGap=Math.min(31,H*.065);
+ const frontSpace=Math.max(16,baseFrontBottom-topPad);
+ const height=Math.max(8,Math.min(540,maxCardHeight(limit,gap),(frontSpace-baseGap)/(1+upperScale)));
+ const between=compact?Math.min(baseGap,22):baseGap;
+ const lift=compact?Math.min(32,H*.055,Math.max(0,frontSpace-between-height*(1+upperScale))):0;
+ const frontBottom=baseFrontBottom-lift,dateBottom=baseDateBottom-lift;
  const metrics=depth=>{
   const p=project(depth),scale=Math.min(1,p.s);
   return {p,scale,span:limit*scale,spacing:gap*scale,bottom:frontBottom*scale};
  };
- // Distant groups remain a subtle guide instead of competing with current cards.
- for(let i=Math.min(list.length-1,nearest+4);i>nearest;i--){
+ // On smaller displays only the incoming group is visible during movement.
+ const depthCount=compact?(pos!==target||heldDirection||draggingTime?1:0):4;
+ for(let i=Math.min(list.length-1,nearest+depthCount);i>nearest;i--){
   const depth=Math.max(.1,(i-pos)*1.6),behind=list[i],m=metrics(depth);
   const {core}=frontRows(behind);
   const pack=rowPack(behind,'core',core,height,m.span,m.spacing,false,m.scale);
@@ -334,7 +382,7 @@ function draw3(){
  dateBottomText(year,dateCenter-dateGap,dateBottom,yearSize,'right',600);
  dateBottomText(md,dateCenter+dateGap,dateBottom,daySize,'left',500);
  const size=Math.min(100,W*.14,H*.20);
- placeMini(dateCenter+dateGap+daySize*2.35+7,dateBottom,size,36);
+ placeMini(dateCenter+dateGap+daySize*2.35+7,dateBottom,size,36+(compact?menuInset:0));
  placeTimeArrows(frontBottom,dateBottom);
 
 }
@@ -349,9 +397,11 @@ function dateText(value,x,y,size,color,align='center',weight=600,measureOnly=fal
 }
 function normalLayout(){
  if(normalCache?.version===layoutVersion&&normalCache.list===list&&normalCache.W===W&&normalCache.H===H)return normalCache;
- const span=W,cross=H;
- const gap=compactDevice()?7:13,axisGap=compactDevice()?50:60,limit=cardLimit();
- const baseHeight=Math.max(8,Math.min((H/2-axisGap-24)/(compactDevice()?1:anniversaryScale),maxCardHeight(limit,gap),compactDevice()?360:300));
+ const span=W,compact=compactDevice();
+ const gap=compact?7:13,axisGap=compact?50:60,limit=cardLimit();
+ const baseHeight=Math.max(8,Math.min((H/2-axisGap-24)/(compact?1:anniversaryScale),maxCardHeight(limit,gap),compact?360:300));
+ const lift=compact?Math.min(28,H*.045,Math.max(0,H/2-axisGap-baseHeight-8)):0;
+ const axisY=H/2-lift;
  const groups=list.map(g=>{
   let a=g.core,b=g.extras;
   if(pairedGroup(g)){a=g.members.map(m=>m.r);b=[]}
@@ -365,14 +415,14 @@ function normalLayout(){
   return {g,top,bottom,...extent};
  });
  const centers=[0];for(let i=1;i<groups.length;i++)centers[i]=centers[i-1]+groups[i-1].after+groups[i].before+42;
- return normalCache={version:layoutVersion,list,W,H,span,cross,groups,centers,axisGap};
+ return normalCache={version:layoutVersion,list,W,H,span,groups,centers,axisGap,axisY};
 }
 function drawNormal(){
- const layout=normalLayout(),{span,cross,groups,centers,axisGap}=layout,mid=span/2,origin=normalOffset(pos,layout);
- line(0,cross/2,W,cross/2,'#a4b6c1',1.25);
+ const layout=normalLayout(),{span,groups,centers,axisGap,axisY}=layout,mid=span/2,origin=normalOffset(pos,layout);
+ line(0,axisY,W,axisY,'#a4b6c1',1.25);
  for(let i=0;i<groups.length;i++){
   const {g,top,bottom,before,after}=groups[i],a=mid+centers[i]-origin;if(a+after<0||a-before>span)continue;
-  const cx=a,cy=H/2,focus=i===Math.round(pos);
+  const cx=a,cy=axisY,focus=i===Math.round(pos);
   drawPack(top,cx,cy-axisGap,{interactive:true,focus});
   drawPack(bottom,cx,cy+axisGap+bottom.height,{interactive:true,focus});
   const date=g.date.replaceAll('-','.'),fs=23,width=dateText('8888.88.88',0,0,fs,'#344e5e','center',600,true)+22;
@@ -381,8 +431,8 @@ function drawNormal(){
  }
  active=list[clamp(Math.round(pos),0,list.length-1)];
  const labelWidth=dateText('8888.88.88',0,0,23,'#344e5e','center',600,true)+22;
- placeMini(mid+labelWidth/2+7,cross/2,Math.min(66,axisGap+4,W*.14,H*.15),40);
- placeTimeArrows();
+ placeMini(mid+labelWidth/2+7,axisY,Math.min(66,axisGap+4,W*.14,H*.15),40+menuInset);
+ placeTimeArrows(0,axisY);
 }
 function placeMini(x,bottom,size,reserve=0){
  const center=clamp(x+size/2,miniMaxLeft*size+4,W-miniMaxRight*size-reserve-4);
@@ -408,24 +458,34 @@ function updateMiniMotion(){
 }
 function draw(){
  if(!W||!H)return;
- ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);hits=[];rowZones.length=0;
+ ctx.setTransform(cv.width/W,0,0,cv.height/H,0,0);
+ ctx.imageSmoothingQuality=pos===target&&!heldDirection&&!draggingTime&&!rowAnimations.size?'high':'medium';
+ ctx.clearRect(0,0,W,H);hits=[];rowZones.length=0;usedRowArrows=0;
  const legend=$('#legend');
  if(list.length){if(mode==='3d')draw3();else drawNormal();legend.hidden=true}
- else{active=null;mini.hidden=true;timeArrows.forEach(b=>b.hidden=true);mini.removeAttribute('src');legend.textContent='条件に一致する記録がありません';legend.hidden=false}
-
+ else{active=null;mini.hidden=true;timeControls.hidden=true;mini.removeAttribute('src');legend.textContent='条件に一致する記録がありません';legend.hidden=false}
+ for(let i=usedRowArrows;i<rowArrows.length;i++)rowArrows[i].hidden=true;
 }
-const timeArrows=[...document.querySelectorAll('.time-arrow')];
+const timeControls=$('#time-controls'),timeArrows=[...timeControls.querySelectorAll('.time-arrow')];
+const holdSpeed=1.3;
 let timeHold=null,heldDirection=0;
-function placeTimeArrows(frontBottom=0,dateBottom=H/2){
- const normal=mode==='normal',width=normal?40:32,height=normal?40:Math.min(30,Math.max(18,(H-frontBottom-6)/2));
- const inset=normal&&!compactDevice()?clamp(W*.05,40,88):4;
- const right=normal?W-width-inset:Math.min(W-width-3,miniAnchor.center+miniMaxRight*miniAnchor.size+3);
- const middle=normal?H/2:clamp(dateBottom-miniAnchor.size*.42,frontBottom+height+2,H-height-2);
+function placeTimeArrows(frontBottom,dateBottom){
+ const normal=mode==='normal',compact=compactDevice();
+ const inset=compact?menuInset:clamp(W*.05,40,88);
+ const width=normal?40:34;
+ timeControls.hidden=false;
+ timeControls.classList.toggle('stacked',!normal);
+ if(normal)timeControls.style.cssText='';
+ else{
+  const height=Math.min(64,Math.max(36,(H-frontBottom)-7));
+  const x=Math.round(Math.min(W-width-(compact?inset:3),miniAnchor.center+miniMaxRight*miniAnchor.size+4));
+  const y=Math.round(clamp(dateBottom-height*.85,frontBottom+3,H-height-2));
+  timeControls.style.cssText='left:'+x+'px;top:'+y+'px;width:'+width+'px;height:'+height+'px';
+ }
  for(const button of timeArrows){
-  const dir=Number(button.dataset.timeDir),x=normal&&dir<0?inset:right,y=normal?middle-height/2:middle+(dir<0?-height:0);
-  button.hidden=false;
-  button.classList.toggle('inset',inset>4);
-  button.style.cssText='left:'+x+'px;top:'+y+'px;width:'+width+'px;height:'+height+'px';
+  const dir=Number(button.dataset.timeDir);
+  const x=Math.round(dir<0?inset:W-width-inset),y=Math.round(dateBottom-width/2);
+  button.style.cssText=normal?'left:'+x+'px;top:'+y+'px;width:'+width+'px;height:'+width+'px':'';
   button.querySelector('svg').style.transform='rotate('+(normal?(dir<0?0:180):(dir<0?90:-90))+'deg)';
   const unavailable=dir<0?pos<=0:pos>=list.length-1;
   // Keep the pressed button available until pointer capture is released.
@@ -460,8 +520,8 @@ function frame(now){
  if(heldDirection&&list.length){
   if(mode==='normal'){
    const layout=normalLayout(),speed=Math.max(220,Math.min(650,W*.60));
-   pos=normalPosition(normalOffset(pos,layout)+heldDirection*speed*dt/1000,layout);
-  }else pos=clamp(pos+heldDirection*dt/440,0,list.length-1);
+   pos=normalPosition(normalOffset(pos,layout)+heldDirection*speed*holdSpeed*dt/1000,layout);
+  }else pos=clamp(pos+heldDirection*holdSpeed*dt/440,0,list.length-1);
   target=pos;
  }else if(reducedMotion||draggingTime)pos=target;
  else if(mode==='normal'&&list.length){
@@ -479,7 +539,17 @@ function snapTo(index){
  target=clamp(Math.round(index),0,list.length-1);
  requestDraw();
 }
-function resize(){const r=stage.getBoundingClientRect();W=r.width;H=r.height;if(W<1||H<1)return;const toggle=$('#settings-toggle').getBoundingClientRect();menuInset=toggle.width?Math.max(0,toggle.left-r.left):0;showcaseWidth=$('#card-width-reference').getBoundingClientRect().width;dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);invalidateLayout();draw()}
+function resize(){
+ const r=stage.getBoundingClientRect();W=r.width;H=r.height;
+ if(W<1||H<1)return;
+ const toggle=$('#settings-toggle').getBoundingClientRect();
+ menuInset=toggle.width?Math.max(0,toggle.left-r.left):0;
+ showcaseWidth=$('#card-width-reference').getBoundingClientRect().width;
+ const resolutionCap=compactDevice()?Math.max(2,Math.min(3,Math.sqrt(3500000/(W*H)))):2;
+ const pixelRatio=Math.min(devicePixelRatio||1,resolutionCap);
+ cv.width=Math.round(W*pixelRatio);cv.height=Math.round(H*pixelRatio);
+ invalidateLayout();draw()
+}
 new ResizeObserver(resize).observe(stage);
 function setMode(m){
  if(!$('#sheet').hidden||!['3d','normal'].includes(m))return;
@@ -578,16 +648,16 @@ cv.addEventListener('pointerdown',e=>{
   const gesture=down;
   gesture.action='arrow';gesture.arrow=hit;gesture.point={x,y};
   gesture.timer=setTimeout(()=>repeatArrow(gesture),340);
+  requestDraw();
  }
 });
 cv.addEventListener('pointermove',e=>{
- if(e.pointerType==='mouse'&&!down){const {x,y}=localPoint(e),key=findZone(x,y)?.pack.key||null;if(hoveredRow!==key){hoveredRow=key;draw()}}
  if(!down||multiTouch||!pointers.has(e.pointerId)||!list.length)return;
  if(down.action==='cancel')return;
  if(down.action==='arrow'){
   down.point=localPoint(e);
   const arrow=heldArrow(down);
-  if(!arrow||!containsPoint(arrow,down.point.x,down.point.y)){clearTimeout(down.timer);down.action='cancel'}
+  if(!arrow||!containsPoint(arrow,down.point.x,down.point.y)){clearTimeout(down.timer);down.action='cancel';requestDraw()}
   return;
  }
  const dx=e.clientX-down.x,dy=e.clientY-down.y;
@@ -603,12 +673,12 @@ cv.addEventListener('pointermove',e=>{
  target=clamp(raw,Math.max(0,down.anchor-1),Math.min(list.length-1,down.anchor+1));
  requestDraw();
 });
-cv.addEventListener('pointerleave',()=>{if(hoveredRow){hoveredRow=null;draw()}});
 function release(e){
  if(!pointers.delete(e.pointerId))return;
  if(multiTouch){if(!pointers.size){multiTouch=false;snapTo(pos)}clearGesture();return}
  if(!down)return;
  const gesture=down;clearGesture();
+ if(gesture.action==='arrow'||gesture.action==='cancel')requestDraw();
  if(e.type!=='pointerup'){snapTo(pos);return}
  if(gesture.action==='cancel')return;
  if(gesture.action==='arrow'){
