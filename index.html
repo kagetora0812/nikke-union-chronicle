@@ -19,6 +19,7 @@ html.chronicle-desktop{--um-nav-footer-space:0px}html.chronicle-desktop .um-shar
 .chronicle-bar button:hover:not(.active){background:#c6d7e18a}
 .chronicle-bar button:focus-visible,.chronicle-bar select:focus-visible{outline:2px solid #527d94;outline-offset:2px}
 #stage{flex:1;min-height:0;position:relative;overflow:hidden;touch-action:pinch-zoom;cursor:grab;background:radial-gradient(ellipse at 50% 25%,white 0%,#f5f8fa 65%,#edf2f5 100%)}
+#canvas,#detail-art,#detail-pair img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 #stage:active{cursor:grabbing}#canvas{width:100%;height:100%;display:block}
 /* The same responsive width token used by MARKET and CREATOR. */
 #card-width-reference{position:absolute;top:0;left:0;width:var(--um-showcase-card-width);height:0;visibility:hidden;pointer-events:none}
@@ -38,10 +39,10 @@ html.tablet-device .chronicle-bar[data-open] nav{display:flex}
 @media(max-width:600px){.chronicle-bar button,.chronicle-bar select{font-size:12px;padding:5px;min-height:32px}.chronicle-bar select{max-width:112px}}
 @media(max-height:500px){.chronicle-bar,html.tablet-device .chronicle-bar{margin-top:5px;margin-bottom:2px}.chronicle-bar nav{padding:3px 6px}.chronicle-bar button.settings-toggle{height:34px;min-height:34px;width:34px}.chronicle-bar button,.chronicle-bar select{min-height:27px;padding:3px 7px}}
 
-.sheet{position:fixed;inset:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px);width:100%;padding:77px 0 62px;display:grid;place-items:center;background:#f4f7f94d;backdrop-filter:blur(4px);border:0;box-shadow:none;overflow:auto;touch-action:pan-y}.sheet[hidden]{display:none}.detail-inner{position:relative;width:var(--um-showcase-card-width);max-height:100%;overflow:auto;padding:12px 12px 24px;background:linear-gradient(145deg,#ffffffd9,#edf4f8b8);backdrop-filter:blur(5px);border:1px solid #c3d4de;border-radius:18px;box-shadow:0 18px 70px #536e8230,inset 0 0 0 3px #ffffffa8;animation:unfold .22s ease-out}.detail-inner canvas{width:100%;height:auto;max-height:52vh;object-fit:contain;border-radius:11px;margin-bottom:12px}.detail-inner #close{position:absolute;z-index:1;right:19px;top:19px;border-radius:50%;background:#fffffff0;font-size:20px;line-height:1}.detail-inner h2,.detail-inner p,.detail-inner small,.detail-inner a{margin-left:10px;margin-right:10px}.detail-inner h2{margin-top:8px;margin-bottom:8px}.detail-inner p{font-size:13px}.sheet[hidden]{display:none}@keyframes unfold{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@media(max-width:600px){.sheet{padding:65px 0 57px}.detail-inner h2{font-size:22px}}@media(max-height:500px){.sheet{padding:10px 0}}
+.sheet{position:fixed;inset:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px);width:100%;padding:77px 0 62px;display:grid;place-items:center;background:#f4f7f94d;backdrop-filter:blur(4px);border:0;box-shadow:none;overflow:auto;touch-action:pan-y pinch-zoom}.sheet[hidden]{display:none}.detail-inner{position:relative;width:var(--um-showcase-card-width);max-height:100%;overflow:auto;padding:12px 12px 24px;background:linear-gradient(145deg,#ffffffd9,#edf4f8b8);backdrop-filter:blur(5px);border:1px solid #c3d4de;border-radius:18px;box-shadow:0 18px 70px #536e8230,inset 0 0 0 3px #ffffffa8;animation:unfold .22s ease-out}.detail-inner canvas{width:100%;height:auto;max-height:52vh;object-fit:contain;border-radius:11px;margin-bottom:12px}.detail-inner #close{position:absolute;z-index:1;right:19px;top:19px;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:#fffffff0}.detail-inner h2,.detail-inner p,.detail-inner small,.detail-inner a{margin-left:10px;margin-right:10px}.detail-inner h2{margin-top:8px;margin-bottom:8px}.detail-inner p{font-size:13px}.sheet[hidden]{display:none}@keyframes unfold{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@media(max-width:600px){.sheet{padding:65px 0 57px}.detail-inner h2{font-size:22px}}@media(max-height:500px){.sheet{padding:10px 0}}
 .detail-inner canvas[hidden],#detail-pair[hidden]{display:none}#detail-pair{display:grid;grid-template-columns:529fr 428fr;gap:4px;align-items:start;margin-bottom:12px}#detail-pair img{display:block;width:100%;height:auto;border-radius:8px}@media(max-width:650px){#detail-pair{grid-template-columns:1fr;gap:8px}}
 #sheet{z-index:1300}@media(prefers-reduced-motion:reduce){.detail-inner{animation:none}}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><script>(()=>{const ua=navigator.userAgent||'',phone=/iPhone|iPod|Windows Phone|Android.*Mobile/i.test(ua)||navigator.userAgentData?.mobile===true;document.documentElement.classList.toggle('chronicle-desktop',!phone&&!document.documentElement.classList.contains('tablet-device'));})();</script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" aria-label="閉じる">×</button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><p><span id="detail-info"></span></p><p id="detail-sameday" hidden><label for="detail-select">同日の記録　</label><select id="detail-select" style="max-width:100%;margin-top:5px"></select></p><div id="detail-sources" hidden></div><p style="font-size:10px;color:#777">© PROXIMA BETA PTE. LTD. / SHIFT UP CORP.　非公式ファンアーカイブ</p></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><script>(()=>{const ua=navigator.userAgent||'',phone=/iPhone|iPod|Windows Phone|Android.*Mobile/i.test(ua)||navigator.userAgentData?.mobile===true;document.documentElement.classList.toggle('chronicle-desktop',!phone&&!document.documentElement.classList.contains('tablet-device'));})();</script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><p><span id="detail-info"></span></p><p id="detail-sameday" hidden><label for="detail-select">同日の記録　</label><select id="detail-select" style="max-width:100%;margin-top:5px"></select></p><div id="detail-sources" hidden></div><p style="font-size:10px;color:#777">© PROXIMA BETA PTE. LTD. / SHIFT UP CORP.　非公式ファンアーカイブ</p></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
@@ -192,7 +193,7 @@ function rowPack(g,kind,items,height,limit,gap,allowPage=true,scale=1){
  if(allowPage&&dims.reduce((sum,d)=>sum+d.w,0)+gap*Math.max(0,dims.length-1)>limit+.1){
   limit=pagingLimit(limit);dims=items.map(r=>geometry(r,height,limit,scale));
  }
- if(!dims.length)return {cards:[],width:0,height:0,start:0,end:0,count:0,maxStart:0,key,extent:0};
+ if(!dims.length)return {cards:[],width:0,height:0,start:0,maxStart:0,key,extent:0};
  // Stop at the last full window; a single forward action changes the start by one.
  let maxStart=dims.length-1,tail=dims[maxStart].w;
  while(maxStart>0&&tail+gap+dims[maxStart-1].w<=limit+.1){tail+=gap+dims[--maxStart].w}
@@ -204,24 +205,29 @@ function rowPack(g,kind,items,height,limit,gap,allowPage=true,scale=1){
  };
  const current=windowAt(start);
  // Keep date spacing and row height fixed as a carousel moves.
- let extent=current.width;
- for(let i=0;i<=maxStart;i++)extent=Math.max(extent,windowAt(i).width);
- return {...current,height:Math.max(...dims.map(d=>d.total)),start,end:start+current.cards.length,count:dims.length,maxStart,key,gap,items,baseHeight:height,limit,scale,extent,windowAt};
+ const extent=maxStart?limit:current.width;
+ return {...current,height:Math.max(...dims.map(d=>d.total)),start,maxStart,key,gap,limit,extent,windowAt};
 }
-function pageTo(zone,next,direction){
- const {pack}=zone,start=clamp(next,0,pack.maxStart);if(start===pack.start)return;
- if(!reducedMotion)rowAnimations.set(pack.key,{old:pack.windowAt(pack.start),dir:direction||Math.sign(start-pack.start),at:performance.now()});
- rowPages.set(pack.key,start);invalidateLayout();requestDraw();
+function pageTo(zone,start,direction=Math.sign(start-zone.pack.start),duration=200){
+ const {pack}=zone;
+ if(start===pack.start)return;
+ if(!reducedMotion)rowAnimations.set(pack.key,{old:pack.windowAt(pack.start),dir:direction,at:performance.now(),duration});
+ rowPages.set(pack.key,start);
+ Object.assign(pack,pack.windowAt(start),{start});
+ requestDraw();
 }
-function pageBy(zone,direction){const n=zone.pack.maxStart+1;pageTo(zone,(zone.pack.start+direction+n)%n,direction)}
+function pageBy(zone,direction,duration){
+ const n=zone.pack.maxStart+1;
+ pageTo(zone,(zone.pack.start+direction+n)%n,direction,duration);
+}
 function drawPack(pack,cx,bottom,options={}){
  if(!pack.cards.length)return;
- const {opacity=1,focus=false,group,kind,interactive=false}=options;
+ const {opacity=1,focus=false,interactive=false}=options;
  const animation=interactive?rowAnimations.get(pack.key):null;
  const positions=row=>{let x=cx-row.width/2;const points=new Map();for(const d of row.cards){points.set(d.r.id,{d,x});x+=d.w+pack.gap}return points};
  const current=positions(pack);
  if(animation){
-  const t=clamp((performance.now()-animation.at)/200,0,1),e=1-Math.pow(1-t,3),old=positions(animation.old),travel=Math.min(100,pack.limit*.27);
+  const t=clamp((performance.now()-animation.at)/animation.duration,0,1),e=1-Math.pow(1-t,3),old=positions(animation.old),travel=Math.min(100,pack.limit*.27);
   if(t>=1)rowAnimations.delete(pack.key);
   ctx.save();ctx.beginPath();ctx.rect(cx-pack.limit/2,bottom-pack.height-20,pack.limit,pack.height+40);ctx.clip();
   for(const [id,p] of old)if(!current.has(id)){const d=p.d;card(d.r,p.x-animation.dir*travel*e,bottom-d.total,d.w,d.h,d.th,focus,opacity*(1-e));hits.pop()}
@@ -230,26 +236,21 @@ function drawPack(pack,cx,bottom,options={}){
  }else for(const {d,x} of current.values())card(d.r,x,bottom-d.total,d.w,d.h,d.th,focus,opacity);
  if(!interactive||!pack.maxStart)return;
  const y=bottom-pack.height/2,aw=arrowWidth(),extent=pack.extent;
- const zone={x:cx-extent/2-aw-4,y:bottom-pack.height,w:extent+2*(aw+4),h:pack.height+22,pack,group,kind};
+ const zone={x:cx-extent/2-aw-4,y:bottom-pack.height,w:extent+2*(aw+4),h:pack.height+(mode==='normal'?22:0),pack};
  rowZones.push(zone);
  for(const dir of [-1,1]){
   const ax=cx+dir*(extent/2+aw/2+3);
   ctx.save();ctx.globalAlpha=hoveredRow===pack.key||compactDevice()?1:.88;
   ctx.beginPath();ctx.roundRect(ax-aw/2,y-19,aw,38,8);ctx.fillStyle='#ffffffeb';ctx.fill();ctx.strokeStyle='#c0d0d9';ctx.stroke();
   text(dir<0?'‹':'›',ax,y,25,'#476577','center',600);ctx.restore();
-  hits.push({x:ax-aw/2,y:y-22,w:aw,h:44,page:()=>pageBy(zone,dir)});
+  hits.push({x:ax-aw/2,y:y-22,w:aw,h:44,key:pack.key,dir});
  }
+ if(mode==='3d')return;
  const dy=bottom+10;
- if(mode==='3d'){
-  const label=(pack.start+1)+(pack.end>pack.start+1?'–'+pack.end:'')+' / '+pack.count;
-  text(label,cx,dy,12,'#435965','center',600,'Noto Sans JP, sans-serif');return;
- }
  // Normal view uses MARKET's round dots, not an elongated active pill.
  const count=pack.maxStart+1,cap=Math.max(3,Math.min(19,Math.floor((Math.min(W,pack.limit)-12)/23)));
  let indices=count<=cap?Array.from({length:count},(_,i)=>i):[0,...Array.from({length:cap-2},(_,i)=>clamp(pack.start-Math.floor((cap-2)/2),1,count-cap+1)+i),count-1];
  indices=[...new Set(indices)].sort((a,b)=>a-b);
- // A narrow, dedicated swipe strip under the group separates paging from timeline movement.
- zone.pager={x:cx-extent/2,y:dy-11,w:extent,h:22};
  const step=23;let dx=cx-(indices.length-1)*step/2;
  for(const idx of indices){
   ctx.save();ctx.globalAlpha=idx===pack.start?1:.45;ctx.beginPath();ctx.arc(dx,dy,3.5,0,Math.PI*2);ctx.fillStyle=idx===pack.start?'#193c53':'#435965';ctx.fill();ctx.restore();
@@ -304,9 +305,9 @@ function draw3(){
  const upper=rowPack(g,'extra',m.extras,extraH,upperLimit,gap);
  if(expansion>.001&&upper.cards.length){
   const anchor=bottom-main.height-between,lifted=anchor+(1-expansion)*(upper.height+between);
-  drawPack(upper,center,lifted,{opacity:expansion,focus:true,group:g,kind:'extra',interactive:expansion>.9});
+  drawPack(upper,center,lifted,{opacity:expansion,focus:true,interactive:expansion>.9});
  }
- drawPack(main,center,bottom,{focus:true,group:g,kind:'core',interactive:true});
+ drawPack(main,center,bottom,{focus:true,interactive:true});
  const year=g.date.slice(0,4),md=g.date.slice(5).replace('-','.');
  line(center-9,dateBottom-daySize*.34,center+9,dateBottom-daySize*.34,'#90a9b9',1.5);
  dateBottomText(year,center-17,dateBottom,yearSize,'right',600);
@@ -344,8 +345,8 @@ function drawNormal(){
  for(let i=0;i<groups.length;i++){
   const {g,top,bottom,before,after}=groups[i],a=mid+centers[i]-origin;if(a+after<0||a-before>span)continue;
   const cx=a,cy=H/2,focus=i===Math.round(pos);
-  drawPack(top,cx,cy-axisGap,{group:g,kind:'normalTop',interactive:true,focus});
-  drawPack(bottom,cx,cy+axisGap+bottom.height,{group:g,kind:'normalBottom',interactive:true,focus});
+  drawPack(top,cx,cy-axisGap,{interactive:true,focus});
+  drawPack(bottom,cx,cy+axisGap+bottom.height,{interactive:true,focus});
   const date=g.date.replaceAll('-','.'),fs=23,width=dateText(date,0,0,fs,'#344e5e','center',600,true)+22;
   ctx.fillStyle='#f6f9fa';ctx.fillRect(cx-width/2,cy-15,width,30);
   dateText(date,cx,cy,fs,'#344e5e');
@@ -360,47 +361,32 @@ function draw(){
  else{active=null;legend.textContent='条件に一致する記録がありません';legend.hidden=false}
 
 }
-let snapTimer=0,lastFrame=0,draggingTime=false,fling=null;
-function stopMotion(){fling=null;if(pendingNormalLayout){pendingNormalLayout=false;invalidateLayout()}rowAnimations.clear();if(raf){cancelAnimationFrame(raf);raf=0}clearTimeout(snapTimer);snapTimer=0;lastFrame=0}
+let lastFrame=0,draggingTime=false;
+function stopMotion(){if(pendingNormalLayout){pendingNormalLayout=false;invalidateLayout()}rowAnimations.clear();if(raf){cancelAnimationFrame(raf);raf=0}lastFrame=0}
 function requestDraw(){if(!raf)raf=requestAnimationFrame(frame)}
 function frame(now){
- raf=0;for(const [key,a] of rowAnimations)if(now-a.at>=200)rowAnimations.delete(key);const dt=lastFrame?Math.min(50,now-lastFrame):16;lastFrame=now;
+ raf=0;for(const [key,a] of rowAnimations)if(now-a.at>=a.duration)rowAnimations.delete(key);const dt=lastFrame?Math.min(50,now-lastFrame):16;lastFrame=now;
  if(reducedMotion||draggingTime)pos=target;
- else if(fling){
-  const t=clamp((now-fling.started)/fling.duration,0,1),e=1-Math.pow(1-t,3);
-  pos=mode==='normal'?normalPosition(fling.from+(fling.to-fling.from)*e):fling.from+(fling.to-fling.from)*e;
-  if(t>=1){pos=target;fling=null}
- }else if(mode==='normal'&&list.length){
+ else if(mode==='normal'&&list.length){
   const layout=normalLayout(),from=normalOffset(pos,layout),to=normalOffset(target,layout);
   pos=Math.abs(to-from)<.45?target:normalPosition(from+(to-from)*(1-Math.exp(-dt/38)),layout);
  }else{pos+=(target-pos)*(1-Math.exp(-dt/47));if(Math.abs(target-pos)<.012)pos=target}
- const want=mode==='3d'&&!draggingTime&&!snapTimer&&pos===target?1:0;
+ const want=mode==='3d'&&!draggingTime&&pos===target?1:0;
  expansion=reducedMotion?want:expansion+(want-expansion)*(1-Math.exp(-dt/(want?55:32)));
  if(Math.abs(expansion-want)<.015)expansion=want;
  if(pendingNormalLayout&&!draggingTime&&pos===target){pendingNormalLayout=false;invalidateLayout()}
  draw();if(pos!==target||expansion!==want||rowAnimations.size)requestDraw();else lastFrame=0;
 }
-function go(p,snap=true){
- if(!$('#sheet').hidden||!list.length)return;fling=null;target=clamp(p,0,list.length-1);clearTimeout(snapTimer);snapTimer=0;
- if(snap){target=Math.round(target)}else if(mode==='3d'&&!draggingTime){snapTimer=setTimeout(()=>{snapTimer=0;go(target)},95)}
- requestDraw()
-}
-function flingTo(speed){
- const magnitude=Math.abs(speed);
- if(magnitude<.65||!list.length){go(target,mode==='3d');return}
- const count=Math.min(32,Math.max(1,Math.pow(magnitude/.9,1.6)*2));
- pos=target;
- const next=clamp(Math.round(pos+Math.sign(speed)*count),0,list.length-1);
- if(next===pos||reducedMotion){go(next);return}
- clearTimeout(snapTimer);snapTimer=0;target=next;
- fling={started:performance.now(),duration:Math.min(460,260+count*6),from:mode==='normal'?normalOffset(pos):pos,to:mode==='normal'?normalOffset(next):next};
+function snapTo(index){
+ if(!list.length)return;
+ target=clamp(Math.round(index),0,list.length-1);
  requestDraw();
 }
 function resize(){const r=stage.getBoundingClientRect();W=r.width;H=r.height;if(W<1||H<1)return;showcaseWidth=$('#card-width-reference').getBoundingClientRect().width;dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);invalidateLayout();draw()}
 new ResizeObserver(resize).observe(stage);
 function setMode(m){
  if(!$('#sheet').hidden||!['3d','normal'].includes(m))return;
- stopMotion();pos=target=Math.round(pos);mode=m;cv.setAttribute('aria-label',m==='normal'?'NIKKE年表。横スクロールで日付移動、カードを選択して詳細表示':'NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示');resetPages();invalidateLayout();expansion=1;
+ stopMotion();pos=target=Math.round(pos);mode=m;cv.setAttribute('aria-label',m==='normal'?'NIKKE年表。縦横のスワイプで日付移動、カードを選択して詳細表示':'NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示');resetPages();invalidateLayout();expansion=1;
  document.querySelectorAll('[data-mode]').forEach(b=>{b.classList.toggle('active',b.dataset.mode===m);b.setAttribute('aria-pressed',String(b.dataset.mode===m))});draw()
 }
 const settingsBar=$('.chronicle-bar'),settingsToggle=$('#settings-toggle');
@@ -460,88 +446,123 @@ function normalPosition(offset,layout=normalLayout()){
 }
 let down=null,pointers=new Set(),multiTouch=false;
 function localPoint(e){const b=cv.getBoundingClientRect();return {x:e.clientX-b.left,y:e.clientY-b.top}}
-function findZone(x,y){return rowZones.slice().reverse().find(z=>x>=z.x&&x<=z.x+z.w&&y>=z.y&&y<=z.y+z.h)}
-function findPagerZone(x,y){return rowZones.slice().reverse().find(z=>{const p=z.pager;return p&&x>=p.x&&x<=p.x+p.w&&y>=p.y&&y<=p.y+p.h})}
-function eventTime(e){return Number.isFinite(e.timeStamp)?e.timeStamp:performance.now()}
-function sampleMotion(d,e){
- const t=eventTime(e);d.samples.push({x:e.clientX,y:e.clientY,t});
- while(d.samples.length>2&&t-d.samples[1].t>110)d.samples.shift();
+function containsPoint(rect,x,y){return x>=rect.x&&x<=rect.x+rect.w&&y>=rect.y&&y<=rect.y+rect.h}
+function findZone(x,y){return rowZones.findLast(zone=>containsPoint(zone,x,y))}
+function hitAt(x,y){return hits.findLast(hit=>containsPoint(hit,x,y))}
+function heldArrow(gesture){
+ return hits.find(hit=>hit.dir===gesture.arrow.dir&&hit.key===gesture.arrow.key);
 }
-function releaseSpeed(d,e){
- const t=eventTime(e),key=d.axis==='x'?'x':'y';
- const last=d.samples.at(-1);
- if(!last||t-last.t>120)return 0;
- sampleMotion(d,e);
- // A finger held still before lifting must not accidentally start a fling.
- const end=d.samples.at(-1),first=d.samples.find(s=>end.t-s.t<=140&&end.t-s.t>=16);
- if(!first)return 0;
- return clamp((first[key]-end[key])/(end.t-first.t),-7,7);
+function arrowZone(gesture){return rowZones.find(z=>z.pack.key===gesture.arrow.key)}
+function repeatArrow(gesture){
+ if(down!==gesture)return;
+ const arrow=heldArrow(gesture),zone=arrowZone(gesture);
+ if(!arrow||!zone||!containsPoint(arrow,gesture.point.x,gesture.point.y)){gesture.action='cancel';return}
+ gesture.repeated=true;
+ pageBy(zone,arrow.dir,110);
+ gesture.timer=setTimeout(()=>repeatArrow(gesture),120);
 }
+function clearGesture(){
+ if(down)clearTimeout(down.timer);
+ down=null;draggingTime=false;
+}
+for(const event of ['contextmenu','dragstart'])stage.addEventListener(event,e=>{
+ if(e.target.matches('#canvas,#detail-art,#detail-pair img'))e.preventDefault();
+});
 cv.addEventListener('pointerdown',e=>{
  if(!$('#sheet').hidden||!list.length||(e.pointerType==='mouse'&&e.button!==0))return;
  cv.setPointerCapture(e.pointerId);pointers.add(e.pointerId);
- if(pointers.size>1){multiTouch=true;down=null;draggingTime=false;stopMotion();target=pos;return}
- const moving=Boolean(fling)||Math.abs(target-pos)>.12;
- stopMotion();target=pos;
+ if(pointers.size>1){multiTouch=true;clearGesture();stopMotion();target=pos;return}
+ const moving=target!==pos;
+ if(moving){stopMotion();target=pos}
  const {x,y}=localPoint(e);
- // Normal view reserves only the narrow strip below a group for card paging.
- // 3D uses the full row for horizontal paging and vertical swipes for time.
- down={x:e.clientX,y:e.clientY,p:pos,moved:false,axis:null,action:null,zone:mode==='3d'?findZone(x,y):findPagerZone(x,y),stopOnly:moving,samples:[]};
- sampleMotion(down,e);
+ down={x:e.clientX,y:e.clientY,p:pos,anchor:Math.round(pos),axis:null,action:null,zone:findZone(x,y),stopOnly:moving};
+ const hit=hitAt(x,y);
+ if(hit?.dir&&!moving){
+  const gesture=down;
+  gesture.action='arrow';gesture.arrow=hit;gesture.point={x,y};
+  gesture.timer=setTimeout(()=>repeatArrow(gesture),340);
+ }
 });
 cv.addEventListener('pointermove',e=>{
  if(e.pointerType==='mouse'&&!down){const {x,y}=localPoint(e),key=findZone(x,y)?.pack.key||null;if(hoveredRow!==key){hoveredRow=key;draw()}}
  if(!down||multiTouch||!pointers.has(e.pointerId)||!list.length)return;
+ if(down.action==='cancel')return;
+ if(down.action==='arrow'){
+  down.point=localPoint(e);
+  const arrow=heldArrow(down);
+  if(!arrow||!containsPoint(arrow,down.point.x,down.point.y)){clearTimeout(down.timer);down.action='cancel'}
+  return;
+ }
  const dx=e.clientX-down.x,dy=e.clientY-down.y;
- sampleMotion(down,e);
  if(!down.axis&&Math.hypot(dx,dy)>8){
-  down.moved=true;down.axis=Math.abs(dx)>Math.abs(dy)?'x':'y';
-  down.action=mode==='normal'?(down.axis==='x'?(down.zone?'cards':'time'):'none'):down.axis==='y'?'time':down.zone?'cards':'none';
+  down.axis=Math.abs(dx)>Math.abs(dy)?'x':'y';
+  if(down.axis==='x'&&down.zone)down.action='cards';
+  else if(mode==='normal'||down.axis==='y')down.action='time';
  }
  if(down.action!=='time')return;
  draggingTime=true;
- if(mode==='normal')go(normalPosition(normalOffset(down.p)-dx),false);
- else go(down.p-dy/75,false);
+ const delta=down.axis==='x'?dx:dy;
+ const raw=mode==='normal'?normalPosition(normalOffset(down.p)-delta):down.p-delta/75;
+ target=clamp(raw,Math.max(0,down.anchor-1),Math.min(list.length-1,down.anchor+1));
+ requestDraw();
 });
 cv.addEventListener('pointerleave',()=>{if(hoveredRow){hoveredRow=null;draw()}});
 function release(e){
- pointers.delete(e.pointerId);
- if(multiTouch){if(!pointers.size)multiTouch=false;down=null;draggingTime=false;return}
+ if(!pointers.delete(e.pointerId))return;
+ if(multiTouch){if(!pointers.size){multiTouch=false;snapTo(pos)}clearGesture();return}
  if(!down)return;
- const gesture=down;down=null;draggingTime=false;
- if(e.type!=='pointerup'){go(target,mode==='3d');return}
- if(!gesture.moved){
-  if(gesture.stopOnly){go(target,mode==='3d');return}
-  const {x,y}=localPoint(e),hit=hits.slice().reverse().find(h=>x>=h.x&&x<=h.x+h.w&&y>=h.y&&y<=h.y+h.h);
+ const gesture=down;clearGesture();
+ if(e.type!=='pointerup'){snapTo(pos);return}
+ if(gesture.action==='cancel')return;
+ if(gesture.action==='arrow'){
+  const {x,y}=localPoint(e),arrow=heldArrow(gesture),zone=arrowZone(gesture);
+  if(!gesture.repeated&&arrow&&zone&&containsPoint(arrow,x,y))pageBy(zone,arrow.dir);
+  return;
+ }
+ if(!gesture.axis){
+  if(gesture.stopOnly){snapTo(pos);return}
+  const {x,y}=localPoint(e),hit=hitAt(x,y);
   if(hit){if(hit.page)hit.page();else if(hit.r)open(hit.r)}
-  else go(target,mode==='3d');
+  else snapTo(pos);
  }else if(gesture.action==='cards'){
-  const dx=e.clientX-gesture.x;if(Math.abs(dx)>22)pageBy(gesture.zone,dx<0?1:-1);
+  const dx=e.clientX-gesture.x;const zone=rowZones.find(z=>z.pack.key===gesture.zone.pack.key);
+  if(zone&&Math.abs(dx)>22)pageBy(zone,dx<0?1:-1);
+  snapTo(pos);
  }else if(gesture.action==='time'){
-  // Slow drags follow the finger exactly; fast touch/pen flicks travel farther.
-  const delta=mode==='normal'?e.clientX-gesture.x:e.clientY-gesture.y;
-  target=clamp(mode==='normal'?normalPosition(normalOffset(gesture.p)-delta):gesture.p-delta/75,0,list.length-1);
-  if(e.pointerType==='touch'||e.pointerType==='pen')flingTo(releaseSpeed(gesture,e));
-  else go(target,mode==='3d');
- }else go(target,mode==='3d');
+  const delta=gesture.axis==='x'?e.clientX-gesture.x:e.clientY-gesture.y;
+  snapTo(gesture.anchor+(Math.abs(delta)>=26?-Math.sign(delta):0));
+ }else snapTo(pos);
 }
 cv.addEventListener('pointerup',release);cv.addEventListener('pointercancel',release);
-let wheelPageAt=0;
+cv.addEventListener('lostpointercapture',release);
+function cancelInput(){
+ if(!pointers.size)return;
+ clearGesture();pointers.clear();multiTouch=false;snapTo(pos);
+}
+window.addEventListener('blur',cancelInput);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelInput()});
+let wheelAt=-Infinity,wheelDistance=0,wheelStepped=false;
 cv.addEventListener('wheel',e=>{
- if(e.ctrlKey)return; // Native accessibility zoom remains available; no competing card-zoom handler.
- e.preventDefault();if(!$('#sheet').hidden||!list.length)return;
- const {x,y}=localPoint(e),zone=mode==='3d'?findZone(x,y):findPagerZone(x,y),dx=e.deltaX,dy=e.deltaY;
- if(zone&&Math.abs(dx)>Math.abs(dy)*1.3){if(Date.now()-wheelPageAt>200&&Math.abs(dx)>5){pageBy(zone,dx>0?1:-1);wheelPageAt=Date.now()}return}
- let delta=mode==='normal'&&Math.abs(dx)>Math.abs(dy)?dx:dy;
- if(e.deltaMode===1)delta*=16;if(e.deltaMode===2)delta*=Math.max(100,H);
- if(!delta)return;
- if(mode==='normal')go(normalPosition(normalOffset(target)+delta),false);else go(target+clamp(delta/90,-3,3),false);
+ if(e.ctrlKey||e.metaKey||!$('#sheet').hidden||!list.length||pointers.size)return;
+ e.preventDefault();
+ const horizontal=Math.abs(e.deltaX)>Math.abs(e.deltaY);
+ const {x,y}=localPoint(e),zone=horizontal&&findZone(x,y);
+ if(!zone&&horizontal&&mode==='3d')return;
+ const now=performance.now();
+ if(now-wheelAt>160){wheelDistance=0;wheelStepped=false}
+ wheelAt=now;
+ if(wheelStepped)return;
+ wheelDistance+=(horizontal?e.deltaX:e.deltaY)*(e.deltaMode===1?16:e.deltaMode===2?H:1);
+ if(Math.abs(wheelDistance)<24)return;
+ wheelStepped=true;
+ const direction=Math.sign(wheelDistance);
+ if(zone)pageBy(zone,direction);else snapTo(target+direction);
 },{passive:false});
 window.addEventListener('keydown',e=>{
  if(e.key==='Escape'){$('#sheet').hidden=true;setSettings(false);return}
  if(e.target.matches('select,input,button,a')||document.body.classList.contains('menu-open'))return;
  if(!$('#sheet').hidden&&e.key!=='Escape')return;
- if(['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)){e.preventDefault();go(Math.round(target)+(['ArrowRight','ArrowDown'].includes(e.key)?1:-1))}
+ if(['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)){e.preventDefault();snapTo(Math.round(target)+(['ArrowRight','ArrowDown'].includes(e.key)?1:-1))}
 });
 resize();if(document.fonts)document.fonts.load('600 48px Teko').then(()=>draw()).catch(()=>{});
 
