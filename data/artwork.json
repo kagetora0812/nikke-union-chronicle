@@ -513,15 +513,20 @@
     },
     "2026-1029-seed-39": {
       "name": "ラプンツェル：サンクチュアリ",
-      "url": "./assets/anniversary-2026/1029-seed-39.webp",
+      "url": "./assets/anniversary-2026/1029-seed-39-portrait.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
-      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "note": "ユーザー提供素材を名称・絵柄と照合。縦画像を年表、横画像を詳細表示に使用。",
       "dimensions": [
+        1080,
+        1920
+      ],
+      "detailUrl": "./assets/anniversary-2026/1029-seed-39.webp",
+      "detailDimensions": [
         1920,
         1080
       ]
@@ -546,7 +551,16 @@
       ],
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
-      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
+      "note": "ユーザー提供素材を名称・絵柄と照合。縦画像を年表、横画像を詳細表示に使用。",
+      "detailUrl": "./assets/anniversary-2026/1119-seed-42-detail.webp",
+      "detailDimensions": [
+        680,
+        383
+      ],
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-1203-seed-46": {
       "name": "A.C.P.U.! HO HO HOLD IT!",
@@ -587,15 +601,20 @@
     },
     "2026-1203-seed-50": {
       "name": "ロザンナ：ヴェイルド・ピオニー",
-      "url": "./assets/anniversary-2026/1203-seed-50.webp",
+      "url": "./assets/anniversary-2026/1203-seed-50-portrait.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
-      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "note": "ユーザー提供素材を名称・絵柄と照合。縦画像を年表、横画像を詳細表示に使用。",
       "dimensions": [
+        1080,
+        1920
+      ],
+      "detailUrl": "./assets/anniversary-2026/1203-seed-50.webp",
+      "detailDimensions": [
         1920,
         1080
       ]
@@ -2264,16 +2283,24 @@
     },
     "2026-1203-seed-48": {
       "name": "ディーゼル：ウィンタースイーツ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/95/145037-95-ebddd3833f5abf8d398634fd3fd99e82-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/anniversary-2026/1203-seed-48-portrait.webp",
       "crop": [
-        0.55,
-        0.19
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://pbs.twimg.com/media/HYqkchHaEAExZnw?format=jpg&name=orig",
-      "note": "詳細は同開催回の限定ニケ復刻の集合告知。",
-      "fit": "contain"
+      "detailUrl": "./assets/anniversary-2026/1203-seed-48-detail.webp",
+      "note": "ユーザー提供素材を名称・絵柄と照合。縦画像を年表、横画像を詳細表示に使用。",
+      "fit": "contain",
+      "dimensions": [
+        759,
+        1350
+      ],
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-1211-audit-049": {
       "name": "ブリッド：サイレントトラック",
@@ -2287,16 +2314,24 @@
     },
     "2026-1203-seed-49": {
       "name": "ブリッド：サイレントトラック",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/95/145037-95-4479515cf52f4db2609c17ef7053b518-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/anniversary-2026/1203-seed-49-portrait.webp",
       "crop": [
-        0.69,
-        0.2
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://pbs.twimg.com/media/HYqkchHaEAExZnw?format=jpg&name=orig",
-      "note": "詳細は同開催回の限定ニケ復刻の集合告知。",
-      "fit": "contain"
+      "detailUrl": "./assets/anniversary-2026/1203-seed-49-detail.webp",
+      "note": "ユーザー提供素材を名称・絵柄と照合。縦画像を年表、横画像を詳細表示に使用。",
+      "fit": "contain",
+      "dimensions": [
+        759,
+        1350
+      ],
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0904-audit-032": {
       "name": "エード：エージェントバニー",
@@ -4235,10 +4270,15 @@
       ],
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
-      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "note": "ユーザー提供素材を名称・絵柄と照合。縦画像を年表、横画像を詳細表示に使用。",
       "dimensions": [
         1080,
         1920
+      ],
+      "detailUrl": "./assets/anniversary-2026/1029-audit-007-detail.webp",
+      "detailDimensions": [
+        600,
+        338
       ]
     },
     "2026-1029-audit-008": {
@@ -4265,10 +4305,15 @@
       ],
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
-      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "note": "ユーザー提供素材を名称・絵柄と照合。縦画像を年表、横画像を詳細表示に使用。",
       "dimensions": [
         1080,
         1920
+      ],
+      "detailUrl": "./assets/anniversary-2026/1101-audit-009-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "20221104-new_character-roster-audit-38": {
@@ -4382,15 +4427,20 @@
     },
     "2026-1119-seed-43": {
       "name": "モダニア：セカンド・アフェクション",
-      "url": "./assets/anniversary-2026/1119-seed-43.webp",
+      "url": "./assets/anniversary-2026/1119-seed-43-portrait.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
-      "note": "ユーザー提供の告知素材を画像内の名称・絵柄と照合。",
+      "note": "ユーザー提供素材を名称・絵柄と照合。縦画像を年表、横画像を詳細表示に使用。",
       "dimensions": [
+        720,
+        1280
+      ],
+      "detailUrl": "./assets/anniversary-2026/1119-seed-43.webp",
+      "detailDimensions": [
         680,
         383
       ]
