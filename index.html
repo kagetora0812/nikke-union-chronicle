@@ -60,8 +60,8 @@ html.tablet-device .chronicle-bar[data-open] nav{display:flex}
 #time-controls.stacked .time-arrow:focus-visible{outline-offset:-3px}
 .row-arrow{top:0;left:0;height:38px;border-radius:9px}
 #time-controls[hidden],.row-arrow[hidden]{display:none}
-#timeline-mini{position:absolute;top:0;left:0;object-fit:contain;object-position:center bottom;pointer-events:none;-webkit-user-select:none;user-select:none}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+.timeline-mini{position:absolute;top:0;left:0;object-fit:contain;object-position:center bottom;pointer-events:none;-webkit-user-select:none;user-select:none}
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select><select id="mini-mode" aria-label="ミニキャラ表示"><option value="single">ランダム1人</option><option value="squad">全員集合</option></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
@@ -135,7 +135,32 @@ const characterPoses=miniPoseMetrics[miniCharacter.name];
 const mini3DExtents=maxMiniExtents(['idle','front','back'].map(pose=>characterPoses[miniCharacter[pose]-1]));
 const miniWalkExtents=maxMiniExtents(characterPoses);
 const miniWidth=miniLeft+miniRight;
-let miniDirection=0,miniAnchor=null;
+let miniDirection=0,miniAnchor=null,miniSquad=false;
+const miniImages=[mini];
+const miniActorExtents=miniCharacters.map(c=>maxMiniExtents(miniPoseMetrics[c.name]));
+// Rear-facing travel leads with Rapi. Slightly stagger the three followers.
+const squadFormation=[
+ {actor:0,x:0,y:-.84,k:.85},
+ {actor:2,x:.86,y:-.16,k:1},
+ {actor:1,x:-.86,y:-.08,k:1},
+ {actor:3,x:0,y:0,k:1},
+];
+function formationExtents(formation){
+ const boxes=formation.map(({actor,x,y,k})=>{
+  const [l,r,a,b]=miniActorExtents[actor];
+  return [l*k-x,r*k+x,a*k-y,b*k+y];
+ });
+ return [0,1,2,3].map(i=>Math.max(...boxes.map(b=>b[i])));
+}
+const squadExtents=formationExtents(squadFormation);
+function miniImageAt(i){
+ if(!miniImages[i]){
+  const img=document.createElement('img');
+  img.className='timeline-mini';img.alt='';img.draggable=false;img.hidden=true;
+  miniImages[i]=img;stage.insertBefore(img,$('#row-arrow-layer'));
+ }
+ return miniImages[i];
+}
 let desktopMiniX=null,miniWalk=null,miniWalkDirection=0;
 const priority={event:0,story:1,collab:2,nikke:3,union:4,solo:5,coop:6,costume:7,rerun:8,arena:9,mini:10,update:11};
 const portrait=new Set(['nikke','costume','rerun']);
@@ -439,7 +464,12 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,deckWidth,wanted){
  }
  const railBottom=H-2;
  const larger=Math.min(size*1.2,(railRight-railLeft)/(left+right),(railBottom-railTop)/(above+below));
- if(larger>size){
+ if(miniSquad){
+  const [l,r,a,b]=squadExtents;
+  const groupSize=Math.max(0,Math.min(wanted*.78,(railRight-railLeft)/(l+r),(railBottom-railTop)/(a+b)));
+  placeMini(clamp(center,railLeft+l*groupSize,railRight-r*groupSize),
+   clamp(dateBottom,railTop+a*groupSize,railBottom-b*groupSize),groupSize);
+ }else if(larger>size){
   const x=clamp(center,railLeft+left*larger,railRight-right*larger);
   const y=clamp(dateBottom,railTop+above*larger,railBottom-below*larger);
   placeMini(x,y,larger);
@@ -475,8 +505,9 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
  paintSplitDate(date,dateLeft+yearWidth+yearGap,dateBottom,yearSize,daySize,yearGap);
 
  // Keep the previous enlarged scale where the viewport has room.
- const [left,right,above,below]=miniWalkExtents;
- const targetSize=Math.min(wanted*1.2,(miniWidth*wanted+4)/(mini3DExtents[0]+mini3DExtents[1]));
+ const [left,right,above,below]=miniSquad?squadExtents:miniWalkExtents;
+ const singleTarget=Math.min(wanted*1.2,(miniWidth*wanted+4)/(mini3DExtents[0]+mini3DExtents[1]));
+ const targetSize=miniSquad?singleTarget*.65:singleTarget;
  const stackLeft=Math.min(W-stackWidth-12,(W+limit)/2+miniWidth*wanted*1.2+12);
  const railLeft=dateLeft+textWidth+6,railRight=stackLeft-6;
  const bottom=H-2;
@@ -619,16 +650,48 @@ function drawNormal(){
   dateText(date,cx,cy,fs,'#344e5e');
  }
  active=list[clamp(Math.round(pos),0,list.length-1)];
- placeMini(miniCenter,axisY,miniSize);
+ if(miniSquad)placeNormalSquad(axisY,miniSize,labelWidth);
+ else placeMini(miniCenter,axisY,miniSize);
  placeTimeArrows(axisY);
 }
 function placeMini(center,bottom,size){
- miniAnchor={center,bottom,size};
- mini.hidden=size<=0;
+ placeMiniActors(miniSquad?squadFormation.map(({actor,x,y,k})=>({
+  character:miniCharacters[actor],center:center+x*size,bottom:bottom+y*size,size:size*k
+ })):[{character:miniCharacter,center,bottom,size}]);
+}
+function placeNormalSquad(axisY,miniSize,labelWidth){
+ const inset=dateArrowInset()+normalArrowWidth+5;
+ const dateEdge=labelWidth/2+11+5;
+ const sideWidth=Math.max(0,W/2-dateEdge-inset),gap=2;
+ const pairWidth=pair=>pair.reduce((sum,i)=>sum+miniActorExtents[i][0]+miniActorExtents[i][1],0);
+ const pairs=[[0,1],[2,3]];
+ const size=Math.max(0,Math.min(miniSize*.75,(sideWidth-gap)/Math.max(...pairs.map(pairWidth))));
+ const actors=[];
+ pairs.forEach((pair,i)=>{
+  const width=pairWidth(pair)*size+gap;
+  let x=i===0?W/2-dateEdge-width:W/2+dateEdge;
+  for(const actor of pair){
+   const [l,r]=miniActorExtents[actor];
+   actors.push({character:miniCharacters[actor],center:x+l*size,bottom:axisY,size});
+   x+=(l+r)*size+gap;
+  }
+ });
+ placeMiniActors(actors);
+}
+function hideMiniImage(img){
+ img.hidden=true;
+ if(img.hasAttribute('src'))img.removeAttribute('src');
+}
+function placeMiniActors(actors){
+ miniAnchor=actors.filter(a=>a.size>0);
  updateMiniMotion();
 }
+function hideMini(){
+ miniAnchor=null;
+ miniImages.forEach(hideMiniImage);
+}
 function updateMiniMotion(){
- if(mini.hidden||!miniAnchor)return;
+ if(!miniAnchor)return;
  let pose='idle';
  if(!reducedMotion){
   if(miniWalkDirection)pose=miniWalkDirection>0?'right':'left';
@@ -637,14 +700,18 @@ function updateMiniMotion(){
    else pose=(miniDirection>0)===(order==='origin')?'front':'back';
   }
  }
- const id=miniCharacter[pose];
- const [w,h,cx,top,feet]=miniPoseMetrics[miniCharacter.name][id-1];
- const {center,bottom,size}=miniAnchor,scale=miniBodyScale*size/(feet-top);
- mini.style.width=w*scale+'px';
- mini.style.height=h*scale+'px';
- mini.style.transform='translate('+(center-cx*scale)+'px,'+(bottom-feet*scale)+'px)';
- const src='./assets/mini/'+miniCharacter.name+id+(reducedMotion?'-still':'')+'.webp';
- if(mini.getAttribute('src')!==src)mini.src=src;
+ miniAnchor.forEach(({character,center,bottom,size},i)=>{
+  const img=miniImageAt(i),id=character[pose];
+  const [w,h,cx,top,feet]=miniPoseMetrics[character.name][id-1];
+  const scale=miniBodyScale*size/(feet-top);
+  img.style.width=w*scale+'px';
+  img.style.height=h*scale+'px';
+  img.style.transform='translate('+(center-cx*scale)+'px,'+(bottom-feet*scale)+'px)';
+  const src='./assets/mini/'+character.name+id+(reducedMotion?'-still':'')+'.webp';
+  if(img.getAttribute('src')!==src)img.src=src;
+  img.hidden=false;
+ });
+ for(let i=miniAnchor.length;i<miniImages.length;i++)hideMiniImage(miniImages[i]);
 }
 function draw(){
  if(!W||!H)return;
@@ -653,7 +720,7 @@ function draw(){
  ctx.clearRect(0,0,W,H);hits=[];rowZones.length=0;usedRowArrows=0;
  const legend=$('#legend');
  if(list.length){if(mode==='3d')draw3();else drawNormal();legend.hidden=true}
- else{active=null;desktopMiniX=null;stopMiniWalk();mini.hidden=true;timeControls.hidden=true;mini.removeAttribute('src');legend.textContent='条件に一致する記録がありません';legend.hidden=false}
+ else{active=null;desktopMiniX=null;stopMiniWalk();hideMini();timeControls.hidden=true;legend.textContent='条件に一致する記録がありません';legend.hidden=false}
  for(let i=usedRowArrows;i<rowArrows.length;i++)rowArrows[i].hidden=true;
 }
 const timeControls=$('#time-controls'),timeArrows=[...timeControls.querySelectorAll('.time-arrow')];
@@ -760,6 +827,10 @@ function setSettings(open){settingsBar.toggleAttribute('data-open',open);setting
 settingsToggle.onclick=()=>setSettings(!settingsBar.hasAttribute('data-open'));
 document.addEventListener('pointerdown',e=>{if(settingsBar.hasAttribute('data-open')&&!settingsBar.contains(e.target))setSettings(false)});
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{setMode(b.dataset.mode);setSettings(false)});
+$('#mini-mode').onchange=e=>{
+ stopMotion();desktopMiniX=null;miniSquad=e.target.value==='squad';
+ pos=target=Math.round(pos);expansion=1;invalidateLayout();draw();setSettings(false);
+};
 $('#year-filter').innerHTML='<option value="all">全年代</option>'+archiveYears.slice().reverse().map(y=>`<option value="${y}">${y}年</option>`).join('');
 $('#filter').innerHTML='<option value="all">ALL</option>'+Object.entries(categories).filter(([k])=>rows.some(r=>r.cat===k&&r.date<=today)).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
 function rebuild(keepDate){
