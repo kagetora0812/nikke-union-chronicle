@@ -254,28 +254,27 @@ function rowPack(g,kind,items,height,limit,gap,allowPage=true,scale=1){
  const key=keyFor(g,kind);
  const dims=items.map(r=>geometry(r,height,scale,limit,gap));
  if(!dims.length)return {cards:[],width:0,height:0,start:0,maxStart:0,key,extent:0};
- // Keep the event and character pair together when it already fits.
  const compact=compactDevice();
+ const fitsCount=(count,portraitsOnly)=>!compact||count<=(portraitsOnly?3:2);
+ const isPortrait=d=>d.w<d.h;
  const fullWidth=dims.reduce((sum,d)=>sum+d.w,0)+gap*(dims.length-1);
- const hasPager=compact&&(dims.length>2||fullWidth>limit+.1);
+ const hasPager=compact&&(fullWidth>limit+.1||!fitsCount(dims.length,dims.every(isPortrait)));
  const pageLimit=hasPager?W-2*(menuInset+arrowWidth()+5):limit;
  const visibleLimit=Math.min(limit,pageLimit);
- const maxCards=compact?2:Infinity;
- // Stop at the last full window; each forward action shifts by one card.
- let maxStart=dims.length-1,tail=dims[maxStart].w,count=1;
- while(maxStart>0&&count<maxCards&&tail+gap+dims[maxStart-1].w<=visibleLimit+.1){
-  tail+=gap+dims[--maxStart].w;count++;
- }
- const start=allowPage?clamp(rowPages.get(key)||0,0,maxStart):0;
- const windowAt=(at)=>{
-  let width=0;const cards=[];
-  for(let i=at;i<dims.length&&cards.length<maxCards;i++){
-   const d=dims[i];
-   if(cards.length&&width+gap+d.w>visibleLimit+.1)break;
-   cards.push(d);width+=d.w+(cards.length>1?gap:0)
+ // Use the same fit rule at both ends so paging keeps the last full window.
+ const windowAt=(at,dir=1)=>{
+  let width=0,portraitsOnly=true;
+  const cards=[];
+  for(let i=at;i>=0&&i<dims.length;i+=dir){
+   const d=dims[i],nextWidth=width+d.w+(cards.length?gap:0);
+   portraitsOnly=portraitsOnly&&isPortrait(d);
+   if(cards.length&&(nextWidth>visibleLimit+.1||!fitsCount(cards.length+1,portraitsOnly)))break;
+   cards.push(d);width=nextWidth;
   }
   return {cards,width};
  };
+ const maxStart=dims.length-windowAt(dims.length-1,-1).cards.length;
+ const start=allowPage?clamp(rowPages.get(key)||0,0,maxStart):0;
  const current=windowAt(start);
  // Keep date spacing and row height fixed as a carousel moves.
  const extent=maxStart?limit:current.width;
@@ -333,7 +332,7 @@ function frontRows(g){
  const items=g.members.map(m=>m.r);
  if(pairedGroup(g))return {core:items,extras:[]};
  const event=g.core.find(r=>['event','story','collab'].includes(r.cat)),nikke=g.core.find(r=>r.cat==='nikke');
- const core=event?[event,...(nikke?[nikke]:[])]:nikke?g.core.filter(r=>r.cat==='nikke').slice(0,2):[g.core[0]];
+ const core=event?[event,...(nikke?[nikke]:[])]:nikke?g.core.filter(r=>r.cat==='nikke').slice(0,compactDevice()?3:2):[g.core[0]];
  const extras=items.filter(r=>!core.includes(r));
  if(event?.major)extras.sort((a,b)=>Number(b.subtype==='main_story')-Number(a.subtype==='main_story'));
  return {core,extras};
