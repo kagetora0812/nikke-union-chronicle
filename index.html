@@ -60,8 +60,9 @@ html.tablet-device .chronicle-bar[data-open] nav{display:flex}
 #time-controls.stacked .time-arrow:focus-visible{outline-offset:-3px}
 .row-arrow{top:0;left:0;height:38px;border-radius:9px}
 #time-controls[hidden],.row-arrow[hidden]{display:none}
+#mini-toolbar{position:absolute;inset:0;pointer-events:none}
 .timeline-mini{position:absolute;top:0;left:0;object-fit:contain;object-position:center bottom;pointer-events:none;-webkit-user-select:none;user-select:none}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" fetchpriority="low" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><div id="mini-toolbar" aria-hidden="true"></div><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" fetchpriority="low" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
@@ -112,7 +113,7 @@ const [rows,artwork]=await Promise.all([loadArchive().catch(error=>{
 const $=s=>document.querySelector(s),cv=$('#canvas'),ctx=cv.getContext('2d'),stage=$('#stage');let W,H,showcaseWidth=0,mode='3d',filter='all',yearFilter='all',order='latest',pos=0,target=0,hits=[],active=null,raf=0;
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const mini=$('#timeline-mini');
+const mini=$('#timeline-mini'),miniToolbar=$('#mini-toolbar');
 const miniCharacters=[
  {name:'rapi',idle:5,left:3,right:4,front:1,back:2},
  {name:'anisu',idle:5,left:2,right:1,front:3,back:4},
@@ -168,41 +169,25 @@ const miniCharacter=miniCharacters.find(character=>character.name===miniSelectio
 let miniDirection=0,miniAnchor=null;
 const miniImages=[mini];
 mini.addEventListener('load',updateMiniMotion);
-// Rapi leads above the other three. The followers share a sole baseline and room for their equipment.
-const [rapiBounds,anisBounds,neonBounds,marianBounds]=miniActorExtents;
 const squadGap=.08;
-const squadFormation=[
- {actor:0,x:-.13,y:-Math.max(anisBounds[2],neonBounds[2],marianBounds[2])-rapiBounds[3]-.02},
- {actor:2,x:marianBounds[1]+neonBounds[0]+squadGap,y:0},
- {actor:1,x:-marianBounds[0]-anisBounds[1]-squadGap,y:0},
- {actor:3,x:0,y:0},
-];
-// Tablets use two figures per row in the space next to the date.
-const compactSquadBack=-Math.max(neonBounds[2],marianBounds[2])-Math.max(rapiBounds[3],anisBounds[3])-squadGap;
-const compactSquadFormation=[
- {actor:0,x:-rapiBounds[1]-squadGap/2,y:compactSquadBack},
- {actor:1,x:anisBounds[0]+squadGap/2,y:compactSquadBack},
- {actor:2,x:-neonBounds[1]-squadGap/2,y:0},
- {actor:3,x:marianBounds[0]+squadGap/2,y:0},
-];
-function formationExtents(formation){
- return maxExtents(formation.map(({actor,x,y})=>{
-  const [left,right,above,below]=miniActorExtents[actor];
-  return [left-x,right+x,above-y,below+y];
- }));
-}
-const squadExtents=formationExtents(squadFormation);
-const compactSquadExtents=formationExtents(compactSquadFormation);
-function miniImageAt(i){
+let squadWidth=-squadGap;
+const squadSlots=miniActorExtents.map(([left,right])=>{
+ const center=squadWidth+squadGap+left;
+ squadWidth=center+right;
+ return center;
+});
+function miniImageAt(i,host){
  if(!miniImages[i]){
   const img=document.createElement('img');
   img.className='timeline-mini';img.alt='';img.draggable=false;img.hidden=true;img.fetchPriority='low';
   img.addEventListener('load',updateMiniMotion);
-  miniImages[i]=img;stage.insertBefore(img,$('#row-arrow-layer'));
+  miniImages[i]=img;
  }
- return miniImages[i];
+ const img=miniImages[i];
+ if(img.parentElement!==host)host.insertBefore(img,host===stage?rowArrowLayer:null);
+ return img;
 }
-let desktopMiniX=null,miniWalkAt=null,miniWalkDirection=0,desktopSquadSize=null;
+let desktopMiniX=null,miniWalkAt=null,miniWalkDirection=0;
 const priority={event:0,story:1,collab:2,nikke:3,union:4,solo:5,coop:6,costume:7,rerun:8,arena:9,mini:10,update:11};
 const portrait=new Set(['nikke','costume','rerun']);
 const squareCards=new Set(['union','solo','coop','arena']);
@@ -460,21 +445,12 @@ function project(depth){
  const f=clamp(1/(1+Math.max(-.4,depth)*.48),.12,1.18);
  return {x:W/2,y:H*(.065+.835*Math.pow(f,1.4)),s:f};
 }
-function phoneLayout(){
- return !document.documentElement.classList.contains('tablet-device')&&
-  (W<=600||(matchMedia('(pointer:coarse)').matches&&Math.min(W,H)<480));
-}
-function phoneSquadBottom(dateBottom,yearSize){return dateBottom-yearSize-4}
 let expansion=1,desktopDeckCache=null;
 function draw3(){
  const nearest=clamp(Math.round(pos),0,list.length-1),g=list[nearest];active=g;
  const compact=compactDevice(),limit=cardLimit(),gap=compact?7:13;
  const baseDateBottom=H-Math.min(30,H*.1),yearSize=Math.min(W*.13,H*.16,86),daySize=Math.min(W*.09,H*.12,60);
- const frontLimit=baseDateBottom-yearSize*.76-16;
- const phoneSquad=miniSquad&&compact&&phoneLayout();
- const squadBand=Math.min(105,H*.22,W*.22);
- const baseFrontBottom=Math.max(30,phoneSquad?
-  Math.min(frontLimit,phoneSquadBottom(bottomIndicatorEdge(),yearSize)-squadBand-4):frontLimit);
+ const baseFrontBottom=Math.max(30,baseDateBottom-yearSize*.76-16);
  const topPad=Math.min(12,H*.025),baseGap=Math.min(31,H*.065);
  const frontSpace=Math.max(16,baseFrontBottom-topPad);
  const height=Math.max(8,Math.min(540,maxCardHeight(limit,gap),(frontSpace-baseGap)/(1+upperScale)));
@@ -518,10 +494,10 @@ function draw3(){
  // Center a lower-only row within the usual two-row area without resizing its cards.
  const mainBottom=upper.cards.length?bottom:bottom-Math.max(0,((height*(1+upperScale)+between)*m.scale-main.height)/2);
  drawPack(main,center,mainBottom,{focus:true,interactive:true});
- if(compact)drawCompact3Date(g.date,yearSize,daySize,frontBottom,limit,wanted,phoneSquad);
+ if(compact)drawCompact3Date(g.date,yearSize,daySize,frontBottom,limit,wanted);
  else drawDesktop3Date(g.date,yearSize,daySize,frontBottom,height,between,limit,gap,wanted);
 }
-function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wanted,phoneSquad){
+function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wanted){
  const inset=Math.max(8,menuInset);
  const dateBottom=bottomIndicatorEdge();
  const yearGap=W<=600?10:17,miniGap=8,buttonGap=7;
@@ -541,41 +517,33 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wante
  const centeredLeft=(W-controlsWidth-miniSlotWidth*size)/2;
  const miniX=useSide?Math.max(besideDeck,centeredLeft+textWidth+miniGap):centeredLeft+textWidth+miniGap;
  const stackLeft=miniX+miniSlotWidth*size+buttonGap;
- if(phoneSquad){
-  const dateLeft=Math.max(inset,(Math.min(W-inset,stackLeft-5)-textWidth)/2);
-  paintSplitDate(date,dateLeft+yearWidth+yearGap,dateBottom,yearSize,daySize,yearGap);
-  placePhoneSquad(inset,stackLeft,dateBottom,yearSize,wanted);
-  placeTimeArrows(dateBottom,stackLeft);
-  return;
- }
  const dateCenter=centeredLeft+yearWidth+yearGap;
  paintSplitDate(date,dateCenter,dateBottom,yearSize,daySize,yearGap);
+ placeTimeArrows(dateBottom,stackLeft);
+ if(miniSquad){placeToolbarSquad();return}
  const center=miniX+miniSlotLeft*size;
  const railLeft=useSide?besideDeck:centeredLeft+textWidth+2;
  const railRight=stackLeft-3;
- const [left,right,above,below]=miniSquad?compactSquadExtents:compactSingleExtents;
+ const [left,right,above,below]=compactSingleExtents;
  const railTop=useSide?2:frontBottom+3;
  const railBottom=H-2;
- const fit=Math.max(0,Math.min((miniSquad?wanted*.78:size*1.2)*mini3DEnlargement,
+ const fit=Math.max(0,Math.min(size*1.2*mini3DEnlargement,
   (railRight-railLeft)/(left+right),(railBottom-railTop)/(above+below)));
  placeMini(clamp(center,railLeft+left*fit,railRight-right*fit),
-  clamp(dateBottom,railTop+above*fit,railBottom-below*fit),fit,compactSquadFormation);
- placeTimeArrows(dateBottom,stackLeft);
+  clamp(dateBottom,railTop+above*fit,railBottom-below*fit),fit);
 }
-function placePhoneSquad(inset,stackLeft,dateBottom,yearSize,wanted){
- // Fill the clear strip immediately below the last visible card and above the date.
- const rowTop=hits.reduce((edge,hit)=>hit.r?Math.max(edge,hit.y+hit.h):edge,0)+4;
- const rowBottom=phoneSquadBottom(dateBottom,yearSize);
- const arrowTop=stackTop(dateBottom);
- const rightEdge=rowBottom>arrowTop?Math.min(W-inset,stackLeft-5):W-inset;
- const slotWidth=(rightEdge-inset)/miniCharacters.length;
- const [left,right,above,below]=desktopSingleExtents;
- const size=Math.max(0,Math.min(wanted*mini3DEnlargement,
-  (slotWidth-3)/(left+right),(rowBottom-rowTop)/(above+below)));
- const bottom=rowTop+above*size;
+function placeSquadRow(x,bottom,size,host=stage){
  placeMiniActors(miniCharacters.map((character,i)=>({
-  character,center:inset+(i+.5)*slotWidth+(left-right)*size/2,bottom,size
- })));
+  character,center:x+squadSlots[i]*size,bottom,size
+ })),host);
+}
+function placeToolbarSquad(){
+ const [, ,above,below]=desktopSingleExtents;
+ const x=settingsToggle.offsetLeft+settingsToggle.offsetWidth+10;
+ const top=settingsToggle.offsetTop-6,band=settingsToggle.offsetHeight+8;
+ const size=Math.max(0,Math.min(band/(above+below),(W-menuInset-x-12)/squadWidth));
+ const y=top+(band-(above+below)*size)/2+above*size;
+ placeSquadRow(x,y,size,miniToolbar);
 }
 function desktopDeckWidth(height,frontBottom,between,limit,gap,miniTop,busy){
  const cache=desktopDeckCache;
@@ -605,17 +573,20 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
  const dateLeft=(W-textWidth-miniSlotWidth*wanted-stackWidth-15)/2;
  paintSplitDate(date,dateLeft+yearWidth+yearGap,dateBottom,yearSize,daySize,yearGap);
 
- // Keep the previous enlarged scale where the viewport has room.
- const [left,right,above,below]=miniSquad?squadExtents:desktopSingleExtents;
- const [actorLeft,actorRight,actorAbove,actorBelow]=miniSquad?squadExtents:
-  miniActorExtents[miniCharacters.indexOf(miniCharacter)];
- const targetSize=wanted*(miniSquad?.78:1.2)*mini3DEnlargement;
  const stackLeft=Math.min(W-stackWidth-12,(W+limit)/2+miniSlotWidth*wanted*1.2+12);
  const railLeft=dateLeft+textWidth+6;
+ if(miniSquad){
+  placeDesktopSquad(dateLeft,textWidth,yearSize,dateBottom,stackLeft);
+  placeTimeArrows(dateBottom,stackLeft);
+  return;
+ }
+ const [left,right,above,below]=desktopSingleExtents;
+ const [actorLeft,actorRight,actorAbove,actorBelow]=miniActorExtents[miniCharacters.indexOf(miniCharacter)];
+ const targetSize=wanted*1.2*mini3DEnlargement;
  const bottom=H-2;
  const busy=pos!==target||draggingTime||timeHold||pointers.size||expansion!==1||rowAnimations.size||!$('#sheet').hidden;
  let deckWidth=limit;
- if(!miniSquad&&stackLeft-(W+limit)/2-12<(left+right)*targetSize){
+ if(stackLeft-(W+limit)/2-12<(left+right)*targetSize){
   const miniTop=Math.min(dateBottom,bottom-below*targetSize)-above*targetSize-3;
   deckWidth=desktopDeckWidth(height,frontBottom,between,limit,gap,miniTop,busy);
  }
@@ -635,23 +606,51 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
   }
   return {footY,home,max,goal:safeMiniX(home,blocked)};
  };
- let size=Math.max(0,Math.min(room,Math.max(sideFit,belowFit)));
- if(miniSquad){
-  // Fit the squad against what's drawn on the current date, keeping its size steady during movement.
-  if(!busy||desktopSquadSize===null){
-   let lower=0,upper=room;
-   for(let i=0;i<9;i++){
-    const next=(lower+upper)/2,placement=placeAt(next);
-    if(placement.goal<=placement.max)lower=next;else upper=next;
-   }
-   desktopSquadSize=lower;
-  }
-  size=Math.min(room,desktopSquadSize);
- }
+ const size=Math.max(0,Math.min(room,Math.max(sideFit,belowFit)));
  const {footY,home,max,goal}=placeAt(size);
  const x=moveDesktopMini(home,max,Math.min(goal,max));
  placeMini(x,footY,size);
  placeTimeArrows(dateBottom,stackLeft);
+}
+function placeDesktopSquad(dateLeft,textWidth,yearSize,dateBottom,stackLeft){
+ const size=Math.min(90,W*.072);
+ const [, ,above,below]=desktopSingleExtents;
+ const width=squadWidth*size,head=above*size,feet=below*size;
+ const left=8,right=W-width-8,top=2+head,bottom=H-2-feet;
+ const homeX=clamp(dateLeft+textWidth+10,left,right),homeY=clamp(dateBottom,top,bottom);
+ const obstacles=[
+  ...hits,
+  {x:dateLeft,y:dateBottom-yearSize,w:textWidth,h:yearSize},
+  {x:stackLeft,y:stackTop(dateBottom),w:stackWidth,h:stackHeight()},
+ ];
+ const padding=5;
+ // Keep the approved scale. Look for a free horizontal strip around the date.
+ const baselines=new Set([homeY,top,bottom]);
+ for(const obstacle of obstacles){
+  baselines.add(clamp(obstacle.y-feet-padding,top,bottom));
+  baselines.add(clamp(obstacle.y+obstacle.h+head+padding,top,bottom));
+ }
+ let best={score:Infinity,x:homeX,y:homeY,left,right};
+ for(const y of baselines){
+  const verticalCost=2*Math.abs(y-homeY);
+  if(verticalCost>=best.score)continue;
+  const blocked=obstacles
+   .filter(o=>o.y-padding<y+feet&&o.y+o.h+padding>y-head)
+   .map(o=>[o.x-width-padding,o.x+o.w+padding])
+   .sort(([a],[b])=>a-b);
+  let start=left;
+  for(const [lo,hi] of [...blocked,[right,right]]){
+   const end=Math.min(lo,right);
+   if(end>=start){
+    const x=clamp(homeX,start,end),score=verticalCost+Math.abs(x-homeX);
+    if(score<best.score)best={score,x,y,left:start,right:end};
+   }
+   start=Math.max(start,hi);
+   if(start>right)break;
+  }
+ }
+ const x=moveDesktopMini(best.left,best.right,best.x);
+ placeSquadRow(x,best.y,size);
 }
 function safeMiniX(home,blocked){
  let position=home;
@@ -794,10 +793,8 @@ function drawNormal(){
  else placeMini(miniCenter,axisY,miniSize);
  placeTimeArrows(axisY);
 }
-function placeMini(center,bottom,size,formation=squadFormation){
- placeMiniActors(miniSquad?formation.map(({actor,x,y})=>({
-  character:miniCharacters[actor],center:center+x*size,bottom:bottom+y*size,size
- })):[{character:miniCharacter,center,bottom,size}]);
+function placeMini(center,bottom,size){
+ placeMiniActors([{character:miniCharacter,center,bottom,size}]);
 }
 function placeNormalSquad(axisY,miniSize,labelWidth,upperEdge,lowerEdge){
  const inset=dateArrowInset()+normalArrowWidth+5;
@@ -825,8 +822,8 @@ function hideMiniImage(img){
  img.hidden=true;
  if(img.hasAttribute('src'))img.removeAttribute('src');
 }
-function placeMiniActors(actors){
- miniAnchor=actors.filter(a=>a.size>0);
+function placeMiniActors(actors,host=stage){
+ miniAnchor={actors:actors.filter(a=>a.size>0),host};
  updateMiniMotion();
 }
 function hideMini(){
@@ -835,6 +832,7 @@ function hideMini(){
 }
 function updateMiniMotion(){
  if(!miniAnchor)return;
+ const {actors,host}=miniAnchor;
  let pose='idle';
  if(!reducedMotion){
   if(miniWalkDirection)pose=miniWalkDirection>0?'right':'left';
@@ -843,8 +841,8 @@ function updateMiniMotion(){
    else pose=(miniDirection>0)===(order==='origin')?'front':'back';
   }
  }
- miniAnchor.forEach(({character,center,bottom,size},i)=>{
-  const img=miniImageAt(i),id=character[pose];
+ actors.forEach(({character,center,bottom,size},i)=>{
+  const img=miniImageAt(i,host),id=character[pose];
   const src='./assets/mini/'+character.name+id+(reducedMotion?'-still':'')+'.webp?v=20261210-aligned-v4';
   if(img.getAttribute('src')!==src)img.src=src;
   const scale=size/miniFrame.pixelsPerUnit;
@@ -853,7 +851,7 @@ function updateMiniMotion(){
   img.style.transform='translate('+(center-miniFrame.center*scale)+'px,'+(bottom-miniFrame.sole*scale)+'px)';
   img.hidden=false;
  });
- for(let i=miniAnchor.length;i<miniImages.length;i++)hideMiniImage(miniImages[i]);
+ for(let i=actors.length;i<miniImages.length;i++)hideMiniImage(miniImages[i]);
 }
 function draw(){
  if(!W||!H)return;
@@ -970,7 +968,7 @@ function snapTo(index){
 }
 function resize(){
  const r=stage.getBoundingClientRect();
- if(W!==r.width||H!==r.height){desktopMiniX=null;desktopSquadSize=null;stopMiniWalk()}
+ if(W!==r.width||H!==r.height){desktopMiniX=null;stopMiniWalk()}
  W=r.width;H=r.height;
  if(W<1||H<1)return;
  const toggle=$('#settings-toggle').getBoundingClientRect();
