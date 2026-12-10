@@ -2627,6 +2627,83 @@
       "notes": "コラボイベントで獲得可能。個別の取得条件・時刻は要確認。"
     },
     {
+      "id": "20260813-new_costume-imageaudit-1",
+      "date": "2026-08-13",
+      "name": "新島真：秀尽学園生徒会長",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-09-10T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "personaPress",
+        "audit26_aug13",
+        "audit26_persona"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260813-new_costume-imageaudit-2",
+      "date": "2026-08-13",
+      "name": "新島真：クイーンズパジャマ（Ver. NIKKE Collabo）",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-09-10T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "personaPress",
+        "audit26_aug13",
+        "audit26_persona"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260813-new_costume-imageaudit-3",
+      "date": "2026-08-13",
+      "name": "ファントム：セイントシーフ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-09-10T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "personaPress",
+        "audit26_aug13",
+        "audit26_persona"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260813-collab_minigame-imageaudit-7",
+      "date": "2026-08-13",
+      "name": "MIDNIGHT PHANTOM RUNNER",
+      "category": "EVENT",
+      "subtype": "collab_minigame",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-09-10T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "personaPress",
+        "audit26_aug13",
+        "audit26_persona"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "parentEventName": "PERSONA ON FRONTLINE"
+    },
+    {
       "anniversary": false,
       "startAt": "2026-08-14T12:00:00+09:00",
       "endAt": "2026-08-16T23:59+09:00",
@@ -2682,6 +2759,42 @@
       "endKind": "pickup"
     },
     {
+      "id": "20260820-new_costume-imageaudit-4",
+      "date": "2026-08-20",
+      "name": "天城雪子：天城屋旅館の着物",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2026-08-20T05:00:00+09:00",
+      "endAt": "2026-09-10T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "personaPress",
+        "audit26_aug13",
+        "audit26_persona"
+      ],
+      "datePrecision": "exact"
+    },
+    {
+      "id": "20260820-new_costume-imageaudit-5",
+      "date": "2026-08-20",
+      "name": "天城雪子：ウィンターレディルームウェア（Ver. NIKKE Collabo）",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2026-08-20T05:00:00+09:00",
+      "endAt": "2026-09-10T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "personaPress",
+        "audit26_aug13",
+        "audit26_persona"
+      ],
+      "datePrecision": "exact"
+    },
+    {
       "anniversary": false,
       "startAt": "2026-08-21T12:00:00+09:00",
       "endAt": "2026-08-23T23:59+09:00",
@@ -2716,6 +2829,24 @@
         "raid2026ko"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
+    },
+    {
+      "id": "20260901-new_costume-imageaudit-6",
+      "date": "2026-09-01",
+      "name": "フローラ：フェアリーラビット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2026-09-01T00:00:00+09:00",
+      "endAt": "2026-09-30T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "personaPress",
+        "audit26_aug13",
+        "audit26_persona"
+      ],
+      "datePrecision": "exact"
     },
     {
       "id": "2026-0903-seed-34",
@@ -2830,6 +2961,289 @@
       "endKind": "pickup"
     },
     {
+      "id": "20260917-new_costume-imageaudit-8",
+      "date": "2026-09-17",
+      "name": "シュガー：キラーラビット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260917-new_costume-imageaudit-9",
+      "date": "2026-09-17",
+      "name": "マナ：ドランクンラビット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260917-costume_rerun-imageaudit-11",
+      "date": "2026-09-17",
+      "name": "アリス：スイートホーム",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260917-costume_rerun-imageaudit-12",
+      "date": "2026-09-17",
+      "name": "メアリー：メディカルラビット",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260917-costume_rerun-imageaudit-13",
+      "date": "2026-09-17",
+      "name": "バイパー：トキシックラビット",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260917-costume_rerun-imageaudit-14",
+      "date": "2026-09-17",
+      "name": "フォルクヴァン：モイストラビット",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260917-costume_rerun-imageaudit-15",
+      "date": "2026-09-17",
+      "name": "エクシア：ハッカーラビット",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260917-costume_rerun-imageaudit-16",
+      "date": "2026-09-17",
+      "name": "ベイ：ラディアントラビット",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260917-rerun-imageaudit-17",
+      "date": "2026-09-17",
+      "name": "ルピー：ウィンターショッパー",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "20260917-rerun-imageaudit-18",
+      "date": "2026-09-17",
+      "name": "エヌ：ミラクルフェアリー",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "20260917-rerun-imageaudit-19",
+      "date": "2026-09-17",
+      "name": "ルドミラ：ウィンターオーナー",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "20260917-rerun-imageaudit-20",
+      "date": "2026-09-17",
+      "name": "ミカ：スノーバディ",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "20260917-rerun-imageaudit-21",
+      "date": "2026-09-17",
+      "name": "メイデン：アイスローズ",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "20260917-rerun-imageaudit-22",
+      "date": "2026-09-17",
+      "name": "ギロチン：ウィンタースレイヤー",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "20260917-event_minigame-imageaudit-23",
+      "date": "2026-09-17",
+      "name": "THREE COMPANY RUMBLE",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "parentEventName": "COIN RUSH SHOWDOWN"
+    },
+    {
       "anniversary": false,
       "startAt": "2026-09-24T12:00:00+09:00",
       "endAt": "2026-10-01T04:59+09:00",
@@ -2883,6 +3297,23 @@
         "raid2026ko"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
+    },
+    {
+      "id": "20261001-new_costume-imageaudit-10",
+      "date": "2026-10-01",
+      "name": "クラスト：トリートシェフ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2026-10-01T00:00:00+09:00",
+      "endAt": "2026-10-15T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coinRush",
+        "audit26_sep17"
+      ],
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1008-seed-36",

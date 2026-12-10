@@ -3735,7 +3735,8 @@
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/135/145037-135-261e05b21e340048eb1f34786a35adda-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
     },
     "2026-0903-supplement-7": {
       "name": "ドレイク：グレイトヴィラン",
@@ -3745,7 +3746,8 @@
         0.31
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/135/145037-135-db56c1837e639b0d2ca35d2e42eaf3d0-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
     },
     "2026-0917-seed-35": {
       "name": "COIN RUSH SHOWDOWN",
@@ -3755,7 +3757,8 @@
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/138/145037-138-9c8d2fd71f7de8bed531118617c4e97d-2835x1594.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
     },
     "2026-0917-supplement-8": {
       "name": "ギルティ：マイティバニー",
@@ -3766,7 +3769,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ギルティ：マイティバニーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "ギルティ：マイティバニーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/138/145037-138-e4da9f61c4ccd5abeafd508ed74c5318-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
     },
     "2026-0924-supplement-9": {
       "name": "シン：スウィフトバニー",
@@ -3777,7 +3781,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "シン：スウィフトバニーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "シン：スウィフトバニーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/138/145037-138-12321af51d3d9c351f3c8a89a35cb856-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
     },
     "2026-0115-seed-2": {
       "name": "SIN EDITOR",
@@ -9489,6 +9494,139 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "2023年10月27日の日本語公式1周年記念生放送のアップデート・改善情報スライド（1920×1080）。ニケ臨時合流機能の解禁と射撃場でのお試しが可能になることを明記。 複数項目を含む公式スライド（同日実装の関連カードと共通）。転載記事へのリンクは掲載しない。"
+    },
+    "20260917-new_costume-imageaudit-8": {
+      "name": "シュガー：キラーラビット",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/138/145037-138-b58663ce609a7fc9b336acc8a079b16c-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "日本語公式プレス素材。横長のみ、縦長未収集。"
+    },
+    "20260917-costume_rerun-imageaudit-11": {
+      "name": "アリス：スイートホーム",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_22.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。",
+      "detailUrl": "https://pbs.twimg.com/media/Go5ojMnbEAEy9Af?format=jpg&name=orig"
+    },
+    "20260917-costume_rerun-imageaudit-12": {
+      "name": "メアリー：メディカルラビット",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_63.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+    },
+    "20260917-costume_rerun-imageaudit-13": {
+      "name": "バイパー：トキシックラビット",
+      "url": "https://img.game8.jp/7966568/bebabfb34521cef4d303b5315a1724dd.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+    },
+    "20260917-costume_rerun-imageaudit-14": {
+      "name": "フォルクヴァン：モイストラビット",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_64.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+    },
+    "20260917-costume_rerun-imageaudit-15": {
+      "name": "エクシア：ハッカーラビット",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_126.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+    },
+    "20260917-rerun-imageaudit-17": {
+      "name": "ルピー：ウィンターショッパー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-3b992a6e1e70646461ca27529545a0ed-560x995.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.6,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+    },
+    "20260917-rerun-imageaudit-18": {
+      "name": "エヌ：ミラクルフェアリー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/67_cz.jpg",
+      "crop": [
+        0.53,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+    },
+    "20260917-rerun-imageaudit-19": {
+      "name": "ルドミラ：ウィンターオーナー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/105_cz.jpg",
+      "crop": [
+        0.57,
+        0.16
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+    },
+    "20260917-rerun-imageaudit-20": {
+      "name": "ミカ：スノーバディ",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/106_cz.jpg",
+      "crop": [
+        0.47,
+        0.16
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+    },
+    "20260917-rerun-imageaudit-21": {
+      "name": "メイデン：アイスローズ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-cecdade42ca72ebb361f8d6d2dc093ef-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.54,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+    },
+    "20260917-rerun-imageaudit-22": {
+      "name": "ギロチン：ウィンタースレイヤー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-ce1200f2f56998cccafbe015125f32bc-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.52,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
     }
   }
 }
