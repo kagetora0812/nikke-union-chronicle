@@ -9917,6 +9917,19 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知素材を原本保存。"
+    },
+    "20260701-new_costume-summerimageaudit-5": {
+      "name": "ナガ：リング・アンサンブル",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/naga-ring-ensemble-portrait.webp",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/naga-ring-ensemble-detail.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の縦長衣装ポスターと横長告知画像。横長には撮影禁止マークと右下の小さな画像が含まれるため暫定登録。"
     }
   }
 }
