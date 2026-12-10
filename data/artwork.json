@@ -3761,15 +3761,15 @@
     },
     "2026-0903-seed-34": {
       "name": "GREAT VILLAIN UNION",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/135/145037-135-3ee4e45e932abbeff026c898a97890c1-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/great-villain-union-detail.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/great-villain-union-detail.webp",
-      "note": " ユーザー提供の日本語公式横長告知を原本保存。"
+      "note": "ユーザー提供の日本語公式横長開催告知をメイン画像に採用。",
+      "fit": "contain"
     },
     "2026-0903-supplement-7": {
       "name": "ドレイク：グレイトヴィラン",
