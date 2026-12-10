@@ -9,71 +9,83 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
   color:#344e5e;
 }
 .chronicle-bar > button {
-  position:absolute; z-index:1; left:0; width:34px; height:34px;
+  position:absolute; z-index:1; left:0; width:30px; height:30px;
   display:grid; place-items:center; padding:0; cursor:pointer; color:inherit;
   border:1px solid #b3c9d5; border-radius:9px;
   background:linear-gradient(155deg,#fff,#edf5fa 52%,#d4e5ee);
   box-shadow:inset 0 0 0 1px #fffd,0 2px 4px #43697c18;
   font:500 13px/1.3 'Noto Sans JP',sans-serif;
 }
-#mode-toggle {top:-5px}
-#settings-toggle {top:33px}
-#settings-toggle svg {width:21px;height:21px}
+#mode-toggle {top:0}
+#settings-toggle {top:32px;border:0;background:none;box-shadow:none}
+#settings-toggle::before {
+  content:'';position:absolute;inset:var(--settings-button-inset,0px);
+  border:1px solid #b3c9d5;border-radius:8px;
+  background:linear-gradient(155deg,#fff,#ecf7fb 52%,#d4e5ee);
+  box-shadow:inset 0 0 0 1px #fffe,0 2px 4px #43697c18;
+}
+#settings-toggle svg {width:17px;height:17px;position:relative}
 #chronicle-settings {
   position:fixed; inset:auto; top:var(--settings-top,88px); left:var(--settings-left,96px); margin:0;
-  width:var(--um-showcase-card-width); max-width:calc(100vw - var(--settings-left,96px) - 24px);
+  width:min(360px,var(--um-showcase-card-width)); max-width:calc(100vw - var(--settings-left,96px) - 24px);
   max-height:calc(100dvh - var(--settings-top,88px) - var(--um-nav-footer-space,0px) - 16px);
-  padding:0; overflow:auto; overscroll-behavior:contain; border:1px solid #cadce6; border-radius:18px;
+  padding:0; overflow:auto; overscroll-behavior:contain; border:1px solid #a9c8dbb8; border-radius:14px;
   color:#344653;
-  background:linear-gradient(146deg,#fffffff5 4%,#fcfefff5 52%,#ebf5faf5);
-  box-shadow:inset 0 0 0 1px #fffe,inset 0 0 18px #ffffff80,0 16px 48px #2d52652e;
-  backdrop-filter:blur(10px);
+  background:
+    linear-gradient(156deg,#ffffffde 0%,#eefaff40 41%,#e0f2fb78 64%,#b9ddf37d 100%),
+    rgb(241 249 254 / 72%);
+  box-shadow:inset 0 0 0 1px #fffe,inset 0 3px 7px #fff,inset 0 -4px 10px #72aec34a,0 8px 26px #31576c3d;
+  backdrop-filter:blur(15px) saturate(145%);
 }
-#chronicle-settings::backdrop {background:#2c48571f;backdrop-filter:blur(2px)}
-.settings-surface {position:relative;padding:clamp(42px,5vw,62px) clamp(18px,5vw,56px) clamp(20px,4vw,36px)}
+#chronicle-settings::backdrop {background:#294c611c;backdrop-filter:blur(1px)}
+.settings-surface {position:relative;padding:39px 18px 16px}
+.settings-modes {
+  display:grid;grid-template-columns:repeat(2,1fr);gap:5px;
+  width:122px;margin:0 auto 8px;
+}
 .settings-columns {
-  width:min(100%,510px); min-height:204px; margin-inline:auto;
-  display:grid; align-items:start; grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
-  column-gap:clamp(11px,4vw,44px);
+  width:min(100%,280px);margin-inline:auto;
+  display:grid;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;
 }
 .settings-menu,.settings-options {display:grid;align-content:start;min-width:0}
 #chronicle-settings button {
   background:transparent; border:0; color:inherit; cursor:pointer;
-  padding:6px 9px; min-height:34px; text-align:left;
+  padding:5px 6px; min-height:31px; text-align:center;
   font:500 15px/1.4 'Noto Sans JP',sans-serif; overflow-wrap:anywhere;
 }
-#chronicle-settings .settings-menu button {font-size:16px}
-#chronicle-settings .settings-menu [data-setting="mode"] {display:none}
+#chronicle-settings .settings-menu button {font-size:15px}
+#chronicle-settings .settings-modes button {
+  min-height:27px; padding:3px;
+  border:1px solid #b9ced899; border-radius:6px; font-size:13px;
+  box-shadow:inset 0 1px 0 #fff9;
+}
 #chronicle-settings button[aria-expanded="true"],#chronicle-settings button[aria-pressed="true"] {
   color:#145e79;
-  background:radial-gradient(ellipse at 40% 50%,#bce7f580 0%,#d9f1fa58 46%,transparent 76%);
+  background:radial-gradient(ellipse at center,#b4e1f2a1 0%,#d5eff976 42%,transparent 76%);
 }
 #chronicle-settings button:hover {color:#145e79}
-#chronicle-settings button:focus-visible,.chronicle-bar > button:focus-visible {
-  outline:2px solid #6396a0;outline-offset:1px;border-radius:5px;
+#chronicle-settings button:focus-visible {
+  outline:none;color:#145e79;text-decoration:underline;text-underline-offset:3px;
+}
+.chronicle-bar > button:focus-visible,#chronicle-settings .settings-close:focus-visible {
+  outline:2px solid #6396a0;outline-offset:2px;
 }
 #chronicle-settings .settings-close {
   position:absolute; display:grid; place-items:center; top:7px; right:9px;
-  width:36px; height:36px; padding:0; font-size:22px; font-weight:400;
+  width:26px; height:26px; min-height:26px; padding:0; font-size:18px; font-weight:400; line-height:1;
+  border:1px solid #b9cedacc; border-radius:50%; background:#ffffff80;
 }
 #chronicle-settings .settings-clear {color:#536f7d;font-size:13px}
-.settings-options[data-list="mode"] {grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
-#chronicle-settings .settings-options[data-list="mode"] button {
-  border:1px solid #c7d6de;border-radius:7px;text-align:center;padding-inline:2px;white-space:nowrap;
-}
 @media(max-width:1024px),(pointer:coarse) {
   .chronicle-bar {height:44px;margin:12px 0 4px 14px}
   #mode-toggle {display:none}
-  #settings-toggle {top:0;width:44px;height:44px}
+  #settings-toggle {top:0;width:44px;height:44px;--settings-button-inset:5px}
   #chronicle-settings {inset:var(--settings-top,72px) 0 auto;margin-inline:auto;max-width:var(--um-showcase-card-width)}
-  #chronicle-settings .settings-menu [data-setting="mode"] {display:block}
-  .settings-columns {width:min(100%,460px)}
 }
 html.tablet-device .chronicle-bar {height:44px;margin:12px 0 4px 14px}
 html.tablet-device #mode-toggle {display:none}
-html.tablet-device #settings-toggle {top:0;width:44px;height:44px}
+html.tablet-device #settings-toggle {top:0;width:44px;height:44px;--settings-button-inset:5px}
 html.tablet-device #chronicle-settings {inset:var(--settings-top,72px) 0 auto;margin-inline:auto;max-width:var(--um-showcase-card-width)}
-html.tablet-device #chronicle-settings .settings-menu [data-setting="mode"] {display:block}
 @media(max-width:600px) {
   #chronicle-settings button {font-size:14px;padding-inline:6px}
   #chronicle-settings .settings-menu button {font-size:15px}
@@ -120,13 +132,16 @@ html.tablet-device #chronicle-settings .settings-menu [data-setting="mode"] {dis
 <dialog id="chronicle-settings" aria-label="年表の表示設定">
 <div class="settings-surface">
 <button class="settings-close" type="button" aria-label="閉じる">×</button>
+<div class="settings-modes" role="group" aria-label="表示モード">
+<button type="button" data-mode="3d" aria-pressed="true">3D</button>
+<button type="button" data-mode="normal" aria-pressed="false">通常</button>
+</div>
 <div class="settings-columns">
 <div class="settings-menu" role="group" aria-label="絞り込み項目">
 <button type="button" id="order" aria-label="年代順切替">新しい順 ↕</button>
 <button type="button" data-setting="year" aria-controls="settings-options" aria-expanded="false">年</button>
 <button type="button" data-setting="month" aria-controls="settings-options" aria-expanded="false">月</button>
 <button type="button" data-setting="category" aria-controls="settings-options" aria-expanded="false">カテゴリ</button>
-<button type="button" data-setting="mode" aria-controls="settings-options" aria-expanded="false">表示モード</button>
 </div>
 <div class="settings-options" id="settings-options" role="group" aria-label="選択肢"></div>
 </div>
@@ -1018,6 +1033,7 @@ new ResizeObserver(resize).observe(stage);
 function setMode(m){
  if(!$('#sheet').hidden||!['3d','normal'].includes(m))return;
  stopMotion();desktopMiniX=null;pos=target=Math.round(pos);mode=m;cv.setAttribute('aria-label',m==='normal'?'NIKKE年表。縦横のスワイプで日付移動、カードを選択して詳細表示':'NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示');resetPages();invalidateLayout();expansion=1;
+ for(const button of modeChoices)button.setAttribute('aria-pressed',String(button.dataset.mode===m));
  const toggle=$('#mode-toggle');
  toggle.textContent=m==='3d'?'3D':'通常';
  toggle.setAttribute('aria-label',m==='3d'?'現在3D表示。通常表示に切替':'現在通常表示。3D表示に切替');
@@ -1025,6 +1041,7 @@ function setMode(m){
 }
 const settingsToggle=$('#settings-toggle'),settingsDialog=$('#chronicle-settings');
 const optionList=$('#settings-options'),filterTabs=[...settingsDialog.querySelectorAll('[data-setting]')];
+const modeChoices=[...settingsDialog.querySelectorAll('[data-mode]')];
 let activeFilter=null;
 const dateFilterKey='chronicle.date-filter';
 const yearOptions=archiveYears.slice().reverse().map(year=>[String(year),year+'年']);
@@ -1061,14 +1078,12 @@ function selectCategory(value){
  rebuild();
 }
 const filters={
- mode:{label:'表示モード',options:()=>[['3d','3D'],['normal','通常']],value:()=>mode,select:setMode},
  year:{label:'年',options:()=>yearOptions,value:()=>yearFilter,select:selectYear},
  month:{label:'月',options:monthOptions,value:()=>monthFilter,select:selectMonth},
  category:{label:'カテゴリ',options:()=>categoryOptions,value:()=>filter,select:selectCategory}
 };
 function renderOptions(focusValue){
  optionList.replaceChildren();
- optionList.dataset.list=activeFilter||'';
  for(const tab of filterTabs)tab.setAttribute('aria-expanded',String(tab.dataset.setting===activeFilter));
  const current=filters[activeFilter];
  optionList.setAttribute('aria-label',current?current.label+'の選択肢':'選択肢');
@@ -1087,7 +1102,7 @@ function renderOptions(focusValue){
   optionList.append(button);
   if(value===focusValue)button.focus();
  }
- if(activeFilter!=='mode'&&selected!=='all'){
+ if(selected!=='all'){
   const clear=document.createElement('button');
   clear.type='button';
   clear.className='settings-clear';
@@ -1112,6 +1127,7 @@ function openSettings(){
 }
 settingsToggle.onclick=openSettings;
 $('#mode-toggle').onclick=()=>setMode(mode==='3d'?'normal':'3d');
+for(const button of modeChoices)button.onclick=()=>setMode(button.dataset.mode);
 settingsDialog.querySelector('.settings-close').onclick=()=>settingsDialog.close();
 settingsDialog.addEventListener('close',()=>{
  settingsToggle.setAttribute('aria-expanded','false');
