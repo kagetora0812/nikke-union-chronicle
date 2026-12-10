@@ -620,9 +620,13 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wante
  const stackLeft=miniX+miniSlotWidth*size+buttonGap;
  const dateLeft=miniSquad?(W-textWidth)/2:centeredLeft;
  const dateCenter=dateLeft+yearWidth+yearGap;
- paintSplitDate(date,dateCenter,dateBottom,yearSize,daySize,yearGap);
+ const dateTop=paintSplitDate(date,dateCenter,dateBottom,yearSize,daySize,yearGap);
  placeTimeArrows(dateBottom,stackLeft);
- if(miniSquad){placeToolbarSquad();return}
+ if(miniSquad){
+  if(document.documentElement.classList.contains('tablet-device'))placeTabletSquad(dateTop,wanted);
+  else placeToolbarSquad();
+  return;
+ }
  const center=miniX+miniSlotLeft*size;
  const railLeft=useSide?besideDeck:centeredLeft+textWidth+2;
  const railRight=stackLeft-3;
@@ -638,6 +642,14 @@ function placeSquadRow(x,bottom,size,host=stage){
  placeMiniActors(miniCharacters.map((character,i)=>({
   character,center:x+squadSlots[i]*size,bottom,size
  })),host);
+}
+function placeTabletSquad(dateTop,wanted){
+ const [, ,above,below]=depthMiniExtents;
+ const cardBottom=hits.reduce((edge,hit)=>hit.r?Math.max(edge,hit.y+hit.h):edge,0);
+ const lineBottom=dateTop-6;
+ const size=Math.max(0,Math.min(wanted,(W-2*Math.max(8,menuInset))/squadWidth,
+  (lineBottom-cardBottom-5)/(above+below)));
+ placeSquadRow((W-squadWidth*size)/2,lineBottom-below*size,size);
 }
 function placeToolbarSquad(){
  const [, ,above,below]=desktopSingleExtents;
@@ -743,12 +755,15 @@ function moveDesktopMini(home,max,goal){
 }
 function paintSplitDate(date,center,bottom,yearSize,daySize,gap){
  line(center-gap*.53,bottom-daySize*.34,center+gap*.53,bottom-daySize*.34,'#90a9b9',1.5);
- dateBottomText(date.slice(0,4),center-gap,bottom,yearSize,'right',600);
- dateBottomText(date.slice(5).replace('-','.'),center+gap,bottom,daySize,'left',500);
+ const yearTop=dateBottomText(date.slice(0,4),center-gap,bottom,yearSize,'right',600);
+ const dayTop=dateBottomText(date.slice(5).replace('-','.'),center+gap,bottom,daySize,'left',500);
+ return Math.min(yearTop,dayTop);
 }
 function dateBottomText(value,x,bottom,size,align,weight){
  ctx.save();ctx.font=weight+' '+size+'px Teko, Arial, sans-serif';ctx.textBaseline='alphabetic';ctx.textAlign=align;ctx.fillStyle='#536975';
- const metrics=ctx.measureText(value);ctx.fillText(value,x,bottom-(metrics.actualBoundingBoxDescent??0));ctx.restore();
+ const metrics=ctx.measureText(value),baseline=bottom-(metrics.actualBoundingBoxDescent??0);
+ ctx.fillText(value,x,baseline);ctx.restore();
+ return baseline-(metrics.actualBoundingBoxAscent??size*.8);
 }
 function dateText(value,x,y,size,color,align='center',weight=600,measureOnly=false){
  ctx.save();ctx.font=weight+' '+size+'px Teko, Arial, sans-serif';const width=ctx.measureText(value).width;
