@@ -614,6 +614,48 @@ function dateText(value,x,y,size,color,align='center',weight=600,measureOnly=fal
  if(!measureOnly){ctx.fillStyle=color;ctx.textAlign=align;ctx.textBaseline='alphabetic';ctx.fillText(value,x,y+size*.34)}
  ctx.restore();return width;
 }
+function normalRows(g,height,limit,gap){
+ const pack=(top,bottom)=>({
+  top:rowPack(g,'normalTop',top,height,limit,gap),
+  bottom:rowPack(g,'normalBottom',bottom,height,limit,gap),
+ });
+ const items=g.members.map(({r})=>r);
+ if(items.length===2){
+  if(pairedGroup(g)){
+   const paired=pack(items,[]);
+   if(!paired.top.maxStart)return paired;
+  }
+  const [first]=g.core;
+  return pack([first],items.filter(r=>r!==first));
+ }
+
+ let top=g.core,bottom=g.extras;
+ if(top.some(r=>r.major)&&top.some(r=>r.subtype==='main_story')){
+  top=top.filter(r=>r.subtype==='main_story');
+  bottom=items.filter(r=>!top.includes(r));
+ }
+ const ordered=[...top,...bottom];
+ const preferred=bottom.length||top.length<3?top.length:Math.ceil(top.length/2);
+ let best=pack(ordered.slice(0,preferred),ordered.slice(preferred));
+ const value=({top,bottom})=>{
+  const paged=Number(top.maxStart>0)+Number(bottom.maxStart>0);
+  if(!paged)return 0;
+  const visible=(row)=>row.maxStart?row.windowAt(0).cards.length:row.cards.length;
+  return paged*(items.length+1)+items.length-visible(top)-visible(bottom);
+ };
+ let bestValue=value(best);
+ // Keep the category split when it fits. If it overflows, try the closest row breaks first.
+ for(let shift=1;bestValue&&shift<items.length;shift++){
+  for(const split of [preferred+shift,preferred-shift]){
+   if(split<=0||split>=items.length)continue;
+   const candidate=pack(ordered.slice(0,split),ordered.slice(split));
+   const candidateValue=value(candidate);
+   if(candidateValue<bestValue){best=candidate;bestValue=candidateValue}
+   if(!bestValue)break;
+  }
+ }
+ return best;
+}
 function normalLayout(){
  if(normalCache?.version===layoutVersion&&normalCache.list===list&&normalCache.W===W&&normalCache.H===H)return normalCache;
  const span=W,compact=compactDevice();
@@ -643,13 +685,7 @@ function normalLayout(){
  const pagerY=bottomIndicatorEdge()-dotRadius;
  let lowerEdge=H;
  const groups=list.map(g=>{
-  let a=g.core,b=g.extras;
-  if(pairedGroup(g)){a=g.members.map(m=>m.r);b=[]}
-  else if(g.core.some(r=>r.major)&&g.core.some(r=>r.subtype==='main_story')){
-   a=g.core.filter(r=>r.subtype==='main_story');b=g.members.map(m=>m.r).filter(r=>!a.includes(r));
-  }
-  if(!b.length&&a.length>2){const split=Math.ceil(a.length/2);b=a.slice(split);a=a.slice(0,split)}
-  const top=rowPack(g,'normalTop',a,baseHeight,limit,gap),bottom=rowPack(g,'normalBottom',b,baseHeight,limit,gap);
+  const {top,bottom}=normalRows(g,baseHeight,limit,gap);
   const lowerBottom=baseAxisY+axisGap+bottom.height;
   const previousBottom=bottom.maxStart?Math.min(lowerBottom,pagerY-dotRadius-4):lowerBottom;
   const lowerClearance=Math.max(0,previousBottom-bottom.height-baseAxisY-24);
@@ -758,6 +794,11 @@ function draw(){
 const timeControls=$('#time-controls'),timeArrows=[...timeControls.querySelectorAll('.time-arrow')];
 const normalHoldDatesPerSecond=2,depthHoldDatesPerSecond=1300/440;
 let timeHold=null;
+function timeDirection(button){
+ const side=Number(button.dataset.timeDir);
+ // In 3D, larger indices sit farther back in the preview stack, in either date order.
+ return mode==='3d'?-side:side;
+}
 function placeTimeArrows(anchorY,stackLeft){
  const normal=mode==='normal',inset=dateArrowInset(),width=normalArrowWidth;
  timeControls.hidden=false;
@@ -769,11 +810,13 @@ function placeTimeArrows(anchorY,stackLeft){
   timeControls.style.cssText='left:'+x+'px;top:'+y+'px;width:'+stackWidth+'px;height:'+height+'px';
  }
  for(const button of timeArrows){
-  const dir=Number(button.dataset.timeDir);
-  const x=Math.round(dir<0?inset:W-width-inset),y=Math.round(anchorY-width/2);
+  const side=Number(button.dataset.timeDir),direction=timeDirection(button);
+  const x=Math.round(side<0?inset:W-width-inset),y=Math.round(anchorY-width/2);
   button.style.cssText=normal?'left:'+x+'px;top:'+y+'px;width:'+width+'px;height:'+width+'px':'';
-  button.querySelector('svg').style.transform='rotate('+(normal?(dir<0?0:180):(dir<0?90:-90))+'deg)';
-  const unavailable=dir<0?pos<=0:pos>=list.length-1;
+  button.querySelector('svg').style.transform='rotate('+(normal?(side<0?0:180):(side<0?90:-90))+'deg)';
+  const label=normal?(side<0?'前の日付へ移動':'次の日付へ移動'):(side<0?'奥の日付へ移動':'手前の日付へ移動');
+  if(button.getAttribute('aria-label')!==label)button.setAttribute('aria-label',label);
+  const unavailable=direction<0?pos<=0:pos>=list.length-1;
   // Keep the pressed button available until pointer capture is released.
   button.disabled=unavailable&&timeHold?.button!==button;
  }
@@ -804,7 +847,7 @@ for(const button of timeArrows){
  button.addEventListener('pointerdown',e=>{
   if(e.button!==0||!$('#sheet').hidden||!list.length||timeHold)return;
   e.preventDefault();stopMotion();
-  const direction=Number(button.dataset.timeDir);
+  const direction=timeDirection(button);
   button.setPointerCapture(e.pointerId);
   const hold=timeHold={button,pointer:e.pointerId,direction};
   snapTo(Math.round(pos)+direction);
@@ -816,7 +859,11 @@ for(const button of timeArrows){
   },300);
  });
  for(const type of ['pointerup','pointercancel','lostpointercapture'])button.addEventListener(type,e=>{if(timeHold?.button===button&&timeHold.pointer===e.pointerId)stopTimeHold(true)});
- button.addEventListener('click',e=>{if(e.detail===0&&$('#sheet').hidden&&!timeHold)snapTo(Math.round(target)+Number(button.dataset.timeDir))});
+ button.addEventListener('click',e=>{
+  // Pointer input was handled on pointerdown. A touch click can also report detail=0.
+  if(e.detail!==0||e.pointerType||e.sourceCapabilities?.firesTouchEvents)return;
+  if($('#sheet').hidden&&!timeHold)snapTo(Math.round(target)+timeDirection(button));
+ });
 }
 let lastFrame=0,draggingTime=false;
 function stopMotion(){stopTimeHold();stopMiniWalk();miniDirection=0;updateMiniMotion();rowAnimations.clear();if(raf){cancelAnimationFrame(raf);raf=0}lastFrame=0}
