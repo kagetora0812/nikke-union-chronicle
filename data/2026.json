@@ -1482,6 +1482,26 @@
       "verification": "single_contemporary_source"
     },
     {
+      "id": "20260423-new_costume-imageaudit-luna-light",
+      "date": "2026-04-23",
+      "name": "ドロシー：ルナーライト",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-05-14T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "star",
+        "starPatch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pass",
+      "datePrecision": "exact",
+      "verification": "date_supported",
+      "notes": "LUNA LIGHT PASS"
+    },
+    {
       "id": "2026-0424-coop-supp",
       "date": "2026-04-24",
       "name": "ブラックスミス",
