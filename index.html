@@ -117,7 +117,7 @@ const miniCharacters=[
  {name:'rapi',scale3D:1.42,idle:5,left:3,right:4,front:1,back:2},
  {name:'anisu',scale3D:1.26,idle:5,left:2,right:1,front:3,back:4},
  {name:'neon',scale3D:1.39,idle:1,left:3,right:2,front:4,back:5},
- {name:'marian',scale3D:1,idle:1,left:4,right:5,front:2,back:3},
+ {name:'marian',scale3D:1,desktopScale:1.39,idle:1,left:4,right:5,front:2,back:3},
 ];
 // Reference dimensions for poses 1–5: image width, height, body center, crown, sole baseline.
 // Use the body in each animation, excluding horns, floating equipment and shadows.
@@ -138,6 +138,8 @@ function maxMiniExtents(poses,characterScale=1){
 }
 const desktopMiniExtents=miniCharacters.map(character=>
  maxMiniExtents(miniPoseMetrics[character.name],character.scale3D));
+const desktopActorExtents=miniCharacters.map((character,i)=>character.desktopScale?
+ maxMiniExtents(miniPoseMetrics[character.name],character.desktopScale):desktopMiniExtents[i]);
 const compactMiniExtents=miniCharacters.map(character=>maxMiniExtents(
  ['idle','front','back'].map(pose=>miniPoseMetrics[character.name][character[pose]-1]),character.scale3D));
 const maxExtents=actors=>[0,1,2,3].map(i=>Math.max(...actors.map(extents=>extents[i])));
@@ -192,10 +194,14 @@ const squadFormation=[
  {actor:1,x:-1.12,y:-.08},
  {actor:3,x:0,y:0},
 ];
-const squadExtents=maxExtents(squadFormation.map(({actor,x,y})=>{
- const [left,right,above,below]=desktopMiniExtents[actor];
- return [left-x,right+x,above-y,below+y];
-}));
+function formationExtents(actors){
+ return maxExtents(squadFormation.map(({actor,x,y})=>{
+  const [left,right,above,below]=actors[actor];
+  return [left-x,right+x,above-y,below+y];
+ }));
+}
+const squadExtents=formationExtents(desktopMiniExtents);
+const desktopSquadExtents=formationExtents(desktopActorExtents);
 function miniImageAt(i){
  if(!miniImages[i]){
   const img=document.createElement('img');
@@ -578,9 +584,9 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
  paintSplitDate(date,dateLeft+yearWidth+yearGap,dateBottom,yearSize,daySize,yearGap);
 
  // Keep the previous enlarged scale where the viewport has room.
- const [left,right,above,below]=miniSquad?squadExtents:desktopSingleExtents;
- const [actorLeft,actorRight,actorAbove,actorBelow]=miniSquad?squadExtents:
-  desktopMiniExtents[miniCharacters.indexOf(miniCharacter)];
+ const [left,right,above,below]=miniSquad?desktopSquadExtents:desktopSingleExtents;
+ const [actorLeft,actorRight,actorAbove,actorBelow]=miniSquad?desktopSquadExtents:
+  desktopActorExtents[miniCharacters.indexOf(miniCharacter)];
  const targetSize=wanted*(miniSquad?.78:1.2);
  const baseStackLeft=Math.min(W-stackWidth-12,(W+limit)/2+miniSlotWidth*wanted*1.2+12);
  const railLeft=dateLeft+textWidth+6;
@@ -592,7 +598,7 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
   deckWidth=desktopDeckWidth(height,frontBottom,between,limit,gap,miniTop,busy);
  }
  const sideStart=(W+deckWidth)/2+6;
- const reference=miniSquad?squadExtents:desktopReferenceExtents;
+ const reference=miniSquad?desktopSquadExtents:desktopReferenceExtents;
  const referenceWidth=reference[0]+reference[1],referenceHeight=reference[2]+reference[3];
  const referenceSize=Math.min(targetSize,Math.max((baseStackLeft-sideStart-6)/referenceWidth,
   (bottom-frontBottom-4)/referenceHeight));
@@ -808,6 +814,7 @@ function updateMiniMotion(){
    else pose=(miniDirection>0)===(order==='origin')?'front':'back';
   }
  }
+ const desktop3D=mode==='3d'&&!compactDevice();
  miniAnchor.forEach(({character,center,bottom,size},i)=>{
   const img=miniImageAt(i),id=character[pose];
   const src='./assets/mini/'+character.name+id+(reducedMotion?'-still':'')+'.webp?v=20261210-mini-hq';
@@ -817,7 +824,9 @@ function updateMiniMotion(){
   const current=displayed&&miniPoseMetrics[displayed[1]]?.[Number(displayed[2])-1];
   const [w,h,cx,top,feet]=current||miniPoseMetrics[character.name][id-1];
   const displayedCharacter=miniCharacters.find(actor=>actor.name===displayed?.[1])||character;
-  const scale=miniBodyScale*size*(mode==='3d'?displayedCharacter.scale3D:1)/(feet-top);
+  const characterScale=desktop3D?
+   displayedCharacter.desktopScale??displayedCharacter.scale3D:displayedCharacter.scale3D;
+  const scale=miniBodyScale*size*(mode==='3d'?characterScale:1)/(feet-top);
   img.style.width=w*scale+'px';
   img.style.height=h*scale+'px';
   img.style.transform='translate('+(center-cx*scale)+'px,'+(bottom-feet*scale)+'px)';
