@@ -114,39 +114,33 @@ const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mini=$('#timeline-mini');
 const miniCharacters=[
- {name:'rapi',faceSize:.94,idle:5,left:3,right:4,front:1,back:2},
- {name:'anisu',faceSize:1.14,idle:5,left:2,right:1,front:3,back:4},
- {name:'neon',faceSize:1,idle:1,left:3,right:2,front:4,back:5},
- {name:'marian',faceSize:.75,idle:1,left:4,right:5,front:2,back:3},
+ {name:'rapi',idle:5,left:3,right:4,front:1,back:2},
+ {name:'anisu',idle:5,left:2,right:1,front:3,back:4},
+ {name:'neon',idle:1,left:3,right:2,front:4,back:5},
+ {name:'marian',idle:1,left:4,right:5,front:2,back:3},
 ];
-// Reference pixels: image width, height, body center, sole baseline, eye-to-chin length.
-// Rear poses use the head scale estimated from the matching front and side poses.
-const miniPoseMetrics={
- rapi:[[139,172,61,163,17],[137,172,82,156,19],[119,172,58,157,19],[126,172,62,159,19],[131,198,83,196,22]],
- anisu:[[145,166,95,151,18],[145,159,52,143,19],[142,172,72,158,19],[145,138,68,128,17],[145,120,72,119,16]],
- neon:[[145,131,77,128,14],[145,168,87,157,17],[145,171,62,160,17],[129,172,77,164,19],[137,172,50,152,19]],
- marian:[[115,172,57,151,13],[107,172,55,149,14],[139,172,66,144,15],[117,172,58,147,13],[107,172,55,149,14]],
-};
+// The approved artwork shares a transparent canvas and a common point on the floor.
+const miniFrame={width:448,height:500,center:224,sole:406,pixelsPerUnit:310};
 const miniEnlargement=1.3,mini3DEnlargement=1.39;
-// Preserve Neon's idle scale before fitting the figures to the available space.
-const miniFaceUnit=miniPoseMetrics.neon[0][4]*.92/126;
-// Calibrate the idle appearance against Neon once per character, then use the same face size for every pose.
-function spriteScale(character,face){
- return miniFaceUnit*character.faceSize/face;
-}
+// Opaque bounds across the frames are used only to leave room for the visible artwork.
+const miniBounds={
+ rapi:[[132,121,358,413],[84,124,308,406],[131,118,330,407],[87,117,300,409],[101,120,290,407]],
+ anisu:[[48,79,337,411],[93,74,397,408],[66,79,338,409],[56,94,400,422],[43,98,416,408]],
+ neon:[[34,112,366,413],[63,118,322,418],[98,113,347,406],[84,111,306,407],[112,114,346,407]],
+ marian:[[101,92,338,448],[112,94,309,436],[94,117,349,430],[128,87,354,436],[71,109,289,457]],
+};
 const maxExtents=actors=>[0,1,2,3].map(i=>Math.max(...actors.map(extents=>extents[i])));
-function maxMiniExtents(character,poses){
- return maxExtents(poses.map(([w,h,cx,feet,face])=>{
-  const scale=spriteScale(character,face);
-  return [cx*scale,(w-cx)*scale,feet*scale,(h-feet)*scale];
+function miniExtents(character,poses){
+ const {center,sole,pixelsPerUnit}=miniFrame;
+ return maxExtents(poses.map(pose=>{
+  const [left,top,right,bottom]=miniBounds[character.name][character[pose]-1];
+  return [center-left,right-center,sole-top,bottom-sole].map(value=>value/pixelsPerUnit);
  }));
 }
-const miniActorExtents=miniCharacters.map(character=>maxMiniExtents(character,miniPoseMetrics[character.name]));
+const miniActorExtents=miniCharacters.map(character=>miniExtents(character,['idle','left','right','front','back']));
 const desktopSingleExtents=maxExtents(miniActorExtents);
-const compactSingleExtents=maxExtents(miniCharacters.map(character=>maxMiniExtents(character,
- ['idle','front','back'].map(pose=>miniPoseMetrics[character.name][character[pose]-1]))));
-const normalMiniExtents=miniCharacters.map(character=>maxMiniExtents(character,
- ['idle','left','right'].map(pose=>miniPoseMetrics[character.name][character[pose]-1])));
+const compactSingleExtents=maxExtents(miniCharacters.map(character=>miniExtents(character,['idle','front','back'])));
+const normalMiniExtents=miniCharacters.map(character=>miniExtents(character,['idle','left','right']));
 const [normalMiniLeft,normalMiniRight,normalMiniAbove,normalMiniBelow]=maxExtents(normalMiniExtents);
 const normalMiniWidth=normalMiniLeft+normalMiniRight;
 // Preserve the existing slot for the date and navigation arrows.
@@ -178,12 +172,12 @@ mini.addEventListener('load',updateMiniMotion);
 const [rapiBounds,anisBounds,neonBounds,marianBounds]=miniActorExtents;
 const squadGap=.08;
 const squadFormation=[
- {actor:0,x:-.13,y:-Math.max(anisBounds[2],neonBounds[2],marianBounds[2])-rapiBounds[3]-squadGap},
+ {actor:0,x:-.13,y:-Math.max(anisBounds[2],neonBounds[2],marianBounds[2])-rapiBounds[3]-.02},
  {actor:2,x:marianBounds[1]+neonBounds[0]+squadGap,y:0},
  {actor:1,x:-marianBounds[0]-anisBounds[1]-squadGap,y:0},
  {actor:3,x:0,y:0},
 ];
-// Two figures per row leave more room on touch layouts without changing the card layout.
+// Tablets use two figures per row in the space next to the date.
 const compactSquadBack=-Math.max(neonBounds[2],marianBounds[2])-Math.max(rapiBounds[3],anisBounds[3])-squadGap;
 const compactSquadFormation=[
  {actor:0,x:-rapiBounds[1]-squadGap/2,y:compactSquadBack},
@@ -466,12 +460,21 @@ function project(depth){
  const f=clamp(1/(1+Math.max(-.4,depth)*.48),.12,1.18);
  return {x:W/2,y:H*(.065+.835*Math.pow(f,1.4)),s:f};
 }
+function phoneLayout(){
+ return !document.documentElement.classList.contains('tablet-device')&&
+  (W<=600||(matchMedia('(pointer:coarse)').matches&&Math.min(W,H)<480));
+}
+function phoneSquadBottom(dateBottom,yearSize){return dateBottom-yearSize-4}
 let expansion=1,desktopDeckCache=null;
 function draw3(){
  const nearest=clamp(Math.round(pos),0,list.length-1),g=list[nearest];active=g;
  const compact=compactDevice(),limit=cardLimit(),gap=compact?7:13;
  const baseDateBottom=H-Math.min(30,H*.1),yearSize=Math.min(W*.13,H*.16,86),daySize=Math.min(W*.09,H*.12,60);
- const baseFrontBottom=Math.max(30,baseDateBottom-yearSize*.76-16);
+ const frontLimit=baseDateBottom-yearSize*.76-16;
+ const phoneSquad=miniSquad&&compact&&phoneLayout();
+ const squadBand=Math.min(105,H*.22,W*.22);
+ const baseFrontBottom=Math.max(30,phoneSquad?
+  Math.min(frontLimit,phoneSquadBottom(bottomIndicatorEdge(),yearSize)-squadBand-4):frontLimit);
  const topPad=Math.min(12,H*.025),baseGap=Math.min(31,H*.065);
  const frontSpace=Math.max(16,baseFrontBottom-topPad);
  const height=Math.max(8,Math.min(540,maxCardHeight(limit,gap),(frontSpace-baseGap)/(1+upperScale)));
@@ -515,10 +518,10 @@ function draw3(){
  // Center a lower-only row within the usual two-row area without resizing its cards.
  const mainBottom=upper.cards.length?bottom:bottom-Math.max(0,((height*(1+upperScale)+between)*m.scale-main.height)/2);
  drawPack(main,center,mainBottom,{focus:true,interactive:true});
- if(compact)drawCompact3Date(g.date,yearSize,daySize,frontBottom,limit,wanted);
+ if(compact)drawCompact3Date(g.date,yearSize,daySize,frontBottom,limit,wanted,phoneSquad);
  else drawDesktop3Date(g.date,yearSize,daySize,frontBottom,height,between,limit,gap,wanted);
 }
-function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wanted){
+function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wanted,phoneSquad){
  const inset=Math.max(8,menuInset);
  const dateBottom=bottomIndicatorEdge();
  const yearGap=W<=600?10:17,miniGap=8,buttonGap=7;
@@ -537,9 +540,16 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wante
  if(useSide)size=sideFit;
  const centeredLeft=(W-controlsWidth-miniSlotWidth*size)/2;
  const miniX=useSide?Math.max(besideDeck,centeredLeft+textWidth+miniGap):centeredLeft+textWidth+miniGap;
+ const stackLeft=miniX+miniSlotWidth*size+buttonGap;
+ if(phoneSquad){
+  const dateLeft=Math.max(inset,(Math.min(W-inset,stackLeft-5)-textWidth)/2);
+  paintSplitDate(date,dateLeft+yearWidth+yearGap,dateBottom,yearSize,daySize,yearGap);
+  placePhoneSquad(inset,stackLeft,dateBottom,yearSize,wanted);
+  placeTimeArrows(dateBottom,stackLeft);
+  return;
+ }
  const dateCenter=centeredLeft+yearWidth+yearGap;
  paintSplitDate(date,dateCenter,dateBottom,yearSize,daySize,yearGap);
- const stackLeft=miniX+miniSlotWidth*size+buttonGap;
  const center=miniX+miniSlotLeft*size;
  const railLeft=useSide?besideDeck:centeredLeft+textWidth+2;
  const railRight=stackLeft-3;
@@ -551,6 +561,21 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wante
  placeMini(clamp(center,railLeft+left*fit,railRight-right*fit),
   clamp(dateBottom,railTop+above*fit,railBottom-below*fit),fit,compactSquadFormation);
  placeTimeArrows(dateBottom,stackLeft);
+}
+function placePhoneSquad(inset,stackLeft,dateBottom,yearSize,wanted){
+ // Fill the clear strip immediately below the last visible card and above the date.
+ const rowTop=hits.reduce((edge,hit)=>hit.r?Math.max(edge,hit.y+hit.h):edge,0)+4;
+ const rowBottom=phoneSquadBottom(dateBottom,yearSize);
+ const arrowTop=stackTop(dateBottom);
+ const rightEdge=rowBottom>arrowTop?Math.min(W-inset,stackLeft-5):W-inset;
+ const slotWidth=(rightEdge-inset)/miniCharacters.length;
+ const [left,right,above,below]=desktopSingleExtents;
+ const size=Math.max(0,Math.min(wanted*mini3DEnlargement,
+  (slotWidth-3)/(left+right),(rowBottom-rowTop)/(above+below)));
+ const bottom=rowTop+above*size;
+ placeMiniActors(miniCharacters.map((character,i)=>({
+  character,center:inset+(i+.5)*slotWidth+(left-right)*size/2,bottom,size
+ })));
 }
 function desktopDeckWidth(height,frontBottom,between,limit,gap,miniTop,busy){
  const cache=desktopDeckCache;
@@ -820,18 +845,12 @@ function updateMiniMotion(){
  }
  miniAnchor.forEach(({character,center,bottom,size},i)=>{
   const img=miniImageAt(i),id=character[pose];
-  const version=character.name==='rapi'&&id===character.idle?'20261210-rapi-front':'20261210-mini-hq';
-  const src='./assets/mini/'+character.name+id+(reducedMotion?'-still':'')+'.webp?v='+version;
+  const src='./assets/mini/'+character.name+id+(reducedMotion?'-still':'')+'.webp?v=20261210-aligned-v4';
   if(img.getAttribute('src')!==src)img.src=src;
-  // A pending pose can leave the previous image on screen until the new one loads.
-  const displayed=img.currentSrc.match(/\/([a-z]+)([1-5])(?:-still)?\.webp(?:\?.*)?$/);
-  const current=displayed&&miniPoseMetrics[displayed[1]]?.[Number(displayed[2])-1];
-  const [w,h,cx,feet,face]=current||miniPoseMetrics[character.name][id-1];
-  const visibleCharacter=displayed&&miniCharacters.find(entry=>entry.name===displayed[1])||character;
-  const scale=spriteScale(visibleCharacter,face)*size;
-  img.style.width=w*scale+'px';
-  img.style.height=h*scale+'px';
-  img.style.transform='translate('+(center-cx*scale)+'px,'+(bottom-feet*scale)+'px)';
+  const scale=size/miniFrame.pixelsPerUnit;
+  img.style.width=miniFrame.width*scale+'px';
+  img.style.height=miniFrame.height*scale+'px';
+  img.style.transform='translate('+(center-miniFrame.center*scale)+'px,'+(bottom-miniFrame.sole*scale)+'px)';
   img.hidden=false;
  });
  for(let i=miniAnchor.length;i<miniImages.length;i++)hideMiniImage(miniImages[i]);
@@ -855,14 +874,18 @@ function timeDirection(button){
  // In 3D, larger indices sit farther back in the preview stack, in either date order.
  return mode==='3d'?-side:side;
 }
+function stackHeight(){return Math.min(64,Math.max(36,H*.16))}
+function stackTop(anchorY){
+ const height=stackHeight();
+ return Math.round(clamp(anchorY-height*.84,2,H-height-2));
+}
 function placeTimeArrows(anchorY,stackLeft){
  const normal=mode==='normal',inset=dateArrowInset(),width=normalArrowWidth;
  timeControls.hidden=false;
  timeControls.classList.toggle('stacked',!normal);
  if(normal)timeControls.style.cssText='';
  else{
-  const height=Math.min(64,Math.max(36,H*.16));
-  const x=Math.round(stackLeft),y=Math.round(clamp(anchorY-height*.84,2,H-height-2));
+  const height=stackHeight(),x=Math.round(stackLeft),y=stackTop(anchorY);
   timeControls.style.cssText='left:'+x+'px;top:'+y+'px;width:'+stackWidth+'px;height:'+height+'px';
  }
  for(const button of timeArrows){
