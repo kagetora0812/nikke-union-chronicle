@@ -3178,14 +3178,15 @@
     },
     "2024-1010-seed-61": {
       "name": "ファントム",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/133_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/phantom-normal-portrait.webp",
       "crop": [
-        0.55,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ファントムの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。電撃オンライン掲載の通常衣装。",
+      "fit": "contain"
     },
     "2024-costume-window-1003-22": {
       "name": "トーブ：アイラブベースボール",
@@ -3765,7 +3766,7 @@
     },
     "2026-0917-supplement-8": {
       "name": "ギルティ：マイティバニー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guilty-mighty-bunny-portrait.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guilty-mighty-bunny-portrait-v2.webp",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guilty-mighty-bunny-detail.webp",
       "crop": [
         0.5,
@@ -3774,11 +3775,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の日本語公式キャラ紹介・募集告知を原本保存。"
+      "note": "ユーザー提供の告知画像を原本保存。指定の縦長に差し替え。横長維持。"
     },
     "2026-0924-supplement-9": {
       "name": "シン：スウィフトバニー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/sin-swift-bunny-portrait.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/sin-swift-bunny-portrait-v2.webp",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/sin-swift-bunny-detail.webp",
       "crop": [
         0.5,
@@ -3787,7 +3788,7 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の日本語公式キャラ紹介・募集告知を原本保存。縦長・横長。"
+      "note": "ユーザー提供の告知画像を原本保存。指定の縦長に差し替え。横長維持。"
     },
     "2026-0115-seed-2": {
       "name": "SIN EDITOR",
@@ -4161,14 +4162,15 @@
     },
     "2026-0813-seed-33": {
       "name": "PERSONA ON FRONTLINE",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/130/145037-130-3b6962f5c91561d4fbaa0ad6ab77de73-2560x1440.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/persona-alternate-keyvisual.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "公式コラボ開催決定告知の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。日本語の開催告知。",
+      "fit": "contain"
     },
     "2022-1104-launch": {
       "name": "サービス開始",
@@ -5304,39 +5306,42 @@
     },
     "2026-0813-supplement-4": {
       "name": "新島真（QUEEN）",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/197_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/queen-normal-portrait.webp",
       "crop": [
-        0.53,
-        0.17
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "新島真（QUEEN）の846×1299縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 日本語の公式募集告知画像を掲載記事から照合し横長に追加。",
-      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/ab0bf08ac37502f69bfd627c319acfe11.jpg?x=767"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。通常衣装の縦長に更新。",
+      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/ab0bf08ac37502f69bfd627c319acfe11.jpg?x=767",
+      "fit": "contain"
     },
     "2026-0820-supplement-6": {
       "name": "天城雪子",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/198_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/yukiko-normal-portrait.webp",
       "crop": [
-        0.48,
-        0.23
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "天城雪子の931×1440縦型通常衣装のゲームキャラクター画像。GameWithの個別ページの全身画像を目視確認。従来の着物コスチューム画像から通常衣装へ訂正。初出告知画像ではない。 日本語の公式募集告知画像を掲載記事から照合し横長に追加。",
-      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/a1ecd5bfed9254befceff0107829d7487.jpg?x=767"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。通常衣装の縦長に更新。",
+      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/a1ecd5bfed9254befceff0107829d7487.jpg?x=767",
+      "fit": "contain"
     },
     "2026-0813-supplement-5": {
       "name": "アイギス",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/199_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/aigis-normal-portrait.webp",
       "crop": [
-        0.66,
-        0.24
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アイギスの859×1419縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 日本語の公式キャラ登場告知を掲載記事から照合し横長に追加。",
-      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/a20d8e0b578859ef95f75e37a1b3b6e84.jpg?x=767"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。通常衣装の縦長に更新。",
+      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/a20d8e0b578859ef95f75e37a1b3b6e84.jpg?x=767",
+      "fit": "contain"
     },
     "2022-1104-audit-001": {
       "name": "ラピ：ホワイトプロミス",
@@ -9507,14 +9512,16 @@
     },
     "20260917-new_costume-imageaudit-8": {
       "name": "シュガー：キラーラビット",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/138/145037-138-b58663ce609a7fc9b336acc8a079b16c-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/sugar-killer-rabbit-portrait.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "日本語公式プレス素材。横長のみ、縦長未収集。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/sugar-killer-rabbit-detail.webp"
     },
     "20260917-costume_rerun-imageaudit-11": {
       "name": "アリス：スイートホーム",
@@ -9649,7 +9656,8 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://x.com/NIKKE_japan/status/2086648738076909859",
-      "note": "ユーザー提供の日本語公式告知画像を原本保存。横長未収集。"
+      "note": "ユーザー提供の告知画像を原本保存。横長は衣装2種の集合告知、単独版未収集。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/yukiko-costume-pair-detail.webp"
     },
     "20260813-new_costume-imageaudit-1": {
       "name": "新島真：秀尽学園生徒会長",
@@ -9675,7 +9683,8 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://x.com/NIKKE_japan/status/2086633633729913090",
-      "note": "ユーザー提供の日本語公式告知画像を原本保存。横長未収集。"
+      "note": "ユーザー提供の告知画像を原本保存。横長は衣装2種の集合告知、単独版未収集。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/makoto-costume-pair-detail.webp"
     },
     "20260820-new_costume-imageaudit-4": {
       "name": "天城雪子：天城屋旅館の着物",
@@ -9689,6 +9698,67 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://x.com/NIKKE_japan/status/2087003571304669299",
       "note": "ユーザー提供の日本語公式告知画像を原本保存。横長のみ。縦長未収集。"
+    },
+    "20260813-new_costume-imageaudit-3": {
+      "name": "ファントム：セイントシーフ",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/phantom-saint-thief-portrait.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。縦長は英語版、横長は日本語版。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/phantom-saint-thief-detail.webp"
+    },
+    "20260917-event_minigame-imageaudit-23": {
+      "name": "THREE COMPANY RUMBLE",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/three-company-rumble.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。タイトル画面。"
+    },
+    "20261001-new_costume-imageaudit-10": {
+      "name": "クラスト：トリートシェフ",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/crust-treat-chef-portrait.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。横長未収集。"
+    },
+    "20260917-new_costume-imageaudit-9": {
+      "name": "マナ：ドランクンラビット",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mana-drunken-rabbit-portrait.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。横長未収集。"
+    },
+    "20260901-new_costume-imageaudit-6": {
+      "name": "フローラ：フェアリーラビット",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/flora-fairy-rabbit-portrait.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。横長未収集。"
     }
   }
 }
