@@ -10019,6 +10019,18 @@
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/leona-card.webp",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。公式縦長に差替、横長未収集。"
+    },
+    "2026-1008-side-story-gingerbread-house": {
+      "name": "GINGERBREAD HOUSE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/141/145037-141-d084c0675aef7d30602004e1077aa9b6-1920x1080.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "公式プレスの該当サイドストーリー掲載横長画像。"
     }
   }
 }

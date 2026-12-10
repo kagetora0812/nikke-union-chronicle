@@ -252,6 +252,10 @@
     },
     "audit26_starpart2": {
       "kind": "official"
+    },
+    "gingerbreadOfficialX": {
+      "kind": "official",
+      "url": "https://x.com/nikke_japan/status/2106549869800509677"
     }
   },
   "entries": [
@@ -3469,6 +3473,25 @@
       "sources": [
         "oct8",
         "audit26_oct8"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2026-1008-side-story-gingerbread-house",
+      "date": "2026-10-08",
+      "name": "GINGERBREAD HOUSE",
+      "category": "EVENT",
+      "subtype": "side_story",
+      "anniversary": false,
+      "sources": [
+        "oct8",
+        "audit26_oct8",
+        "gingerbreadOfficialX"
       ],
       "verification": "date_supported",
       "startAt": null,
