@@ -5304,7 +5304,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "新島真（QUEEN）の846×1299縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "新島真（QUEEN）の846×1299縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 日本語の公式募集告知画像を掲載記事から照合し横長に追加。",
+      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/ab0bf08ac37502f69bfd627c319acfe11.jpg?x=767"
     },
     "2026-0820-supplement-6": {
       "name": "天城雪子",
@@ -5315,7 +5316,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "天城雪子の931×1440縦型通常衣装のゲームキャラクター画像。GameWithの個別ページの全身画像を目視確認。従来の着物コスチューム画像から通常衣装へ訂正。初出告知画像ではない。"
+      "note": "天城雪子の931×1440縦型通常衣装のゲームキャラクター画像。GameWithの個別ページの全身画像を目視確認。従来の着物コスチューム画像から通常衣装へ訂正。初出告知画像ではない。 日本語の公式募集告知画像を掲載記事から照合し横長に追加。",
+      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/a1ecd5bfed9254befceff0107829d7487.jpg?x=767"
     },
     "2026-0813-supplement-5": {
       "name": "アイギス",
