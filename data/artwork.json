@@ -9845,6 +9845,19 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "status": "image_viewed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。"
+    },
+    "20260801-new_costume-summerimageaudit-7": {
+      "name": "マクスウェル：チーフリサーチャー",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maxwell-chief-researcher-portrait.webp",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maxwell-chief-researcher-detail.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の縦長・横長告知素材を原本保存。"
     }
   }
 }
