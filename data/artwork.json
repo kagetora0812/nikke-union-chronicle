@@ -438,7 +438,9 @@
         0.24
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-bb873ec19950921f8cfd2ce48e133f03-1920x1080.jpg",
+      "note": "発行元の日本語プレス告知を照合。"
     },
     "2026-0430-seed-20": {
       "name": "ネオン：ビジョン・アイ",
@@ -448,7 +450,9 @@
         0.32
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-e43bc21705ed33e8b570b10c3a7388b6-1920x1080.jpg",
+      "note": "発行元の日本語プレス告知を照合。"
     },
     "2026-0430-supplement-3": {
       "name": "アニス：スター：スターライト",
@@ -459,7 +463,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "発行元の日本語プレス告知を照合。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-98a71c8ae5890ce84e73abfda02703b9-1920x1080.jpg"
     },
     "2026-0430-costume-tt-star": {
       "name": "アニス：スター：T.T. STAR",
@@ -470,7 +475,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "発行元の日本語プレス告知を照合。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-28de41326f1b1855e014e2f03566cd09-1920x1080.jpg"
     },
     "2026-1029-seed-37": {
       "name": "MARIA-n",
@@ -3889,7 +3895,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "シラツルの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "発行元の日本語プレス告知を照合。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/113/145037-113-897becc0521700f4fab2b88c4eb6799c-1920x1080.jpg"
     },
     "2026-0514-seed-21": {
       "name": "B-SIDE IDOL",
@@ -3910,7 +3917,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ミントの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "発行元の日本語プレス告知を照合。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/121/145037-121-7daba392af6db9a69ee7450b0a208a4e-1920x1080.png"
     },
     "2026-0528-seed-23": {
       "name": "BITTER SPICE",
@@ -3930,7 +3938,9 @@
         0.21
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/122/145037-122-b47efe19fc257f2af4cf4e3410344138-1920x1080.jpg",
+      "note": "発行元の日本語プレス告知を照合。"
     },
     "2026-0611-seed-25": {
       "name": "ARK RANGER",
@@ -4517,7 +4527,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "発行元の日本語プレス告知を照合。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-1a1a9c678e5d97e564640a68c1ea5a69-1920x1080.jpg"
     },
     "2026-1119-seed-43": {
       "name": "モダニア：セカンド・アフェクション",
@@ -5478,7 +5489,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "発行元の日本語プレス告知を照合。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-1a1a9c678e5d97e564640a68c1ea5a69-1920x1080.jpg"
     },
     "2023-0201-privaty-government-normal": {
       "name": "プリバティ：ガバメントノーマル",
@@ -5706,7 +5718,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "発行元の日本語プレス告知を照合。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-1a1a9c678e5d97e564640a68c1ea5a69-1920x1080.jpg"
     },
     "2023-1207-audit-007": {
       "name": "ブラン：ホワイトラビット",
@@ -5874,14 +5887,15 @@
     },
     "2024-costume-window-0125-1": {
       "name": "シュガー：ワイルド・バックヤード",
-      "url": "https://img.game8.jp/9404373/60866c061c925c04c89c5a43a7805762.png/show",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_50.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "掲載ページで衣装名を照合したゲーム立ち絵。公式縦長告知未取得の暫定。",
+      "fit": "contain"
     },
     "2025-0130-audit-001": {
       "name": "シン：バックストリートドリーム",
@@ -6213,7 +6227,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装名と縦長の全身立ち絵（500×900）を目視照合。復刻は同一衣装の画像。"
+      "note": "発行元の日本語プレス告知を照合。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-1a1a9c678e5d97e564640a68c1ea5a69-1920x1080.jpg"
     },
     "2023-0330-audit-001": {
       "name": "ノイズ：チェリーブロッサム",
@@ -9916,7 +9931,8 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知素材を原本保存。"
+      "note": "発行元の日本語プレス告知を照合。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-988e59ac222f2fcc86b0e11c6ac6b876-1920x1080.png"
     },
     "20260701-new_costume-summerimageaudit-5": {
       "name": "ナガ：リング・アンサンブル",
@@ -9930,6 +9946,42 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の縦長衣装ポスターと横長告知画像。横長には撮影禁止マークと右下の小さな画像が含まれるため暫定登録。"
+    },
+    "20260611-new_costume-summerimageaudit-2": {
+      "name": "E.H.：ジャンクヤード・ヴァンガード",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_167.jpg",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "掲載ページで衣装名を照合したゲーム立ち絵。公式縦長告知未取得の暫定。"
+    },
+    "20260611-costume_rerun-summerimageaudit-3": {
+      "name": "シュガー：ワイルド・バックヤード",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_50.jpg",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "掲載ページで衣装名を照合したゲーム立ち絵。公式縦長告知未取得の暫定。"
+    },
+    "20260611-costume_rerun-summerimageaudit-4": {
+      "name": "レオナ：ズーキーパー",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_80.jpg",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "掲載ページで衣装名を照合したゲーム立ち絵。公式縦長告知未取得の暫定。"
     }
   }
 }
