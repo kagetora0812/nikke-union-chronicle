@@ -579,11 +579,8 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
  const stackLeft=Math.min(W-stackWidth-12,(W+limit)/2+miniSlotWidth*wanted*1.2+12);
  const railLeft=dateLeft+textWidth+6,railRight=stackLeft-6;
  if(miniSquad){
-  // Keep the reference scale even when the deck reaches the squad's row.
-  const [, ,above,below]=depthMiniExtents;
-  const size=90;
-  const footY=Math.min(H-2-below*size,Math.max(dateBottom,frontBottom+4+above*size));
-  placeSquadRow(railLeft,footY,size);
+  // Align the shared sole point with the bottom of the date text.
+  placeSquadRow(railLeft,dateBottom,90);
   placeTimeArrows(dateBottom,stackLeft);
   return;
  }
