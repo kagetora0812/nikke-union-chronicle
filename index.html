@@ -8,7 +8,10 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
   width:44px; height:62px; margin:24px 0 4px max(24px,calc(50% - 560px));
   color:#344e5e;
 }
-.chronicle-bar > button {
+.settings-stack {position:absolute;top:0;left:0;width:44px;height:44px}
+.chronicle-bar[data-mirror] {margin-left:var(--settings-inset)}
+.chronicle-bar[data-mirror] .settings-stack {width:var(--settings-stack-width);height:var(--settings-stack-height)}
+.settings-stack > button {
   position:absolute; z-index:1; left:0; width:34px; height:34px;
   display:grid; place-items:center; padding:0; cursor:pointer; color:inherit;
   border:1px solid #b3c9d5; border-radius:9px;
@@ -16,8 +19,6 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
   box-shadow:inset 0 0 0 1px #fffd,0 2px 4px #43697c18;
   font:500 13px/1.3 'Noto Sans JP',sans-serif;
 }
-#mode-toggle {top:-5px}
-#settings-toggle {top:33px}
 #settings-toggle svg {width:21px;height:21px}
 #chronicle-settings {
   position:fixed; inset:auto; top:var(--settings-top,88px); left:var(--settings-left,96px); margin:0;
@@ -60,7 +61,7 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
 #chronicle-settings button:not(.settings-close):focus-visible {
   outline:none;color:#0b749b;text-decoration:underline;text-underline-offset:3px;
 }
-.chronicle-bar > button:focus-visible {
+.settings-stack > button:focus-visible {
   outline:2px solid #526c7a;outline-offset:2px;
 }
 #chronicle-settings .settings-close:focus-visible {
@@ -107,7 +108,7 @@ html.tablet-device #chronicle-settings {inset:var(--settings-top,72px) 0 auto;ma
 #time-controls,#row-arrow-layer{position:absolute;inset:0;pointer-events:none}
 #time-controls{z-index:1}
 .time-arrow,.row-arrow{position:absolute;display:grid;place-items:center;padding:0;color:#34596d}
-.time-arrow,.row-arrow,#time-controls.stacked{
+.time-arrow,.row-arrow,#time-controls.stacked,.chronicle-bar[data-mirror] .settings-stack{
  border:1px solid #9ebdcd;
  background:linear-gradient(153deg,#fff 0%,#f5fcffeb 30%,#c7e6f2ad 53%,#a1bed4b8 100%);
  box-shadow:inset 0 0 0 1px #fffd,0 2px 4px #43697c21;
@@ -117,18 +118,25 @@ html.tablet-device #chronicle-settings {inset:var(--settings-top,72px) 0 auto;ma
 .time-arrow:disabled{color:#58717e;opacity:.45;cursor:default}
 .time-arrow svg,.row-arrow svg{width:18px;height:18px;pointer-events:none}
 .time-arrow:active,.row-arrow.pressed{background:linear-gradient(153deg,#f8feff,#b6e9f7);color:#234c61}
-#time-controls.stacked{right:auto;bottom:auto;display:grid;grid-template-rows:repeat(2,minmax(0,1fr));border-radius:10px;overflow:hidden}
-#time-controls.stacked .time-arrow{position:relative;border:0;border-radius:0;background:none;box-shadow:none}
-#time-controls.stacked .time-arrow+.time-arrow{border-top:1px solid #a0bfcebd}
-#time-controls.stacked .time-arrow:active{background:#b6e9f7a8}
-#time-controls.stacked .time-arrow:focus-visible{outline-offset:-3px}
+#time-controls.stacked{right:auto;bottom:auto}
+#time-controls.stacked,.chronicle-bar[data-mirror] .settings-stack{
+ display:grid;grid-template-rows:repeat(2,minmax(0,1fr));border-radius:10px;overflow:hidden;
+}
+#time-controls.stacked .time-arrow,.chronicle-bar[data-mirror] .settings-stack > button{
+ position:relative;top:auto;width:auto;height:auto;border:0;border-radius:0;background:none;box-shadow:none;
+}
+#time-controls.stacked .time-arrow+.time-arrow,.chronicle-bar[data-mirror] .settings-stack > button+button{border-top:1px solid #a0bfcebd}
+#time-controls.stacked .time-arrow:active,.chronicle-bar[data-mirror] .settings-stack > button:active{background:#b6e9f7a8}
+#time-controls.stacked .time-arrow:focus-visible,.chronicle-bar[data-mirror] .settings-stack > button:focus-visible{outline-offset:-3px}
 .row-arrow{top:0;left:0;height:38px;border-radius:9px}
 #time-controls[hidden],.row-arrow[hidden]{display:none}
 #mini-toolbar{position:absolute;inset:0;pointer-events:none}
 .timeline-mini{position:absolute;top:0;left:0;object-fit:contain;object-position:center bottom;pointer-events:none;-webkit-user-select:none;user-select:none}
 </style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar">
+<div class="settings-stack" role="group" aria-label="年表の操作">
 <button type="button" id="mode-toggle" aria-label="現在3D表示。通常表示に切替">3D</button>
 <button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button>
+</div>
 <div id="mini-toolbar" aria-hidden="true"></div>
 </div>
 <dialog id="chronicle-settings" aria-label="年表の表示設定">
@@ -386,6 +394,10 @@ function arrowWidth(){return compactDevice()?32:30}
 let menuInset=0;
 const dotRadius=3.5,stackWidth=34,normalArrowWidth=40;
 function dateArrowInset(){return compactDevice()?menuInset:clamp(W*.05,40,88)}
+function depthMiniSize(){return miniEnlargement*Math.min(100,W*.14,H*.20)}
+function desktopDateStackLeft(limit,wanted){
+ return Math.min(W-stackWidth-12,(W+limit)/2+miniSlotWidth*wanted*1.2+12);
+}
 // MARKET's dots end 16 px above the controller's bottom edge (15 px from the footer on phones, 14 px elsewhere).
 function bottomIndicatorEdge(){return H-(W<=600?31:30)}
 
@@ -544,7 +556,7 @@ function draw3(){
  const frontSpace=Math.max(16,baseFrontBottom-topPad);
  const height=Math.max(8,Math.min(540,maxCardHeight(limit,gap),(frontSpace-baseGap)/(1+upperScale)));
  const between=compact?Math.min(baseGap,22):baseGap;
- const wanted=miniEnlargement*Math.min(100,W*.14,H*.20);
+ const wanted=depthMiniSize();
  const liftRoom=Math.max(0,frontSpace-between-height*(1+upperScale));
  const preferredLift=Math.min(32,H*.055);
  const liftForMini=baseFrontBottom+3+wanted*miniSlotAbove-bottomIndicatorEdge();
@@ -665,7 +677,7 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
  const dateLeft=(W-textWidth-miniSlotWidth*wanted-stackWidth-15)/2;
  paintSplitDate(date,dateLeft+yearWidth+yearGap,dateBottom,yearSize,daySize,yearGap);
 
- const stackLeft=Math.min(W-stackWidth-12,(W+limit)/2+miniSlotWidth*wanted*1.2+12);
+ const stackLeft=desktopDateStackLeft(limit,wanted);
  const railLeft=dateLeft+textWidth+6,railRight=stackLeft-6;
  if(miniSquad){
   // Align the shared sole point with the bottom of the date text.
@@ -1023,10 +1035,17 @@ function resize(){
  if(W!==r.width||H!==r.height){desktopMiniX=null;stopMiniWalk()}
  W=r.width;H=r.height;
  if(W<1||H<1)return;
- const toggle=$('#settings-toggle').getBoundingClientRect();
- menuInset=compactDevice()?Math.max(0,toggle.left-r.left):0;
+ const compact=compactDevice();
+ menuInset=compact?Math.max(0,settingsToggle.getBoundingClientRect().left-r.left):0;
  showcaseWidth=$('#card-width-reference').getBoundingClientRect().width;
- const resolutionCap=compactDevice()?Math.max(2,Math.min(3,Math.sqrt(3500000/(W*H)))):2;
+ settingsBar.toggleAttribute('data-mirror',!compact);
+ if(!compact){
+  const right=W-Math.round(desktopDateStackLeft(cardLimit(),depthMiniSize()))-stackWidth;
+  settingsBar.style.setProperty('--settings-inset',right+'px');
+  settingsBar.style.setProperty('--settings-stack-width',stackWidth+'px');
+  settingsBar.style.setProperty('--settings-stack-height',stackHeight()+'px');
+ }
+ const resolutionCap=compact?Math.max(2,Math.min(3,Math.sqrt(3500000/(W*H)))):2;
  const pixelRatio=Math.min(devicePixelRatio||1,resolutionCap);
  cv.width=Math.round(W*pixelRatio);cv.height=Math.round(H*pixelRatio);
  invalidateLayout();draw()
@@ -1041,7 +1060,7 @@ function setMode(m){
  toggle.setAttribute('aria-label',m==='3d'?'現在3D表示。通常表示に切替':'現在通常表示。3D表示に切替');
  draw()
 }
-const settingsToggle=$('#settings-toggle'),settingsDialog=$('#chronicle-settings');
+const settingsBar=$('.chronicle-bar'),settingsToggle=$('#settings-toggle'),settingsDialog=$('#chronicle-settings');
 const optionList=$('#settings-options'),filterTabs=[...settingsDialog.querySelectorAll('[data-setting]')];
 const modeChoices=[...settingsDialog.querySelectorAll('[data-mode]')];
 let activeFilter=null;
