@@ -5328,7 +5328,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アイギスの859×1419縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "note": "アイギスの859×1419縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 日本語の公式キャラ登場告知を掲載記事から照合し横長に追加。",
+      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/a20d8e0b578859ef95f75e37a1b3b6e84.jpg?x=767"
     },
     "2022-1104-audit-001": {
       "name": "ラピ：ホワイトプロミス",
