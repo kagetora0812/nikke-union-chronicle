@@ -9,34 +9,26 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
   color:#344e5e;
 }
 .chronicle-bar > button {
-  position:absolute; z-index:1; left:0; width:30px; height:30px;
+  position:absolute; z-index:1; left:0; width:34px; height:34px;
   display:grid; place-items:center; padding:0; cursor:pointer; color:inherit;
   border:1px solid #b3c9d5; border-radius:9px;
   background:linear-gradient(155deg,#fff,#edf5fa 52%,#d4e5ee);
   box-shadow:inset 0 0 0 1px #fffd,0 2px 4px #43697c18;
   font:500 13px/1.3 'Noto Sans JP',sans-serif;
 }
-#mode-toggle {top:0}
-#settings-toggle {top:32px;border:0;background:none;box-shadow:none}
-#settings-toggle::before {
-  content:'';position:absolute;inset:var(--settings-button-inset,0px);
-  border:1px solid #b3c9d5;border-radius:8px;
-  background:linear-gradient(155deg,#fff,#ecf7fb 52%,#d4e5ee);
-  box-shadow:inset 0 0 0 1px #fffe,0 2px 4px #43697c18;
-}
-#settings-toggle svg {width:17px;height:17px;position:relative}
+#mode-toggle {top:-5px}
+#settings-toggle {top:33px}
+#settings-toggle svg {width:21px;height:21px}
 #chronicle-settings {
   position:fixed; inset:auto; top:var(--settings-top,88px); left:var(--settings-left,96px); margin:0;
   width:min(360px,var(--um-showcase-card-width)); max-width:calc(100vw - var(--settings-left,96px) - 24px);
   max-height:calc(100dvh - var(--settings-top,88px) - var(--um-nav-footer-space,0px) - 16px);
-  padding:0; overflow:auto; overscroll-behavior:contain; border:1px solid #a9c8dbb8; border-radius:14px;
-  color:#344653;
-  background:
-    linear-gradient(124deg,transparent 25%,#ffffff73 25.5%,#ffffff26 37%,transparent 45%),
-    linear-gradient(153deg,#ffffffed 0%,#f5fcffdb 27%,#d3edf9bf 48%,#b1d4e6c7 100%);
-  box-shadow:inset 0 0 0 1px #fff, inset 0 0 0 3px #f7fcff80,
-    inset 0 4px 10px #ffffffc0,inset 0 -7px 17px #6095b34a,0 8px 26px #31576c3d;
-  backdrop-filter:blur(13px) saturate(145%);
+  /* Same surface and text palette as the MARKET detail card. */
+  padding:0; overflow:auto; overscroll-behavior:contain; border:1.3px solid rgba(255,255,255,.96); border-radius:14px;
+  color:#193c53;
+  background:rgba(255,255,255,.83);
+  backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+  box-shadow:0 0 8px #ffffff40,inset 0 1px 3px #ffffff55,0 12px 24px rgba(65,85,100,.12);
 }
 #chronicle-settings::backdrop {background:#294c611c;backdrop-filter:blur(1px)}
 .settings-surface {position:relative;padding:39px 18px 16px}
@@ -61,31 +53,35 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
   box-shadow:inset 0 1px 0 #fff9;
 }
 #chronicle-settings button[aria-expanded="true"],#chronicle-settings button[aria-pressed="true"] {
-  color:#145e79;
-  background:radial-gradient(ellipse at center,#b4e1f2a1 0%,#d5eff976 42%,transparent 76%);
+  color:#0b749b;
+  background:radial-gradient(ellipse at center,#e8f6fc 12%,#e8f6fca6 49%,transparent 76%);
 }
-#chronicle-settings button:hover {color:#145e79}
-#chronicle-settings button:focus-visible {
-  outline:none;color:#145e79;text-decoration:underline;text-underline-offset:3px;
+#chronicle-settings button:hover {color:#0b749b}
+#chronicle-settings button:not(.settings-close):focus-visible {
+  outline:none;color:#0b749b;text-decoration:underline;text-underline-offset:3px;
 }
 .chronicle-bar > button:focus-visible,#chronicle-settings .settings-close:focus-visible {
-  outline:2px solid #6396a0;outline-offset:2px;
+  outline:2px solid #526c7a;outline-offset:2px;
 }
 #chronicle-settings .settings-close {
-  position:absolute; display:grid; place-items:center; top:7px; right:9px;
-  width:26px; height:26px; min-height:26px; padding:0; font-size:18px; font-weight:400; line-height:1;
-  border:1px solid #b9cedacc; border-radius:50%; background:#ffffff80;
+  position:absolute; display:grid; place-items:center; top:9px; right:9px;
+  width:44px; height:44px; min-height:44px; padding:0; border-radius:50%;
+  border:1.5px solid rgba(117,139,155,.70); background:rgba(250,252,253,.96);
+  color:#193c53; box-shadow:0 2px 9px rgba(37,58,72,.15),inset 0 1px 1px #fff;
+  touch-action:manipulation; -webkit-tap-highlight-color:transparent;
+  text-decoration:none;
 }
-#chronicle-settings .settings-clear {color:#536f7d;font-size:13px}
+.settings-close svg {width:19px;height:19px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none;pointer-events:none}
+#chronicle-settings .settings-clear {color:#435965;font-size:13px}
 @media(max-width:1024px),(pointer:coarse) {
   .chronicle-bar {height:44px;margin:12px 0 4px 14px}
   #mode-toggle {display:none}
-  #settings-toggle {top:0;width:44px;height:44px;--settings-button-inset:5px}
+  #settings-toggle {top:0;width:44px;height:44px}
   #chronicle-settings {inset:var(--settings-top,72px) 0 auto;margin-inline:auto;max-width:var(--um-showcase-card-width)}
 }
 html.tablet-device .chronicle-bar {height:44px;margin:12px 0 4px 14px}
 html.tablet-device #mode-toggle {display:none}
-html.tablet-device #settings-toggle {top:0;width:44px;height:44px;--settings-button-inset:5px}
+html.tablet-device #settings-toggle {top:0;width:44px;height:44px}
 html.tablet-device #chronicle-settings {inset:var(--settings-top,72px) 0 auto;margin-inline:auto;max-width:var(--um-showcase-card-width)}
 @media(max-width:600px) {
   #chronicle-settings button {font-size:14px;padding-inline:6px}
@@ -132,7 +128,7 @@ html.tablet-device #chronicle-settings {inset:var(--settings-top,72px) 0 auto;ma
 </div>
 <dialog id="chronicle-settings" aria-label="年表の表示設定">
 <div class="settings-surface">
-<button class="settings-close" type="button" aria-label="閉じる">×</button>
+<button class="settings-close" type="button" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
 <div class="settings-modes" role="group" aria-label="表示モード">
 <button type="button" data-mode="3d" aria-pressed="true">3D</button>
 <button type="button" data-mode="normal" aria-pressed="false">通常</button>
