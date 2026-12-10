@@ -256,6 +256,26 @@
     "gingerbreadOfficialX": {
       "kind": "official",
       "url": "https://x.com/nikke_japan/status/2106549869800509677"
+    },
+    "lycorisPressAudit": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000107.000145037.html"
+    },
+    "goodWorldPressAudit": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKEGOOD-WORLD"
+    },
+    "witchPressAudit": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKELITTLE-WITCH-TRICK-"
+    },
+    "mariaPressAudit": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKE4MARIA-n-"
+    },
+    "lovePressAudit": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000109.000145037.html"
     }
   },
   "entries": [
@@ -779,6 +799,74 @@
       "endKind": "event_acquisition"
     },
     {
+      "id": "20260212-coverage-audit-1",
+      "date": "2026-02-12",
+      "name": "マスト：ロマンチックメイド：ティーサービス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "lycorisPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260212-coverage-audit-2",
+      "date": "2026-02-12",
+      "name": "錦木千束：レッドスパークギター",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "lycorisPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260212-coverage-audit-3",
+      "date": "2026-02-12",
+      "name": "錦木千束：DAトレーニングウエア（ファースト）",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "lycorisPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260212-coverage-audit-7",
+      "date": "2026-02-12",
+      "name": "LYCO RECO BEATS",
+      "category": "EVENT",
+      "subtype": "collab_minigame",
+      "anniversary": false,
+      "sources": [
+        "lycorisPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
       "id": "2026-0213-coop-supp",
       "date": "2026-02-13",
       "name": "ゲートキーパー I",
@@ -834,6 +922,40 @@
       "boss": "アルトルイア"
     },
     {
+      "id": "20260219-coverage-audit-4",
+      "date": "2026-02-19",
+      "name": "井ノ上たきな：ブルーパルスベース",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "lycorisPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20260219-coverage-audit-5",
+      "date": "2026-02-19",
+      "name": "井ノ上たきな：DAトレーニングウエア（セカンド）",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "lycorisPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
       "id": "2026-0220-coop-supp",
       "date": "2026-02-20",
       "name": "ゲートキーパー II",
@@ -864,6 +986,23 @@
       "endAt": "2026-03-01T23:59+09:00",
       "verification": "single_secondary_source",
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "20260301-coverage-audit-6",
+      "date": "2026-03-01",
+      "name": "ツバイ：スプリング・ストロール",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "lycorisPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": ""
     },
     {
       "id": "2026-0305-archive-5",
@@ -1076,6 +1215,23 @@
       "endKind": "event_pass"
     },
     {
+      "id": "20260319-coverage-audit-8",
+      "date": "2026-03-19",
+      "name": "2X2 LOVE",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "anniversary": false,
+      "sources": [
+        "lovePressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
       "anniversary": false,
       "startAt": "2026-03-20T12:00:00+09:00",
       "endAt": "2026-03-27T04:59+09:00",
@@ -1284,6 +1440,78 @@
       "startRule": "after_maintenance",
       "rarity": "SSR",
       "endKind": "pickup"
+    },
+    {
+      "id": "20260409-coverage-audit-9",
+      "date": "2026-04-09",
+      "name": "ドレイク：ヴィランレーサー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "goodWorldPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-04-22T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20260409-coverage-audit-10",
+      "date": "2026-04-09",
+      "name": "リター：キュートサンフラワー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "goodWorldPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-04-22T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20260409-coverage-audit-11",
+      "date": "2026-04-09",
+      "name": "エクシア：ゲーマーズ",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "goodWorldPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-04-22T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20260409-coverage-audit-12",
+      "date": "2026-04-09",
+      "name": "ビスケット：スプリングパピー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "goodWorldPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-04-22T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
     },
     {
       "id": "2026-0410-coop-supp",
@@ -3521,6 +3749,94 @@
       "endKind": "pickup"
     },
     {
+      "id": "20261008-coverage-audit-13",
+      "date": "2026-10-08",
+      "name": "レーベル：オカルティスト",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "witchPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-10-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20261008-coverage-audit-14",
+      "date": "2026-10-08",
+      "name": "シンデレラ：グラスカーテシー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "witchPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-12-03T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20261008-coverage-audit-15",
+      "date": "2026-10-08",
+      "name": "ノベル：ディテクティブナース",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "witchPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-10-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20261008-coverage-audit-16",
+      "date": "2026-10-08",
+      "name": "ABSOLUTE（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "anniversary": false,
+      "sources": [
+        "witchPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "20261008-coverage-audit-17",
+      "date": "2026-10-08",
+      "name": "MOST BEAUTIFUL MAID",
+      "category": "EVENT",
+      "subtype": "event_activity",
+      "anniversary": false,
+      "sources": [
+        "witchPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-10-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
+    },
+    {
       "anniversary": false,
       "startAt": "2026-10-09T12:00:00+09:00",
       "endAt": "2026-10-11T23:59+09:00",
@@ -3779,6 +4095,131 @@
       "datePrecision": "exact",
       "startRule": "after_maintenance",
       "rarity": "SSR"
+    },
+    {
+      "id": "20261029-coverage-audit-18",
+      "date": "2026-10-29",
+      "name": "イサベル：ハネムーンパーティー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "mariaPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-11-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20261029-coverage-audit-19",
+      "date": "2026-10-29",
+      "name": "ハラン：バンケット・ウィッチ",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "mariaPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-11-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20261029-coverage-audit-20",
+      "date": "2026-10-29",
+      "name": "リトルマーメイド：ビューティフル・バブル",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "mariaPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-11-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20261029-coverage-audit-21",
+      "date": "2026-10-29",
+      "name": "ナガ：エレガンスデート",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "mariaPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-11-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20261029-coverage-audit-22",
+      "date": "2026-10-29",
+      "name": "D：キラーワイフ：シークレットパーティークリーナー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "mariaPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-11-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20261029-coverage-audit-23",
+      "date": "2026-10-29",
+      "name": "モラン：オフ・デューティー・クイーン",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "mariaPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-11-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "costume"
+    },
+    {
+      "id": "20261029-coverage-audit-24",
+      "date": "2026-10-29",
+      "name": "ARK GUARDIAN（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "anniversary": false,
+      "sources": [
+        "mariaPressAudit"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "anniversary": false,

@@ -10031,6 +10031,142 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "公式プレスの該当サイドストーリー掲載横長画像。"
+    },
+    "20260409-coverage-audit-9": {
+      "name": "ドレイク：ヴィランレーサー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_29.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。"
+    },
+    "20260409-coverage-audit-10": {
+      "name": "リター：キュートサンフラワー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_47.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。"
+    },
+    "20260409-coverage-audit-11": {
+      "name": "エクシア：ゲーマーズ",
+      "url": "https://img.game8.jp/9583350/8c375db16f2fc4f974825f05dd873f1a.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。"
+    },
+    "20260409-coverage-audit-12": {
+      "name": "ビスケット：スプリングパピー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_96.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。"
+    },
+    "20261008-coverage-audit-15": {
+      "name": "ノベル：ディテクティブナース",
+      "url": "https://img.game8.jp/8824533/9bd53e00a28e17fa37a2787c97eec64b.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。"
+    },
+    "20261008-coverage-audit-16": {
+      "name": "ABSOLUTE（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/61/145037-61-a4937c19401ad149ed68baf820478770-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。"
+    },
+    "20261029-coverage-audit-18": {
+      "name": "イサベル：ハネムーンパーティー",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/isabel-honeymoon-party-portrait.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-42e5aaeaa96a5fedf26bd79a05b267b1-1920x1080.jpg",
+      "fit": "contain"
+    },
+    "20261029-coverage-audit-19": {
+      "name": "ハラン：バンケット・ウィッチ",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_44.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。"
+    },
+    "20261029-coverage-audit-21": {
+      "name": "ナガ：エレガンスデート",
+      "url": "https://img.game8.jp/10285243/e032e7a96d26bff77f33950c73f18610.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。"
+    },
+    "20261029-coverage-audit-22": {
+      "name": "D：キラーワイフ：シークレットパーティークリーナー",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/d-secret-party-cleaner-portrait.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-a9950777fcbafa128adcba8ca53d2631-1920x1080.jpg",
+      "fit": "contain"
+    },
+    "20261029-coverage-audit-23": {
+      "name": "モラン：オフ・デューティー・クイーン",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_109.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。"
+    },
+    "20261029-coverage-audit-24": {
+      "name": "ARK GUARDIAN（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-757014ab9896823df384205e02f6198e-3900x2194.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一衣装・イベントの既存素材を再利用。"
     }
   }
 }
