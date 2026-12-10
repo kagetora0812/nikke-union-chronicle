@@ -1654,7 +1654,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guilty-disbelief-wave-detail.webp"
     },
     "20260702-costume_rerun-costumeaudit-4": {
       "name": "ギルティ：ディスビリーフウェーブ",
@@ -1665,7 +1666,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guilty-disbelief-wave-detail.webp"
     },
     "2024-0704-audit-010": {
       "name": "マスト：マスト・ザ・ダイバー",
@@ -3220,14 +3222,15 @@
     },
     "2024-costume-window-1003-22": {
       "name": "トーブ：アイラブベースボール",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/19/145037-19-40630f5c7534181f411b450b2de300bd-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tove-baseball-portrait.webp",
       "crop": [
-        0.25,
-        0.17
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "衣装が掲載された公式ログイン報酬告知。衣装単体の縦長画像を引き続き探索。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "fit": "contain"
     },
     "2025-0904-seed-46": {
       "name": "COINS IN RUSH",
@@ -3631,9 +3634,9 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 日本語公式プレス横長告知を追加。",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
       "fit": "contain",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-08be5c39bcab745e2ada061503a055f9-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/cinderella-crystal-wave-detail.webp"
     },
     "2026-0709-seed-29": {
       "name": "マルチャーナ：マリンスタディ",
@@ -3649,27 +3652,29 @@
     },
     "20260702-new_costume-costumeaudit-7": {
       "name": "リトルマーメイド：シェルプリンセス",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_169.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/little-mermaid-shell-princess-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス横長告知を追加。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-00c61ada9ac693c19fc61ae121c6f98d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-00c61ada9ac693c19fc61ae121c6f98d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "fit": "contain"
     },
     "20260702-new_costume-costumeaudit-8": {
       "name": "ティア：シー・リジー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_170.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tia-sea-lizzy-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス横長告知を追加。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-39f7e64e794c51a1961c07cddf80e753-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-39f7e64e794c51a1961c07cddf80e753-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "fit": "contain"
     },
     "2025-0410-seed-21": {
       "name": "TRUE FLAVOR",
@@ -3961,14 +3966,16 @@
     },
     "2025-0717-supplement-3": {
       "name": "ドロシー：セレンディピティ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/161_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/dorothy-serendipity-portrait.webp",
       "crop": [
-        0.55,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ドロシー：セレンディピティの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/dorothy-serendipity-detail.webp"
     },
     "2025-0724-supplement-4": {
       "name": "エレグ：ブーム・アンド・ショック",
@@ -3996,14 +4003,16 @@
     },
     "2025-costume-window-0717-21": {
       "name": "トーブ：サンブレイズ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_122.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tove-sunblaze-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tove-sunblaze-detail.webp"
     },
     "2025-0703-seed-39": {
       "name": "ソラ",
@@ -4104,25 +4113,29 @@
     },
     "20260702-costume_rerun-costumeaudit-6": {
       "name": "トーブ：サンブレイズ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_122.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tove-sunblaze-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tove-sunblaze-detail.webp"
     },
     "20260702-rerun-roster-audit-11": {
       "name": "ドロシー：セレンディピティ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/161_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/dorothy-serendipity-portrait.webp",
       "crop": [
-        0.55,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ドロシー：セレンディピティの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/dorothy-serendipity-detail.webp"
     },
     "20260709-rerun-roster-audit-12": {
       "name": "エレグ：ブーム・アンド・ショック",
@@ -5670,7 +5683,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "2025年の水着コスチューム4種復刻告知を拡大用に登録。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/summer-costumes-2025-rerun-detail.webp"
     },
     "20230901-new_costume-nier-1": {
       "name": "ブリッド：ブラックムーン",
@@ -5745,36 +5759,40 @@
     },
     "2023-costume-window-0615-6": {
       "name": "ペッパー：オーシャンビタミン",
-      "url": "https://img.game8.jp/8201365/43bb9577e60a981b7b9ee31a6a19961c.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/pepper-ocean-vitamin-portrait.webp",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "fit": "contain"
     },
     "20250717-costume_rerun-gapaudit-10": {
       "name": "ペッパー：オーシャンビタミン",
-      "url": "https://img.game8.jp/8201365/43bb9577e60a981b7b9ee31a6a19961c.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/pepper-ocean-vitamin-portrait.webp",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2025年の水着コスチューム4種復刻告知を拡大用に登録。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/summer-costumes-2025-rerun-detail.webp"
     },
     "20260702-costume_rerun-costumeaudit-1": {
       "name": "ペッパー：オーシャンビタミン",
-      "url": "https://img.game8.jp/8201365/43bb9577e60a981b7b9ee31a6a19961c.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/pepper-ocean-vitamin-portrait.webp",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "fit": "contain"
     },
     "2024-1205-audit-012": {
       "name": "ベスティー：アークメイジ",
@@ -6069,7 +6087,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+      "note": "2025年の水着コスチューム4種復刻告知を拡大用に登録。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/summer-costumes-2025-rerun-detail.webp"
     },
     "2023-0222-milk-extreme-fighter": {
       "name": "ミルク：エクストリームファイター",
@@ -6095,36 +6114,40 @@
     },
     "2023-costume-window-0720-10": {
       "name": "ヤン：サンライズマーケット",
-      "url": "https://static.dotgg.gg/nikke/costumes/201_1.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/yan-sunrise-market-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "fit": "contain"
     },
     "20250717-costume_rerun-gapaudit-13": {
       "name": "ヤン：サンライズマーケット",
-      "url": "https://static.dotgg.gg/nikke/costumes/201_1.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/yan-sunrise-market-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2025年の水着コスチューム4種復刻告知を拡大用に登録。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/summer-costumes-2025-rerun-detail.webp"
     },
     "20260702-costume_rerun-costumeaudit-2": {
       "name": "ヤン：サンライズマーケット",
-      "url": "https://static.dotgg.gg/nikke/costumes/201_1.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/yan-sunrise-market-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "fit": "contain"
     },
     "2022-1208-maiden-costume": {
       "name": "メイデン：シークレットナース",
@@ -6258,7 +6281,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maiden-under-sun-detail.webp"
     },
     "2025-0130-audit-002": {
       "name": "トロニー：スイートステップ",
@@ -6428,14 +6452,15 @@
     },
     "2025-costume-window-0612-16": {
       "name": "センチ：オーシャンリペア",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_118.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/centi-ocean-repair-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "fit": "contain"
     },
     "2025-costume-window-0703-17": {
       "name": "2B：ヨルハ非公式水域活動服・壱",
@@ -6623,18 +6648,20 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maiden-under-sun-detail.webp"
     },
     "20260702-costume_rerun-costumeaudit-5": {
       "name": "センチ：オーシャンリペア",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_118.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/centi-ocean-repair-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "fit": "contain"
     },
     "2026-1201-seed-45": {
       "name": "デルタ：ニンジャシーフ：アンダーカバーサンタ",
