@@ -197,7 +197,8 @@ function pairedGroup(g){return pairedDates.has(g.date)&&g.members.length===2}
 function groupRows(input){
  const map=new Map();for(const r of input){if(!map.has(r.date))map.set(r.date,[]);map.get(r.date).push(r)}
  return [...map].sort(([a],[b])=>order==='latest'?b.localeCompare(a):a.localeCompare(b)).map(([date,items])=>{
-  items.sort((a,b)=>Number(b.major)-Number(a.major)||(priority[a.cat]??99)-(priority[b.cat]??99)||a.i-b.i);
+  const dayPriority=r=>date==='2026-08-13'&&r.subtype==='collab'?-1:(priority[r.cat]??99);
+  items.sort((a,b)=>Number(b.major)-Number(a.major)||dayPriority(a)-dayPriority(b)||a.i-b.i);
   const core=items.filter(primary),extras=items.filter(r=>!primary(r));
   // Put the event and the first newly implemented Nikke side by side, even on a busy day.
   const firstNikke=core.findIndex(r=>r.cat==='nikke'),eventFirst=core[0]&&['event','story','collab'].includes(core[0].cat);

@@ -7253,14 +7253,19 @@
     },
     "2026-0813-audit-001": {
       "name": "メインストーリー CHAPTER 47・48",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter47.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chapter-47-48-landscape.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "対象範囲内のCHAPTER 47のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の横長メインストーリー告知画像を原本保存。",
+      "fit": "contain",
+      "dimensions": [
+        2048,
+        1152
+      ]
     },
     "2026-1029-audit-003": {
       "name": "メインストーリー CHAPTER 49・50",
