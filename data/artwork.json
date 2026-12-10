@@ -3736,7 +3736,8 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/135/145037-135-261e05b21e340048eb1f34786a35adda-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/great-villain-union-detail.webp",
+      "note": " ユーザー提供の日本語公式横長告知を原本保存。"
     },
     "2026-0903-supplement-7": {
       "name": "ドレイク：グレイトヴィラン",
@@ -3747,7 +3748,8 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/135/145037-135-db56c1837e639b0d2ca35d2e42eaf3d0-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/drake-great-villain-detail.webp",
+      "note": " ユーザー提供の日本語公式横長告知を原本保存。"
     },
     "2026-0917-seed-35": {
       "name": "COIN RUSH SHOWDOWN",
@@ -3758,19 +3760,21 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/138/145037-138-9c8d2fd71f7de8bed531118617c4e97d-2835x1594.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/coin-rush-showdown-detail.webp",
+      "note": " ユーザー提供の日本語公式横長告知を原本保存。"
     },
     "2026-0917-supplement-8": {
       "name": "ギルティ：マイティバニー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/201_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guilty-mighty-bunny-portrait.webp",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guilty-mighty-bunny-detail.webp",
       "crop": [
-        0.53,
-        0.25
+        0.5,
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ギルティ：マイティバニーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/138/145037-138-e4da9f61c4ccd5abeafd508ed74c5318-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の日本語公式キャラ紹介・募集告知を原本保存。"
     },
     "2026-0924-supplement-9": {
       "name": "シン：スウィフトバニー",
