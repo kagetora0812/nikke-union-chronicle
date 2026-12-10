@@ -22,10 +22,11 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
 #settings-toggle svg {width:21px;height:21px}
 #chronicle-settings {
   position:fixed; inset:auto; top:var(--settings-top,88px); left:var(--settings-left,96px); margin:0;
-  width:min(360px,var(--um-showcase-card-width)); max-width:calc(100vw - var(--settings-left,96px) - 24px);
+  --menu-width:360px;--menu-height:548px;--option-height:28px;--option-font:12px;
+  width:min(var(--menu-width),var(--um-showcase-card-width)); max-width:calc(100vw - var(--settings-left,96px) - 24px);
   max-height:calc(100dvh - var(--settings-top,88px) - var(--um-nav-footer-space,0px) - 16px);
   /* Same surface and text palette as the MARKET detail card. */
-  height:min(548px,calc(100dvh - var(--settings-top,88px) - var(--um-nav-footer-space,0px) - 16px)); padding:0; overflow:hidden; overscroll-behavior:contain; border:1.3px solid rgba(255,255,255,.96); border-radius:14px;
+  height:min(var(--menu-height),calc(100dvh - var(--settings-top,88px) - var(--um-nav-footer-space,0px) - 16px)); padding:0; overflow:hidden; overscroll-behavior:contain; border:1.3px solid rgba(255,255,255,.96); border-radius:14px;
   color:#193c53;
   background:rgba(255,255,255,.83);
   backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
@@ -37,13 +38,15 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
 .settings-en,.settings-option-heading {font:500 16px/1.2 "Teko",sans-serif;letter-spacing:.06em;color:#435965}
 .settings-title {font:700 22px/1.3 "Zen Maru Gothic","Noto Sans JP",sans-serif;margin:4px 0 14px}
 .settings-value {display:block;font:400 11px/1.35 "Noto Sans JP",sans-serif;color:#63737d;margin-top:3px}
-.settings-option-heading {font-size:14px;padding:0 5px 5px}
+.settings-option-heading {font-size:14px;padding:0 5px 0 19px;align-self:center}
+.settings-heading-row {display:grid;grid-template-columns:43% 57%;align-items:center}
+.settings-option-heading:empty {visibility:hidden}
 .settings-footer {margin-top:auto;padding-top:10px;border-top:1px solid rgba(89,112,126,.19);display:flex;align-items:center;justify-content:space-between;color:#435965;font:500 13px/1.2 "Teko",sans-serif;letter-spacing:.06em}
 #chronicle-settings .settings-reset {font:400 11px/1.4 "Noto Sans JP",sans-serif;min-height:20px;padding:0}
 
 .settings-modes {
   display:grid;grid-template-columns:repeat(2,1fr);gap:5px;
-  width:144px;margin:0;
+  width:min(144px,100%);margin:0;
 }
 .settings-columns {
   width:100%; flex:1; min-height:0; margin:14px 0 8px;
@@ -52,9 +55,9 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
 .settings-menu,.settings-options {display:flex;flex-direction:column;min-width:0;min-height:0}
 .settings-menu {padding-right:12px;gap:3px}
 .settings-options {padding-left:14px;border-left:1px solid rgba(89,112,126,.19)}
-#chronicle-settings .settings-options button {text-align:left;font-weight:400;font-size:12px;min-height:0;height:25px;flex:0 1 25px;padding:2px 5px;line-height:1.2}
+#chronicle-settings .settings-options button {text-align:left;font-weight:400;font-size:var(--option-font);min-height:0;height:var(--option-height);flex:0 1 var(--option-height);padding:2px 5px;line-height:1.2}
 #chronicle-settings .settings-menu button {text-align:left;padding:7px 5px;border-radius:7px}
-@media(max-height:730px){.settings-surface{padding:16px 20px}.settings-heading{padding-bottom:8px}.settings-title{margin-bottom:8px}.settings-columns{margin:8px 0 5px}.settings-option-heading{padding-bottom:2px}#chronicle-settings .settings-options button{height:22px;flex-basis:22px}}
+@media(max-height:730px){.settings-surface{padding:16px 20px}.settings-heading{padding-bottom:8px}.settings-title{margin-bottom:8px}.settings-columns{margin:8px 0 5px}}
 
 #chronicle-settings button {
   background:transparent; border:0; color:inherit; cursor:pointer;
@@ -92,7 +95,7 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
   text-decoration:none;
 }
 .settings-close svg {width:19px;height:19px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none;pointer-events:none}
-#chronicle-settings .settings-clear {color:#435965;font-size:13px}
+
 @media(max-width:1024px),(pointer:coarse) {
   .chronicle-bar {height:44px;margin:12px 0 4px 14px}
   #mode-toggle {display:none}
@@ -106,6 +109,33 @@ html.tablet-device #chronicle-settings {inset:var(--settings-top,72px) 0 auto;ma
 @media(max-width:600px) {
   #chronicle-settings button {font-size:14px;padding-inline:6px}
   #chronicle-settings .settings-menu button {font-size:15px}
+}
+@media(min-width:601px){
+  #chronicle-settings {--menu-width:480px;--menu-height:620px;--option-height:32px;--option-font:15px}
+  .settings-surface{padding:28px 32px}
+  .settings-title{font-size:25px}
+  .settings-en{font-size:19px}
+  .settings-option-heading{font-size:17px}
+  .settings-value{font-size:13px}
+  .settings-menu{gap:6px}
+  #chronicle-settings .settings-menu button{font-size:17px;padding-block:8px}
+  .settings-modes{width:min(170px,100%)}
+  #chronicle-settings .settings-modes button{min-height:30px;font-size:14px}
+  .settings-footer{font-size:15px}
+}
+@media(min-width:1025px) and (pointer:fine){
+  html:not(.tablet-device) #chronicle-settings{--menu-width:560px;--menu-height:680px;--option-height:36px;--option-font:16px}
+  html:not(.tablet-device) .settings-surface{padding:30px 36px}
+  html:not(.tablet-device) .settings-title{font-size:28px}
+  html:not(.tablet-device) .settings-en{font-size:20px}
+  html:not(.tablet-device) .settings-option-heading{font-size:18px}
+  html:not(.tablet-device) #chronicle-settings .settings-menu button{font-size:18px}
+}
+@media(max-height:650px) and (min-width:601px){
+  #chronicle-settings .settings-surface{padding:16px 24px}
+  .settings-heading{padding-bottom:8px}
+  .settings-title{margin-bottom:8px}
+  .settings-columns{margin:8px 0 5px}
 }
 #stage{flex:1;min-height:0;position:relative;overflow:hidden;touch-action:pinch-zoom;cursor:grab;background:radial-gradient(ellipse at 50% 25%,white 0%,#f5f8fa 65%,#edf2f5 100%)}
 #canvas,.time-arrow,#detail-art,#detail-pair img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
@@ -157,10 +187,10 @@ html.tablet-device #chronicle-settings {inset:var(--settings-top,72px) 0 auto;ma
 <div class="settings-surface">
 <button class="settings-close" type="button" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
 <div class="settings-heading"><div class="settings-en">CHRONICLE FILTER</div><h2 class="settings-title">表示設定</h2>
-<div class="settings-modes" role="group" aria-label="表示モード">
+<div class="settings-heading-row"><div class="settings-modes" role="group" aria-label="表示モード">
 <button type="button" data-mode="3d" aria-pressed="true">3D</button>
 <button type="button" data-mode="normal" aria-pressed="false">通常</button>
-</div></div>
+</div><div class="settings-option-heading" id="settings-option-heading" aria-hidden="true"></div></div></div>
 <div class="settings-columns">
 <div class="settings-menu" role="group" aria-label="絞り込み項目">
 <button type="button" id="order" data-setting="sort" aria-controls="settings-options" aria-expanded="false">表示順<span class="settings-value"></span></button>
@@ -1142,8 +1172,8 @@ function renderOptions(focusValue){
  for(const tab of filterTabs)tab.setAttribute('aria-expanded',String(tab.dataset.setting===activeFilter));
  const current=filters[activeFilter];
  optionList.setAttribute('aria-label',current?current.label+'の選択肢':'選択肢');
+ $('#settings-option-heading').textContent=current?{sort:'ORDER',year:'YEAR',month:'MONTH',category:'CATEGORY'}[activeFilter]:'';
  if(!current)return;
- const heading=document.createElement('div');heading.className='settings-option-heading';heading.textContent={sort:'ORDER',year:'YEAR',month:'MONTH',category:'CATEGORY'}[activeFilter];optionList.append(heading);
  const options=current.options();
  const selected=current.value();
  for(const [value,label] of options){
@@ -1152,24 +1182,14 @@ function renderOptions(focusValue){
   button.textContent=label;
   button.setAttribute('aria-pressed',String(value===selected));
   button.onclick=()=>{
-   current.select(value);
+   if(activeFilter!=='sort'&&current.value()===value)current.select('all');
+   else if(current.value()!==value)current.select(value);
    renderOptions(value);
   };
   optionList.append(button);
   if(value===focusValue)button.focus();
  }
- if(activeFilter!=='sort'&&selected!=='all'){
-  const clear=document.createElement('button');
-  clear.type='button';
-  clear.className='settings-clear';
-  clear.textContent='選択解除';
-  clear.onclick=()=>{
-   current.select('all');
-   renderOptions();
-   filterTabs.find(tab=>tab.dataset.setting===activeFilter)?.focus();
-  };
-  optionList.append(clear);
- }
+
 }
 function openSettings(){
  if(!$('#sheet').hidden||settingsDialog.open)return;
