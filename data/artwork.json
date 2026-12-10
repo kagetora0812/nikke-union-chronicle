@@ -3763,15 +3763,15 @@
     },
     "2026-0917-seed-35": {
       "name": "COIN RUSH SHOWDOWN",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/138/145037-138-c36411debfc4963e6b041be58fb00d4c-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/coin-rush-showdown-detail.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/coin-rush-showdown-detail.webp",
-      "note": " ユーザー提供の日本語公式横長告知を原本保存。"
+      "note": "ユーザー提供の日本語公式横長開催告知をメイン画像に採用。",
+      "fit": "contain"
     },
     "2026-0917-supplement-8": {
       "name": "ギルティ：マイティバニー",
