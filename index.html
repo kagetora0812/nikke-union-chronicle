@@ -1032,32 +1032,30 @@ function selectYear(value){
  setPicker('#year-filter',yearOptions,yearFilter,selectYear);
  updateMonthOptions();
  saveDateFilter();
- rebuild(null);
+ rebuild();
 }
 function selectMonth(value){
  monthFilter=value;
  updateMonthOptions();
  saveDateFilter();
- rebuild(null);
+ rebuild();
 }
 function selectCategory(value){
- const old=active?.date;
  filter=value;
  setPicker('#filter',categoryOptions,filter,selectCategory);
- rebuild(old);
+ rebuild();
 }
 setPicker('#year-filter',yearOptions,yearFilter,selectYear);
 updateMonthOptions();
 setPicker('#filter',categoryOptions,filter,selectCategory);
 list=groupRows(sourceRows());pos=target=0;
-function rebuild(keepDate){
+function rebuild(){
  stopMotion();resetPages();invalidateLayout();expansion=1;
  list=groupRows(sourceRows());
  pos=target=0;
- if(keepDate&&list.length)pos=target=list.reduce((best,r,i)=>Math.abs(Date.parse(r.date)-Date.parse(keepDate))<Math.abs(Date.parse(list[best].date)-Date.parse(keepDate))?i:best,0);
  active=list[pos]||null;draw();
 }
-$('#order').onclick=()=>{if(!$('#sheet').hidden)return;closePickers();order=order==='latest'?'origin':'latest';$('#order').textContent=order==='latest'?'新しい順 ↕':'古い順 ↕';rebuild(null)};
+$('#order').onclick=()=>{if(!$('#sheet').hidden)return;closePickers();order=order==='latest'?'origin':'latest';$('#order').textContent=order==='latest'?'新しい順 ↕':'古い順 ↕';rebuild()};
 $('#close').onclick=()=>$('#sheet').hidden=true;
 function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(entry?.secondaryUrl);art.hidden=paired;pair.hidden=!paired;art.closest('.detail-inner').classList.toggle('detail-paired',paired);if(paired){const urls=[entry.url,entry.secondaryUrl];if(pair.dataset.record!==r.id){pair.replaceChildren(...urls.map((url,i)=>{const img=document.createElement('img');img.fetchPriority='high';img.src=url;img.alt=i===0?'ユニオンレイドの参加方法・遊び方':'ユニオンレイドの戦闘方法・コツ';return img}));pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
  const detailUrl=entry?.detailUrl||entry?.url;
