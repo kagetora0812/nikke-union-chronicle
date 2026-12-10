@@ -3774,15 +3774,16 @@
     },
     "2026-0924-supplement-9": {
       "name": "シン：スウィフトバニー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/202_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/sin-swift-bunny-portrait.webp",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/sin-swift-bunny-detail.webp",
       "crop": [
-        0.51,
-        0.17
+        0.5,
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "シン：スウィフトバニーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/138/145037-138-12321af51d3d9c351f3c8a89a35cb856-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の日本語公式キャラ紹介・募集告知を原本保存。縦長・横長。"
     },
     "2026-0115-seed-2": {
       "name": "SIN EDITOR",
@@ -9632,6 +9633,58 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+    },
+    "20260820-new_costume-imageaudit-5": {
+      "name": "天城雪子：ウィンターレディルームウェア（Ver. NIKKE Collabo）",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/yukiko-winter-lady-portrait.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://x.com/NIKKE_japan/status/2086648738076909859",
+      "note": "ユーザー提供の日本語公式告知画像を原本保存。横長未収集。"
+    },
+    "20260813-new_costume-imageaudit-1": {
+      "name": "新島真：秀尽学園生徒会長",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/makoto-student-council-detail.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://x.com/NIKKE_japan/status/2086988471080804402",
+      "note": "ユーザー提供の日本語公式告知画像を原本保存。横長のみ。縦長未収集。"
+    },
+    "20260813-new_costume-imageaudit-2": {
+      "name": "新島真：クイーンズパジャマ（Ver. NIKKE Collabo）",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/makoto-queens-pajamas-portrait.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://x.com/NIKKE_japan/status/2086633633729913090",
+      "note": "ユーザー提供の日本語公式告知画像を原本保存。横長未収集。"
+    },
+    "20260820-new_costume-imageaudit-4": {
+      "name": "天城雪子：天城屋旅館の着物",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/yukiko-inn-kimono-detail.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://x.com/NIKKE_japan/status/2087003571304669299",
+      "note": "ユーザー提供の日本語公式告知画像を原本保存。横長のみ。縦長未収集。"
     }
   }
 }
