@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Teko:wght@400;600;700&family=Zen+Maru+Gothic:wght@700&display=swap"><title>NIKKE CHRONICLE | NIKKE UNION MATCH</title><meta name="theme-color" content="#080b12"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/subpage-nav.css?v=20261203-showcase-width-v2"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/shared/navigation.css?v=20261203-nav-single-source-v3"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.css?v=20261121-visual-align-v2"><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Teko:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@700&display=swap"><title>NIKKE CHRONICLE | NIKKE UNION MATCH</title><meta name="theme-color" content="#080b12"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/subpage-nav.css?v=20261203-showcase-width-v2"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/shared/navigation.css?v=20261203-nav-single-source-v3"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.css?v=20261121-visual-align-v2"><style>
 *{box-sizing:border-box}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#f8fafb;color:#344653;font-family:'Noto Sans JP',sans-serif}
 body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px)}
@@ -25,23 +25,37 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
   width:min(360px,var(--um-showcase-card-width)); max-width:calc(100vw - var(--settings-left,96px) - 24px);
   max-height:calc(100dvh - var(--settings-top,88px) - var(--um-nav-footer-space,0px) - 16px);
   /* Same surface and text palette as the MARKET detail card. */
-  padding:0; overflow:auto; overscroll-behavior:contain; border:1.3px solid rgba(255,255,255,.96); border-radius:14px;
+  height:min(548px,calc(100dvh - var(--settings-top,88px) - var(--um-nav-footer-space,0px) - 16px)); padding:0; overflow:hidden; overscroll-behavior:contain; border:1.3px solid rgba(255,255,255,.96); border-radius:14px;
   color:#193c53;
   background:rgba(255,255,255,.83);
   backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
   box-shadow:0 0 8px #ffffff40,inset 0 1px 3px #ffffff55,0 12px 24px rgba(65,85,100,.12);
 }
 #chronicle-settings::backdrop {background:#294c611c;backdrop-filter:blur(1px)}
-.settings-surface {position:relative;padding:39px 18px 16px}
+.settings-surface {position:relative;height:100%;padding:24px;display:flex;flex-direction:column;min-height:0}
+.settings-heading {padding-bottom:14px;border-bottom:1px solid rgba(89,112,126,.19)}
+.settings-en,.settings-option-heading {font:500 16px/1.2 "Teko",sans-serif;letter-spacing:.06em;color:#435965}
+.settings-title {font:700 22px/1.3 "Zen Maru Gothic","Noto Sans JP",sans-serif;margin:4px 0 14px}
+.settings-value {display:block;font:400 11px/1.35 "Noto Sans JP",sans-serif;color:#63737d;margin-top:3px}
+.settings-option-heading {font-size:14px;padding:0 5px 5px}
+.settings-footer {margin-top:auto;padding-top:10px;border-top:1px solid rgba(89,112,126,.19);display:flex;align-items:center;justify-content:space-between;color:#435965;font:500 13px/1.2 "Teko",sans-serif;letter-spacing:.06em}
+#chronicle-settings .settings-reset {font:400 11px/1.4 "Noto Sans JP",sans-serif;min-height:20px;padding:0}
+
 .settings-modes {
   display:grid;grid-template-columns:repeat(2,1fr);gap:5px;
-  width:122px;margin:0 auto 8px;
+  width:144px;margin:0;
 }
 .settings-columns {
-  width:min(100%,280px);margin-inline:auto;
-  display:grid;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;
+  width:100%; flex:1; min-height:0; margin:14px 0 8px;
+  display:grid;align-items:stretch;grid-template-columns:43% 57%;
 }
-.settings-menu,.settings-options {display:grid;align-content:start;min-width:0}
+.settings-menu,.settings-options {display:flex;flex-direction:column;min-width:0;min-height:0}
+.settings-menu {padding-right:12px;gap:3px}
+.settings-options {padding-left:14px;border-left:1px solid rgba(89,112,126,.19)}
+#chronicle-settings .settings-options button {text-align:left;font-weight:400;font-size:12px;min-height:0;height:25px;flex:0 1 25px;padding:2px 5px;line-height:1.2}
+#chronicle-settings .settings-menu button {text-align:left;padding:7px 5px;border-radius:7px}
+@media(max-height:730px){.settings-surface{padding:16px 20px}.settings-heading{padding-bottom:8px}.settings-title{margin-bottom:8px}.settings-columns{margin:8px 0 5px}.settings-option-heading{padding-bottom:2px}#chronicle-settings .settings-options button{height:22px;flex-basis:22px}}
+
 #chronicle-settings button {
   background:transparent; border:0; color:inherit; cursor:pointer;
   padding:5px 6px; min-height:31px; text-align:center;
@@ -142,19 +156,21 @@ html.tablet-device #chronicle-settings {inset:var(--settings-top,72px) 0 auto;ma
 <dialog id="chronicle-settings" aria-label="年表の表示設定">
 <div class="settings-surface">
 <button class="settings-close" type="button" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+<div class="settings-heading"><div class="settings-en">CHRONICLE FILTER</div><h2 class="settings-title">表示設定</h2>
 <div class="settings-modes" role="group" aria-label="表示モード">
 <button type="button" data-mode="3d" aria-pressed="true">3D</button>
 <button type="button" data-mode="normal" aria-pressed="false">通常</button>
-</div>
+</div></div>
 <div class="settings-columns">
 <div class="settings-menu" role="group" aria-label="絞り込み項目">
-<button type="button" id="order" aria-label="年代順切替">新しい順 ↕</button>
-<button type="button" data-setting="year" aria-controls="settings-options" aria-expanded="false">年</button>
-<button type="button" data-setting="month" aria-controls="settings-options" aria-expanded="false">月</button>
-<button type="button" data-setting="category" aria-controls="settings-options" aria-expanded="false">カテゴリ</button>
+<button type="button" id="order" data-setting="sort" aria-controls="settings-options" aria-expanded="false">表示順<span class="settings-value"></span></button>
+<button type="button" data-setting="year" aria-controls="settings-options" aria-expanded="false">年<span class="settings-value"></span></button>
+<button type="button" data-setting="month" aria-controls="settings-options" aria-expanded="false">月<span class="settings-value"></span></button>
+<button type="button" data-setting="category" aria-controls="settings-options" aria-expanded="false">カテゴリ<span class="settings-value"></span></button>
 </div>
 <div class="settings-options" id="settings-options" role="group" aria-label="選択肢"></div>
 </div>
+<div class="settings-footer"><span>NIKKE CHRONICLE</span><button type="button" class="settings-reset">リセット</button></div>
 </div>
 </dialog><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" fetchpriority="low" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],side_story:['SIDE STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
@@ -1115,16 +1131,19 @@ function selectCategory(value){
  rebuild();
 }
 const filters={
+ sort:{label:'表示順',options:()=>[['latest','新しい順'],['origin','古い順']],value:()=>order,select:value=>{order=value;rebuild();}},
  year:{label:'年',options:()=>yearOptions,value:()=>yearFilter,select:selectYear},
  month:{label:'月',options:monthOptions,value:()=>monthFilter,select:selectMonth},
  category:{label:'カテゴリ',options:()=>categoryOptions,value:()=>filter,select:selectCategory}
 };
 function renderOptions(focusValue){
  optionList.replaceChildren();
+ for(const tab of filterTabs){const f=filters[tab.dataset.setting];tab.querySelector('.settings-value').textContent=f.options().find(([v])=>v===f.value())?.[1]||'指定なし';}
  for(const tab of filterTabs)tab.setAttribute('aria-expanded',String(tab.dataset.setting===activeFilter));
  const current=filters[activeFilter];
  optionList.setAttribute('aria-label',current?current.label+'の選択肢':'選択肢');
  if(!current)return;
+ const heading=document.createElement('div');heading.className='settings-option-heading';heading.textContent={sort:'ORDER',year:'YEAR',month:'MONTH',category:'CATEGORY'}[activeFilter];optionList.append(heading);
  const options=current.options();
  const selected=current.value();
  for(const [value,label] of options){
@@ -1139,7 +1158,7 @@ function renderOptions(focusValue){
   optionList.append(button);
   if(value===focusValue)button.focus();
  }
- if(selected!=='all'){
+ if(activeFilter!=='sort'&&selected!=='all'){
   const clear=document.createElement('button');
   clear.type='button';
   clear.className='settings-clear';
@@ -1186,12 +1205,9 @@ function rebuild(){
  pos=target=0;
  active=list[pos]||null;draw();
 }
-$('#order').onclick=()=>{
- order=order==='latest'?'origin':'latest';
- $('#order').textContent=order==='latest'?'新しい順 ↕':'古い順 ↕';
- activeFilter=null;
- renderOptions();
- rebuild();
+settingsDialog.querySelector('.settings-reset').onclick=()=>{
+ order='latest';yearFilter=monthFilter=filter='all';saveDateFilter();
+ activeFilter=null;renderOptions();rebuild();
 };
 $('#close').onclick=()=>$('#sheet').hidden=true;
 function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(entry?.secondaryUrl);art.hidden=paired;pair.hidden=!paired;art.closest('.detail-inner').classList.toggle('detail-paired',paired);if(paired){const urls=[entry.url,entry.secondaryUrl];if(pair.dataset.record!==r.id){pair.replaceChildren(...urls.map((url,i)=>{const img=document.createElement('img');img.fetchPriority='high';img.src=url;img.alt=i===0?'ユニオンレイドの参加方法・遊び方':'ユニオンレイドの戦闘方法・コツ';return img}));pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
