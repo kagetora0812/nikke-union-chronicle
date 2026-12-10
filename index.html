@@ -61,7 +61,7 @@ html.tablet-device .chronicle-bar[data-open] nav{display:flex}
 .row-arrow{top:0;left:0;height:38px;border-radius:9px}
 #time-controls[hidden],.row-arrow[hidden]{display:none}
 .timeline-mini{position:absolute;top:0;left:0;object-fit:contain;object-position:center bottom;pointer-events:none;-webkit-user-select:none;user-select:none}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select><select id="mini-mode" aria-label="ミニキャラ表示"><option value="auto">ランダム（5候補）</option><option value="squad">全員集合</option><option value="single">ランダム1人</option></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年代絞り込み"></select><select id="filter" aria-label="カテゴリー"></select><select id="mini-mode" aria-label="ミニキャラ表示"><option value="auto">ランダム（5候補）</option><option value="squad">全員集合</option><option value="single">ランダム1人</option></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" fetchpriority="low" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
@@ -88,32 +88,38 @@ async function loadArchive(){
  if(!result.some(r=>r.date<=today))throw Error('No displayable entries');
  return result;
 }
-let rows;
-try{rows=await loadArchive()}catch(error){document.getElementById('legend').textContent='年表データの読込に失敗しました。ページを再読込してください。';console.error('CHRONICLE data:',error);throw error}
-let artwork=Object.create(null);
-try {
- const response=await fetch('./data/artwork.json',{cache:'no-cache'});
- if(!response.ok)throw Error('HTTP '+response.status);
- const catalog=await response.json();
- const validArt=url=>typeof url==="string"&&(/^https:\/\//i.test(url)||/^\.\/assets\/anniversary-2026\/[a-z0-9-]+\.webp$/.test(url));
- for(const [id,a] of Object.entries(catalog.assets||{})){
-  if(!validArt(a.url)||!Array.isArray(a.crop)||a.crop.length!==2||a.crop.some(v=>!Number.isFinite(v)||v<0||v>1))continue;
-  if(a.secondaryUrl!==undefined&&(!validArt(a.secondaryUrl)))continue;
-  if(a.detailUrl!==undefined&&(!validArt(a.detailUrl)))delete a.detailUrl;
-  artwork[id]=a;
- }
-}catch(error){console.warn('CHRONICLE artwork:',error)}
+async function loadArtwork(){
+ const artwork=Object.create(null);
+ try{
+  const response=await fetch('./data/artwork.json',{cache:'no-cache'});
+  if(!response.ok)throw Error('HTTP '+response.status);
+  const catalog=await response.json();
+  const validArt=url=>typeof url==="string"&&(/^https:\/\//i.test(url)||/^\.\/assets\/anniversary-2026\/[a-z0-9-]+\.webp$/.test(url));
+  for(const [id,a] of Object.entries(catalog.assets||{})){
+   if(!validArt(a.url)||!Array.isArray(a.crop)||a.crop.length!==2||a.crop.some(v=>!Number.isFinite(v)||v<0||v>1))continue;
+   if(a.secondaryUrl!==undefined&&(!validArt(a.secondaryUrl)))continue;
+   if(a.detailUrl!==undefined&&(!validArt(a.detailUrl)))delete a.detailUrl;
+   artwork[id]=a;
+  }
+ }catch(error){console.warn('CHRONICLE artwork:',error)}
+ return artwork;
+}
+const [rows,artwork]=await Promise.all([loadArchive().catch(error=>{
+ document.getElementById('legend').textContent='年表データの読込に失敗しました。ページを再読込してください。';
+ console.error('CHRONICLE data:',error);
+ throw error;
+}),loadArtwork()]);
 const $=s=>document.querySelector(s),cv=$('#canvas'),ctx=cv.getContext('2d'),stage=$('#stage');let W,H,showcaseWidth=0,mode='3d',filter='all',yearFilter='all',order='latest',pos=0,target=0,hits=[],active=null,raf=0;
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mini=$('#timeline-mini');
 const miniCharacters=[
- {name:'rapi',idle:5,left:3,right:4,front:1,back:2},
- {name:'anisu',idle:5,left:2,right:1,front:3,back:4},
- {name:'neon',idle:1,left:3,right:2,front:4,back:5},
- {name:'marian',idle:1,left:4,right:5,front:2,back:3},
+ {name:'rapi',scale3D:1.42,idle:5,left:3,right:4,front:1,back:2},
+ {name:'anisu',scale3D:1.26,idle:5,left:2,right:1,front:3,back:4},
+ {name:'neon',scale3D:1.39,idle:1,left:3,right:2,front:4,back:5},
+ {name:'marian',scale3D:1,idle:1,left:4,right:5,front:2,back:3},
 ];
-// Source pixels for poses 1–5: image width, height, body center, crown, sole baseline.
+// Reference dimensions for poses 1–5: image width, height, body center, crown, sole baseline.
 // Use the body in each animation, excluding horns, floating equipment and shadows.
 const miniPoseMetrics={
  rapi:[[139,172,61,3,163],[137,172,82,3,156],[119,172,58,2,157],[126,172,62,2,159],[120,172,62,1,171]],
@@ -122,16 +128,23 @@ const miniPoseMetrics={
  marian:[[115,172,57,32,151],[107,172,55,28,149],[139,172,66,5,144],[117,172,58,31,147],[107,172,55,32,149]],
 };
 const miniBodyScale=.92,miniEnlargement=1.3;
-function maxMiniExtents(poses){
+// Match the full silhouette of the 3D idle poses to Marian and keep that scale during movement.
+function maxMiniExtents(poses,characterScale=1){
  const extents=poses.map(([w,h,cx,top,feet])=>{
-  const scale=miniBodyScale/(feet-top);
+  const scale=miniBodyScale*characterScale/(feet-top);
   return [cx*scale,(w-cx)*scale,feet*scale,(h-feet)*scale];
  });
  return [0,1,2,3].map(i=>Math.max(...extents.map(extent=>extent[i])));
 }
-const miniWalkExtents=maxMiniExtents(Object.values(miniPoseMetrics).flat());
-const mini3DExtents=maxMiniExtents(miniCharacters.flatMap(character=>
- ['idle','front','back'].map(pose=>miniPoseMetrics[character.name][character[pose]-1])));
+const desktopMiniExtents=miniCharacters.map(character=>
+ maxMiniExtents(miniPoseMetrics[character.name],character.scale3D));
+const compactMiniExtents=miniCharacters.map(character=>maxMiniExtents(
+ ['idle','front','back'].map(pose=>miniPoseMetrics[character.name][character[pose]-1]),character.scale3D));
+const maxExtents=actors=>[0,1,2,3].map(i=>Math.max(...actors.map(extents=>extents[i])));
+const desktopSingleExtents=maxExtents(miniCharacters.map(character=>
+ maxMiniExtents([miniPoseMetrics[character.name][character.idle-1]],character.scale3D)));
+const desktopReferenceExtents=maxMiniExtents(Object.values(miniPoseMetrics).flat());
+const compactSingleExtents=maxExtents(compactMiniExtents);
 // Preserve the existing slot for cards, the date and arrows when sprite measurements change.
 const miniSlotLeft=.6453731343283582,miniSlotWidth=1.3524101713653953;
 const miniSlotAbove=1.1116666666666668,miniSlotBelow=.207;
@@ -168,7 +181,6 @@ try{
 setMiniSelection(miniMode.value);
 const miniImages=[mini];
 mini.addEventListener('load',updateMiniMotion);
-const miniActorExtents=miniCharacters.map(c=>maxMiniExtents(miniPoseMetrics[c.name]));
 const normalMiniExtents=miniCharacters.map(character=>maxMiniExtents(
  ['idle','left','right'].map(pose=>miniPoseMetrics[character.name][character[pose]-1])));
 const normalMiniAbove=Math.max(...normalMiniExtents.map(extents=>extents[2]));
@@ -180,20 +192,20 @@ const squadFormation=[
  {actor:1,x:-1.12,y:-.08},
  {actor:3,x:0,y:0},
 ];
-const squadExtents=[0,1,2,3].map(i=>Math.max(...squadFormation.map(({actor,x,y})=>{
- const offsets=[-x,x,-y,y];
- return miniActorExtents[actor][i]+offsets[i];
-})));
+const squadExtents=maxExtents(squadFormation.map(({actor,x,y})=>{
+ const [left,right,above,below]=desktopMiniExtents[actor];
+ return [left-x,right+x,above-y,below+y];
+}));
 function miniImageAt(i){
  if(!miniImages[i]){
   const img=document.createElement('img');
-  img.className='timeline-mini';img.alt='';img.draggable=false;img.hidden=true;
+  img.className='timeline-mini';img.alt='';img.draggable=false;img.hidden=true;img.fetchPriority='low';
   img.addEventListener('load',updateMiniMotion);
   miniImages[i]=img;stage.insertBefore(img,$('#row-arrow-layer'));
  }
  return miniImages[i];
 }
-let desktopMiniX=null,miniWalk=null,miniWalkDirection=0;
+let desktopMiniX=null,miniWalkAt=null,miniWalkDirection=0;
 const priority={event:0,story:1,collab:2,nikke:3,union:4,solo:5,coop:6,costume:7,rerun:8,arena:9,mini:10,update:11};
 const portrait=new Set(['nikke','costume','rerun']);
 const squareCards=new Set(['union','solo','coop','arena']);
@@ -220,37 +232,74 @@ let openedRow=null;
 const imageCache=new Map(),imageRatios=new Map();
 let artworkRedraw=0,layoutVersion=0,normalCache=null;
 function invalidateLayout(){layoutVersion++;normalCache=null}
-function getArtImage(r,url=artwork[r.id]?.url){
- if(!url)return null;
- if(imageCache.has(url)){const im=imageCache.get(url);imageCache.delete(url);imageCache.set(url,im);return im}
- const im=new Image();imageCache.set(url,im);im.decoding='async';
- // Keep a bounded set of decoded images as the archive is browsed.
- if(imageCache.size>120)for(const [old,entry] of imageCache){if(old!==url&&entry.complete){imageCache.delete(old);break}}
- const isOpen=()=>{if($('#sheet').hidden||!openedRow)return false;const entry=artwork[openedRow.id];return [entry?.url,entry?.secondaryUrl,entry?.detailUrl].includes(url)};
- im.onload=()=>{
-  const ratio=im.naturalWidth/im.naturalHeight;
-  if(Number.isFinite(ratio)&&Math.abs((imageRatios.get(url)||0)-ratio)>.001){imageRatios.set(url,ratio);invalidateLayout()}
-  if(isOpen())paintDetail(openedRow);
-  if(!raf&&!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;draw()});
- };
- im.onerror=()=>{if(isOpen())paintDetail(openedRow);if(!raf&&!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;draw()})};
- im.src=url;return im
+const pendingPreviews=new Map();
+const activePreviews=new Set();
+const previewLimit=2;
+function imageFinished(image){return image?.hasAttribute('src')&&image.complete}
+function startArtImage(url,image,priority){
+ image.fetchPriority=priority;
+ if(!image.hasAttribute('src'))image.src=url;
 }
-function pic(r,x,y,w,h){
- const art=artwork[r.id],im=getArtImage(r),second=art?.secondaryUrl?getArtImage(r,art.secondaryUrl):null;
+function flushPreviews(){
+ // The canvas paints from back to front. Start the nearest outstanding previews first.
+ for(const [url,image] of [...pendingPreviews].reverse()){
+  if(activePreviews.size>=previewLimit)break;
+  if(image.hasAttribute('src'))continue;
+  activePreviews.add(url);
+  startArtImage(url,image,'low');
+ }
+ pendingPreviews.clear();
+}
+function getArtImage(r,url=artwork[r.id]?.url,priority='high'){
+ if(!url)return null;
+ let im=imageCache.get(url);
+ if(im)imageCache.delete(url);
+ else{
+  im=new Image();
+  im.decoding='async';
+  const settled=()=>{
+   activePreviews.delete(url);
+   const entry=artwork[openedRow?.id];
+   if(!$('#sheet').hidden&&[entry?.url,entry?.secondaryUrl,entry?.detailUrl].includes(url))paintDetail(openedRow);
+   if(!raf&&!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;draw()});
+  };
+  im.onload=()=>{
+   const ratio=im.naturalWidth/im.naturalHeight;
+   if(Number.isFinite(ratio)&&Math.abs((imageRatios.get(url)||0)-ratio)>.001){
+    imageRatios.set(url,ratio);
+    invalidateLayout();
+   }
+   settled();
+  };
+  im.onerror=settled;
+ }
+ imageCache.set(url,im);
+ // Retain recent completed images, and let queued previews go when they leave the visible area.
+ if(imageCache.size>120)for(const [old,entry] of imageCache){
+  if(old!==url&&entry.complete&&!pendingPreviews.has(old)){imageCache.delete(old);break}
+ }
+ if(priority==='high'){
+  pendingPreviews.delete(url);
+  if(im.fetchPriority!=='high'||!im.hasAttribute('src'))startArtImage(url,im,priority);
+ }else if(!im.hasAttribute('src'))pendingPreviews.set(url,im);
+ return im;
+}
+function pic(r,x,y,w,h,focus){
+ const art=artwork[r.id],priority=focus?'high':'low';
+ const im=getArtImage(r,art?.url,priority),second=art?.secondaryUrl?getArtImage(r,art.secondaryUrl,priority):null;
  const pages=art?.secondaryUrl?[im,second]:[im];
- if(pages.every(p=>p?.complete&&p.naturalWidth)){
+ if(pages.every(p=>imageFinished(p)&&p.naturalWidth)){
   const ratios=pages.map(p=>p.naturalWidth/p.naturalHeight),ratio=ratios.reduce((a,b)=>a+b,0),ph=Math.min(h,w/ratio);
   let px=x+(w-ph*ratio)/2;const py=y+(h-ph)/2;
   ctx.fillStyle='#edf1f3';ctx.fillRect(x,y,w,h);
   pages.forEach((p,i)=>{const pw=ph*ratios[i];ctx.drawImage(p,px,py,pw,ph);px+=pw});return true
  }
- placeholder(r,x,y,w,h);text(art?(pages.some(p=>p?.complete&&!p.naturalWidth)?'画像読込不可':'画像読込中…'):'素材未収集',x+w/2,y+h/2,Math.max(7,Math.min(10,w*.08)),'#fff','center',700);return false
+ placeholder(r,x,y,w,h);text(art?(pages.some(p=>imageFinished(p)&&!p.naturalWidth)?'画像読込不可':'画像読込中…'):'素材未収集',x+w/2,y+h/2,Math.max(7,Math.min(10,w*.08)),'#fff','center',700);return false
 }
 function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.min(13,th*.24)),edge=cardEdge(th);ctx.save();ctx.globalAlpha=opacity;
  const rr=(a,b,c,d,r)=>{ctx.beginPath();ctx.roundRect(a,b,c,d,r)};
  ctx.shadowColor='#526b802b';ctx.shadowBlur=focus?17:6;ctx.shadowOffsetY=focus?7:3;rr(x,y,w,ht,rad);let g=ctx.createLinearGradient(x,y,x+w,y+ht);g.addColorStop(0,'#ffffffef');g.addColorStop(.42,'#ebf8ffc2');g.addColorStop(.59,'#dbedf6ad');g.addColorStop(1,'#b2cbdc99');ctx.fillStyle=g;ctx.fill();ctx.shadowColor='transparent';
- ctx.save();rr(x+edge,y+edge,w-edge*2,h-edge*2,Math.max(1,rad-edge));ctx.clip();pic(r,x+edge,y+edge,w-edge*2,h-edge*2);ctx.restore();
+ ctx.save();rr(x+edge,y+edge,w-edge*2,h-edge*2,Math.max(1,rad-edge));ctx.clip();pic(r,x+edge,y+edge,w-edge*2,h-edge*2,focus);ctx.restore();
  // The same glass surface continues beneath the image. Every card has a caption.
  const label=cardLabel(r),cx=x+w/2,usable=Math.max(1,w-edge*2-6);
  ctx.save();ctx.beginPath();ctx.rect(x+edge,y+h,w-edge*2,th);ctx.clip();
@@ -491,7 +540,7 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wante
  const center=miniX+miniSlotLeft*size;
  const railLeft=useSide?besideDeck:centeredLeft+textWidth+2;
  const railRight=stackLeft-3;
- const [left,right,above,below]=miniSquad?squadExtents:mini3DExtents;
+ const [left,right,above,below]=miniSquad?squadExtents:compactSingleExtents;
  const railTop=useSide?2:frontBottom+3;
  const railBottom=H-2;
  const fit=Math.max(0,Math.min(miniSquad?wanted*.78:size*1.2,
@@ -529,75 +578,69 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
  paintSplitDate(date,dateLeft+yearWidth+yearGap,dateBottom,yearSize,daySize,yearGap);
 
  // Keep the previous enlarged scale where the viewport has room.
- const [left,right,above,below]=miniSquad?squadExtents:miniWalkExtents;
+ const [left,right,above,below]=miniSquad?squadExtents:desktopSingleExtents;
+ const [actorLeft,actorRight,actorAbove,actorBelow]=miniSquad?squadExtents:
+  desktopMiniExtents[miniCharacters.indexOf(miniCharacter)];
  const targetSize=wanted*(miniSquad?.78:1.2);
- const stackLeft=Math.min(W-stackWidth-12,(W+limit)/2+miniSlotWidth*wanted*1.2+12);
- const railLeft=dateLeft+textWidth+6,railRight=stackLeft-6;
+ const baseStackLeft=Math.min(W-stackWidth-12,(W+limit)/2+miniSlotWidth*wanted*1.2+12);
+ const railLeft=dateLeft+textWidth+6;
  const bottom=H-2;
  const busy=pos!==target||draggingTime||timeHold||pointers.size||expansion!==1||rowAnimations.size||!$('#sheet').hidden;
  let deckWidth=limit;
- if(railRight-(W+limit)/2-6<(left+right)*targetSize){
+ if(baseStackLeft-(W+limit)/2-12<(left+right)*targetSize){
   const miniTop=Math.min(dateBottom,bottom-below*targetSize)-above*targetSize-3;
   deckWidth=desktopDeckWidth(height,frontBottom,between,limit,gap,miniTop,busy);
  }
- const sideFit=(railRight-(W+deckWidth)/2-6)/(left+right);
+ const sideStart=(W+deckWidth)/2+6;
+ const reference=miniSquad?squadExtents:desktopReferenceExtents;
+ const referenceWidth=reference[0]+reference[1],referenceHeight=reference[2]+reference[3];
+ const referenceSize=Math.min(targetSize,Math.max((baseStackLeft-sideStart-6)/referenceWidth,
+  (bottom-frontBottom-4)/referenceHeight));
+ // Use spare space beside the deck before shrinking the matched silhouettes.
+ const stackLeft=miniSquad?baseStackLeft:clamp(sideStart+(left+right)*referenceSize+6,baseStackLeft,W-stackWidth-12);
+ const railRight=stackLeft-6;
+ const sideFit=(railRight-sideStart)/(left+right);
  const belowFit=(bottom-frontBottom-4)/(above+below);
- const size=Math.max(0,Math.min(targetSize,(railRight-railLeft)/(left+right),
-  (H-4)/(above+below),Math.max(sideFit,belowFit)));
- const footY=clamp(dateBottom,(size<=belowFit?frontBottom+4:2)+above*size,bottom-below*size);
- const minX=railLeft+left*size,maxX=railRight-right*size;
+ const size=Math.max(0,Math.min(referenceSize,(railRight-railLeft)/(actorLeft+actorRight),
+  (H-4)/(actorAbove+actorBelow),Math.max(sideFit,belowFit)));
+ const fitsBelowDeck=(actorAbove+actorBelow)*size<=bottom-frontBottom-4;
+ const footY=clamp(dateBottom,(fitsBelowDeck?frontBottom+4:2)+actorAbove*size,bottom-actorBelow*size);
+ const home=railLeft+actorLeft*size,maxX=railRight-actorRight*size;
  const blocked=[];
- if(!busy||desktopMiniX===null){
-  for(const card of hits){
-   if(card.r&&card.y<footY+below*size&&card.y+card.h>footY-above*size-3){
-    blocked.push([card.x-right*size-6,card.x+card.w+left*size+6]);
-   }
+ for(const card of hits){
+  if(card.r&&card.y<footY+actorBelow*size&&card.y+card.h>footY-actorAbove*size-3){
+   blocked.push([card.x-actorRight*size-6,card.x+card.w+actorLeft*size+6]);
   }
  }
- const x=moveDesktopMini(minX,maxX,blocked,busy);
+ const x=moveDesktopMini(home,maxX,blocked);
  placeMini(x,footY,size);
  placeTimeArrows(dateBottom,stackLeft);
 }
-function safeMiniX(x,min,max,blocked){
- const at=clamp(x,min,max);
- const clear=p=>blocked.every(([lo,hi])=>p<=lo||p>=hi);
- if(clear(at))return at;
- let best=max,distance=Infinity;
- for(const edges of blocked)for(const p of edges){
-  if(p<min||p>max||!clear(p))continue;
-  const delta=Math.abs(p-at);
-  if(delta<distance){best=p;distance=delta}
+function safeMiniX(home,max,blocked){
+ let position=home;
+ blocked.sort((a,b)=>a[0]-b[0]);
+ for(const [left,right] of blocked){
+  if(position>left&&position<right)position=right;
  }
- return best;
+ return Math.min(position,max);
 }
 function stopMiniWalk(){
- miniWalk=null;
+ miniWalkAt=null;
  miniWalkDirection=0;
 }
-function moveDesktopMini(min,max,blocked,busy){
- if(desktopMiniX===null)desktopMiniX=safeMiniX(min,min,max,blocked);
- if(busy){
-  stopMiniWalk();
-  return desktopMiniX;
- }
- const goal=safeMiniX(miniWalk?.from??desktopMiniX,min,max,blocked);
- if(reducedMotion||Math.abs(goal-desktopMiniX)<.5){
+function moveDesktopMini(home,max,blocked){
+ // Every card change is evaluated against the date-side position, so clearing a card releases the detour.
+ const goal=safeMiniX(home,max,blocked);
+ if(desktopMiniX===null||reducedMotion||Math.abs(goal-desktopMiniX)<.5){
   stopMiniWalk();
   desktopMiniX=goal;
   return desktopMiniX;
  }
- const now=performance.now();
- if(!miniWalk||Math.abs(miniWalk.to-goal)>.5){
-  miniWalk={from:desktopMiniX,to:goal,at:now,duration:clamp(Math.abs(goal-desktopMiniX)*4,160,680)};
- }
- const {from,to,at,duration}=miniWalk;
- const t=clamp((now-at)/duration,0,1);
- desktopMiniX=from+(to-from)*t*t*(3-2*t);
- if(t===1)stopMiniWalk();
- else{
-  miniWalkDirection=Math.sign(to-from);
-  requestDraw();
- }
+ const now=performance.now(),dt=miniWalkAt===null?16:clamp(now-miniWalkAt,0,50);
+ miniWalkAt=now;
+ miniWalkDirection=Math.sign(goal-desktopMiniX);
+ desktopMiniX=clamp(desktopMiniX+(goal-desktopMiniX)*(1-Math.exp(-dt/85)),home,max);
+ requestDraw();
  return desktopMiniX;
 }
 function paintSplitDate(date,center,bottom,yearSize,daySize,gap){
@@ -767,13 +810,14 @@ function updateMiniMotion(){
  }
  miniAnchor.forEach(({character,center,bottom,size},i)=>{
   const img=miniImageAt(i),id=character[pose];
-  const src='./assets/mini/'+character.name+id+(reducedMotion?'-still':'')+'.webp';
+  const src='./assets/mini/'+character.name+id+(reducedMotion?'-still':'')+'.webp?v=20261210-mini-hq';
   if(img.getAttribute('src')!==src)img.src=src;
   // A pending pose can leave the previous image on screen until the new one loads.
-  const displayed=img.currentSrc.match(/\/([a-z]+)([1-5])(?:-still)?\.webp$/);
+  const displayed=img.currentSrc.match(/\/([a-z]+)([1-5])(?:-still)?\.webp(?:\?.*)?$/);
   const current=displayed&&miniPoseMetrics[displayed[1]]?.[Number(displayed[2])-1];
   const [w,h,cx,top,feet]=current||miniPoseMetrics[character.name][id-1];
-  const scale=miniBodyScale*size/(feet-top);
+  const displayedCharacter=miniCharacters.find(actor=>actor.name===displayed?.[1])||character;
+  const scale=miniBodyScale*size*(mode==='3d'?displayedCharacter.scale3D:1)/(feet-top);
   img.style.width=w*scale+'px';
   img.style.height=h*scale+'px';
   img.style.transform='translate('+(center-cx*scale)+'px,'+(bottom-feet*scale)+'px)';
@@ -789,6 +833,7 @@ function draw(){
  const legend=$('#legend');
  if(list.length){if(mode==='3d')draw3();else drawNormal();legend.hidden=true}
  else{active=null;desktopMiniX=null;stopMiniWalk();hideMini();timeControls.hidden=true;legend.textContent='条件に一致する記録がありません';legend.hidden=false}
+ flushPreviews();
  for(let i=usedRowArrows;i<rowArrows.length;i++)rowArrows[i].hidden=true;
 }
 const timeControls=$('#time-controls'),timeArrows=[...timeControls.querySelectorAll('.time-arrow')];
@@ -931,7 +976,7 @@ $('#filter').onchange=e=>{if(!$('#sheet').hidden){e.target.value=filter;return}c
 $('#year-filter').onchange=e=>{if(!$('#sheet').hidden){e.target.value=yearFilter;return}yearFilter=e.target.value;rebuild(null)};
 $('#order').onclick=()=>{if(!$('#sheet').hidden)return;order=order==='latest'?'origin':'latest';$('#order').textContent=order==='latest'?'新しい順 ↕':'古い順 ↕';rebuild(null)};
 $('#close').onclick=()=>$('#sheet').hidden=true;
-function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(entry?.secondaryUrl);art.hidden=paired;pair.hidden=!paired;art.closest('.detail-inner').classList.toggle('detail-paired',paired);if(paired){const urls=[entry.url,entry.secondaryUrl];if(pair.dataset.record!==r.id){pair.replaceChildren(...urls.map((url,i)=>{const img=document.createElement('img');img.src=url;img.alt=i===0?'ユニオンレイドの参加方法・遊び方':'ユニオンレイドの戦闘方法・コツ';return img}));pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
+function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(entry?.secondaryUrl);art.hidden=paired;pair.hidden=!paired;art.closest('.detail-inner').classList.toggle('detail-paired',paired);if(paired){const urls=[entry.url,entry.secondaryUrl];if(pair.dataset.record!==r.id){pair.replaceChildren(...urls.map((url,i)=>{const img=document.createElement('img');img.fetchPriority='high';img.src=url;img.alt=i===0?'ユニオンレイドの参加方法・遊び方':'ユニオンレイドの戦闘方法・コツ';return img}));pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
  const detailUrl=entry?.detailUrl||entry?.url;
  let im=detailUrl?getArtImage(r,detailUrl):null;
  if(im?.complete&&!im.naturalWidth&&detailUrl!==entry?.url)im=getArtImage(r,entry?.url);if(im&&im.naturalWidth){art.width=Math.min(1800,im.naturalWidth);art.height=Math.round(art.width*im.naturalHeight/im.naturalWidth);ac.drawImage(im,0,0,art.width,art.height)}else{art.width=760;art.height=430;ac.fillStyle='#d8e1e7';ac.fillRect(0,0,art.width,art.height);ac.fillStyle='#586a78';ac.font='24px Arial';ac.textAlign='center';ac.fillText(artwork[r.id]?(im&&!im.complete?'画像読込中…':'画像を読み込めません'):'素材未収集',380,215)}}
