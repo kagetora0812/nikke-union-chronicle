@@ -140,7 +140,7 @@ function miniExtents(character,poses){
 }
 const miniActorExtents=miniCharacters.map(character=>miniExtents(character,['idle','left','right','front','back']));
 const desktopSingleExtents=maxExtents(miniActorExtents);
-const compactSingleExtents=maxExtents(miniCharacters.map(character=>miniExtents(character,['idle','front','back'])));
+const depthMiniExtents=maxExtents(miniCharacters.map(character=>miniExtents(character,['idle','front','back'])));
 const normalMiniExtents=miniCharacters.map(character=>miniExtents(character,['idle','left','right']));
 const [normalMiniLeft,normalMiniRight,normalMiniAbove,normalMiniBelow]=maxExtents(normalMiniExtents);
 const normalMiniWidth=normalMiniLeft+normalMiniRight;
@@ -517,14 +517,15 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wante
  const centeredLeft=(W-controlsWidth-miniSlotWidth*size)/2;
  const miniX=useSide?Math.max(besideDeck,centeredLeft+textWidth+miniGap):centeredLeft+textWidth+miniGap;
  const stackLeft=miniX+miniSlotWidth*size+buttonGap;
- const dateCenter=centeredLeft+yearWidth+yearGap;
+ const dateLeft=miniSquad?(W-textWidth)/2:centeredLeft;
+ const dateCenter=dateLeft+yearWidth+yearGap;
  paintSplitDate(date,dateCenter,dateBottom,yearSize,daySize,yearGap);
  placeTimeArrows(dateBottom,stackLeft);
  if(miniSquad){placeToolbarSquad();return}
  const center=miniX+miniSlotLeft*size;
  const railLeft=useSide?besideDeck:centeredLeft+textWidth+2;
  const railRight=stackLeft-3;
- const [left,right,above,below]=compactSingleExtents;
+ const [left,right,above,below]=depthMiniExtents;
  const railTop=useSide?2:frontBottom+3;
  const railBottom=H-2;
  const fit=Math.max(0,Math.min(size*1.2*mini3DEnlargement,
@@ -539,9 +540,11 @@ function placeSquadRow(x,bottom,size,host=stage){
 }
 function placeToolbarSquad(){
  const [, ,above,below]=desktopSingleExtents;
- const x=settingsToggle.offsetLeft+settingsToggle.offsetWidth+10;
+ const center=W/2-menuInset;
+ const left=settingsToggle.offsetLeft+settingsToggle.offsetWidth+10;
  const top=settingsToggle.offsetTop-6,band=settingsToggle.offsetHeight+8;
- const size=Math.max(0,Math.min(band/(above+below),(W-menuInset-x-12)/squadWidth));
+ const size=Math.max(0,Math.min(band/(above+below),2*(center-left)/squadWidth));
+ const x=center-squadWidth*size/2;
  const y=top+(band-(above+below)*size)/2+above*size;
  placeSquadRow(x,y,size,miniToolbar);
 }
@@ -574,9 +577,14 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
  paintSplitDate(date,dateLeft+yearWidth+yearGap,dateBottom,yearSize,daySize,yearGap);
 
  const stackLeft=Math.min(W-stackWidth-12,(W+limit)/2+miniSlotWidth*wanted*1.2+12);
- const railLeft=dateLeft+textWidth+6;
+ const railLeft=dateLeft+textWidth+6,railRight=stackLeft-6;
  if(miniSquad){
-  placeDesktopSquad(dateLeft,textWidth,yearSize,dateBottom,stackLeft);
+  // The squad stays in the strip under the deck on every date.
+  const [, ,above,below]=depthMiniExtents;
+  const top=frontBottom+4,bottom=H-2;
+  const size=Math.max(0,Math.min(90,W*.072,(railRight-railLeft)/squadWidth,(bottom-top)/(above+below)));
+  const footY=clamp(dateBottom,top+above*size,bottom-below*size);
+  placeSquadRow(railLeft,footY,size);
   placeTimeArrows(dateBottom,stackLeft);
   return;
  }
@@ -590,7 +598,6 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
   const miniTop=Math.min(dateBottom,bottom-below*targetSize)-above*targetSize-3;
   deckWidth=desktopDeckWidth(height,frontBottom,between,limit,gap,miniTop,busy);
  }
- const railRight=stackLeft-6;
  const sideFit=(railRight-(W+deckWidth)/2-6)/(left+right);
  const belowFit=(bottom-frontBottom-4)/(above+below);
  const room=Math.max(0,Math.min(targetSize,(railRight-railLeft)/(left+right),(H-4)/(above+below)));
@@ -611,46 +618,6 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
  const x=moveDesktopMini(home,max,Math.min(goal,max));
  placeMini(x,footY,size);
  placeTimeArrows(dateBottom,stackLeft);
-}
-function placeDesktopSquad(dateLeft,textWidth,yearSize,dateBottom,stackLeft){
- const size=Math.min(90,W*.072);
- const [, ,above,below]=desktopSingleExtents;
- const width=squadWidth*size,head=above*size,feet=below*size;
- const left=8,right=W-width-8,top=2+head,bottom=H-2-feet;
- const homeX=clamp(dateLeft+textWidth+10,left,right),homeY=clamp(dateBottom,top,bottom);
- const obstacles=[
-  ...hits,
-  {x:dateLeft,y:dateBottom-yearSize,w:textWidth,h:yearSize},
-  {x:stackLeft,y:stackTop(dateBottom),w:stackWidth,h:stackHeight()},
- ];
- const padding=5;
- // Keep the approved scale. Look for a free horizontal strip around the date.
- const baselines=new Set([homeY,top,bottom]);
- for(const obstacle of obstacles){
-  baselines.add(clamp(obstacle.y-feet-padding,top,bottom));
-  baselines.add(clamp(obstacle.y+obstacle.h+head+padding,top,bottom));
- }
- let best={score:Infinity,x:homeX,y:homeY,left,right};
- for(const y of baselines){
-  const verticalCost=2*Math.abs(y-homeY);
-  if(verticalCost>=best.score)continue;
-  const blocked=obstacles
-   .filter(o=>o.y-padding<y+feet&&o.y+o.h+padding>y-head)
-   .map(o=>[o.x-width-padding,o.x+o.w+padding])
-   .sort(([a],[b])=>a-b);
-  let start=left;
-  for(const [lo,hi] of [...blocked,[right,right]]){
-   const end=Math.min(lo,right);
-   if(end>=start){
-    const x=clamp(homeX,start,end),score=verticalCost+Math.abs(x-homeX);
-    if(score<best.score)best={score,x,y,left:start,right:end};
-   }
-   start=Math.max(start,hi);
-   if(start>right)break;
-  }
- }
- const x=moveDesktopMini(best.left,best.right,best.x);
- placeSquadRow(x,best.y,size);
 }
 function safeMiniX(home,blocked){
  let position=home;
