@@ -1999,6 +1999,78 @@
       "endKind": "pickup"
     },
     {
+      "id": "20260611-new_costume-summerimageaudit-1",
+      "date": "2026-06-11",
+      "name": "モラン：キング・オブ・フラワーズ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-02T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "audit26_jun11"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "costume_gacha",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20260611-new_costume-summerimageaudit-2",
+      "date": "2026-06-11",
+      "name": "E.H.：ジャンクヤード・ヴァンガード",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-02T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "audit26_jun11"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pass",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20260611-costume_rerun-summerimageaudit-3",
+      "date": "2026-06-11",
+      "name": "シュガー：ワイルド・バックヤード",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-02T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "audit26_jun11"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "costume_sale",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20260611-costume_rerun-summerimageaudit-4",
+      "date": "2026-06-11",
+      "name": "レオナ：ズーキーパー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-02T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "audit26_jun11"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "costume_sale",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
       "id": "2026-0612-union-supp",
       "date": "2026-06-12",
       "name": "第41回 ユニオンレイド",
@@ -2052,6 +2124,23 @@
       "endAt": "2026-06-21T23:59+09:00",
       "verification": "single_secondary_source",
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "20260701-new_costume-summerimageaudit-5",
+      "date": "2026-07-01",
+      "name": "ナガ：リング・アンサンブル",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2026-07-01T00:00:00+09:00",
+      "endAt": "2026-07-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "audit26_jun11"
+      ],
+      "endKind": "pass",
+      "datePrecision": "exact",
+      "verification": "date_supported"
     },
     {
       "id": "2026-0702-archive-12",
@@ -2493,6 +2582,24 @@
       "startRule": "after_maintenance"
     },
     {
+      "id": "20260723-new_costume-summerimageaudit-6",
+      "date": "2026-07-23",
+      "name": "ラプラス：プロトタイプヒーロー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-08-12T23:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "audit26_jul23"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pass",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
       "id": "2026-0730-seed-32",
       "date": "2026-07-30",
       "name": "マクスウェル：オーディナリーメカニック",
@@ -2548,6 +2655,23 @@
         "matis26"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
+    },
+    {
+      "id": "20260801-new_costume-summerimageaudit-7",
+      "date": "2026-08-01",
+      "name": "マクスウェル：チーフリサーチャー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2026-08-01T00:00:00+09:00",
+      "endAt": "2026-08-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "audit26_jul23"
+      ],
+      "endKind": "pass",
+      "datePrecision": "exact",
+      "verification": "date_supported"
     },
     {
       "id": "2026-0813-audit-001",

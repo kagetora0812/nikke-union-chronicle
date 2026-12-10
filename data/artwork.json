@@ -2969,7 +2969,9 @@
         0.29
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/129/145037-129-559cf5894c39c6ec77992c96d8c3840c-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "note": " 日本語公式プレス横長告知を追加。"
     },
     "2026-0730-seed-32": {
       "name": "マクスウェル：オーディナリーメカニック",
@@ -2979,7 +2981,9 @@
         0.26
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/129/145037-129-2f2746822b6f57c25dba46e97f6fc1b0-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "note": " 日本語公式プレス横長告知を追加。"
     },
     "2024-1205-seed-73": {
       "name": "ICE DRAGON SAGA",
@@ -3601,8 +3605,9 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。",
-      "fit": "contain"
+      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 日本語公式プレス横長告知を追加。",
+      "fit": "contain",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-08be5c39bcab745e2ada061503a055f9-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
     },
     "2026-0709-seed-29": {
       "name": "マルチャーナ：マリンスタディ",
@@ -3612,7 +3617,9 @@
         0.35
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-779d298c9c4d99335dffaef352588757-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "note": " 日本語公式プレス横長告知を追加。"
     },
     "20260702-new_costume-costumeaudit-7": {
       "name": "リトルマーメイド：シェルプリンセス",
@@ -3623,7 +3630,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス横長告知を追加。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-00c61ada9ac693c19fc61ae121c6f98d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
     },
     "20260702-new_costume-costumeaudit-8": {
       "name": "ティア：シー・リジー",
@@ -3634,7 +3642,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス横長告知を追加。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-39f7e64e794c51a1961c07cddf80e753-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
     },
     "2025-0410-seed-21": {
       "name": "TRUE FLAVOR",
@@ -3910,7 +3919,9 @@
         0.19
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/124/145037-124-af3ee66fa5b26cb0980be4789dff0414-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "note": " 日本語公式プレス横長告知を追加。"
     },
     "2025-0717-seed-43": {
       "name": "BOOM！THE GHOST！",
@@ -9759,6 +9770,18 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。横長未収集。"
+    },
+    "20260611-new_costume-summerimageaudit-1": {
+      "name": "モラン：キング・オブ・フラワーズ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/124/145037-124-ebc39aeeec7c6c9c87a2592fe8a7f125-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "日本語公式プレス横長。縦長未収集。"
     }
   }
 }
