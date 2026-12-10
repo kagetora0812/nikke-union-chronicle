@@ -114,10 +114,10 @@ const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mini=$('#timeline-mini');
 const miniCharacters=[
- {name:'rapi',idle:5,left:3,right:4,front:1,back:2},
- {name:'anisu',idle:5,left:2,right:1,front:3,back:4},
- {name:'neon',idle:1,left:3,right:2,front:4,back:5},
- {name:'marian',idle:1,left:4,right:5,front:2,back:3},
+ {name:'rapi',faceSize:.94,idle:5,left:3,right:4,front:1,back:2},
+ {name:'anisu',faceSize:1.14,idle:5,left:2,right:1,front:3,back:4},
+ {name:'neon',faceSize:1,idle:1,left:3,right:2,front:4,back:5},
+ {name:'marian',faceSize:.75,idle:1,left:4,right:5,front:2,back:3},
 ];
 // Reference pixels: image width, height, body center, sole baseline, eye-to-chin length.
 // Rear poses use the head scale estimated from the matching front and side poses.
@@ -129,24 +129,23 @@ const miniPoseMetrics={
 };
 const miniEnlargement=1.3,mini3DEnlargement=1.39;
 // Preserve Neon's idle scale before fitting the figures to the available space.
-const [,neonIdleHeight,,,neonIdleFace]=miniPoseMetrics.neon[0];
-const miniFaceUnit=neonIdleFace*.92/126;
-const miniSilhouetteLimit=neonIdleHeight*1.10*miniFaceUnit/neonIdleFace;
-function spriteScale(height,face){
- return Math.min(miniFaceUnit/face,miniSilhouetteLimit/height);
+const miniFaceUnit=miniPoseMetrics.neon[0][4]*.92/126;
+// Calibrate the idle appearance against Neon once per character, then use the same face size for every pose.
+function spriteScale(character,face){
+ return miniFaceUnit*character.faceSize/face;
 }
 const maxExtents=actors=>[0,1,2,3].map(i=>Math.max(...actors.map(extents=>extents[i])));
-function maxMiniExtents(poses){
+function maxMiniExtents(character,poses){
  return maxExtents(poses.map(([w,h,cx,feet,face])=>{
-  const scale=spriteScale(h,face);
+  const scale=spriteScale(character,face);
   return [cx*scale,(w-cx)*scale,feet*scale,(h-feet)*scale];
  }));
 }
-const miniActorExtents=miniCharacters.map(character=>maxMiniExtents(miniPoseMetrics[character.name]));
+const miniActorExtents=miniCharacters.map(character=>maxMiniExtents(character,miniPoseMetrics[character.name]));
 const desktopSingleExtents=maxExtents(miniActorExtents);
-const compactSingleExtents=maxMiniExtents(miniCharacters.flatMap(character=>
- ['idle','front','back'].map(pose=>miniPoseMetrics[character.name][character[pose]-1])));
-const normalMiniExtents=miniCharacters.map(character=>maxMiniExtents(
+const compactSingleExtents=maxExtents(miniCharacters.map(character=>maxMiniExtents(character,
+ ['idle','front','back'].map(pose=>miniPoseMetrics[character.name][character[pose]-1]))));
+const normalMiniExtents=miniCharacters.map(character=>maxMiniExtents(character,
  ['idle','left','right'].map(pose=>miniPoseMetrics[character.name][character[pose]-1])));
 const [normalMiniLeft,normalMiniRight,normalMiniAbove,normalMiniBelow]=maxExtents(normalMiniExtents);
 const normalMiniWidth=normalMiniLeft+normalMiniRight;
@@ -184,10 +183,22 @@ const squadFormation=[
  {actor:1,x:-marianBounds[0]-anisBounds[1]-squadGap,y:0},
  {actor:3,x:0,y:0},
 ];
-const squadExtents=maxExtents(squadFormation.map(({actor,x,y})=>{
- const [left,right,above,below]=miniActorExtents[actor];
- return [left-x,right+x,above-y,below+y];
-}));
+// Two figures per row leave more room on touch layouts without changing the card layout.
+const compactSquadBack=-Math.max(neonBounds[2],marianBounds[2])-Math.max(rapiBounds[3],anisBounds[3])-squadGap;
+const compactSquadFormation=[
+ {actor:0,x:-rapiBounds[1]-squadGap/2,y:compactSquadBack},
+ {actor:1,x:anisBounds[0]+squadGap/2,y:compactSquadBack},
+ {actor:2,x:-neonBounds[1]-squadGap/2,y:0},
+ {actor:3,x:marianBounds[0]+squadGap/2,y:0},
+];
+function formationExtents(formation){
+ return maxExtents(formation.map(({actor,x,y})=>{
+  const [left,right,above,below]=miniActorExtents[actor];
+  return [left-x,right+x,above-y,below+y];
+ }));
+}
+const squadExtents=formationExtents(squadFormation);
+const compactSquadExtents=formationExtents(compactSquadFormation);
 function miniImageAt(i){
  if(!miniImages[i]){
   const img=document.createElement('img');
@@ -197,7 +208,7 @@ function miniImageAt(i){
  }
  return miniImages[i];
 }
-let desktopMiniX=null,miniWalkAt=null,miniWalkDirection=0;
+let desktopMiniX=null,miniWalkAt=null,miniWalkDirection=0,desktopSquadSize=null;
 const priority={event:0,story:1,collab:2,nikke:3,union:4,solo:5,coop:6,costume:7,rerun:8,arena:9,mini:10,update:11};
 const portrait=new Set(['nikke','costume','rerun']);
 const squareCards=new Set(['union','solo','coop','arena']);
@@ -532,13 +543,13 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wante
  const center=miniX+miniSlotLeft*size;
  const railLeft=useSide?besideDeck:centeredLeft+textWidth+2;
  const railRight=stackLeft-3;
- const [left,right,above,below]=miniSquad?squadExtents:compactSingleExtents;
+ const [left,right,above,below]=miniSquad?compactSquadExtents:compactSingleExtents;
  const railTop=useSide?2:frontBottom+3;
  const railBottom=H-2;
  const fit=Math.max(0,Math.min((miniSquad?wanted*.78:size*1.2)*mini3DEnlargement,
   (railRight-railLeft)/(left+right),(railBottom-railTop)/(above+below)));
  placeMini(clamp(center,railLeft+left*fit,railRight-right*fit),
-  clamp(dateBottom,railTop+above*fit,railBottom-below*fit),fit);
+  clamp(dateBottom,railTop+above*fit,railBottom-below*fit),fit,compactSquadFormation);
  placeTimeArrows(dateBottom,stackLeft);
 }
 function desktopDeckWidth(height,frontBottom,between,limit,gap,miniTop,busy){
@@ -579,44 +590,57 @@ function drawDesktop3Date(date,yearSize,daySize,frontBottom,height,between,limit
  const bottom=H-2;
  const busy=pos!==target||draggingTime||timeHold||pointers.size||expansion!==1||rowAnimations.size||!$('#sheet').hidden;
  let deckWidth=limit;
- if(stackLeft-(W+limit)/2-12<(left+right)*targetSize){
+ if(!miniSquad&&stackLeft-(W+limit)/2-12<(left+right)*targetSize){
   const miniTop=Math.min(dateBottom,bottom-below*targetSize)-above*targetSize-3;
   deckWidth=desktopDeckWidth(height,frontBottom,between,limit,gap,miniTop,busy);
  }
- const sideStart=(W+deckWidth)/2+6;
  const railRight=stackLeft-6;
- const sideFit=(railRight-sideStart)/(left+right);
+ const sideFit=(railRight-(W+deckWidth)/2-6)/(left+right);
  const belowFit=(bottom-frontBottom-4)/(above+below);
- const size=Math.max(0,Math.min(targetSize,(railRight-railLeft)/(left+right),
-  (H-4)/(above+below),Math.max(sideFit,belowFit)));
- const fitsBelowDeck=(actorAbove+actorBelow)*size<=bottom-frontBottom-4;
- const footY=clamp(dateBottom,(fitsBelowDeck?frontBottom+4:2)+actorAbove*size,bottom-actorBelow*size);
- const home=railLeft+actorLeft*size,maxX=railRight-actorRight*size;
- const blocked=[];
- for(const card of hits){
-  if(card.r&&card.y<footY+actorBelow*size&&card.y+card.h>footY-actorAbove*size-3){
-   blocked.push([card.x-actorRight*size-6,card.x+card.w+actorLeft*size+6]);
+ const room=Math.max(0,Math.min(targetSize,(railRight-railLeft)/(left+right),(H-4)/(above+below)));
+ const placeAt=size=>{
+  const fitsBelowDeck=(actorAbove+actorBelow)*size<=bottom-frontBottom-4;
+  const footY=clamp(dateBottom,(fitsBelowDeck?frontBottom+4:2)+actorAbove*size,bottom-actorBelow*size);
+  const home=railLeft+actorLeft*size,max=railRight-actorRight*size;
+  const blocked=[];
+  for(const card of hits){
+   if(card.r&&card.y<footY+actorBelow*size&&card.y+card.h>footY-actorAbove*size-3){
+    blocked.push([card.x-actorRight*size-6,card.x+card.w+actorLeft*size+6]);
+   }
   }
+  return {footY,home,max,goal:safeMiniX(home,blocked)};
+ };
+ let size=Math.max(0,Math.min(room,Math.max(sideFit,belowFit)));
+ if(miniSquad){
+  // Fit the squad against what's drawn on the current date, keeping its size steady during movement.
+  if(!busy||desktopSquadSize===null){
+   let lower=0,upper=room;
+   for(let i=0;i<9;i++){
+    const next=(lower+upper)/2,placement=placeAt(next);
+    if(placement.goal<=placement.max)lower=next;else upper=next;
+   }
+   desktopSquadSize=lower;
+  }
+  size=Math.min(room,desktopSquadSize);
  }
- const x=moveDesktopMini(home,maxX,blocked);
+ const {footY,home,max,goal}=placeAt(size);
+ const x=moveDesktopMini(home,max,Math.min(goal,max));
  placeMini(x,footY,size);
  placeTimeArrows(dateBottom,stackLeft);
 }
-function safeMiniX(home,max,blocked){
+function safeMiniX(home,blocked){
  let position=home;
  blocked.sort((a,b)=>a[0]-b[0]);
  for(const [left,right] of blocked){
   if(position>left&&position<right)position=right;
  }
- return Math.min(position,max);
+ return position;
 }
 function stopMiniWalk(){
  miniWalkAt=null;
  miniWalkDirection=0;
 }
-function moveDesktopMini(home,max,blocked){
- // Every card change is evaluated against the date-side position, so clearing a card releases the detour.
- const goal=safeMiniX(home,max,blocked);
+function moveDesktopMini(home,max,goal){
  if(desktopMiniX===null||reducedMotion||Math.abs(goal-desktopMiniX)<.5){
   stopMiniWalk();
   desktopMiniX=goal;
@@ -745,8 +769,8 @@ function drawNormal(){
  else placeMini(miniCenter,axisY,miniSize);
  placeTimeArrows(axisY);
 }
-function placeMini(center,bottom,size){
- placeMiniActors(miniSquad?squadFormation.map(({actor,x,y})=>({
+function placeMini(center,bottom,size,formation=squadFormation){
+ placeMiniActors(miniSquad?formation.map(({actor,x,y})=>({
   character:miniCharacters[actor],center:center+x*size,bottom:bottom+y*size,size
  })):[{character:miniCharacter,center,bottom,size}]);
 }
@@ -803,7 +827,8 @@ function updateMiniMotion(){
   const displayed=img.currentSrc.match(/\/([a-z]+)([1-5])(?:-still)?\.webp(?:\?.*)?$/);
   const current=displayed&&miniPoseMetrics[displayed[1]]?.[Number(displayed[2])-1];
   const [w,h,cx,feet,face]=current||miniPoseMetrics[character.name][id-1];
-  const scale=spriteScale(h,face)*size;
+  const visibleCharacter=displayed&&miniCharacters.find(entry=>entry.name===displayed[1])||character;
+  const scale=spriteScale(visibleCharacter,face)*size;
   img.style.width=w*scale+'px';
   img.style.height=h*scale+'px';
   img.style.transform='translate('+(center-cx*scale)+'px,'+(bottom-feet*scale)+'px)';
@@ -922,7 +947,7 @@ function snapTo(index){
 }
 function resize(){
  const r=stage.getBoundingClientRect();
- if(W!==r.width||H!==r.height){desktopMiniX=null;stopMiniWalk()}
+ if(W!==r.width||H!==r.height){desktopMiniX=null;desktopSquadSize=null;stopMiniWalk()}
  W=r.width;H=r.height;
  if(W<1||H<1)return;
  const toggle=$('#settings-toggle').getBoundingClientRect();
