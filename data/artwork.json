@@ -3644,8 +3644,8 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-779d298c9c4d99335dffaef352588757-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "note": " 日本語公式プレス横長告知を追加。"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/marciana-marine-study-detail.webp",
+      "note": "縦長画像を維持し、拡大用をユーザー提供の日本語公式告知へ差し替え。"
     },
     "20260702-new_costume-costumeaudit-7": {
       "name": "リトルマーメイド：シェルプリンセス",
@@ -3972,14 +3972,16 @@
     },
     "2025-0724-supplement-4": {
       "name": "エレグ：ブーム・アンド・ショック",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/162_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/elegg-boom-shock-portrait.webp",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/elegg-boom-shock-detail.webp",
       "crop": [
-        0.53,
-        0.17
+        0.5,
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "エレグ：ブーム・アンド・ショックの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の縦長・横長告知素材を原本保存。初出・復刻共通。"
     },
     "2025-costume-window-0717-20": {
       "name": "ラピ：レッドフード：レッドフレーバー",
@@ -4124,14 +4126,16 @@
     },
     "20260709-rerun-roster-audit-12": {
       "name": "エレグ：ブーム・アンド・ショック",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/162_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/elegg-boom-shock-portrait.webp",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/elegg-boom-shock-detail.webp",
       "crop": [
-        0.53,
-        0.17
+        0.5,
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "エレグ：ブーム・アンド・ショックの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の縦長・横長告知素材を原本保存。初出・復刻共通。"
     },
     "20250220-rerun-dec04-8": {
       "name": "葛城ミサト",
