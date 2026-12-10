@@ -38,15 +38,16 @@
     },
     "2023-costume-window-0427-1": {
       "name": "アリス：スイートホーム",
-      "url": "https://pbs.twimg.com/media/FuO2x1OaAAAsbQ0?format=jpg&name=orig",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/alice-sweet-portrait.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。",
-      "fit": "contain"
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/alice-sweet-detail.webp"
     },
     "2023-1102-seed-42": {
       "name": "RED ASH",
@@ -751,7 +752,9 @@
         0.21
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/rupee-winter-detail.webp",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。既存縦長を維持。"
     },
     "2023-1207-seed-50": {
       "name": "ルピー：ウィンターショッパー",
@@ -762,7 +765,8 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "初回実装の公式キャラクター画像。"
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。既存縦長を維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/rupee-winter-detail.webp"
     },
     "2022-1208-neve": {
       "name": "ネヴェ",
@@ -2172,47 +2176,55 @@
     },
     "2023-1207-seed-49": {
       "name": "ルドミラ：ウィンターオーナー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/105_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-portrait.webp",
       "crop": [
-        0.57,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ルドミラ：ウィンターオーナーの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-detail.webp"
     },
     "2024-1205-seed-75": {
       "name": "ルドミラ：ウィンターオーナー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/105_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-portrait.webp",
       "crop": [
-        0.57,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ルドミラ：ウィンターオーナーの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-detail.webp"
     },
     "2023-1214-seed-52": {
       "name": "ミカ：スノーバディ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/106_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-portrait.webp",
       "crop": [
-        0.47,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ミカ：スノーバディの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-detail.webp"
     },
     "2024-1212-seed-77": {
       "name": "ミカ：スノーバディ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/106_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-portrait.webp",
       "crop": [
-        0.47,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ミカ：スノーバディの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-detail.webp"
     },
     "2025-0130-seed-5": {
       "name": "ROMANTIC VALENTINE",
@@ -2521,15 +2533,16 @@
     },
     "20250424-costume_rerun-costumeaudit-1": {
       "name": "アリス：スイートホーム",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_22.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/alice-sweet-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 詳細は同開催回の2.5周年コスチューム復刻の集合告知。",
-      "detailUrl": "https://pbs.twimg.com/media/Go5ojMnbEAEy9Af?format=jpg&name=orig"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/alice-sweet-detail.webp",
+      "fit": "contain"
     },
     "2025-0904-audit-034": {
       "name": "ルピー：ウィンターショッパー",
@@ -2540,7 +2553,8 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。既存縦長を維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/rupee-winter-detail.webp"
     },
     "2025-1016-archive-14": {
       "name": "UNBREAKABLE SPHERE（アーカイブ追加）",
@@ -3014,7 +3028,9 @@
         0.29
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maiden-ice-detail.webp",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。既存縦長を維持。"
     },
     "2025-1204-winter-audit-1": {
       "name": "メイデン：アイスローズ",
@@ -3024,7 +3040,9 @@
         0.29
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maiden-ice-detail.webp",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。既存縦長を維持。"
     },
     "2024-1212-seed-76": {
       "name": "ギロチン：ウィンタースレイヤー",
@@ -3034,7 +3052,9 @@
         0.29
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guillotine-winter-detail.webp",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。既存縦長を維持。"
     },
     "2025-1204-winter-audit-2": {
       "name": "ギロチン：ウィンタースレイヤー",
@@ -3044,7 +3064,9 @@
         0.29
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guillotine-winter-detail.webp",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。既存縦長を維持。"
     },
     "2024-1205-supplement-8": {
       "name": "DRAGON DUNGEON RUN",
@@ -4240,36 +4262,42 @@
     },
     "2023-1207-seed-51": {
       "name": "エヌ：ミラクルフェアリー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/67_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-portrait.webp",
       "crop": [
-        0.53,
-        0.21
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "エヌ：ミラクルフェアリーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp"
     },
     "2022-1215-anne-miracle-fairy": {
       "name": "エヌ：ミラクルフェアリー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/67_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-portrait.webp",
       "crop": [
-        0.53,
-        0.21
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "エヌ：ミラクルフェアリーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp"
     },
     "2025-0904-audit-035": {
       "name": "エヌ：ミラクルフェアリー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/67_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-portrait.webp",
       "crop": [
-        0.53,
-        0.21
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "エヌ：ミラクルフェアリーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp"
     },
     "2023-0215-pc-release": {
       "name": "PC版リリース",
@@ -5593,14 +5621,15 @@
     },
     "2023-costume-window-0427-2": {
       "name": "バイパー：トキシックラビット",
-      "url": "https://img.game8.jp/7966568/bebabfb34521cef4d303b5315a1724dd.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/viper-toxic-portrait.webp",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。単独横長未収集。",
+      "fit": "contain"
     },
     "2022-1208-brid-costume": {
       "name": "ブリッド：クラシックワーカー",
@@ -6190,25 +6219,27 @@
     },
     "2024-0530-audit-005": {
       "name": "メアリー：メディカルラビット",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_63.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mary-medical-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。単独横長未収集。",
+      "fit": "contain"
     },
     "2024-0530-audit-006": {
       "name": "フォルクヴァン：モイストラビット",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_64.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/folkwang-moist-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。単独横長未収集。",
+      "fit": "contain"
     },
     "2024-0620-audit-007": {
       "name": "メイデン：アンダー・ザ・サン",
@@ -6444,14 +6475,15 @@
     },
     "2025-costume-window-0807-24": {
       "name": "エクシア：ハッカーラビット",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_126.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/exia-hacker-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。単独横長未収集。",
+      "fit": "contain"
     },
     "2025-0924-audit-043": {
       "name": "D：キラーワイフ：シークレットポリス",
@@ -9536,59 +9568,64 @@
     },
     "20260917-costume_rerun-imageaudit-11": {
       "name": "アリス：スイートホーム",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_22.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/alice-sweet-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。",
-      "detailUrl": "https://pbs.twimg.com/media/Go5ojMnbEAEy9Af?format=jpg&name=orig"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/alice-sweet-detail.webp",
+      "fit": "contain"
     },
     "20260917-costume_rerun-imageaudit-12": {
       "name": "メアリー：メディカルラビット",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_63.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mary-medical-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。",
+      "fit": "contain"
     },
     "20260917-costume_rerun-imageaudit-13": {
       "name": "バイパー：トキシックラビット",
-      "url": "https://img.game8.jp/7966568/bebabfb34521cef4d303b5315a1724dd.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/viper-toxic-portrait.webp",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。",
+      "fit": "contain"
     },
     "20260917-costume_rerun-imageaudit-14": {
       "name": "フォルクヴァン：モイストラビット",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_64.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/folkwang-moist-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。",
+      "fit": "contain"
     },
     "20260917-costume_rerun-imageaudit-15": {
       "name": "エクシア：ハッカーラビット",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_126.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/exia-hacker-portrait.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。",
+      "fit": "contain"
     },
     "20260917-rerun-imageaudit-17": {
       "name": "ルピー：ウィンターショッパー",
@@ -9599,40 +9636,47 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。既存縦長を維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/rupee-winter-detail.webp"
     },
     "20260917-rerun-imageaudit-18": {
       "name": "エヌ：ミラクルフェアリー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/67_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-portrait.webp",
       "crop": [
-        0.53,
-        0.21
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp"
     },
     "20260917-rerun-imageaudit-19": {
       "name": "ルドミラ：ウィンターオーナー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/105_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-portrait.webp",
       "crop": [
-        0.57,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-detail.webp"
     },
     "20260917-rerun-imageaudit-20": {
       "name": "ミカ：スノーバディ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/106_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-portrait.webp",
       "crop": [
-        0.47,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-detail.webp"
     },
     "20260917-rerun-imageaudit-21": {
       "name": "メイデン：アイスローズ",
@@ -9643,7 +9687,8 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。既存縦長を維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maiden-ice-detail.webp"
     },
     "20260917-rerun-imageaudit-22": {
       "name": "ギロチン：ウィンタースレイヤー",
@@ -9654,7 +9699,8 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラ・衣装の既登録画像を暫定参照。当該復刻回の告知画像は未確認。"
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。既存縦長を維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guillotine-winter-detail.webp"
     },
     "20260820-new_costume-imageaudit-5": {
       "name": "天城雪子：ウィンターレディルームウェア（Ver. NIKKE Collabo）",
@@ -9782,6 +9828,18 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "日本語公式プレス横長。縦長未収集。"
+    },
+    "20260917-costume_rerun-imageaudit-16": {
+      "name": "ベイ：ラディアントラビット",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/bay-radiant-portrait.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "status": "image_viewed",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。"
     }
   }
 }
