@@ -67,7 +67,7 @@ const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['�
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
 const catMap={launch:'event',new_character:'nikke',temporary_character:'nikke',standard_pickup:'nikke',new_costume:'costume',costume_rerun:'costume',rerun:'rerun',story_event:'event',special_event:'event',event_activity:'event',event_rerun:'event',main_story:'story',side_story:'story',collab:'collab',union:'union',solo:'solo',coop:'coop',event_minigame:'mini',collab_minigame:'mini',permanent_minigame:'mini',minigame_hub:'mini',arcade_addition:'mini',archive_addition:'update',system_update:'update'};
-const subtypeLabels={launch:'サービス開始',new_character:'新規ニケ',temporary_character:'期間限定操作キャラクター',standard_pickup:'ピックアップ',new_costume:'新規衣装',costume_rerun:'衣装復刻',rerun:'復刻募集',story_event:'ストーリーイベント',special_event:'特別イベント',event_activity:'イベントコンテンツ',event_rerun:'イベント復刻',main_story:'メインストーリー',side_story:'サイドストーリー',collab:'コラボ',union:'ユニオンレイド',solo:'ソロレイド',coop:'協同作戦',event_minigame:'ミニゲーム',collab_minigame:'コラボミニゲーム',permanent_minigame:'常設ミニゲーム',minigame_hub:'ミニゲーム機能',arcade_addition:'アーケード追加',archive_addition:'アーカイブ追加',system_update:'システム更新',event_reward:'イベント報酬'};
+const subtypeLabels={launch:'サービス開始',new_character:'新規ニケ',temporary_character:'期間限定操作キャラクター',standard_pickup:'ピックアップ',new_costume:'新規衣装',costume_rerun:'衣装復刻',rerun:'復刻募集',story_event:'ストーリーイベント',special_event:'特別イベント',event_activity:'イベントコンテンツ',event_rerun:'イベント復刻',main_story:'メインストーリー',side_story:'SIDE STORY',collab:'コラボ',union:'ユニオンレイド',solo:'ソロレイド',coop:'協同作戦',event_minigame:'ミニゲーム',collab_minigame:'コラボミニゲーム',permanent_minigame:'常設ミニゲーム',minigame_hub:'ミニゲーム機能',arcade_addition:'アーケード追加',archive_addition:'アーカイブ追加',system_update:'システム更新',event_reward:'イベント報酬'};
 function officialSourceLabel(value){
  if(typeof value!=='string')return null;
  if(/^https:\/\/(?:www\.)?nikke-jp\.com(?:\/[^\\\s]*)?$/i.test(value))return 'NIKKE公式サイト';
@@ -305,6 +305,7 @@ function bottomIndicatorEdge(){return H-(W<=600?31:30)}
 function cardEdge(th){return Math.max(1,Math.min(4,th*.085))}
 function isAnniversary(r){return r.major&&['event','story','collab'].includes(r.cat)}
 function cardLabel(r){
+ if(r.subtype==='side_story')return 'SIDE STORY';
  if(!isAnniversary(r))return categories[r.cat][0];
  const n=Number(r.anniversaryYear);
  if(!Number.isFinite(n)||n<=0)return 'ANNIVERSARY';
@@ -978,7 +979,7 @@ function formatTime(value){
 }
 function open(r){
  stopMotion();target=pos;openedRow=r;
- $('#kind').textContent=cardLabel(r)+' / '+(subtypeLabels[r.subtype]||r.subtype);
+ $('#kind').textContent=r.subtype==='side_story'?cardLabel(r):cardLabel(r)+' / '+(subtypeLabels[r.subtype]||r.subtype);
  $('#name').textContent=r.name;
  const date=r.datePrecision==='month_only'?r.date.slice(0,7).replace('-','.'):r.date.replaceAll('-','.');
  const start=r.startAt?formatTime(r.startAt):date+(r.startRule==='after_maintenance'?' メンテナンス終了後':'');
