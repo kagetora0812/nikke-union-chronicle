@@ -2,20 +2,29 @@
 *{box-sizing:border-box}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#f8fafb;color:#344653;font-family:'Noto Sans JP',sans-serif}
 body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px)}
-/* Match the MARKET period control. Keep its closed layout outside the canvas. */
-.chronicle-bar{flex:none;position:relative;z-index:2;align-self:flex-start;margin:24px 0 4px max(24px,calc(50% - 560px));max-width:calc(100% - 48px);color:#344653}
-.chronicle-bar nav,.settings-toggle{border:1px solid #c4d0d8;border-radius:12px;background:linear-gradient(135deg,rgba(255,255,255,.98),rgba(237,243,247,.91))}
-.chronicle-bar nav{padding:5px 9px}
-.chronicle-bar button.settings-toggle{display:none;width:44px;height:44px;min-height:44px;padding:0;place-items:center;border:1px solid #c4d0d8;border-radius:12px;background:linear-gradient(135deg,#fff,#edf3f7)}
+/* Use the MARKET period panel's typography, border and selection colors. */
+.chronicle-bar{flex:none;position:relative;z-index:2;align-self:flex-start;margin:24px 0 4px max(24px,calc(50% - 560px));max-width:calc(100% - 48px);color:#193c53}
+.chronicle-bar nav,.settings-toggle,.filter-options{border:1px solid #c4d0d8;border-radius:12px;background:linear-gradient(135deg,rgba(255,255,255,.98),rgba(237,243,247,.96))}
+.chronicle-bar nav{display:flex;align-items:center;gap:6px;width:max-content;max-width:100%;padding:8px;--filter-font-size:18px}
+.chronicle-bar button,.filter-picker summary{font:700 var(--filter-font-size,18px)/1.3 'Noto Sans JP',sans-serif;color:inherit;letter-spacing:normal;white-space:nowrap;cursor:pointer}
+.settings-toggle{display:none;width:44px;height:44px;padding:0;place-items:center}
 .settings-toggle svg{width:23px;height:23px}
-.chronicle-bar nav,.tools,.view-switch{display:flex;align-items:center;gap:4px}
-.chronicle-bar nav{width:max-content;max-width:100%;justify-content:center;gap:6px;flex-wrap:wrap}
-.view-switch{padding:2px;border-radius:8px;background:#dce7ed99;border:1px solid #bfcfd8}
-.chronicle-bar button,.chronicle-bar select{font:700 13px/1.4 'Zen Maru Gothic','Noto Sans JP',sans-serif;color:#193c53;background:transparent;border:0;cursor:pointer;border-radius:6px;padding:6px 10px;min-height:32px}
-.chronicle-bar button.active{background:#526d7d;color:white;box-shadow:inset 0 0 0 1px #ffffff44}
-.chronicle-bar select{max-width:138px;border-bottom:1px solid #aebfc9;border-radius:0;padding:5px 4px}
-.chronicle-bar button:hover:not(.active){background:#c6d7e18a}
-.chronicle-bar button:focus-visible,.chronicle-bar select:focus-visible{outline:2px solid #527d94;outline-offset:2px}
+.view-switch{display:grid;grid-template-columns:repeat(2,60px);gap:4px}
+.view-switch button,#order,.filter-picker summary{min-height:44px;padding:8px 10px;border:1px solid #c4d0d8;border-radius:8px;background:#f6f9fa}
+.chronicle-bar button.active{background:#526d7d;color:white;border-color:#526d7d}
+.filter-picker{position:relative;width:140px}
+.filter-picker#filter{width:160px}
+.filter-picker summary{display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none}
+.filter-picker summary::-webkit-details-marker{display:none}
+.filter-picker summary::after{content:'';width:7px;height:7px;flex:none;margin:0 2px 4px 0;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
+.filter-picker[open] summary::after{transform:rotate(225deg);margin-bottom:-4px}
+.filter-options{position:absolute;top:calc(100% + 6px);left:0;z-index:1;min-width:100%;max-height:min(54dvh,380px);overflow:auto;overscroll-behavior:contain;padding:4px}
+#filter .filter-options{left:auto;right:0}
+.filter-options button{display:block;width:100%;min-height:44px;padding:8px 10px;text-align:left;border:0;border-bottom:1px solid #d3dce2;background:transparent}
+.filter-options button:last-child{border-bottom:0}
+.filter-options button[aria-pressed=true]{color:#0b749b;background:#e8f6fc}
+.chronicle-bar button:hover:not(.active),.filter-picker summary:hover{background:#e8f1f6}
+.chronicle-bar button:focus-visible,.filter-picker summary:focus-visible{outline:2px solid #527d94;outline-offset:-2px}
 #stage{flex:1;min-height:0;position:relative;overflow:hidden;touch-action:pinch-zoom;cursor:grab;background:radial-gradient(ellipse at 50% 25%,white 0%,#f5f8fa 65%,#edf2f5 100%)}
 #canvas,.time-arrow,#detail-art,#detail-pair img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 #stage:active{cursor:grabbing}#canvas{width:100%;height:100%;display:block}
@@ -24,18 +33,28 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
 .legend{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);padding:12px;color:#657885;font-size:13px;text-align:center;pointer-events:none;white-space:nowrap}.legend[hidden]{display:none}
 .detail-inner button,.detail-inner select{font:inherit;color:inherit;background:#fff;border:1px solid #d4dfe5;cursor:pointer;border-radius:5px;padding:6px 10px}
 #sheet{z-index:1300}.detail-inner small{font-size:11px;color:#657885}
-html.tablet-device .chronicle-bar{margin:12px 0 4px 14px;max-width:calc(100% - 28px)}
-html.tablet-device .chronicle-bar button.settings-toggle{display:grid}
-html.tablet-device .chronicle-bar nav{display:none;position:absolute;top:calc(100% + 8px);left:0;width:max-content;max-width:calc(100vw - 28px);justify-content:flex-start;padding:8px}
-html.tablet-device .chronicle-bar[data-open] nav{display:flex}
 @media(max-width:1024px),(pointer:coarse){
  .chronicle-bar{margin:12px 0 4px 14px;max-width:calc(100% - 28px)}
- .chronicle-bar button.settings-toggle{display:grid}
- .chronicle-bar nav{display:none;position:absolute;top:calc(100% + 8px);left:0;width:max-content;max-width:calc(100vw - 28px);justify-content:flex-start;padding:8px}
+ .settings-toggle{display:grid}
+ .chronicle-bar nav{display:none;position:absolute;top:calc(100% + 8px);left:0;max-width:calc(100vw - 28px);--filter-font-size:19px}
  .chronicle-bar[data-open] nav{display:flex}
 }
-@media(max-width:600px){.chronicle-bar button,.chronicle-bar select{font-size:12px;padding:5px;min-height:32px}.chronicle-bar select{max-width:112px}}
-@media(max-height:500px){.chronicle-bar,html.tablet-device .chronicle-bar{margin-top:5px;margin-bottom:2px}.chronicle-bar nav{padding:3px 6px}.chronicle-bar button.settings-toggle{height:34px;min-height:34px;width:34px}.chronicle-bar button,.chronicle-bar select{min-height:27px;padding:3px 7px}}
+html.tablet-device .chronicle-bar{margin:12px 0 4px 14px;max-width:calc(100% - 28px)}
+html.tablet-device .settings-toggle{display:grid}
+html.tablet-device .chronicle-bar nav{display:none;position:absolute;top:calc(100% + 8px);left:0;max-width:calc(100vw - 28px);--filter-font-size:19px}
+html.tablet-device .chronicle-bar[data-open] nav{display:flex}
+@media(max-width:760px){
+ .chronicle-bar nav{flex-direction:column;align-items:stretch;width:min(256px,calc(100vw - 28px));max-height:max(90px,calc(100dvh - var(--index-header-height,64px) - var(--um-nav-footer-space,0px) - 76px));overflow:auto;overscroll-behavior:contain}
+ .view-switch{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .filter-picker,.filter-picker#filter{width:100%}
+ .filter-options{position:static;margin-top:4px;max-height:min(35dvh,240px);min-width:0}
+}
+@media(pointer:coarse) and (min-width:761px){
+ html:not(.tablet-device) .chronicle-bar nav{flex-direction:column;align-items:stretch;width:min(256px,calc(100vw - 28px));max-height:max(90px,calc(100dvh - var(--index-header-height,64px) - var(--um-nav-footer-space,0px) - 76px));overflow:auto;overscroll-behavior:contain}
+ html:not(.tablet-device) .view-switch{grid-template-columns:repeat(2,minmax(0,1fr))}
+ html:not(.tablet-device) :is(.filter-picker,.filter-picker#filter){width:100%}
+ html:not(.tablet-device) .filter-options{position:static;margin-top:4px;max-height:min(35dvh,240px);min-width:0}
+}
 
 .sheet{position:fixed;inset:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px);width:100%;padding:77px 0 62px;display:grid;place-items:center;background:#f4f7f94d;backdrop-filter:blur(4px);border:0;box-shadow:none;overflow:auto;touch-action:pan-y pinch-zoom}.sheet[hidden]{display:none}.detail-inner{position:relative;width:var(--um-showcase-card-width);max-height:100%;overflow:auto;padding:12px 12px 24px;background:linear-gradient(145deg,#ffffffd9,#edf4f8b8);backdrop-filter:blur(5px);border:1px solid #c3d4de;border-radius:18px;box-shadow:0 18px 70px #536e8230,inset 0 0 0 3px #ffffffa8;animation:unfold .22s ease-out}.detail-inner canvas{width:100%;height:auto;max-height:52vh;object-fit:contain;border-radius:11px;margin-bottom:12px}.detail-inner #close{position:absolute;z-index:1;right:19px;top:19px;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:#fffffff0}.detail-inner h2,.detail-inner p,.detail-inner small,.detail-inner a{margin-left:10px;margin-right:10px}.detail-inner h2{margin-top:8px;margin-bottom:8px}.detail-inner p{font-size:13px}.sheet[hidden]{display:none}@keyframes unfold{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@media(max-width:600px){.sheet{padding:65px 0 57px}.detail-inner h2{font-size:22px}}@media(max-height:500px){.sheet{padding:10px 0}}
 .detail-inner canvas[hidden],#detail-pair[hidden]{display:none}#detail-pair{display:grid;grid-template-columns:529fr 428fr;gap:4px;align-items:start;margin-bottom:12px}#detail-pair img{display:block;width:100%;height:auto;border-radius:8px}@media(max-width:650px){#detail-pair{grid-template-columns:1fr;gap:8px}}
@@ -62,8 +81,8 @@ html.tablet-device .chronicle-bar[data-open] nav{display:flex}
 #time-controls[hidden],.row-arrow[hidden]{display:none}
 #mini-toolbar{position:absolute;inset:0;pointer-events:none}
 .timeline-mini{position:absolute;top:0;left:0;object-fit:contain;object-position:center bottom;pointer-events:none;-webkit-user-select:none;user-select:none}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><div id="mini-toolbar" aria-hidden="true"></div><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><select id="year-filter" aria-label="年を選択"></select><select id="month-filter" aria-label="月を選択"></select><select id="filter" aria-label="カテゴリー"></select></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" fetchpriority="low" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
-const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261203-nav-single-source-v3"></script><div class="chronicle-bar"><button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button><div id="mini-toolbar" aria-hidden="true"></div><nav id="chronicle-settings" aria-label="年表の表示設定"><div class="view-switch"><button data-mode="3d" class="active" aria-pressed="true">3D</button><button data-mode="normal" aria-pressed="false">通常</button></div><button id="order" aria-label="年代順切替">新しい順 ↕</button><details class="filter-picker" id="year-filter"><summary aria-label="年を選択、すべての年">すべての年</summary><div class="filter-options" role="group" aria-label="年を選択"></div></details><details class="filter-picker" id="month-filter"><summary aria-label="月を選択、すべての月">すべての月</summary><div class="filter-options" role="group" aria-label="月を選択"></div></details><details class="filter-picker" id="filter"><summary aria-label="カテゴリー、すべての種類">すべての種類</summary><div class="filter-options" role="group" aria-label="カテゴリー"></div></details></nav></div><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" fetchpriority="low" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],side_story:['SIDE STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
 const catMap={launch:'event',new_character:'nikke',temporary_character:'nikke',standard_pickup:'nikke',new_costume:'costume',costume_rerun:'costume',rerun:'rerun',story_event:'event',special_event:'event',event_activity:'event',event_rerun:'event',main_story:'story',side_story:'story',collab:'collab',union:'union',solo:'solo',coop:'coop',event_minigame:'mini',collab_minigame:'mini',permanent_minigame:'mini',minigame_hub:'mini',arcade_addition:'mini',archive_addition:'update',system_update:'update'};
@@ -207,7 +226,8 @@ function groupRows(input){
   return {date,members:items.map(r=>({r})),core,extras};
  });
 }
-function sourceRows(){return rows.filter(r=>r.date<=today&&(yearFilter==='all'||r.date.startsWith(yearFilter))&&(monthFilter==='all'||r.date.slice(5,7)===monthFilter)&&(filter==='all'||r.cat===filter))}
+function filterCategory(row){return row.subtype==='side_story'?'side_story':row.cat}
+function sourceRows(){return rows.filter(r=>r.date<=today&&(yearFilter==='all'||r.date.startsWith(yearFilter))&&(monthFilter==='all'||r.date.slice(5,7)===monthFilter)&&(filter==='all'||filterCategory(r)===filter))}
 let list=groupRows(sourceRows());pos=target=0;const colors=['#b7a7ae','#a3b3b8','#c1b7a5','#a7aab9','#b0bbb1','#b7a9a0'];
 function text(t,x,y,size=12,col='#555',align='left',weight=400,family='Arial, sans-serif'){ctx.font=`${weight} ${size}px ${family}`;ctx.fillStyle=col;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(t,x,y)}function line(x,y,X,Y,col='#aaa',w=1){ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(X,Y);ctx.strokeStyle=col;ctx.lineWidth=w;ctx.stroke()}
 function placeholder(r,x,y,w,h,opacity=1){ctx.save();ctx.globalAlpha*=opacity;ctx.fillStyle=colors[r.i%colors.length];ctx.fillRect(x,y,w,h);ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();ctx.fillStyle='#ffffff35';ctx.beginPath();ctx.arc(x+w*.69,y+h*.28,h*.32,0,Math.PI*2);ctx.fill();ctx.fillStyle='#64747d65';ctx.beginPath();ctx.moveTo(x,y+h);ctx.lineTo(x+w*.32,y+h*.28);ctx.lineTo(x+w*.57,y+h*.68);ctx.lineTo(x+w*.8,y+h*.17);ctx.lineTo(x+w,y+h);ctx.fill();ctx.restore()}
@@ -951,27 +971,85 @@ function setMode(m){
  document.querySelectorAll('[data-mode]').forEach(b=>{b.classList.toggle('active',b.dataset.mode===m);b.setAttribute('aria-pressed',String(b.dataset.mode===m))});draw()
 }
 const settingsBar=$('.chronicle-bar'),settingsToggle=$('#settings-toggle');
-function setSettings(open){settingsBar.toggleAttribute('data-open',open);settingsToggle.setAttribute('aria-expanded',String(open));settingsToggle.setAttribute('aria-label',open?'年表の表示設定を閉じる':'年表の表示設定を開く')}
+const pickers=[...settingsBar.querySelectorAll('.filter-picker')];
+function closePickers(except){
+ for(const picker of pickers)if(picker!==except)picker.open=false;
+}
+function setSettings(open){
+ if(!open)closePickers();
+ settingsBar.toggleAttribute('data-open',open);
+ settingsToggle.setAttribute('aria-expanded',String(open));
+ settingsToggle.setAttribute('aria-label',open?'年表の表示設定を閉じる':'年表の表示設定を開く');
+}
 settingsToggle.onclick=()=>setSettings(!settingsBar.hasAttribute('data-open'));
-document.addEventListener('pointerdown',e=>{if(settingsBar.hasAttribute('data-open')&&!settingsBar.contains(e.target))setSettings(false)});
+document.addEventListener('pointerdown',e=>{
+ if(!settingsBar.contains(e.target))setSettings(false);
+});
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{setMode(b.dataset.mode);setSettings(false)});
-$('#year-filter').innerHTML='<option value="all">すべての年</option>'+archiveYears.slice().reverse().map(y=>`<option value="${y}">${y}年</option>`).join('');
+for(const picker of pickers){
+ picker.querySelector('summary').addEventListener('click',e=>{
+  if(!$('#sheet').hidden){e.preventDefault();return}
+  closePickers(picker);
+ });
+}
+function setPicker(id,options,value,onSelect){
+ const picker=$(id),summary=picker.querySelector('summary'),panel=picker.querySelector('.filter-options');
+ const selectedLabel=options.find(([key])=>key===value)?.[1];
+ summary.textContent=selectedLabel;
+ summary.setAttribute('aria-label',panel.getAttribute('aria-label')+'、'+selectedLabel);
+ panel.replaceChildren(...options.map(([key,label])=>{
+  const option=document.createElement('button');
+  option.type='button';
+  option.textContent=label;
+  option.setAttribute('aria-pressed',String(key===value));
+  option.onclick=()=>{
+   if(!$('#sheet').hidden)return;
+   closePickers();
+   summary.focus();
+   onSelect(key);
+  };
+  return option;
+ }));
+}
+const yearOptions=[['all','すべての年'],...archiveYears.slice().reverse().map(y=>[String(y),y+'年'])];
+const categoryOptions=[['all','すべての種類'],...Object.entries(categories)
+ .filter(([key])=>rows.some(r=>r.date<=today&&filterCategory(r)===key))
+ .map(([key,[label]])=>[key,label])];
 function updateMonthOptions(){
  const months=[...new Set(rows.filter(r=>r.date<=today&&(yearFilter==='all'||r.date.startsWith(yearFilter))).map(r=>r.date.slice(5,7)))].sort();
  if(monthFilter!=='all'&&!months.includes(monthFilter))monthFilter='all';
- $('#month-filter').innerHTML='<option value="all">すべての月</option>'+months.map(m=>`<option value="${m}">${Number(m)}月</option>`).join('');
- $('#month-filter').value=monthFilter;
+ setPicker('#month-filter',[['all','すべての月'],...months.map(m=>[m,Number(m)+'月'])],monthFilter,selectMonth);
 }
 try{
  const saved=JSON.parse(sessionStorage.getItem('chronicle.date-filter')||'{}');
  if(archiveYears.map(String).includes(saved.year))yearFilter=saved.year;
  if(/^(0[1-9]|1[0-2])$/.test(saved.month))monthFilter=saved.month;
 }catch{}
-$('#year-filter').value=yearFilter;
-updateMonthOptions();
 function saveDateFilter(){try{sessionStorage.setItem('chronicle.date-filter',JSON.stringify({year:yearFilter,month:monthFilter}))}catch{}}
+function selectYear(value){
+ yearFilter=value;
+ monthFilter='all';
+ setPicker('#year-filter',yearOptions,yearFilter,selectYear);
+ updateMonthOptions();
+ saveDateFilter();
+ rebuild(null);
+}
+function selectMonth(value){
+ monthFilter=value;
+ updateMonthOptions();
+ saveDateFilter();
+ rebuild(null);
+}
+function selectCategory(value){
+ const old=active?.date;
+ filter=value;
+ setPicker('#filter',categoryOptions,filter,selectCategory);
+ rebuild(old);
+}
+setPicker('#year-filter',yearOptions,yearFilter,selectYear);
+updateMonthOptions();
+setPicker('#filter',categoryOptions,filter,selectCategory);
 list=groupRows(sourceRows());pos=target=0;
-$('#filter').innerHTML='<option value="all">すべての種類</option>'+Object.entries(categories).filter(([k])=>rows.some(r=>r.cat===k&&r.date<=today)).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
 function rebuild(keepDate){
  stopMotion();resetPages();invalidateLayout();expansion=1;
  list=groupRows(sourceRows());
@@ -979,10 +1057,7 @@ function rebuild(keepDate){
  if(keepDate&&list.length)pos=target=list.reduce((best,r,i)=>Math.abs(Date.parse(r.date)-Date.parse(keepDate))<Math.abs(Date.parse(list[best].date)-Date.parse(keepDate))?i:best,0);
  active=list[pos]||null;draw();
 }
-$('#filter').onchange=e=>{if(!$('#sheet').hidden){e.target.value=filter;return}const old=active?.date;filter=e.target.value;rebuild(old)};
-$('#year-filter').onchange=e=>{if(!$('#sheet').hidden){e.target.value=yearFilter;return}yearFilter=e.target.value;monthFilter='all';updateMonthOptions();saveDateFilter();rebuild(null)};
-$('#month-filter').onchange=e=>{if(!$('#sheet').hidden){e.target.value=monthFilter;return}monthFilter=e.target.value;saveDateFilter();rebuild(null)};
-$('#order').onclick=()=>{if(!$('#sheet').hidden)return;order=order==='latest'?'origin':'latest';$('#order').textContent=order==='latest'?'新しい順 ↕':'古い順 ↕';rebuild(null)};
+$('#order').onclick=()=>{if(!$('#sheet').hidden)return;closePickers();order=order==='latest'?'origin':'latest';$('#order').textContent=order==='latest'?'新しい順 ↕':'古い順 ↕';rebuild(null)};
 $('#close').onclick=()=>$('#sheet').hidden=true;
 function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(entry?.secondaryUrl);art.hidden=paired;pair.hidden=!paired;art.closest('.detail-inner').classList.toggle('detail-paired',paired);if(paired){const urls=[entry.url,entry.secondaryUrl];if(pair.dataset.record!==r.id){pair.replaceChildren(...urls.map((url,i)=>{const img=document.createElement('img');img.fetchPriority='high';img.src=url;img.alt=i===0?'ユニオンレイドの参加方法・遊び方':'ユニオンレイドの戦闘方法・コツ';return img}));pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
  const detailUrl=entry?.detailUrl||entry?.url;
@@ -1137,8 +1212,15 @@ cv.addEventListener('wheel',e=>{
  if(zone)pageBy(zone,direction);else snapTo(target+direction);
 },{passive:false});
 window.addEventListener('keydown',e=>{
- if(e.key==='Escape'){$('#sheet').hidden=true;setSettings(false);return}
- if(e.target.matches('select,input,button,a')||document.body.classList.contains('menu-open'))return;
+ if(e.key==='Escape'){
+  const current=pickers.find(picker=>picker.open);
+  if(current){closePickers();current.querySelector('summary').focus();return}
+  $('#sheet').hidden=true;
+  if(settingsBar.hasAttribute('data-open'))settingsToggle.focus();
+  setSettings(false);
+  return;
+ }
+ if(e.target.matches('summary,select,input,button,a')||document.body.classList.contains('menu-open'))return;
  if(!$('#sheet').hidden&&e.key!=='Escape')return;
  if(['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)){e.preventDefault();snapTo(Math.round(target)+(['ArrowRight','ArrowDown'].includes(e.key)?1:-1))}
 });
