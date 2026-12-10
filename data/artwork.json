@@ -3793,7 +3793,9 @@
         0.22
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/109/145037-109-d8aaf18909b1fe5591a1ccc029f64498-1920x1080.jpg",
+      "note": " 日本語公式プレス掲載の横長素材を追加。"
     },
     "2026-costume-window-0319-2": {
       "name": "プリバティ：シャープレッスン",
@@ -6651,7 +6653,8 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。 日本語公式プレス掲載の横長素材を追加。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/109/145037-109-190bbabf8decbcd73bd4b5df9ffb9c22-1920x1080.jpg"
     },
     "2026-costume-window-0319-4": {
       "name": "バイパー：パンキーストリート",
