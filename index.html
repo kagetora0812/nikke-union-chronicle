@@ -623,7 +623,7 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wante
  const dateTop=paintSplitDate(date,dateCenter,dateBottom,yearSize,daySize,yearGap);
  placeTimeArrows(dateBottom,stackLeft);
  if(miniSquad){
-  if(document.documentElement.classList.contains('tablet-device'))placeTabletSquad(dateTop,wanted);
+  if(document.documentElement.classList.contains('tablet-device'))placeTabletSquad(dateTop);
   else placeToolbarSquad();
   return;
  }
@@ -643,11 +643,12 @@ function placeSquadRow(x,bottom,size,host=stage){
   character,center:x+squadSlots[i]*size,bottom,size
  })),host);
 }
-function placeTabletSquad(dateTop,wanted){
- const [, ,above,below]=depthMiniExtents;
+function placeTabletSquad(dateTop){
+ const [, ,above,below]=desktopSingleExtents;
  const cardBottom=hits.reduce((edge,hit)=>hit.r?Math.max(edge,hit.y+hit.h):edge,0);
  const lineBottom=dateTop-6;
- const size=Math.max(0,Math.min(wanted,(W-2*Math.max(8,menuInset))/squadWidth,
+ const toolbarSize=(settingsToggle.offsetHeight+8)/(above+below);
+ const size=Math.max(0,Math.min(toolbarSize,(W-2*Math.max(8,menuInset))/squadWidth,
   (lineBottom-cardBottom-5)/(above+below)));
  placeSquadRow((W-squadWidth*size)/2,lineBottom-below*size,size);
 }
