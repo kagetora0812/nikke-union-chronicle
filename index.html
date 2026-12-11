@@ -1299,7 +1299,8 @@ function open(r){
  const date=r.datePrecision==='month_only'?r.date.slice(0,7).replace('-','.'):r.date.replaceAll('-','.');
  const start=r.startAt?formatTime(r.startAt):date+(r.startRule==='after_maintenance'?' メンテナンス終了後':'');
  const end=formatTime(r.endAt||r.announcedEndAt);
- $('#date').textContent=end?start+' 〜 '+end:start;
+ $('#date').textContent=(end?start+' 〜 '+end:start)+(r.detailNote?'\n'+r.detailNote:'');
+ $('#date').style.whiteSpace=r.detailNote?'pre-line':'';
  const sourceBox=$('#detail-sources');
  sourceBox.replaceChildren();
  const url=[artwork[r.id]?.source,...r.sourceDetails.map(src=>src.url)].find(officialSourceLabel);

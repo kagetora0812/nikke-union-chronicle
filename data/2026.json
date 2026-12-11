@@ -4475,7 +4475,8 @@
       "endAt": "2026-12-31T04:59:59+09:00",
       "assetStatus": "pending",
       "startRule": "after_maintenance",
-      "datePrecision": "exact"
+      "datePrecision": "exact",
+      "detailNote": "2026年12月3日のメンテナンス終了後、ストーリーラインにも追加。"
     },
     {
       "id": "2026-1203-seed-47",
@@ -4721,23 +4722,6 @@
       ],
       "startRule": "after_maintenance",
       "parentEventName": "A.C.P.U.! HO HO HOLD IT!"
-    },
-    {
-      "id": "2026-1203-winter-audit-11",
-      "date": "2026-12-03",
-      "name": "ストーリーライン：A.C.P.U.! HO HO HOLD IT!",
-      "category": "EVENT",
-      "subtype": "system_update",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "date_supported",
-      "datePrecision": "exact",
-      "sources": [
-        "christmas26Patch"
-      ],
-      "startRule": "after_maintenance"
     },
     {
       "id": "2026-1204-seed-56",
