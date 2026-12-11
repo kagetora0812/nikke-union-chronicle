@@ -7593,14 +7593,19 @@
     },
     "2026-0409-seed-15": {
       "name": "PRETTY STAR",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_storyline_sidestory_prettystar.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch8/pretty-star.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当サイドストーリーのゲーム内タイトルサムネイル。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の日本公式X告知画像を原本保存。 https://x.com/NIKKE_japan/status/2041440857715298539",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain"
     },
     "2026-0423-seed-18": {
       "name": "メインストーリー CHAPTER 45・46",
@@ -10585,15 +10590,19 @@
     },
     "2026-1008-side-story-gingerbread-house": {
       "name": "GINGERBREAD HOUSE",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/141/145037-141-d084c0675aef7d30602004e1077aa9b6-1920x1080.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch8/gingerbread-house.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "fit": "contain",
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "公式プレスの該当サイドストーリー掲載横長画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の日本公式X告知画像を原本保存。 https://x.com/NIKKE_japan/status/2106549869800509677",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "20260409-coverage-audit-9": {
       "name": "ドレイク：ヴィランレーサー",
