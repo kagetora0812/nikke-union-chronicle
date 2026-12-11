@@ -1250,7 +1250,12 @@
         0.25
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/146/84968-146-aa444bcdd1bb8b61ec4c0805756c8fc7-1391x783.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1391,
+        783
+      ]
     },
     "2023-0112-d-outsiders": {
       "name": "D-OUTSIDERS",
@@ -3953,7 +3958,12 @@
         0.21
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/130/84968-130-d7f3609264dd7f1e5799eff03effb747-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2023-1012-seed-39": {
       "name": "ティア",
@@ -3963,7 +3973,12 @@
         0.25
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/130/84968-130-42d97733be5e6a393f9640fccd23a915-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2023-1019-seed-40": {
       "name": "A.C.P.U.! FREEZE!",
@@ -3998,7 +4013,12 @@
         0.25
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/136/84968-136-8558be182b726a8b9c22167595eb1a33-1317x741.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1317,
+        741
+      ]
     },
     "2024-0919-seed-56": {
       "name": "JINX PLAYER",
