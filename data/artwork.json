@@ -3747,20 +3747,24 @@
     },
     "2025-1002-audit-047": {
       "name": "ジル：CLASSIC",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1002-audit-047.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1002-audit-047.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 出版社提供の公式衣装告知（横長、縦長公式告知未収集）。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供画像を名称・衣装・内容で目視照合し、原本をサイト内に保存。",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "source": "https://prtimes.jp/main/html/rd/p/000000078.000145037.html"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1002-audit-047.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0530-supplement-4": {
       "name": "LET'S PLAY SODA!",
@@ -6173,25 +6177,35 @@
     },
     "2022-1208-emma-darling-red": {
       "name": "エマ：ダーリンレッド",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_5.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-3.webp",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "同一衣装のユーザー提供告知画像を共用。初登場および再販の日付・分類は維持。",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "fit": "contain"
     },
     "2025-1204-winter-audit-3": {
       "name": "エマ：ダーリンレッド",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_5.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-3.webp",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供画像を名称・衣装・内容で目視照合し、原本をサイト内に保存。",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "fit": "contain"
     },
     "2023-costume-window-0601-5": {
       "name": "エマ：オフィスセラピー",
@@ -6589,25 +6603,35 @@
     },
     "2024-1205-audit-012": {
       "name": "ベスティー：アークメイジ",
-      "url": "https://img.game8.jp/10786474/3207e9d84d4b20a8d81ffd54f774db3b.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-4.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "同一衣装のユーザー提供告知画像を共用。初登場および再販の日付・分類は維持。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2025-1204-winter-audit-4": {
       "name": "ベスティー：アークメイジ",
-      "url": "https://img.game8.jp/10786474/3207e9d84d4b20a8d81ffd54f774db3b.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-4.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供画像を名称・衣装・内容で目視照合し、原本をサイト内に保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2022-1208-poli-costume": {
       "name": "ポリ：スイートホリック",
@@ -6773,25 +6797,35 @@
     },
     "2024-costume-window-1121-27": {
       "name": "ボリューム：ビート・ザ・ガン",
-      "url": "https://img.game8.jp/10745472/ae84f3125546a358b4e171acd5f7775f.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-5.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "同一衣装のユーザー提供告知画像を共用。初登場および再販の日付・分類は維持。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2025-1204-winter-audit-5": {
       "name": "ボリューム：ビート・ザ・ガン",
-      "url": "https://img.game8.jp/10745472/ae84f3125546a358b4e171acd5f7775f.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-5.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供画像を名称・衣装・内容で目視照合し、原本をサイト内に保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2022-1201-maxwell-mechanic-white": {
       "name": "マクスウェル：メカニックホワイト",
@@ -7398,25 +7432,35 @@
     },
     "2025-1002-audit-045": {
       "name": "ジル：BATTLE SUIT",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_132.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1002-audit-045.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供画像を名称・衣装・内容で目視照合し、原本をサイト内に保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2025-1120-audit-016": {
       "name": "ジャッカル：クラスの問題児",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_140.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1120-audit-016.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供画像を名称・衣装・内容で目視照合し、原本をサイト内に保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2025-1204-audit-017": {
       "name": "ブラン：フォーチューンエクスプレス",
@@ -8384,14 +8428,29 @@
     },
     "2025-1204-winter-audit-6": {
       "name": "AZX Service Time",
-      "url": "https://volx.jp/wp-content/uploads/2025/12/nikke-azx-service-time-kouryaku-2.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-6.png",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム内画面。画像本体を目視確認。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の2025年12月4日公式アップデート告知の専用横長バナーを切り出し。",
+      "dimensions": [
+        668,
+        161
+      ],
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-6-guide.jpg",
+      "detailDimensions": [
+        900,
+        3188
+      ],
+      "secondaryUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-6-guide2.jpg",
+      "secondaryDimensions": [
+        900,
+        3998
+      ]
     },
     "2026-0320-solo-35": {
       "name": "ソロレイド シーズン35",
@@ -8484,27 +8543,21 @@
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "企業装備の再合成機能の画面。実装当時の告知画像ではない。画像本体を目視確認。"
     },
-    "2025-1030-system-10": {
-      "name": "ヘキサコード（ベータ）",
-      "url": "https://img.gamewith.jp/img/1f9edea34a8bd291a1d852140b7e7c9d.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ヘキサコードのボード画面。実装当時の告知画像ではない。画像本体を目視確認。"
-    },
     "2025-1030-system-9": {
       "name": "地上コンテンツ（ベータ）",
-      "url": "https://img.gamewith.jp/img/bd67f31d874afc24b5e36da8fcf7a5c9.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1030-system-9.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "地上コンテンツのベータ版探索画面。実装当時の告知画像ではない。画像本体を目視確認。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供画像を名称・衣装・内容で目視照合し、原本をサイト内に保存。",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain"
     },
     "2024-0502-solo-patch": {
       "name": "ソロレイド",
@@ -9773,14 +9826,19 @@
     },
     "2025-1204-winter-audit-7": {
       "name": "TRAIN PAMPHLET",
-      "url": "https://img.gamewith.jp/img/original_318857047f68b210f9ab208c75f3cf98.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-7.png",
       "crop": [
         0.5,
-        0.57
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2025年12月のTERMINUS TICKETイベント攻略記事掲載のゲーム内AZXマップ画像。日本語の「ログインスタンプ」（今日のメニュー）入口を目視確認。TRAIN PAMPHLETの報酬一覧・専用告知バナーそのものではなく、当該イベントのログイン報酬アクセス地点を示す代替実画面。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の2025年12月4日公式アップデート告知の専用横長バナーを切り出し。",
+      "dimensions": [
+        668,
+        162
+      ],
+      "fit": "contain"
     },
     "2025-0306-solo-supp": {
       "name": "ソロレイド",

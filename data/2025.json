@@ -3772,23 +3772,6 @@
       "rarity": "SSR"
     },
     {
-      "id": "2025-1030-system-10",
-      "date": "2025-10-30",
-      "name": "ヘキサコード（ベータ）",
-      "category": "EVENT",
-      "subtype": "system_update",
-      "anniversary": false,
-      "startAt": null,
-      "startRule": "after_maintenance",
-      "endAt": null,
-      "sources": [
-        "verifiedPatch_oct30"
-      ],
-      "assetStatus": "pending",
-      "verification": "single_contemporary_source",
-      "displayStatus": "undecided"
-    },
-    {
       "id": "2025-1030-system-11",
       "date": "2025-10-30",
       "name": "キャンペーン ストーリーモード",
