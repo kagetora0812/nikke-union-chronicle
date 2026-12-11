@@ -28,19 +28,24 @@
     },
     "2023-0427-seed-9": {
       "name": "ライ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-67941f733262c5cb708f44fd1beb4a6d-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1650788583631110145/pu/img/zAVvAIz5mnqSdQIH.jpg",
       "crop": [
-        0.73,
-        0.36
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
+      "usage": "official_promotional_material_rights_not_confirmed",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-67941f733262c5cb708f44fd1beb4a6d-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
       "detailDimensions": [
         1379,
         776
       ],
-      "note": "拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。"
+      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1650790028401049600。拡大用は配信元の日本語公式紹介素材。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-costume-window-0427-1": {
       "name": "アリス：スイートホーム",
@@ -1195,33 +1200,51 @@
     },
     "2023-0222-makima": {
       "name": "マキマ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/82/84968-82-bfa5b2bd5285c408e05bdf83df4fc187-665x1182.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1626513025665744897/pu/img/PjX62OYluKKSYRbZ.jpg",
       "crop": [
-        0.53,
-        0.2
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1626869126504349696。"
     },
     "2023-0222-power": {
       "name": "パワー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/82/84968-82-c8769ba70332ca69d5ed8489fa04da8d-675x1200.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1626149662192439296/pu/img/b3_h0oXY3vrYGuBA.jpg",
       "crop": [
-        0.53,
-        0.23
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1626506749795778561。"
     },
     "2023-0222-himeno": {
       "name": "姫野",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/82/84968-82-95b171f752ac15dd5460a48eaebd75d9-704x1252.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1625804717531209729/pu/img/NF5zNw8Z0CHg6E_e.jpg",
       "crop": [
-        0.46,
-        0.18
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1626144357400317952。"
     },
     "2023-0222-bullet-x-chainsaw": {
       "name": "BULLET X CHAINSAW",
@@ -1368,19 +1391,24 @@
     },
     "2023-0315-biscuit": {
       "name": "ビスケット",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/79_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1634148172149960705/pu/img/i-mYWZcsdy69RF6q.jpg",
       "crop": [
-        0.49,
-        0.2
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ビスケットの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/86/84968-86-fa66ed11a9931ba564b4836c05fd1668-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1635204052735901696。拡大用は配信元の日本語公式紹介素材。 横型は公式モーション紹介 https://x.com/NIKKE_japan/status/1635570112093900800。",
+      "detailUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1635567208364638209/pu/img/g2cq4g7-mzdvgw42.jpg",
       "detailDimensions": [
-        1379,
-        776
-      ]
+        1200,
+        675
+      ],
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-0330-sakura": {
       "name": "サクラ",
@@ -2714,29 +2742,40 @@
     },
     "2023-0518-seed-12": {
       "name": "ブラン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/85_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1656996970316337152/pu/img/gRtN8MypaCrOSCQ9.jpg",
       "crop": [
-        0.42,
-        0.11
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ブランの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1657279511480905730。拡大用は配信元の日本語公式紹介素材。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/99/84968-99-3775e34c4519056053b328cd1ca3083d-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
       "detailDimensions": [
         1379,
         776
-      ]
+      ],
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-0525-seed-13": {
       "name": "ノワール",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/99/84968-99-358e1c259fa8a5b52a32989cc0c35ae6-1378x2115.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1656997733717405696/pu/img/149hApmDYye7xN9m.jpg",
       "crop": [
-        0.52,
-        0.18
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1657641900780707842。"
     },
     "2023-costume-window-0518-3": {
       "name": "ルピー：ラグジュアリーラビット",
@@ -4882,19 +4921,24 @@
     },
     "2023-0706-seed-20": {
       "name": "ネロ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/90_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1676039983168372736/pu/img/6AVkjprnGhKoSk4o.jpg",
       "crop": [
         0.5,
-        0.18
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ネロの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1676153888108363778。拡大用は配信元の日本語公式紹介素材。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/109/84968-109-29c3d06b55e1f0f82ae0e307d67011a5-1376x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
       "detailDimensions": [
         1376,
         774
-      ]
+      ],
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-costume-window-0706-8": {
       "name": "ドレイク：ヴィランレーサー",
@@ -6804,14 +6848,19 @@
     },
     "2023-0413-seed-4": {
       "name": "D",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/82_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1645717927243710465/pu/img/y7qZYsvWhJo_m6su.jpg",
       "crop": [
-        0.49,
-        0.17
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "Dの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1645718686727286785。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "20221104-new_character-roster-audit-52": {
       "name": "ネオン",
