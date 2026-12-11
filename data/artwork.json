@@ -4063,13 +4063,19 @@
     },
     "2026-0319-seed-12": {
       "name": "2X2 LOVE",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/109/145037-109-29d7a83a0546a388f2dbe238847de93b-1080x1920.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch16/2x2-love.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain",
+      "note": "ユーザー提供の日本公式告知画像を原本保存。"
     },
     "2026-0319-seed-13": {
       "name": "アルカナ：フォーチュンメイト",
@@ -7824,14 +7830,19 @@
     },
     "2026-0319-archive-6": {
       "name": "FOOL BURST DAY（アーカイブ追加）",
-      "url": "https://img.gamewith.jp/img/923f4d1de18faba2b75e1112d4b0104c.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch16/fool-burst-day.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の日本公式告知画像から該当バナーを切り出し。",
+      "dimensions": [
+        642,
+        201
+      ],
+      "fit": "contain"
     },
     "2026-0401-audit-002": {
       "name": "メカミシフティー",
@@ -11379,6 +11390,22 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。"
+    },
+    "20260319-coverage-audit-8": {
+      "name": "2X2 LOVE",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch16/2x2-love-minigame.webp",
+      "dimensions": [
+        622,
+        191
+      ],
+      "fit": "contain",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の日本公式告知画像から該当バナーを切り出し。"
     }
   }
 }
