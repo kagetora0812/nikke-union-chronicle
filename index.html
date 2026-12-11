@@ -71,8 +71,8 @@ body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header
   box-shadow:inset 0 1px 0 #fff9;
 }
 #chronicle-settings button[aria-expanded="true"],#chronicle-settings button[aria-pressed="true"] {
-  color:#0b749b;
-  background:radial-gradient(ellipse at center,#e8f6fc 12%,#e8f6fca6 49%,transparent 76%);
+  color:#0a688c;
+  background:radial-gradient(ellipse at center,#e6f5fc 12%,#e6f5fcb7 49%,transparent 76%);
 }
 #chronicle-settings button:hover {color:#0b749b}
 #chronicle-settings button:not(.settings-close):focus-visible {
@@ -353,6 +353,8 @@ let list=groupRows(sourceRows());pos=target=0;const colors=['#b7a7ae','#a3b3b8',
 function text(t,x,y,size=12,col='#555',align='left',weight=400,family='Arial, sans-serif'){ctx.font=`${weight} ${size}px ${family}`;ctx.fillStyle=col;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(t,x,y)}function line(x,y,X,Y,col='#aaa',w=1){ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(X,Y);ctx.strokeStyle=col;ctx.lineWidth=w;ctx.stroke()}
 function placeholder(r,x,y,w,h,opacity=1){ctx.save();ctx.globalAlpha*=opacity;ctx.fillStyle=colors[r.i%colors.length];ctx.fillRect(x,y,w,h);ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();ctx.fillStyle='#ffffff35';ctx.beginPath();ctx.arc(x+w*.69,y+h*.28,h*.32,0,Math.PI*2);ctx.fill();ctx.fillStyle='#64747d65';ctx.beginPath();ctx.moveTo(x,y+h);ctx.lineTo(x+w*.32,y+h*.28);ctx.lineTo(x+w*.57,y+h*.68);ctx.lineTo(x+w*.8,y+h*.17);ctx.lineTo(x+w,y+h);ctx.fill();ctx.restore()}
 let openedRow=null;
+// Temporary external-art hold; remove 2026 from this set to restore external images.
+const pausedExternalArtworkYears=new Set(['2026']);
 const imageCache=new Map(),imageRatios=new Map();
 let artworkRedraw=0,layoutVersion=0,normalCache=null;
 function invalidateLayout(){layoutVersion++;normalCache=null}
@@ -368,6 +370,7 @@ for(const a of Object.values(artwork)){
 }
 const localArtPrefix=new URL('./assets/',location.href).href;
 const isLocalArt=url=>url?.startsWith('./assets/')||url?.startsWith(localArtPrefix)||url?.startsWith('https://kagetora0812.github.io/nikke-union-chronicle/assets/');
+const artworkPaused=(r,url)=>Boolean(url)&&pausedExternalArtworkYears.has(r.date.slice(0,4))&&!isLocalArt(url);
 function imageFinished(image){return image?.hasAttribute('src')&&image.complete}
 function startArtImage(url,image,priority){
  image.fetchPriority=priority;
@@ -384,7 +387,7 @@ function flushPreviews(){
  }
 }
 function getArtImage(r,url=artwork[r.id]?.url,priority='high'){
- if(!url)return null;
+ if(!url||artworkPaused(r,url))return null;
  let im=imageCache.get(url);
  if(im)imageCache.delete(url);
  else{
@@ -423,17 +426,15 @@ function getArtImage(r,url=artwork[r.id]?.url,priority='high'){
 }
 function pic(r,x,y,w,h,focus){
  const art=artwork[r.id],priority=focus?'high':'low';
- const im=getArtImage(r,art?.url,priority),second=art?.secondaryUrl?getArtImage(r,art.secondaryUrl,priority):null;
- if(art?.url)visibleArt.add(art.url);
- if(art?.secondaryUrl)visibleArt.add(art.secondaryUrl);
- const pages=art?.secondaryUrl?[im,second]:[im];
- if(pages.every(p=>imageFinished(p)&&p.naturalWidth)){
+ const urls=[art?.url,art?.secondaryUrl].filter(url=>url&&!artworkPaused(r,url));
+ const pages=urls.map(url=>{visibleArt.add(url);return getArtImage(r,url,priority)});
+ if(pages.length&&pages.every(p=>imageFinished(p)&&p.naturalWidth)){
   const ratios=pages.map(p=>p.naturalWidth/p.naturalHeight),ratio=ratios.reduce((a,b)=>a+b,0),ph=Math.min(h,w/ratio);
   let px=x+(w-ph*ratio)/2;const py=y+(h-ph)/2;
   ctx.fillStyle='#edf1f3';ctx.fillRect(x,y,w,h);
   pages.forEach((p,i)=>{const pw=ph*ratios[i];ctx.drawImage(p,px,py,pw,ph);px+=pw});return true
  }
- placeholder(r,x,y,w,h);text(art?(pages.some(p=>imageFinished(p)&&!p.naturalWidth)?'画像読込不可':'画像読込中…'):'素材未収集',x+w/2,y+h/2,Math.max(7,Math.min(10,w*.08)),'#fff','center',700);return false
+ placeholder(r,x,y,w,h);text(art?(!urls.length?'外部画像一時停止中':pages.some(p=>imageFinished(p)&&!p.naturalWidth)?'画像読込不可':'画像読込中…'):'素材未収集',x+w/2,y+h/2,Math.max(7,Math.min(10,w*.08)),'#fff','center',700);return false
 }
 function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.min(13,th*.24)),edge=cardEdge(th);ctx.save();ctx.globalAlpha=opacity;
  const rr=(a,b,c,d,r)=>{ctx.beginPath();ctx.roundRect(a,b,c,d,r)};
@@ -1282,10 +1283,10 @@ settingsDialog.querySelector('.settings-reset').onclick=()=>{
  activeFilter=null;renderOptions();rebuild();
 };
 $('#close').onclick=()=>$('#sheet').hidden=true;
-function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(entry?.secondaryUrl);art.hidden=paired;pair.hidden=!paired;art.closest('.detail-inner').classList.toggle('detail-paired',paired);if(paired){const urls=[entry.url,entry.secondaryUrl];if(pair.dataset.record!==r.id){pair.replaceChildren(...urls.map((url,i)=>{const img=document.createElement('img');img.fetchPriority='high';img.src=url;img.alt=i===0?'ユニオンレイドの参加方法・遊び方':'ユニオンレイドの戦闘方法・コツ';return img}));pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
- const detailUrl=entry?.detailUrl||entry?.url;
+function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(entry?.secondaryUrl&&!artworkPaused(r,entry.url)&&!artworkPaused(r,entry.secondaryUrl));art.hidden=paired;pair.hidden=!paired;art.closest('.detail-inner').classList.toggle('detail-paired',paired);if(paired){const urls=[entry.url,entry.secondaryUrl];if(pair.dataset.record!==r.id){pair.replaceChildren(...urls.map((url,i)=>{const img=document.createElement('img');img.fetchPriority='high';img.src=url;img.alt=i===0?'ユニオンレイドの参加方法・遊び方':'ユニオンレイドの戦闘方法・コツ';return img}));pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
+ const detailUrl=[entry?.detailUrl,entry?.url,entry?.secondaryUrl].find(url=>url&&!artworkPaused(r,url));
  let im=detailUrl?getArtImage(r,detailUrl):null;
- if(im?.complete&&!im.naturalWidth&&detailUrl!==entry?.url)im=getArtImage(r,entry?.url);if(im&&im.naturalWidth){art.width=Math.min(1800,im.naturalWidth);art.height=Math.round(art.width*im.naturalHeight/im.naturalWidth);ac.drawImage(im,0,0,art.width,art.height)}else{art.width=760;art.height=430;ac.fillStyle='#d8e1e7';ac.fillRect(0,0,art.width,art.height);ac.fillStyle='#586a78';ac.font='24px Arial';ac.textAlign='center';ac.fillText(artwork[r.id]?(im&&!im.complete?'画像読込中…':'画像を読み込めません'):'素材未収集',380,215)}}
+ if(im?.complete&&!im.naturalWidth&&detailUrl!==entry?.url)im=getArtImage(r,entry?.url);if(im&&im.naturalWidth){art.width=Math.min(1800,im.naturalWidth);art.height=Math.round(art.width*im.naturalHeight/im.naturalWidth);ac.drawImage(im,0,0,art.width,art.height)}else{art.width=760;art.height=430;ac.fillStyle='#d8e1e7';ac.fillRect(0,0,art.width,art.height);ac.fillStyle='#586a78';ac.font='24px Arial';ac.textAlign='center';ac.fillText(entry?(!detailUrl?'外部画像一時停止中':im&&!im.complete?'画像読込中…':'画像を読み込めません'):'素材未収集',380,215)}}
 function formatTime(value){
  if(!value)return '';
  const date=value.slice(0,10).replaceAll('-','.');
