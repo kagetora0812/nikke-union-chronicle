@@ -34,7 +34,13 @@
         0.36
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-67941f733262c5cb708f44fd1beb4a6d-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1379,
+        776
+      ],
+      "note": "拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。"
     },
     "2023-costume-window-0427-1": {
       "name": "アリス：スイートホーム",
@@ -84,7 +90,13 @@
         0.34
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-ecea9e741390e75189684f7339b1967e-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1379,
+        776
+      ],
+      "note": "拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。"
     },
     "2023-1102-audit-004": {
       "name": "ドロシー：ノスタルジア",
@@ -1291,7 +1303,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ジャッカルの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "note": "ジャッカルの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/73/84968-73-1df80f971683df8a975140757a266f5e-1228x691.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C75&width=1950",
+      "detailDimensions": [
+        1228,
+        691
+      ]
     },
     "2023-0201-maid-in-valentine": {
       "name": "Maid in Valentine",
@@ -1359,7 +1376,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ビスケットの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "note": "ビスケットの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/86/84968-86-fa66ed11a9931ba564b4836c05fd1668-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2023-0330-sakura": {
       "name": "サクラ",
@@ -1370,7 +1392,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "サクラの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "note": "サクラの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/90/84968-90-c9e711a86abf90740b3867afd982ab1e-1375x773.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1375,
+        773
+      ]
     },
     "2023-0330-nihilister": {
       "name": "ニヒリスター",
@@ -2695,7 +2722,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ブランの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "note": "ブランの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/99/84968-99-3775e34c4519056053b328cd1ca3083d-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2023-0525-seed-13": {
       "name": "ノワール",
@@ -2950,14 +2982,19 @@
     },
     "2023-0901-seed-31": {
       "name": "2B",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/95_cz.jpg",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-7bdf3449dc7e9eed9182bc1ad989f2c1-575x1023.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
       "crop": [
-        0.44,
-        0.17
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2Bの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "初登場時の配信元Level Infiniteの日本語発表に掲載された縦長キャラクター画像。",
+      "dimensions": [
+        575,
+        1023
+      ],
+      "fit": "contain"
     },
     "2025-0703-seed-40": {
       "name": "2B",
@@ -2983,14 +3020,24 @@
     },
     "2023-0908-seed-33": {
       "name": "A2",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/96_cz.jpg",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-65ae457d172f3b670fc6c13095aba960-640x1138.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
       "crop": [
         0.5,
-        0.15
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "A2の500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "初登場時の配信元Level Infiniteの日本語発表に掲載された縦長キャラクター画像。 横長は同発表のキャラクター紹介画像。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-367f42d2524aaea227485f14da09a1fd-1443x812.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1443,
+        812
+      ],
+      "dimensions": [
+        640,
+        1138
+      ],
+      "fit": "contain"
     },
     "2025-0703-seed-41": {
       "name": "A2",
@@ -3023,7 +3070,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "パスカルの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "note": "パスカルの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-4e0a398a6dfe21f697b3258014c07501-1464x824.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1464,
+        824
+      ]
     },
     "2025-0703-seed-42": {
       "name": "パスカル",
@@ -3818,7 +3870,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ロザンナの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "note": "ロザンナの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/101/84968-101-e27a0387a08060b9e83dd099ebceae6e-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2023-costume-window-0601-4": {
       "name": "サクラ：黒夜密行",
@@ -3888,7 +3945,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "マストの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "note": "マストの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/113/84968-113-a52cceb411106b2f3904f738bf702f6a-1333x750.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1333,
+        750
+      ]
     },
     "2023-0921-seed-34": {
       "name": "SCHOOL OF LOCK",
@@ -3923,7 +3985,13 @@
         0.26
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/127/84968-127-42805c9aa5eb5b9fd1991a8e4d966aac-1365x768.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1365,
+        768
+      ],
+      "note": "拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。"
     },
     "2023-1005-seed-37": {
       "name": "DAZZLING CUPID",
@@ -4822,7 +4890,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ネロの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "note": "ネロの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/109/84968-109-29c3d06b55e1f0f82ae0e307d67011a5-1376x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailDimensions": [
+        1376,
+        774
+      ]
     },
     "2023-costume-window-0706-8": {
       "name": "ドレイク：ヴィランレーサー",
