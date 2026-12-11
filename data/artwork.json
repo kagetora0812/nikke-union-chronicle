@@ -4276,17 +4276,19 @@
     },
     "2026-0129-seed-4": {
       "name": "FATAL MAID",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0129-seed-4.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/fatal-maid.webp",
+      "dimensions": [
+        1920,
+        1080
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "dimensions": [
-        759,
-        1350
-      ]
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の1月29日正式リリース告知画像に差し替え。"
     },
     "2026-0129-seed-5": {
       "name": "ベルベット",
