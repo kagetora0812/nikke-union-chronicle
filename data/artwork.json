@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-11",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供の告知画像や衣装画像の一部はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。 2026年追加項目の公式プレス素材5件、復刻衣装の既存素材1件を登録。 2025年1〜9月の127件について公式告知・公式配布素材・同一画像の共用を確認してサイト内保存。 2025年のユーザー提供画像で9件を追加・差し替え（キャンペーンクイック戦闘は共通告知の代用、ロストセクターEX-11・EX-12は動画切り出し）。 2025年の専用画像未取得システム追加2件には共通お知らせ画像を暫定使用。 2025年の追加ユーザー提供画像34枚を照合し、ニケ・衣装の縦カード画像と横拡大画像を補完。 保存済み公式プレス素材・公式X画像および同一ニケの新登場告知を追加照合し、13件の横画像を補完。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供の告知画像や衣装画像の一部はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。 2026年追加項目の公式プレス素材5件、復刻衣装の既存素材1件を登録。 2025年1〜9月の127件について公式告知・公式配布素材・同一画像の共用を確認してサイト内保存。 2025年のユーザー提供画像で9件を追加・差し替え（キャンペーンクイック戦闘は共通告知の代用、ロストセクターEX-11・EX-12は動画切り出し）。 2025年の専用画像未取得システム追加2件には共通お知らせ画像を暫定使用。 2025年の追加ユーザー提供画像34枚を照合し、ニケ・衣装の縦カード画像と横拡大画像を補完。 保存済み公式プレス素材・公式X画像および同一ニケの新登場告知を追加照合し、13件の横画像を補完。 2023年の日本語公式X告知を目視照合し、ニケ7件、協同作戦3件、衣装6件の素材を差し替え・追補。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -1200,7 +1200,7 @@
     },
     "2023-0222-makima": {
       "name": "マキマ",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1626513025665744897/pu/img/PjX62OYluKKSYRbZ.jpg",
+      "url": "https://pbs.twimg.com/media/FpKHXHGaYAMfc6K.jpg?name=orig",
       "crop": [
         0.5,
         0.5
@@ -1208,15 +1208,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "dimensions": [
-        675,
-        1200
+        1080,
+        1920
       ],
       "fit": "contain",
-      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1626869126504349696。"
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1626854026997559296"
     },
     "2023-0222-power": {
       "name": "パワー",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1626149662192439296/pu/img/b3_h0oXY3vrYGuBA.jpg",
+      "url": "https://pbs.twimg.com/media/FpE9XoTakAAuO_u.jpg?name=orig",
       "crop": [
         0.5,
         0.5
@@ -1224,15 +1224,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "dimensions": [
-        675,
-        1200
+        1080,
+        1920
       ],
       "fit": "contain",
-      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1626506749795778561。"
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1626491641551880195"
     },
     "2023-0222-himeno": {
       "name": "姫野",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1625804717531209729/pu/img/NF5zNw8Z0CHg6E_e.jpg",
+      "url": "https://pbs.twimg.com/media/FpAEDwbakAAU3M4.jpg?name=orig",
       "crop": [
         0.5,
         0.5
@@ -1240,11 +1240,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "dimensions": [
-        675,
-        1200
+        1080,
+        1920
       ],
       "fit": "contain",
-      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1626144357400317952。"
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1626129259830906880"
     },
     "2023-0222-bullet-x-chainsaw": {
       "name": "BULLET X CHAINSAW",
@@ -1433,13 +1433,19 @@
     },
     "2023-0330-nihilister": {
       "name": "ニヒリスター",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/90/84968-90-6b92cca664e260daba321f603dca3cda-522x928.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://pbs.twimg.com/media/Fr-j2l5agAAtQ1d.jpg?name=orig",
       "crop": [
-        0.63,
-        0.24
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1639431909989130242"
     },
     "2023-0330-cherry-blossom": {
       "name": "CHERRY BLOSSOM",
@@ -2768,7 +2774,7 @@
     },
     "2023-0525-seed-13": {
       "name": "ノワール",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1656997733717405696/pu/img/149hApmDYye7xN9m.jpg",
+      "url": "https://pbs.twimg.com/media/Fv5BJzDagAI0Lrz.jpg?name=orig",
       "crop": [
         0.5,
         0.5
@@ -2776,11 +2782,16 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "dimensions": [
-        675,
-        1200
+        1080,
+        1920
       ],
       "fit": "contain",
-      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1657641900780707842。"
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1657566398871396353 拡大用募集開始告知 https://x.com/NIKKE_japan/status/1661537572697325577",
+      "detailUrl": "https://pbs.twimg.com/media/Fw22SIjakAA32UY.jpg?name=orig",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-costume-window-0518-3": {
       "name": "ルピー：ラグジュアリーラビット",
@@ -3906,19 +3917,24 @@
     },
     "2023-0601-seed-15": {
       "name": "ロザンナ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/87_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1663467017758982144/pu/img/P2hZg6Pr0sofZur0.jpg",
       "crop": [
-        0.49,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ロザンナの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1663470421742862338 拡大用画像は既存の公式発表素材を維持。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/101/84968-101-e27a0387a08060b9e83dd099ebceae6e-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
       "detailDimensions": [
         1379,
         776
-      ]
+      ],
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-costume-window-0601-4": {
       "name": "サクラ：黒夜密行",
@@ -7775,14 +7791,19 @@
     },
     "2023-0201-privaty-government-normal": {
       "name": "プリバティ：ガバメントノーマル",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_13.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1621444382145794048/pu/img/BPmD5eMw4Jyu6ebl.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1622037295598649344",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-1019-audit-003": {
       "name": "プリバティ：バンケット・プリンセス",
@@ -7952,14 +7973,19 @@
     },
     "2023-0330-novel-penguin-holmes": {
       "name": "ノベル：ペンギンホームズ",
-      "url": "https://img.game8.jp/7875019/22c835fefcbe0a4d3b4a2383426c54c5.jpeg/show",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1641692768933400578/pu/img/w9sKONRUhADTAVs3.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1641696831418814464",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-costume-window-0921-17": {
       "name": "ノベル：ディテクティブナース",
@@ -8095,14 +8121,19 @@
     },
     "2023-0101-helm-chandelier-light": {
       "name": "ヘルム：シャンデリアライト",
-      "url": "https://img.game8.jp/7597376/ceb1ee04bbaf5f8585019c44832f1135.png/show",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1607735521933156354/pu/img/54I_ew0YquDVtS1b.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1607934491992915972",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2026-0101-winter-audit-5": {
       "name": "ヘルム：シャンデリアライト",
@@ -8312,14 +8343,19 @@
     },
     "2023-0315-centi-mighty-holiday": {
       "name": "センチ：マイティホリデー",
-      "url": "https://img.game8.jp/7840094/2c732ebce21e3cb198550f4dc566a7b6.png/show",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1636696210852675584/pu/img/9viAyWCyidCDdll8.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1636895196431409153",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "20250424-costume_rerun-costumeaudit-3": {
       "name": "ディーゼル：ブラックホリデー",
@@ -8588,14 +8624,19 @@
     },
     "2023-0330-yuni-lovely-pink": {
       "name": "ユニ：ラブリーピンク",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_21.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1642787594235965446/pu/img/EYxLWkhQKvMRXO_O.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1643055785847541765",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-costume-window-0720-10": {
       "name": "ヤン：サンライズマーケット",
@@ -8740,14 +8781,19 @@
     },
     "2023-0330-audit-001": {
       "name": "ノイズ：チェリーブロッサム",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_19.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1642785864072966145/pu/img/U0urmXke5m_yTaCK.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1642799093440483328",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-costume-window-0803-12": {
       "name": "マスト：パイレーツハート",
@@ -9562,14 +9608,14 @@
     },
     "2023-0401-seed-2": {
       "name": "シフティー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0401-seed-21.webp",
+      "url": "https://pbs.twimg.com/media/FshgRJFakAAeRtO.jpg?name=orig",
       "crop": [
-        0.54,
-        0.21
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "既にサイト内に保存済みの同一初出公式画像を再利用。2023年エイプリルフールの公式Twitterイラスト（Game8掲載画像）。1080×1920の縦長画像を取得・目視照合。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.game8.jp/7877744/85168bea1fba3b8601990d91ead4165a.jpeg/original",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1641817626304282625",
       "fit": "contain",
       "dimensions": [
         1080,
@@ -11413,36 +11459,51 @@
     },
     "2023-0224-coop-gatekeeper": {
       "name": "ゲートキーパー",
-      "url": "https://lh3.googleusercontent.com/bfp-dni_BKuz5EUwZHpnFnM9OAc3jcMoDxjEY3njp0Ec2X8gxLZjMZ2p3EB9Abf0pIpvWdsymemHDF6fqyYBkzGfh3KPj7UwQBz7H8GD_gk",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1627920029294657539/pu/img/-xGb6tmvuB_kIjjI.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "チェンソーマンコラボの協同作戦3日程が同じ告知画像で紹介されているため共用。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1627926096099393536",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "fit": "contain"
     },
     "2023-0303-coop-gatekeeper": {
       "name": "ゲートキーパー",
-      "url": "https://lh3.googleusercontent.com/bfp-dni_BKuz5EUwZHpnFnM9OAc3jcMoDxjEY3njp0Ec2X8gxLZjMZ2p3EB9Abf0pIpvWdsymemHDF6fqyYBkzGfh3KPj7UwQBz7H8GD_gk",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1631162478251114497/pu/img/M2yUVb5W3mE8uFEj.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "チェンソーマンコラボの協同作戦3日程が同じ告知画像で紹介されているため共用。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1631217780858171395",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "fit": "contain"
     },
     "2023-0310-coop-gatekeeper": {
       "name": "ゲートキーパー",
-      "url": "https://lh3.googleusercontent.com/bfp-dni_BKuz5EUwZHpnFnM9OAc3jcMoDxjEY3njp0Ec2X8gxLZjMZ2p3EB9Abf0pIpvWdsymemHDF6fqyYBkzGfh3KPj7UwQBz7H8GD_gk",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1633412660137193472/pu/img/3Za-RNnalJcR1ca-.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "チェンソーマンコラボの協同作戦3日程が同じ告知画像で紹介されているため共用。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "当時の日本語公式X告知画像を取得し、対象・画像本体を目視照合。 https://x.com/NIKKE_japan/status/1633633703279853568",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "fit": "contain"
     },
     "2023-0112-audit-011": {
       "name": "解放システム実装",
