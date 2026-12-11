@@ -454,13 +454,17 @@
     },
     "2026-0423-seed-17": {
       "name": "STAR ANIS",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-a9901379a9ddbc08601dd67cce8ef21b-2560x1440.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0423-seed-17.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1950,
+        1097
+      ]
     },
     "2026-0423-seed-19": {
       "name": "アニス：スター",
@@ -481,7 +485,7 @@
     },
     "2026-0430-seed-20": {
       "name": "ネオン：ビジョン・アイ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-c01129be35b00bcbe6d0d949fd6351fc-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0430-seed-20.jpg",
       "crop": [
         0.67,
         0.32
@@ -489,7 +493,11 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch8/neon-vision-eye-detail.webp",
-      "note": "発行元の日本語プレス告知を照合。"
+      "note": "発行元の日本語プレス告知を照合。",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2026-0430-supplement-3": {
       "name": "アニス：スター：スターライト",
@@ -1152,43 +1160,59 @@
     },
     "2026-0212-seed-6": {
       "name": "LIE CAUSE RECOIL",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/107/145037-107-8a4b53404cbb83be366b73763c6caca1-3900x2194.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0212-seed-6.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1950,
+        1097
+      ]
     },
     "2026-0212-seed-8": {
       "name": "錦木千束",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/107/145037-107-896c9c1550dc94ab4df0dc2a3ff6fea7-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0212-seed-8.jpg",
       "crop": [
         0.54,
         0.23
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2026-0219-seed-9": {
       "name": "井ノ上たきな",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/107/145037-107-013b27b1d29d9bad955a4b2f0b204d0d-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0219-seed-9.jpg",
       "crop": [
         0.59,
         0.23
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "20260212-new_character-roster-audit-1": {
       "name": "クルミ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/107/145037-107-fc917fd6685d10dfd7bee78e9cccde41-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/20260212-new_character-roster-audit-1.jpg",
       "crop": [
         0.48,
         0.27
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2025-1230-seed-59": {
       "name": "ARK GUARDIAN",
@@ -1933,14 +1957,18 @@
     },
     "2026-0212-archive-4": {
       "name": "SECRET GARDEN（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/29/145037-29-3f8d32ed781543a32c28600676888dce-1920x1080.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0212-archive-4.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-1121-seed-72": {
       "name": "フローラ",
@@ -2412,14 +2440,18 @@
     },
     "2026-0129-archive-3": {
       "name": "ROMANTIC VALENTINE（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/39/145037-39-2ce5ab36c75b01e2dba60eb01c15a2c7-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0129-archive-3.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2025-1120-seed-55": {
       "name": "BLANK TICKET",
@@ -2561,14 +2593,18 @@
     },
     "2026-0528-archive-10": {
       "name": "OVER THE HORIZON（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-e0996e4ad2af5eba40b443448b969b05-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0528-archive-10.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0924-audit-040": {
       "name": "エイダ・ウォン",
@@ -2752,29 +2788,37 @@
     },
     "2026-0409-archive-7": {
       "name": "GODDESS FALL（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-6a70754d633fbf5fa0facb0b2bc9c8be-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0409-archive-7.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1950,
+        1097
+      ]
     },
     "2026-0514-archive-9": {
       "name": "MEMORIES TELLER（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-448cb9efa2c1ccb1c40c54c890c2698a-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0514-archive-9.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "20260514-rerun-roster-audit-3": {
       "name": "イヴ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-1b7293c77f8d2901d5d9d212bef813d2-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/20260514-rerun-roster-audit-3.jpg",
       "crop": [
         0.56,
         0.2
@@ -2782,11 +2826,15 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "同一キャラクター・衣装の公式画像。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch8/eve-detail.jpg"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch8/eve-detail.jpg",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "20260521-rerun-roster-audit-4": {
       "name": "レイヴン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-0979f482cd6441a1fa911158572dcff7-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/20260521-rerun-roster-audit-4.jpg",
       "crop": [
         0.48,
         0.24
@@ -2794,7 +2842,11 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "同一キャラクター・衣装の公式画像。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch8/raven-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch8/raven-detail.webp",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "20260723-costume_rerun-roster-audit-13": {
       "name": "ドロシー：ノスタルジア",
@@ -3293,14 +3345,18 @@
     },
     "2026-0305-archive-5": {
       "name": "WISDOM SPRING（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/38/145037-38-f87c86cadd7b1eb0c438d3971f85965a-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0305-archive-5.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0116-seed-4": {
       "name": "マナ",
@@ -3314,23 +3370,31 @@
     },
     "2026-0305-seed-10": {
       "name": "ENTER HEAVEN",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/108/145037-108-d5104992ef4820bf28bd6c52d27e2624-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0305-seed-10.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0305-seed-11": {
       "name": "E.H.",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/108/145037-108-9231d878e6bbff0528d2cc87b185d40a-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0305-seed-11.jpg",
       "crop": [
         0.65,
         0.27
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2024-0530-seed-31": {
       "name": "GOLDEN COIN RUSH",
@@ -3617,14 +3681,18 @@
     },
     "2026-0423-archive-8": {
       "name": "LORD, FOR JUSTICE（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/51/145037-51-b2b1f7454d72e13ae9456573aacf4383-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0423-archive-8.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0529-seed-32": {
       "name": "K",
@@ -3982,7 +4050,7 @@
     },
     "2026-0319-seed-13": {
       "name": "アルカナ：フォーチュンメイト",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/109/145037-109-a029050f3eb4f22745c1baabf4334b99-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0319-seed-13.jpg",
       "crop": [
         0.69,
         0.22
@@ -3990,7 +4058,11 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/109/145037-109-d8aaf18909b1fe5591a1ccc029f64498-1920x1080.jpg",
-      "note": " 日本語公式プレス掲載の横長素材を追加。"
+      "note": " 日本語公式プレス掲載の横長素材を追加。",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2026-costume-window-0319-2": {
       "name": "プリバティ：シャープレッスン",
@@ -4087,53 +4159,73 @@
     },
     "2026-0115-seed-2": {
       "name": "SIN EDITOR",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/100/145037-100-5c9ccf14cc8664050fceebd227ff62a0-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0115-seed-2.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2026-0115-seed-3": {
       "name": "レーベル",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/100/145037-100-a2da930063b9810bf914e07e710fafac-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0115-seed-3.jpg",
       "crop": [
         0.65,
         0.27
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2026-0129-seed-4": {
       "name": "FATAL MAID",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/101/145037-101-eb97bf45938e5409499e25a45d7ae7a8-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0129-seed-4.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2026-0129-seed-5": {
       "name": "ベルベット",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/101/145037-101-f3b039a43a402d8f5fae500cc26b9dc0-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0129-seed-5.jpg",
       "crop": [
         0.46,
         0.23
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2026-0409-seed-14": {
       "name": "GOOD WORLD",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/113/145037-113-57b726b2ef7e2b5ad3702f9fed26a685-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0409-seed-14.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0409-seed-16": {
       "name": "シラツル",
@@ -4154,13 +4246,17 @@
     },
     "2026-0514-seed-21": {
       "name": "B-SIDE IDOL",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/121/145037-121-4127f77177f41a7eab81cc7eb06ae20f-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0514-seed-21.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0514-seed-22": {
       "name": "ミント",
@@ -4197,7 +4293,7 @@
     },
     "2026-0528-seed-24": {
       "name": "プリカ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/122/145037-122-bad173032dd744553c56470b2d5896d5-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0528-seed-24.jpg",
       "crop": [
         0.45,
         0.21
@@ -4205,7 +4301,11 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/122/145037-122-b47efe19fc257f2af4cf4e3410344138-1920x1080.jpg",
-      "note": "発行元の日本語プレス告知を照合。"
+      "note": "発行元の日本語プレス告知を照合。",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2026-0611-seed-25": {
       "name": "ARK RANGER",
@@ -4528,14 +4628,18 @@
     },
     "2026-0409-arcade_addition-1": {
       "name": "REBUILD : EDEN",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-d0b9b0c22de44aa1fdbebd0a44743e37-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0409-arcade_addition-1.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一ミニゲームの元公式画像を再利用。"
+      "note": "同一ミニゲームの元公式画像を再利用。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0813-seed-33": {
       "name": "PERSONA ON FRONTLINE",
@@ -7873,14 +7977,18 @@
     },
     "2026-0320-solo-35": {
       "name": "ソロレイド シーズン35",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/b780de45-ba22-4ffd-86aa-76663fd84ba5.jpeg?height=1080&width=1920",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0320-solo-35.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026-03-20開始・ソロレイド第35シーズン「クリスタルチャンバー」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
+      "note": "2026-03-20開始・ソロレイド第35シーズン「クリスタルチャンバー」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1210-seed-60": {
       "name": "ノスタルジア",
@@ -7901,7 +8009,7 @@
     },
     "2026-0219-solo-supp": {
       "name": "第34回 ソロレイド",
-      "url": "https://pbs.twimg.com/media/HBBDrNXbMAAzVNa.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0219-solo-supp.jpg",
       "crop": [
         0.5,
         0.5
@@ -7909,11 +8017,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://x.com/NIKKE_japan/status/2024318028348084501",
-      "note": "2026-02-19開始・ソロレイド第34シーズン「アルトルイア」の公式日本語ボス紹介ポスター（日本公式X）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
+      "note": "2026-02-19開始・ソロレイド第34シーズン「アルトルイア」の公式日本語ボス紹介ポスター（日本公式X）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。",
+      "dimensions": [
+        1200,
+        675
+      ]
     },
     "2026-0430-solo-supp": {
       "name": "第36回 ソロレイド",
-      "url": "https://pbs.twimg.com/media/HGpw-h-acAAbh8k.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0430-solo-supp.jpg",
       "crop": [
         0.5,
         0.5
@@ -7921,11 +8033,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://x.com/NIKKE_japan/status/2049685556637118769",
-      "note": "2026-04-30開始・ソロレイド第36シーズン「エゴビスタ」の公式日本語ボス紹介ポスター（日本公式X）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
+      "note": "2026-04-30開始・ソロレイド第36シーズン「エゴビスタ」の公式日本語ボス紹介ポスター（日本公式X）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。",
+      "dimensions": [
+        1200,
+        675
+      ]
     },
     "2026-0108-solo-supp": {
       "name": "第33回 ソロレイド",
-      "url": "https://pbs.twimg.com/media/G9ietxWboAAg6L-.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0108-solo-supp.jpg",
       "crop": [
         0.5,
         0.5
@@ -7933,7 +8049,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://x.com/NIKKE_japan/status/2006998903074259075",
-      "note": "2026-01-08開始・ソロレイド第33シーズン「オンリーワン」の公式日本語ボス紹介ポスター（日本公式X）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
+      "note": "2026-01-08開始・ソロレイド第33シーズン「オンリーワン」の公式日本語ボス紹介ポスター（日本公式X）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。",
+      "dimensions": [
+        1200,
+        675
+      ]
     },
     "2024-0822-audit-028": {
       "name": "企業装備合成装置実装",
@@ -8316,14 +8436,18 @@
     },
     "2026-0306-union-supp": {
       "name": "第38回 ユニオンレイド",
-      "url": "https://pbs.twimg.com/media/HCBqYHVaMAAfNj-.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0306-union-supp.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本公式Xのユニオンレイド敵リスト（900×1200）。2026年3月6日開始、ポーター・プレート・ランドイーター・リビルドフィンガーズ・マテリアルHを目視照合。二次制作サムネイルから公式告知に変更。"
+      "note": "日本公式Xのユニオンレイド敵リスト（900×1200）。2026年3月6日開始、ポーター・プレート・ランドイーター・リビルドフィンガーズ・マテリアルHを目視照合。二次制作サムネイルから公式告知に変更。",
+      "dimensions": [
+        900,
+        1200
+      ]
     },
     "2026-0410-union-supp": {
       "name": "第39回 ユニオンレイド",
@@ -8342,14 +8466,18 @@
     },
     "2026-0515-union-supp": {
       "name": "第40回 ユニオンレイド",
-      "url": "https://pbs.twimg.com/media/HHx-c_IaMAAM70O.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0515-union-supp.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本公式Xのユニオンレイド敵リスト（900×1200）。2026年5月15日開始、ドリアン・ヘビーメタル・モダニア・リビルドバルカンR・アルトアイゼンを目視照合。二次制作サムネイルから公式告知に変更。"
+      "note": "日本公式Xのユニオンレイド敵リスト（900×1200）。2026年5月15日開始、ドリアン・ヘビーメタル・モダニア・リビルドバルカンR・アルトアイゼンを目視照合。二次制作サムネイルから公式告知に変更。",
+      "dimensions": [
+        900,
+        1200
+      ]
     },
     "2026-0612-union-supp": {
       "name": "第41回 ユニオンレイド",
@@ -9104,25 +9232,33 @@
     },
     "2026-0220-coop-supp": {
       "name": "ゲートキーパー II",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/d2889e77-2975-4f8e-9cad-16f6c1e38ce6.png?height=601&width=1038",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0220-coop-supp.png",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026年2月20日～22日の公式日本語協同作戦告知画像。2月22日の公式コミュニティ一般投稿内の転載で、開催日・ボス名・画像本体を目視確認。"
+      "note": "2026年2月20日～22日の公式日本語協同作戦告知画像。2月22日の公式コミュニティ一般投稿内の転載で、開催日・ボス名・画像本体を目視確認。",
+      "dimensions": [
+        1038,
+        601
+      ]
     },
     "2026-0227-coop-supp": {
       "name": "ゲートキーパー III",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/b57712d9-c460-4885-b2eb-aca49972b0f0.png?height=1452&width=2556",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0227-coop-supp.png",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026年2月27日～3月1日の公式日本語協同作戦告知画像。2月27日の公式コミュニティ一般投稿内の転載で、開催日・ボス名・画像本体を目視確認。"
+      "note": "2026年2月27日～3月1日の公式日本語協同作戦告知画像。2月27日の公式コミュニティ一般投稿内の転載で、開催日・ボス名・画像本体を目視確認。",
+      "dimensions": [
+        2556,
+        1452
+      ]
     },
     "20241031-system_update-oldtales-5": {
       "name": "トライブタワー上限拡張（750→850階・企業650→750階）",
@@ -9211,14 +9347,18 @@
     },
     "2026-0528-solo-37": {
       "name": "ソロレイド シーズン37",
-      "url": "https://mega-nikke.com/wp-content/uploads/2026/05/1000034191.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0528-solo-37.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第37シーズン、ウルトラ、2026年5月28日～6月4日。公式X告知と日本語公式ボス紹介ポスターの転載を照合し、1920×1080の画像本体を目視確認。"
+      "note": "第37シーズン、ウルトラ、2026年5月28日～6月4日。公式X告知と日本語公式ボス紹介ポスターの転載を照合し、1920×1080の画像本体を目視確認。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0618-solo-38": {
       "name": "ソロレイド シーズン38",
@@ -9414,14 +9554,18 @@
     },
     "2026-0206-coop-supp": {
       "name": "モダニア",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/a399801d-ae7c-4812-afc2-75f0b9196ef3.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1600x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0206-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（モダニア、2/6〜2/8）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=4754581126065522992"
+      "note": "日本語公式BlablaLink告知（モダニア、2/6〜2/8）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=4754581126065522992",
+      "dimensions": [
+        1600,
+        900
+      ]
     },
     "2026-1009-coop-boss": {
       "name": "モダニア",
@@ -9560,102 +9704,138 @@
     },
     "2026-0522-coop-supp": {
       "name": "ストームブリンガー",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/ba944a1d-8448-450a-9ab5-ba3346603f8d.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0522-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（ストームブリンガー、5/22〜5/24）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=4391473675630648310&lang=ja"
+      "note": "日本語公式BlablaLink告知（ストームブリンガー、5/22〜5/24）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=4391473675630648310&lang=ja",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0508-coop-supp": {
       "name": "アルトアイゼン",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/c283ff39-8aab-4e82-8b8c-d10d9b25b13b.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0508-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（アルトアイゼン、5/8〜5/10）の画像。日本語・ボス名・開催期間を目視照合。"
+      "note": "日本語公式BlablaLink告知（アルトアイゼン、5/8〜5/10）の画像。日本語・ボス名・開催期間を目視照合。",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0424-coop-supp": {
       "name": "ブラックスミス",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/857b450e-20e4-4ab3-806b-254e5ee1eb02.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0424-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（ブラックスミス、4/24〜4/26）の画像。日本語・ボス名・開催期間を目視照合。"
+      "note": "日本語公式BlablaLink告知（ブラックスミス、4/24〜4/26）の画像。日本語・ボス名・開催期間を目視照合。",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0410-coop-supp": {
       "name": "ハーベスター",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/cc0bffab-53db-49e9-aaa6-22330ca99bb1.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0410-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（ハーベスター、4/10〜4/12）の画像。日本語・ボス名・開催期間を目視照合。"
+      "note": "日本語公式BlablaLink告知（ハーベスター、4/10〜4/12）の画像。日本語・ボス名・開催期間を目視照合。",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0327-coop-supp": {
       "name": "トーカティブ",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/c4b3143b-001e-4a47-989d-df2762d46b47.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0327-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（トーカティブ、3/27〜3/29）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=5622503578480861238&lang=ja"
+      "note": "日本語公式BlablaLink告知（トーカティブ、3/27〜3/29）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=5622503578480861238&lang=ja",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0313-coop-supp": {
       "name": "ストームブリンガー",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/98210d25-27b3-4630-ae23-9faf2d82b9ec.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0313-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（ストームブリンガー、3/13〜3/15）の画像。日本語・ボス名・開催期間を目視照合。"
+      "note": "日本語公式BlablaLink告知（ストームブリンガー、3/13〜3/15）の画像。日本語・ボス名・開催期間を目視照合。",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0213-coop-supp": {
       "name": "ゲートキーパー I",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/07bdd07f-5d67-48b5-852c-4cb052d875bc.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0213-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（ゲートキーパーⅠ、2/13〜2/15）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=9122285540554604410&lang=ja"
+      "note": "日本語公式BlablaLink告知（ゲートキーパーⅠ、2/13〜2/15）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=9122285540554604410&lang=ja",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0130-coop-supp": {
       "name": "ジズ",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/78097ad9-0f77-4be3-9be6-7c0bafb358d6.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0130-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（ジズ、1/30〜2/1）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=6509620423619690800&lang=ja"
+      "note": "日本語公式BlablaLink告知（ジズ、1/30〜2/1）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=6509620423619690800&lang=ja",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0116-coop-supp": {
       "name": "ランドイーター",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/44c92a95-060c-4c17-998e-61cccf3f6bc5.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0116-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（ランドイーター、1/16〜1/18）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=5984998056706503922&lang=ja"
+      "note": "日本語公式BlablaLink告知（ランドイーター、1/16〜1/18）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=5984998056706503922&lang=ja",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2025-1219-coop-supp": {
       "name": "ハーベスター",
@@ -10977,7 +11157,7 @@
     },
     "20260212-coverage-audit-7": {
       "name": "LYCO RECO BEATS",
-      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/02/130315-9463ec37/10.jpeg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=532ecdb896a1a29d807dad3635ca6b47dfa575f03257e042bc7f3c8594dd9c52&w=700",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/20260212-coverage-audit-7.jpg",
       "crop": [
         0.5,
         0.5
@@ -10985,7 +11165,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "公式日本語プレス掲載素材。ミニゲーム紹介素材。"
+      "note": "公式日本語プレス掲載素材。ミニゲーム紹介素材。",
+      "dimensions": [
+        700,
+        1244
+      ]
     },
     "20260219-coverage-audit-5": {
       "name": "井ノ上たきな：DAトレーニングウエア（セカンド）",
