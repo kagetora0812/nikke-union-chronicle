@@ -958,19 +958,24 @@
     },
     "2024-0101-costume-move-008": {
       "name": "ノイズ：クラシックディーバ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_49.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0101-costume-move-008.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_49.jpg",
       "detailUrl": "./assets/2024-q1-collected/2024-0101-costume-move-008-detail.png",
       "detailDimensions": [
         1379,
         776
-      ]
+      ],
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2023-1228-archive-7": {
       "name": "NYA NYA PARADISE（アーカイブ追加）",
@@ -1612,19 +1617,24 @@
     },
     "2024-costume-window-0822-13": {
       "name": "アスカ：テスト用プラグスーツ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_79.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0822-13.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_79.jpg",
       "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0822-13-detail.jpg",
       "detailDimensions": [
         1920,
         1080
-      ]
+      ],
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-costume-window-0822-14": {
       "name": "アスカ：シニカルストリート",
@@ -1642,19 +1652,24 @@
     },
     "2024-costume-window-0822-15": {
       "name": "アスカ：アスカの制服",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_73.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0822-15.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_73.jpg",
       "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0822-15-detail.jpg",
       "detailDimensions": [
         1920,
         1080
-      ]
+      ],
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-costume-window-0822-16": {
       "name": "レイ：ピースフルバカンス",
@@ -1672,19 +1687,24 @@
     },
     "2024-costume-window-0822-17": {
       "name": "レイ：レイの制服",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_74.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0822-17.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_74.jpg",
       "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0822-17-detail.jpg",
       "detailDimensions": [
         1920,
         1080
-      ]
+      ],
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-costume-window-0822-18": {
       "name": "マリ：レジャートラベル",
@@ -1702,19 +1722,24 @@
     },
     "2024-costume-window-0822-19": {
       "name": "マリ：マリの制服",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_75.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0822-19.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_75.jpg",
       "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0822-19-detail.jpg",
       "detailDimensions": [
         1920,
         1080
-      ]
+      ],
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2025-0612-seed-33": {
       "name": "MEMORIES TELLER",
@@ -2188,19 +2213,24 @@
     },
     "2024-0704-audit-008": {
       "name": "バイパー：シャイン・オブ・ラブ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_67.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0704-audit-008.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_67.jpg",
       "detailUrl": "./assets/2024-q3-collected/2024-0704-audit-008-detail.png",
       "detailDimensions": [
         1379,
         776
-      ]
+      ],
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-0704-audit-009": {
       "name": "ギルティ：ディスビリーフウェーブ",
@@ -2246,35 +2276,45 @@
     },
     "2024-0704-audit-010": {
       "name": "マスト：マスト・ザ・ダイバー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_68.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0704-audit-010.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_68.jpg",
       "detailUrl": "./assets/2024-q3-collected/2024-0704-audit-010-detail.png",
       "detailDimensions": [
         1379,
         776
-      ]
+      ],
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-0704-audit-011": {
       "name": "アンカー：アンカー・ザ・ダイバー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_69.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0704-audit-011.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_69.jpg",
       "detailUrl": "./assets/2024-q3-collected/2024-0704-audit-011-detail.png",
       "detailDimensions": [
         1379,
         776
-      ]
+      ],
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-0704-seed-38": {
       "name": "Aegis The Diver",
@@ -3820,19 +3860,24 @@
     },
     "2024-costume-window-0919-20": {
       "name": "レッドフード：ナンセンスレッド",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_81.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0919-20.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_81.jpg",
       "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0919-20-detail.jpg",
       "detailDimensions": [
         1299,
         731
-      ]
+      ],
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-1017-seed-62": {
       "name": "LIFE AGAIN",
@@ -4591,19 +4636,24 @@
     },
     "2024-costume-window-0808-12": {
       "name": "マルチャーナ：スクールデイズ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_72.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0808-12.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_72.jpg",
       "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0808-12-detail.jpg",
       "detailDimensions": [
         1920,
         1080
-      ]
+      ],
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2025-0529-seed-31": {
       "name": "LORD, FOR JUSTICE",
@@ -4670,14 +4720,19 @@
     },
     "2024-1226-audit-014": {
       "name": "アイン：ハンドメイドフェスタ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_91.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-1226-audit-014.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_91.jpg",
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-0725-seed-43": {
       "name": "JUVENILE DAYS",
@@ -6088,19 +6143,24 @@
     },
     "2024-0425-audit-002": {
       "name": "スノーホワイト：ホワイトナイト",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_59.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0425-audit-002.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_59.jpg",
       "detailUrl": "./assets/2024-q2-collected/2024-0425-audit-002-detail.png",
       "detailDimensions": [
         1379,
         776
-      ]
+      ],
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-0425-audit-003": {
       "name": "ディーゼル：ミッドナイトストロベリー",
@@ -7266,25 +7326,35 @@
     },
     "2024-costume-window-0321-4": {
       "name": "エミリア：クラムジーメイド",
-      "url": "https://img.game8.jp/9773160/a59ae4943ef8fb2bde4843835904fe0f.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0321-4.webp",
       "crop": [
         0.5,
         0.25
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.game8.jp/9773160/a59ae4943ef8fb2bde4843835904fe0f.jpeg/show",
+      "dimensions": [
+        249,
+        440
+      ],
+      "fit": "contain"
     },
     "2024-costume-window-0321-5": {
       "name": "エミリア：スプリングブリーズ",
-      "url": "https://img.game8.jp/9773155/2d792a82fb5a207be7062d90d4d5d943.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0321-5.webp",
       "crop": [
         0.5,
         0.25
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.game8.jp/9773155/2d792a82fb5a207be7062d90d4d5d943.jpeg/show",
+      "dimensions": [
+        249,
+        440
+      ],
+      "fit": "contain"
     },
     "2024-0101-costume-move-009": {
       "name": "ギロチン：ダークトレーサー",
@@ -7635,14 +7705,19 @@
     },
     "2024-costume-window-0411-9": {
       "name": "ポリ：チアーアップ・ポリス",
-      "url": "https://img.game8.jp/9802316/a08097347fb1ec240e4c724d97225528.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0411-9.webp",
       "crop": [
         0.5,
         0.25
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.game8.jp/9802316/a08097347fb1ec240e4c724d97225528.jpeg/show",
+      "dimensions": [
+        286,
+        440
+      ],
+      "fit": "contain"
     },
     "2022-1229-julia-mild-nocturne": {
       "name": "ジュリア：マイルドノクターン",
@@ -7767,14 +7842,19 @@
     },
     "2024-costume-window-0725-11": {
       "name": "ティア：ラブリーデート",
-      "url": "https://img.game8.jp/10285245/0cdc254dc9e3ec4788ed15da253c6d1b.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0725-11.webp",
       "crop": [
         0.5,
         0.25
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.game8.jp/10285245/0cdc254dc9e3ec4788ed15da253c6d1b.png/show",
+      "dimensions": [
+        306,
+        440
+      ],
+      "fit": "contain"
     },
     "2023-0301-dolla-dark-rose": {
       "name": "ドラー：ダークローズ",
@@ -7811,14 +7891,19 @@
     },
     "2024-costume-window-0205-2": {
       "name": "ドレイク：メイド・フォー・ヴィラン",
-      "url": "https://img.game8.jp/9485490/144a088383fa313f5ede80ba46657a8d.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0205-2.webp",
       "crop": [
         0.5,
         0.25
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.game8.jp/9485490/144a088383fa313f5ede80ba46657a8d.png/show",
+      "dimensions": [
+        200,
+        440
+      ],
+      "fit": "contain"
     },
     "2024-costume-window-1121-27": {
       "name": "ボリューム：ビート・ザ・ガン",
@@ -8055,25 +8140,35 @@
     },
     "2024-costume-window-0321-6": {
       "name": "レム：ピュアブロッサム",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_55.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0321-6.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_55.jpg",
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-costume-window-0321-7": {
       "name": "レム：ハンディメイド",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_56.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0321-7.webp",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_56.jpg",
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-costume-window-0321-8": {
       "name": "ロザンナ：ミス・デンジャラス",
@@ -9040,113 +9135,163 @@
     },
     "2024-0222-seed-11": {
       "name": "メインストーリー CHAPTER 27・28",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter27.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0222-seed-11.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "対象範囲内のCHAPTER 27のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+      "note": "対象範囲内のCHAPTER 27のゲーム内章サムネイル（代表画像）。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://nikke.projektark.net/wp-content/uploads/img_album_chapter27.webp",
+      "dimensions": [
+        256,
+        256
+      ],
+      "fit": "contain"
     },
     "2024-0321-supplement-2": {
       "name": "Re:ADY TO ORDER",
-      "url": "https://img.gamewith.jp/img/d9795259b592ffcd525648ecfcbc946d.jpeg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0321-supplement-2.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/img/d9795259b592ffcd525648ecfcbc946d.jpeg",
+      "dimensions": [
+        568,
+        299
+      ],
+      "fit": "contain"
     },
     "2024-0401-seed-19": {
       "name": "LIAR'S END",
-      "url": "https://img.gamewith.jp/img/33cf33b6affc6b70ed825a098ae402c1.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0401-seed-19.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/img/33cf33b6affc6b70ed825a098ae402c1.png",
+      "dimensions": [
+        710,
+        234
+      ],
+      "fit": "contain"
     },
     "2024-0401-seed-20": {
       "name": "シュエン",
-      "url": "https://img.game8.jp/9825730/e06489ade8da02d344706a202913a59d.jpeg/original",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0401-seed-20.webp",
       "crop": [
         0.64,
         0.23
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024年エイプリルフールの公式Twitterイラスト（Game8掲載画像）。1080×1920の縦長画像を取得・目視照合。"
+      "note": "2024年エイプリルフールの公式Twitterイラスト（Game8掲載画像）。1080×1920の縦長画像を取得・目視照合。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.game8.jp/9825730/e06489ade8da02d344706a202913a59d.jpeg/original",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain"
     },
     "2024-0401-seed-21": {
       "name": "シフティー",
-      "url": "https://img.game8.jp/7877744/85168bea1fba3b8601990d91ead4165a.jpeg/original",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0401-seed-21.webp",
       "crop": [
         0.54,
         0.21
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2023年エイプリルフールの公式Twitterイラスト（Game8掲載画像）。1080×1920の縦長画像を取得・目視照合。"
+      "note": "2023年エイプリルフールの公式Twitterイラスト（Game8掲載画像）。1080×1920の縦長画像を取得・目視照合。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.game8.jp/7877744/85168bea1fba3b8601990d91ead4165a.jpeg/original",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain"
     },
     "2024-0411-seed-23": {
       "name": "SECOND AFFECTION",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_storyline_sidestory_secondaffection.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0411-seed-23.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当サイドストーリーのゲーム内タイトルサムネイル。画像本体を目視確認。"
+      "note": "該当サイドストーリーのゲーム内タイトルサムネイル。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://nikke.projektark.net/wp-content/uploads/img_storyline_sidestory_secondaffection.webp",
+      "dimensions": [
+        256,
+        256
+      ],
+      "fit": "contain"
     },
     "2024-0425-seed-26": {
       "name": "メインストーリー CHAPTER 29・30",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter29.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0425-seed-26.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "対象範囲内のCHAPTER 29のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+      "note": "対象範囲内のCHAPTER 29のゲーム内章サムネイル（代表画像）。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://nikke.projektark.net/wp-content/uploads/img_album_chapter29.webp",
+      "dimensions": [
+        256,
+        256
+      ],
+      "fit": "contain"
     },
     "2024-0704-supplement-5": {
       "name": "CORAL ISLAND ADVENTURE",
-      "url": "https://img.gamewith.jp/img/68ed7adbf84dd7c729055a9064d04d5a.jpeg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0704-supplement-5.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/img/68ed7adbf84dd7c729055a9064d04d5a.jpeg",
+      "dimensions": [
+        710,
+        373
+      ],
+      "fit": "contain"
     },
     "2024-0725-seed-44": {
       "name": "メインストーリー CHAPTER 31・32",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter31.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0725-seed-44.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "対象範囲内のCHAPTER 31のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+      "note": "対象範囲内のCHAPTER 31のゲーム内章サムネイル（代表画像）。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://nikke.projektark.net/wp-content/uploads/img_album_chapter31.webp",
+      "dimensions": [
+        256,
+        256
+      ],
+      "fit": "contain"
     },
     "2024-0822-supplement-6": {
       "name": "BATTLE SIMULATOR",
-      "url": "https://img.gamewith.jp/img/7bc94078c58a28779fb3f41d5436dd13.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0822-supplement-6.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/img/7bc94078c58a28779fb3f41d5436dd13.png",
+      "dimensions": [
+        710,
+        399
+      ],
+      "fit": "contain"
     },
     "2024-0919-seed-57": {
       "name": "Nonsense Red",
@@ -9182,14 +9327,19 @@
     },
     "2024-1031-supplement-7": {
       "name": "IN THE MIRROR",
-      "url": "https://img.gamewith.jp/img/9638e2127145d79de880e3217c6aafc7.jpeg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-1031-supplement-7.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/img/9638e2127145d79de880e3217c6aafc7.jpeg",
+      "dimensions": [
+        710,
+        373
+      ],
+      "fit": "contain"
     },
     "2025-0220-seed-9": {
       "name": "メインストーリー CHAPTER 35・36",
@@ -9787,14 +9937,19 @@
     },
     "2024-0822-audit-028": {
       "name": "企業装備合成装置実装",
-      "url": "https://img.gamewith.jp/img/b933d55701d21c56905622d18aa1380a.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0822-audit-028.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "企業装備の再合成機能の画面。実装当時の告知画像ではない。画像本体を目視確認。"
+      "note": "企業装備の再合成機能の画面。実装当時の告知画像ではない。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/img/b933d55701d21c56905622d18aa1380a.png",
+      "dimensions": [
+        710,
+        373
+      ],
+      "fit": "contain"
     },
     "2025-1030-system-9": {
       "name": "地上コンテンツ（ベータ）",
@@ -10760,69 +10915,99 @@
     },
     "2024-0307-audit-018": {
       "name": "プロフィールフレーム機能実装",
-      "url": "https://img.gamewith.jp/img/718ce1c78f5540b7a06d9ee2b88a3e64.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0307-audit-018.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/img/718ce1c78f5540b7a06d9ee2b88a3e64.png",
+      "dimensions": [
+        710,
+        244
+      ],
+      "fit": "contain"
     },
     "2024-0704-audit-025": {
       "name": "称号システム実装",
-      "url": "https://www.long-life-tour.com/wp-content/uploads/2024/07/nikke-defeat-blacksmith-within-30seconds_001-461x1024.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0704-audit-025.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://www.long-life-tour.com/wp-content/uploads/2024/07/nikke-defeat-blacksmith-within-30seconds_001-461x1024.jpg",
+      "dimensions": [
+        461,
+        1024
+      ],
+      "fit": "contain"
     },
     "2024-0822-audit-027": {
       "name": "迎撃戦（異常個体）実装",
-      "url": "https://cimg.kgl-systems.io/camion/files/famitsu/14940/ac86f2634ffceba6f4a24db263861e0d0.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0822-audit-027.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://cimg.kgl-systems.io/camion/files/famitsu/14940/ac86f2634ffceba6f4a24db263861e0d0.jpg",
+      "dimensions": [
+        979,
+        699
+      ],
+      "fit": "contain"
     },
     "2024-0822-audit-029": {
       "name": "カスタムロックキー実装",
-      "url": "https://volx.jp/wp-content/uploads/2024/08/nikke-custom-lock-key-2.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0822-audit-029.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://volx.jp/wp-content/uploads/2024/08/nikke-custom-lock-key-2.jpg",
+      "dimensions": [
+        960,
+        540
+      ],
+      "fit": "contain"
     },
     "2024-0919-audit-030": {
       "name": "面談図鑑システム実装",
-      "url": "https://img.gamewith.jp/img/9c9857c387962bcb1883b7246c68160f.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0919-audit-030.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/img/9c9857c387962bcb1883b7246c68160f.png",
+      "dimensions": [
+        694,
+        366
+      ],
+      "fit": "contain"
     },
     "2024-1031-audit-031": {
       "name": "BONUS RECRUIT実装",
-      "url": "https://volx.jp/wp-content/uploads/2025/02/nikke-bonus-recruit-4.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-1031-audit-031.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://volx.jp/wp-content/uploads/2025/02/nikke-bonus-recruit-4.jpg",
+      "dimensions": [
+        960,
+        540
+      ],
+      "fit": "contain"
     },
     "2025-0807-audit-027": {
       "name": "ソロレイドミュージアム実装",
@@ -10943,36 +11128,51 @@
     },
     "2024-0307-audit-019": {
       "name": "遺失物探索機能実装",
-      "url": "https://img.gamewith.jp/img/original_3bd8589ad4174ad6607d64f02579d597.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0307-audit-019.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "遺失物探索の表示がある実際の探索画面。画像本体を目視確認。"
+      "note": "遺失物探索の表示がある実際の探索画面。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/img/original_3bd8589ad4174ad6607d64f02579d597.jpg",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "fit": "contain"
     },
     "20241031-system_update-oldtales-4": {
       "name": "交換ショップ実装",
-      "url": "https://cdn.prydwen.gg/images/nikke/generic/1782625167162-d32e68e5a85afb39dc75ecc9991cdf6c.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/20241031-system_update-oldtales-4.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "交換ショップの取引画面（英語版、初回実装時とは限らない）。画像本体を目視確認。"
+      "note": "交換ショップの取引画面（英語版、初回実装時とは限らない）。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://cdn.prydwen.gg/images/nikke/generic/1782625167162-d32e68e5a85afb39dc75ecc9991cdf6c.webp",
+      "dimensions": [
+        1200,
+        623
+      ],
+      "fit": "contain"
     },
     "2024-1226-audit-033": {
       "name": "オーバースペック区分追加",
-      "url": "https://www.4gamer.net/games/456/G045622/20241225002/SS/016.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-1226-audit-033.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024年12月26日実装のオーバースペック区分を紹介する掲載画像。画像本体を目視確認。"
+      "note": "2024年12月26日実装のオーバースペック区分を紹介する掲載画像。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://www.4gamer.net/games/456/G045622/20241225002/SS/016.jpg",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "fit": "contain"
     },
     "2025-0327-audit-024": {
       "name": "チャンピオンアリーナ実装",
@@ -11162,14 +11362,19 @@
     },
     "20241031-system_update-oldtales-5": {
       "name": "トライブタワー上限拡張（750→850階・企業650→750階）",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/117c5270-5bdb-4bf7-a34d-0e69e83e2c93.jpeg?height=1839&width=1169",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-final-supplied/notice-placeholder.webp",
       "crop": [
         0.5,
-        0.42
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026年3月11日公式コミュニティ一般投稿のトライブタワー850階クリア実機画面。2024年10月31日追加対象の850階に対応する後日の代表画像であり、当初の上限拡張告知画像ではない。画像本体を目視確認。"
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "2024年の専用告知画像未取得につき、2025年のシステム系で共用しているユーザー提案の共通お知らせ画像を暫定使用。専用告知とは区別し、取得時に差し替え。",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain"
     },
     "2026-1208-winter-audit-10": {
       "name": "COZY ROZY X-MAS",
@@ -12081,14 +12286,19 @@
     },
     "2024-0111-audit-016": {
       "name": "シミュレーションルーム：オーバークロック（ベータ）",
-      "url": "https://www.famitsu.com/images/000/330/807/y_65a4fa16e3d4a.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0111-audit-016.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年1月15日の日本語公式オーバークロックモード（ベータ）案内のタイトル・機能概要部分（1280×745）。公式告知の原画像と一致を目視確認。記事掲載時に抜粋された画像、媒体透かしあり。公式X投稿ID: 1746819623205699853。"
+      "note": "2024年1月15日の日本語公式オーバークロックモード（ベータ）案内のタイトル・機能概要部分（1280×745）。公式告知の原画像と一致を目視確認。記事掲載時に抜粋された画像、媒体透かしあり。公式X投稿ID: 1746819623205699853。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://www.famitsu.com/images/000/330/807/y_65a4fa16e3d4a.jpg",
+      "dimensions": [
+        1280,
+        745
+      ],
+      "fit": "contain"
     },
     "2024-0209-solo-patch": {
       "name": "ソロレイド",
@@ -13511,6 +13721,86 @@
       "status": "image_viewed",
       "usage": "user_supplied_promotional_material_rights_not_confirmed",
       "note": "専用告知画像未取得につき、ユーザー提案の共通お知らせ画像を暫定使用。専用告知とは区別し、取得時に差し替え。",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain"
+    },
+    "2024-0222-audit-017": {
+      "name": "ロストセクター19・20追加",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-final-supplied/notice-placeholder.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "2024年の専用告知画像未取得につき、2025年のシステム系で共用しているユーザー提案の共通お知らせ画像を暫定使用。専用告知とは区別し、取得時に差し替え。",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain"
+    },
+    "2024-0307-audit-020": {
+      "name": "協同作戦バースト投票機能",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-final-supplied/notice-placeholder.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "2024年の専用告知画像未取得につき、2025年のシステム系で共用しているユーザー提案の共通お知らせ画像を暫定使用。専用告知とは区別し、取得時に差し替え。",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain"
+    },
+    "2024-0321-audit-021": {
+      "name": "アリーナクイック機能",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-final-supplied/notice-placeholder.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "2024年の専用告知画像未取得につき、2025年のシステム系で共用しているユーザー提案の共通お知らせ画像を暫定使用。専用告知とは区別し、取得時に差し替え。",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain"
+    },
+    "2024-0425-audit-023": {
+      "name": "クイック面談機能",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-final-supplied/notice-placeholder.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "2024年の専用告知画像未取得につき、2025年のシステム系で共用しているユーザー提案の共通お知らせ画像を暫定使用。専用告知とは区別し、取得時に差し替え。",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain"
+    },
+    "2024-0725-audit-026": {
+      "name": "ロストセクター22・EX-08追加",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-final-supplied/notice-placeholder.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "2024年の専用告知画像未取得につき、2025年のシステム系で共用しているユーザー提案の共通お知らせ画像を暫定使用。専用告知とは区別し、取得時に差し替え。",
       "dimensions": [
         1920,
         1080
