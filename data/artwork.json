@@ -6769,14 +6769,16 @@
     },
     "2023-0112-sin": {
       "name": "シン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/72_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1616359508099624960/pu/img/MSVG6ycPkO2HW8T8.jpg",
+      "detailUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1618170506510991360/pu/img/rzTflB_ggM8DUY36.jpg",
       "crop": [
-        0.52,
-        0.21
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "シンの500×899縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "fit": "contain",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式Xのニケ紹介・モーション紹介動画の縦横サムネイルを目視照合。縦 https://x.com/NIKKE_japan/status/1617809442505981952 横 https://x.com/NIKKE_japan/status/1618174355711885313"
     },
     "2024-0328-seed-18": {
       "name": "レム",
@@ -6823,14 +6825,16 @@
     },
     "2023-0112-guilty": {
       "name": "ギルティ",
-      "url": "https://pbs.twimg.com/media/FmzeCYOaMAAELRV.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1616356917361934336/pu/img/SFzw_N-UuqhehfsR.jpg",
+      "detailUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1617081965571903491/pu/img/LlaS-Cyn8Jqr6GuL.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
+      "fit": "contain",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "韓国公式X（2023年1月）キャラクター紹介画像。検索結果で画像と配信アカウントを照合。"
+      "note": "日本公式Xのニケ紹介・モーション紹介動画の縦横サムネイルを目視照合。縦 https://x.com/NIKKE_japan/status/1616722392881004545 横 https://x.com/NIKKE_japan/status/1617084806378192897"
     },
     "20221104-new_character-roster-audit-9": {
       "name": "ドレイク",
@@ -7500,14 +7504,16 @@
     },
     "2023-0112-quency": {
       "name": "クエンシー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/73_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1617804121809223681/pu/img/GMmUweTxegZnYB1E.jpg",
+      "detailUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1619258525942968327/pu/img/OwmZTeS4ZXftfAkX.jpg",
       "crop": [
         0.5,
-        0.15
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "クエンシーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "fit": "contain",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式Xのニケ紹介・モーション紹介動画の縦横サムネイルを目視照合。縦 https://x.com/NIKKE_japan/status/1618896597013745665 横 https://x.com/NIKKE_japan/status/1619259003430895616"
     },
     "2023-0208-soda": {
       "name": "ソーダ",
