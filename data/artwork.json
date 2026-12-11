@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-11",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供の告知画像や衣装画像の一部はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。 2026年追加項目の公式プレス素材5件、復刻衣装の既存素材1件を登録。 2025年1〜9月の127件について公式告知・公式配布素材・同一画像の共用を確認してサイト内保存。 2025年のユーザー提供画像で9件を追加・差し替え（キャンペーンクイック戦闘は共通告知の代用、ロストセクターEX-11・EX-12は動画切り出し）。 2025年の専用画像未取得システム追加2件には共通お知らせ画像を暫定使用。 2025年の追加ユーザー提供画像34枚を照合し、ニケ・衣装の縦カード画像と横拡大画像を補完。 保存済み公式プレス素材・公式X画像および同一ニケの新登場告知を追加照合し、13件の横画像を補完。 2023年の日本語公式X告知を目視照合し、ニケ7件、協同作戦3件、衣装6件の素材を差し替え・追補。 2023年ニケの縦横画像8件およびユニオンレイド敵リスト4件を公式素材へ補完。 2023年アリスの公式縦型、LICENSE TO KILLの横長告知、シグナル衣装の公式画像を追補。 2023年衣装5件を既存の公式個別衣装画像で補完。 スノーホワイト：イノセントデイズの横長重複を公式縦長画像へ修正。 2022年版は既存画像本体の保存と、2022年日本公式X紹介画像・日本語公式告知・同一衣装の高解像度素材を照合して追加・差し替え。横長が見つからないニケは未取得のまま管理。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供の告知画像や衣装画像の一部はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。 2026年追加項目の公式プレス素材5件、復刻衣装の既存素材1件を登録。 2025年1〜9月の127件について公式告知・公式配布素材・同一画像の共用を確認してサイト内保存。 2025年のユーザー提供画像で9件を追加・差し替え（キャンペーンクイック戦闘は共通告知の代用、ロストセクターEX-11・EX-12は動画切り出し）。 2025年の専用画像未取得システム追加2件には共通お知らせ画像を暫定使用。 2025年の追加ユーザー提供画像34枚を照合し、ニケ・衣装の縦カード画像と横拡大画像を補完。 保存済み公式プレス素材・公式X画像および同一ニケの新登場告知を追加照合し、13件の横画像を補完。 2023年の日本語公式X告知を目視照合し、ニケ7件、協同作戦3件、衣装6件の素材を差し替え・追補。 2023年ニケの縦横画像8件およびユニオンレイド敵リスト4件を公式素材へ補完。 2023年アリスの公式縦型、LICENSE TO KILLの横長告知、シグナル衣装の公式画像を追補。 2023年衣装5件を既存の公式個別衣装画像で補完。 スノーホワイト：イノセントデイズの横長重複を公式縦長画像へ修正。 2022年版は既存画像本体の保存と、2022年日本公式X紹介画像・日本語公式告知・同一衣装の高解像度素材を照合して追加・差し替え。横長が見つからないニケは未取得のまま管理。 2022年日本公式Xの横長画像17件を追加。通常衣装の同一ニケを目視照合（カウントダウン・記念絵4件、声優キャンペーン告知13件）。既存縦画像維持。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -1115,8 +1115,9 @@
         1920
       ],
       "fit": "contain",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FjCnUshVQAAPiql.jpg。画像本体を取得・照合し保存。",
-      "source": "https://x.com/NIKKE_japan/status/1598962767712899072"
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FjCnUshVQAAPiql.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/FjCrYL6UUAEJKZJ.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1598980373844676608。",
+      "source": "https://x.com/NIKKE_japan/status/1598962767712899072",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1208-neve-detail.jpg"
     },
     "2022-1229-brand-new-year": {
       "name": "BRAND NEW YEAR",
@@ -6695,13 +6696,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/Fch6QC6akAQYi30.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/Fch6QC6akAQYi30.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xのリリースカウントダウンイラスト（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/FgcRzGTaAAAsdif.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1587610447426990080。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1569853563446218753"
+      "source": "https://x.com/NIKKE_japan/status/1569853563446218753",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-10-detail.jpg"
     },
     "20221104-new_character-roster-audit-45": {
       "name": "アニス",
@@ -7075,13 +7077,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FhwqrJSaUAAYF1J.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FhwqrJSaUAAYF1J.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/Fh2O84aakAIs7Kf.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1593906937632022528。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1593408649250148361"
+      "source": "https://x.com/NIKKE_japan/status/1593408649250148361",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-9-detail.jpg"
     },
     "20221104-new_character-roster-audit-2": {
       "name": "アリス",
@@ -7197,13 +7200,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FcNWET7aQAE-OgF.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FcNWET7aQAE-OgF.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/FcNYFraacAAyuup.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1568887195947122688。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1568403886511104001"
+      "source": "https://x.com/NIKKE_japan/status/1568403886511104001",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-12-detail.jpg"
     },
     "20221104-new_character-roster-audit-13": {
       "name": "エクシア",
@@ -7232,13 +7236,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FgJ9f0LaEAESTAP.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FgJ9f0LaEAESTAP.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/FgKdKxnaMAImej9.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1586281695573151746。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1586191090473844736"
+      "source": "https://x.com/NIKKE_japan/status/1586191090473844736",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-16-detail.jpg"
     },
     "20221104-new_character-roster-audit-17": {
       "name": "ハラン",
@@ -7282,13 +7287,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1577215082362114048/pu/img/xT7rfNn9yOYaGi6y.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1577215082362114048/pu/img/xT7rfNn9yOYaGi6y.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/FeONPpfVEAEtqpY.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1579018832718569473。",
       "dimensions": [
         675,
         1200
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1579275521975848960"
+      "source": "https://x.com/NIKKE_japan/status/1579275521975848960",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-25-detail.jpg"
     },
     "20221104-new_character-roster-audit-26": {
       "name": "ミランダ",
@@ -7335,13 +7341,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1574347962502610944/pu/img/zvCgT0C1Mk3Wpxjy.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1574347962502610944/pu/img/zvCgT0C1Mk3Wpxjy.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/Fdk0qSBVQAErypr.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1574685279037771776。",
       "dimensions": [
         675,
         1200
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1574926869962498049"
+      "source": "https://x.com/NIKKE_japan/status/1574926869962498049",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-30-detail.jpg"
     },
     "20221104-new_character-roster-audit-31": {
       "name": "ポリ",
@@ -7370,13 +7377,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FflwkcLVQAAJnL6.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FflwkcLVQAAJnL6.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/Ff0nFhUVIAEF5bt.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1584469748259004418。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1584348950387113984"
+      "source": "https://x.com/NIKKE_japan/status/1584348950387113984",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-33-detail.jpg"
     },
     "20221104-new_character-roster-audit-35": {
       "name": "紅蓮",
@@ -7387,13 +7395,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FfjTXdzUcAAmLzk.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FfjTXdzUcAAmLzk.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの記念イラスト（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/FhLGdbhUUAAoY8H.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1590554128937529345。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1583261790435102722"
+      "source": "https://x.com/NIKKE_japan/status/1583261790435102722",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-35-detail.jpg"
     },
     "20221104-new_character-roster-audit-37": {
       "name": "スノーホワイト",
@@ -7422,13 +7431,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FeMXV2qaMAAGo12.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FeMXV2qaMAAGo12.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xのリリースカウントダウンイラスト（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/FgJ-BHMaAAEVn0d.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1586523279480725504。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1578188356634148864"
+      "source": "https://x.com/NIKKE_japan/status/1578188356634148864",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-39-detail.jpg"
     },
     "20221104-new_character-roster-audit-40": {
       "name": "ベスティー",
@@ -7439,13 +7449,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FcxY8SYagAAulFm.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FcxY8SYagAAulFm.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/FdFj60EakAE6Ffk.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1572148570274291713。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1571665384716963840"
+      "source": "https://x.com/NIKKE_japan/status/1571665384716963840",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-40-detail.jpg"
     },
     "20221104-new_character-roster-audit-44": {
       "name": "ユニ",
@@ -7489,13 +7500,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1575769206150209537/pu/img/VVc_b5xSPys_62Sk.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1575769206150209537/pu/img/VVc_b5xSPys_62Sk.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/Fdz1xoSacAAoUxP.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1575410059739217921。",
       "dimensions": [
         675,
         1200
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1575772440956788736"
+      "source": "https://x.com/NIKKE_japan/status/1575772440956788736",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-51-detail.jpg"
     },
     "20221104-new_character-roster-audit-54": {
       "name": "iDOLL・フラワー",
@@ -7616,13 +7628,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/Fe8qO1daYAAyUSV.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/Fe8qO1daYAAyUSV.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/FexWqBsUcAAL-vK.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1579743612727742465。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1580528853084409856"
+      "source": "https://x.com/NIKKE_japan/status/1580528853084409856",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-15-detail.jpg"
     },
     "20221104-new_character-roster-audit-18": {
       "name": "イサベル",
@@ -7684,13 +7697,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FgcQxXKacAA4Gdz.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FgcQxXKacAA4Gdz.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/Fge5YMiUUAAbI1f.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1587731238462390272。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1587278257891774464"
+      "source": "https://x.com/NIKKE_japan/status/1587278257891774464",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-22-detail.jpg"
     },
     "20221104-new_character-roster-audit-23": {
       "name": "メアリー",
@@ -7719,13 +7733,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FhgnrnkVIAA9K0A.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FhgnrnkVIAA9K0A.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/Fhp8qs5agAE042N.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1592804667196522498。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1592321485586284546"
+      "source": "https://x.com/NIKKE_japan/status/1592321485586284546",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-24-detail.jpg"
     },
     "20221104-new_character-roster-audit-27": {
       "name": "ノア",
@@ -7799,11 +7814,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ボリュームの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/58_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "note": "ボリュームの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/58_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。 横長拡大画像: 2022年日本公式Xのリリースカウントダウンイラスト（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/FgcL6W3aAAEW59M.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1587255023649853440。",
       "dimensions": [
         500,
         900
-      ]
+      ],
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-41-detail.jpg"
     },
     "20221104-new_character-roster-audit-42": {
       "name": "ヤン",
@@ -7862,13 +7878,14 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1575754843171344384/pu/img/Igw6xYlNlhv39GUj.jpg。画像本体を取得・照合し保存。",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1575754843171344384/pu/img/Igw6xYlNlhv39GUj.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xの声優発表・サイン色紙キャンペーン告知（同一ニケ・通常衣装）。 元画像: https://pbs.twimg.com/media/Fd40W8uVIAEUQjq.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1576497224892051457。",
       "dimensions": [
         675,
         1200
       ],
       "fit": "contain",
-      "source": "https://x.com/NIKKE_japan/status/1576738805456941056"
+      "source": "https://x.com/NIKKE_japan/status/1576738805456941056",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-48-detail.jpg"
     },
     "20221104-new_character-roster-audit-49": {
       "name": "ミカ",
