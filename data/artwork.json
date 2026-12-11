@@ -1296,19 +1296,16 @@
     },
     "2023-0112-jackal": {
       "name": "ジャッカル",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/69_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1612731451069575168/pu/img/XViYgTW4tZQzVY9f.jpg",
+      "detailUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1613093937761353737/pu/img/8Ya2ZiI0woKdGzYz.jpg",
       "crop": [
-        0.44,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ジャッカルの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/73/84968-73-1df80f971683df8a975140757a266f5e-1228x691.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C75&width=1950",
-      "detailDimensions": [
-        1228,
-        691
-      ]
+      "fit": "contain",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式Xのニケ紹介・モーション紹介動画の縦横サムネイルを目視照合。縦 https://x.com/NIKKE_japan/status/1612751099580006401 横 https://x.com/NIKKE_japan/status/1613098549344112642"
     },
     "2023-0201-maid-in-valentine": {
       "name": "Maid in Valentine",
@@ -1337,14 +1334,16 @@
     },
     "2023-0201-cocoa": {
       "name": "ココア",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/74_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1619980421609173000/pu/img/eWQs_nmQcAB78SbN.jpg",
+      "detailUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1620346990134702086/pu/img/YNmtLkFbNSP4CSyg.jpg",
       "crop": [
-        0.53,
-        0.3
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ココアの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "fit": "contain",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式Xのニケ紹介・モーション紹介動画の縦横サムネイルを目視照合。縦 https://x.com/NIKKE_japan/status/1619983757607305216 横 https://x.com/NIKKE_japan/status/1620348348753666051"
     },
     "2023-0315-bow-wow-paradise": {
       "name": "BOW-WOW PARADISE",
@@ -6758,14 +6757,16 @@
     },
     "2023-0119-viper": {
       "name": "バイパー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/70_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1613813217821884416/pu/img/oJW_-FmkhYIOgfKU.jpg",
+      "detailUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1615633175027544064/pu/img/z3E1HSMOcArzuF0r.jpg",
       "crop": [
-        0.51,
-        0.15
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "バイパーの500×901縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "fit": "contain",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式Xのニケ紹介・モーション紹介動画の縦横サムネイルを目視照合。縦 https://x.com/NIKKE_japan/status/1615287940292263936 横 https://x.com/NIKKE_japan/status/1615635338772512774"
     },
     "2023-0112-sin": {
       "name": "シン",
@@ -7517,14 +7518,16 @@
     },
     "2023-0208-soda": {
       "name": "ソーダ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/75_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1621450324686016512/pu/img/dzb71ga-i-qjOMZi.jpg",
+      "detailUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1622880515585105921/pu/img/EpHWKCkHBul_ZlQV.jpg",
       "crop": [
-        0.42,
-        0.15
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ソーダの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "fit": "contain",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式Xのニケ紹介・モーション紹介動画の縦横サムネイルを目視照合。縦 https://x.com/NIKKE_japan/status/1622520476160638983 横 https://x.com/NIKKE_japan/status/1622883220030369792"
     },
     "2024-0321-seed-16": {
       "name": "エミリア",
