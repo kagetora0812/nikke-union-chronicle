@@ -3973,7 +3973,7 @@
     },
     "2026-0903-supplement-7": {
       "name": "ドレイク：グレイトヴィラン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/135/145037-135-ce1691fe37974b26bc6adf995060994d-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-aug-sep/2026-0903-supplement-7.jpg",
       "crop": [
         0.35,
         0.31
@@ -3981,7 +3981,11 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/drake-great-villain-detail.webp",
-      "note": " ユーザー提供の日本語公式横長告知を原本保存。"
+      "note": " ユーザー提供の日本語公式横長告知を原本保存。",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2026-0917-seed-35": {
       "name": "COIN RUSH SHOWDOWN",
@@ -8976,25 +8980,33 @@
     },
     "2026-0814-coop-boss": {
       "name": "ゲートキーパー I",
-      "url": "https://pbs.twimg.com/amplify_video_thumb/2087853190587015168/img/TwBENdqfG8w889d-.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-aug-sep/2026-0814-coop-boss.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式X（2026年8月14日）の協同作戦告知動画サムネイル。日付・ボス名・画像本体を目視確認。"
+      "note": "公式X（2026年8月14日）の協同作戦告知動画サムネイル。日付・ボス名・画像本体を目視確認。",
+      "dimensions": [
+        1200,
+        675
+      ]
     },
     "2026-0828-coop-boss": {
       "name": "ゲートキーパー III",
-      "url": "https://pbs.twimg.com/amplify_video_thumb/2093164533796028416/img/SpheOH12APRZMYA7.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-aug-sep/2026-0828-coop-boss.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式X（2026年8月28日）の協同作戦告知動画サムネイル。日付・ボス名・画像本体を目視確認。"
+      "note": "公式X（2026年8月28日）の協同作戦告知動画サムネイル。日付・ボス名・画像本体を目視確認。",
+      "dimensions": [
+        1200,
+        675
+      ]
     },
     "2026-1029-audit-011": {
       "name": "ジオラマロビー追加",
@@ -9153,14 +9165,18 @@
     },
     "2026-0820-solo-40": {
       "name": "ソロレイド シーズン40",
-      "url": "https://mega-nikke.com/wp-content/uploads/2026/08/1000036686.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-aug-sep/2026-0820-solo-40.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第40シーズン、ラグジュリアス・スパイダー、2026年8月20日～27日。公式X告知と日本語公式ボス紹介ポスターの転載を照合し、1920×1080の画像本体を目視確認。"
+      "note": "第40シーズン、ラグジュリアス・スパイダー、2026年8月20日～27日。公式X告知と日本語公式ボス紹介ポスターの転載を照合し、1920×1080の画像本体を目視確認。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0716-solo-supp": {
       "name": "第39回 ソロレイド",
@@ -9175,7 +9191,7 @@
     },
     "2026-0924-solo-41": {
       "name": "ソロレイド シーズン41",
-      "url": "https://pbs.twimg.com/media/HSe7reZaAAEoQSp?format=jpg&name=orig",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-aug-sep/2026-0924-solo-41.jpg",
       "crop": [
         0.5,
         0.5
@@ -9183,7 +9199,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 2026年9月24日開催の第41シーズン、リバーレリオ・ボディ。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1015-solo-supp": {
       "name": "第42回 ソロレイド",
@@ -9344,36 +9364,48 @@
     },
     "2026-0925-coop-boss": {
       "name": "ランドイーター",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/83976aeb-0ece-4d34-bb81-f87a1af92ec0.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-aug-sep/2026-0925-coop-boss.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（ランドイーター、9/25〜9/27）の画像。日本語・ボス名・開催期間を目視照合。"
+      "note": "日本語公式BlablaLink告知（ランドイーター、9/25〜9/27）の画像。日本語・ボス名・開催期間を目視照合。",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0911-coop-boss": {
       "name": "ストームブリンガー",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/87c428be-1a91-48ca-be33-c0be50927e94.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-aug-sep/2026-0911-coop-boss.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（ストームブリンガー、9/11〜9/13）の画像。日本語・ボス名・開催期間を目視照合。"
+      "note": "日本語公式BlablaLink告知（ストームブリンガー、9/11〜9/13）の画像。日本語・ボス名・開催期間を目視照合。",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0821-coop-boss": {
       "name": "ゲートキーパー II",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/65e7f783-b4bf-4899-98d6-a6cda51203cc.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-aug-sep/2026-0821-coop-boss.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（ゲートキーパーⅡ、8/21〜8/23）の画像。日本語・ボス名・開催期間を拡大表示で目視照合。"
+      "note": "日本語公式BlablaLink告知（ゲートキーパーⅡ、8/21〜8/23）の画像。日本語・ボス名・開催期間を拡大表示で目視照合。",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0731-coop-boss": {
       "name": "アルトアイゼン",
@@ -10258,7 +10290,7 @@
     },
     "20260917-rerun-imageaudit-17": {
       "name": "ルピー：ウィンターショッパー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-3b992a6e1e70646461ca27529545a0ed-560x995.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-aug-sep/20260917-rerun-imageaudit-17.jpg",
       "crop": [
         0.6,
         0.21
@@ -10266,7 +10298,11 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。既存縦長を維持。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/rupee-winter-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/rupee-winter-detail.webp",
+      "dimensions": [
+        560,
+        995
+      ]
     },
     "20260917-rerun-imageaudit-18": {
       "name": "エヌ：ミラクルフェアリー",
@@ -10321,7 +10357,7 @@
     },
     "20260917-rerun-imageaudit-21": {
       "name": "メイデン：アイスローズ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-cecdade42ca72ebb361f8d6d2dc093ef-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-aug-sep/20260917-rerun-imageaudit-21.jpg",
       "crop": [
         0.54,
         0.29
@@ -10329,11 +10365,15 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。既存縦長を維持。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maiden-ice-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maiden-ice-detail.webp",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "20260917-rerun-imageaudit-22": {
       "name": "ギロチン：ウィンタースレイヤー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-ce1200f2f56998cccafbe015125f32bc-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-aug-sep/20260917-rerun-imageaudit-22.jpg",
       "crop": [
         0.52,
         0.29
@@ -10341,7 +10381,11 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。既存縦長を維持。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guillotine-winter-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guillotine-winter-detail.webp",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "20260820-new_costume-imageaudit-5": {
       "name": "天城雪子：ウィンターレディルームウェア（Ver. NIKKE Collabo）",
