@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-11",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供の告知画像や衣装画像の一部はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。 2026年追加項目の公式プレス素材5件、復刻衣装の既存素材1件を登録。 2025年1〜9月の127件について公式告知・公式配布素材・同一画像の共用を確認してサイト内保存。 2025年のユーザー提供画像で9件を追加・差し替え（キャンペーンクイック戦闘は共通告知の代用、ロストセクターEX-11・EX-12は動画切り出し）。 2025年の専用画像未取得システム追加2件には共通お知らせ画像を暫定使用。 2025年の追加ユーザー提供画像34枚を照合し、ニケ・衣装の縦カード画像と横拡大画像を補完。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供の告知画像や衣装画像の一部はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。 2026年追加項目の公式プレス素材5件、復刻衣装の既存素材1件を登録。 2025年1〜9月の127件について公式告知・公式配布素材・同一画像の共用を確認してサイト内保存。 2025年のユーザー提供画像で9件を追加・差し替え（キャンペーンクイック戦闘は共通告知の代用、ロストセクターEX-11・EX-12は動画切り出し）。 2025年の専用画像未取得システム追加2件には共通お知らせ画像を暫定使用。 2025年の追加ユーザー提供画像34枚を照合し、ニケ・衣装の縦カード画像と横拡大画像を補完。 保存済み公式プレス素材・公式X画像および同一ニケの新登場告知を追加照合し、13件の横画像を補完。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -408,13 +408,18 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-7a3030f18610670c3020cc1b9543e104-1920x1080.jpg",
+      "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。 取得済みの日本語公式告知の横画像を拡大用に追加。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-costume-window-0424-5.webp",
       "fit": "contain",
       "dimensions": [
         415,
         739
-      ]
+      ],
+      "detailDimensions": [
+        1600,
+        900
+      ],
+      "detailSource": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-7a3030f18610670c3020cc1b9543e104-1920x1080.jpg"
     },
     "2025-costume-window-0424-6": {
       "name": "シンデレラ：ビューティフル・ミー",
@@ -425,13 +430,18 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-849245fbc7b82253e96c5d5d72ac23be-1920x1080.jpg",
+      "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。 取得済みの日本語公式告知の横画像を拡大用に追加。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-costume-window-0424-6.webp",
       "fit": "contain",
       "dimensions": [
         675,
         1200
-      ]
+      ],
+      "detailDimensions": [
+        1600,
+        900
+      ],
+      "detailSource": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-849245fbc7b82253e96c5d5d72ac23be-1920x1080.jpg"
     },
     "2025-costume-window-0424-4": {
       "name": "ミハラ：ボンディングチェーン：ペインイーター",
@@ -3185,7 +3195,12 @@
         1350
       ],
       "fit": "contain",
-      "note": "同一イベント・キャラクター・衣装であることを実際の画像で確認し、保存済み素材の主画像を共用。初登場・復刻の開催回固有の告知は混用しない。"
+      "note": "同一イベント・キャラクター・衣装であることを実際の画像で確認し、保存済み素材の主画像を共用。初登場・復刻の開催回固有の告知は混用しない。 保存済みの同一ニケの新登場募集告知を目視照合して拡大用に共用。初出日・復刻分類は維持。",
+      "detailUrl": "./assets/anniversary-2026/1203-seed-48-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1203-seed-48": {
       "name": "ディーゼル：ウィンタースイーツ",
@@ -3222,7 +3237,12 @@
         1350
       ],
       "fit": "contain",
-      "note": "同一イベント・キャラクター・衣装であることを実際の画像で確認し、保存済み素材の主画像を共用。初登場・復刻の開催回固有の告知は混用しない。"
+      "note": "同一イベント・キャラクター・衣装であることを実際の画像で確認し、保存済み素材の主画像を共用。初登場・復刻の開催回固有の告知は混用しない。 保存済みの同一ニケの新登場募集告知を目視照合して拡大用に共用。初出日・復刻分類は維持。",
+      "detailUrl": "./assets/anniversary-2026/1203-seed-49-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1203-seed-49": {
       "name": "ブリッド：サイレントトラック",
@@ -3326,7 +3346,13 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 取得済みの日本語公式告知の横画像を拡大用に追加。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0924-audit-040.webp",
+      "detailDimensions": [
+        1600,
+        900
+      ],
+      "detailSource": "https://prcdn.freetls.fastly.net/release_image/145037/78/145037-78-c07094cf09cb8a41c6cdc338286412b8-1920x1080.jpg"
     },
     "2025-1002-audit-041": {
       "name": "ジル・バレンタイン",
@@ -3342,7 +3368,13 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の画像を取得し、画像内容を照合してサイト内へ原本保存。"
+      "note": "登録済み参照元の画像を取得し、画像内容を照合してサイト内へ原本保存。 取得済みの日本語公式告知の横画像を拡大用に追加。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-1002-audit-041.webp",
+      "detailDimensions": [
+        1600,
+        900
+      ],
+      "detailSource": "https://prcdn.freetls.fastly.net/release_image/145037/78/145037-78-9850a7ea54c14ce566bb6c07eaeb1740-1920x1080.jpg"
     },
     "2025-0924-audit-042": {
       "name": "クレア・レッドフィールド",
@@ -3358,7 +3390,13 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 取得済みの日本語公式告知の横画像を拡大用に追加。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0924-audit-042.webp",
+      "detailDimensions": [
+        1600,
+        900
+      ],
+      "detailSource": "https://prcdn.freetls.fastly.net/release_image/145037/78/145037-78-a00a78f6d13e6eb22dacd5ee95ffd771-1920x1080.jpg"
     },
     "2023-0921-archive-2": {
       "name": "OVER ZONE（アーカイブ追加）",
@@ -5632,18 +5670,23 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。 取得済みの日本語公式告知の横画像を拡大用に追加。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/dorothy-serendipity-detail.webp",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0717-supplement-3.webp",
       "dimensions": [
         1080,
         1920
-      ]
+      ],
+      "detailDimensions": [
+        1600,
+        900
+      ],
+      "detailSource": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-bf23a9edb4b6499e070bb98e0d383d14-1920x1080.jpg"
     },
     "2025-0724-supplement-4": {
       "name": "エレグ：ブーム・アンド・ショック",
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/elegg-boom-shock-portrait.webp",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/elegg-boom-shock-detail.webp",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0724-supplement-4.webp",
       "crop": [
         0.5,
         0.5
@@ -5651,11 +5694,16 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の縦長・横長告知素材を原本保存。初出・復刻共通。",
+      "note": "ユーザー提供の縦長・横長告知素材を原本保存。初出・復刻共通。 取得済みの日本語公式告知の横画像を拡大用に追加。",
       "dimensions": [
         1080,
         1920
-      ]
+      ],
+      "detailDimensions": [
+        1600,
+        900
+      ],
+      "detailSource": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-945394ec33fb4d5c86b864749e08c8c2-1920x1080.jpg"
     },
     "2025-costume-window-0717-20": {
       "name": "ラピ：レッドフード：レッドフレーバー",
@@ -5683,13 +5731,18 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
+      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。 取得済みの日本語公式告知の横画像を拡大用に追加。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tove-sunblaze-detail.webp",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-costume-window-0717-21.webp",
       "dimensions": [
         675,
         1200
-      ]
+      ],
+      "detailDimensions": [
+        1600,
+        900
+      ],
+      "detailSource": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-63ece3b844d164d06160fdf261e882e3-1920x1080.jpg"
     },
     "2025-0703-seed-39": {
       "name": "ソラ",
@@ -8755,13 +8808,19 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式衣装紹介動画のサムネイル中央に掲載された縦長ポスターを切り出し。高解像度の独立告知画像は未取得。",
+      "note": "公式衣装紹介動画のサムネイル中央に掲載された縦長ポスターを切り出し。高解像度の独立告知画像は未取得。 同一コラボの日本語公式X衣装合同告知を拡大用に共用。",
       "dimensions": [
         405,
         720
       ],
       "fit": "contain",
-      "source": "https://www.youtube.com/watch?v=l_XzzQ7ol5E"
+      "source": "https://www.youtube.com/watch?v=l_XzzQ7ol5E",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/nier-costumes.webp",
+      "detailDimensions": [
+        1600,
+        900
+      ],
+      "detailSource": "https://pbs.twimg.com/media/Gu0Mc2gWIAAaRI5.jpg?name=orig"
     },
     "2025-costume-window-0703-18": {
       "name": "A2：ヨルハ非公式水域活動服・試作",
@@ -8772,13 +8831,19 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式衣装紹介動画のサムネイル中央に掲載された縦長ポスターを切り出し。高解像度の独立告知画像は未取得。",
+      "note": "公式衣装紹介動画のサムネイル中央に掲載された縦長ポスターを切り出し。高解像度の独立告知画像は未取得。 同一コラボの日本語公式X衣装合同告知を拡大用に共用。",
       "dimensions": [
         405,
         720
       ],
       "fit": "contain",
-      "source": "https://www.youtube.com/watch?v=ll6MVpve2xM"
+      "source": "https://www.youtube.com/watch?v=ll6MVpve2xM",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/nier-costumes.webp",
+      "detailDimensions": [
+        1600,
+        900
+      ],
+      "detailSource": "https://pbs.twimg.com/media/Gu0Mc2gWIAAaRI5.jpg?name=orig"
     },
     "2025-costume-window-0717-22": {
       "name": "ジュリア：サマーロマンス",
@@ -8839,13 +8904,19 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式衣装紹介動画のサムネイル中央に掲載された縦長ポスターを切り出し。高解像度の独立告知画像は未取得。",
+      "note": "公式衣装紹介動画のサムネイル中央に掲載された縦長ポスターを切り出し。高解像度の独立告知画像は未取得。 取得済みの日本語公式告知の横画像を拡大用に追加。",
       "dimensions": [
         405,
         720
       ],
       "fit": "contain",
-      "source": "https://www.youtube.com/watch?v=YTe1rbkIE6s"
+      "source": "https://www.youtube.com/watch?v=YTe1rbkIE6s",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0924-audit-043.webp",
+      "detailDimensions": [
+        1600,
+        900
+      ],
+      "detailSource": "https://pbs.twimg.com/media/G1ICjDWaQAMFMqO.jpg?name=orig"
     },
     "2025-0924-audit-044": {
       "name": "エイダ：DRESS",
