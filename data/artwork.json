@@ -4926,24 +4926,19 @@
     },
     "2025-1002-audit-047": {
       "name": "ジル：CLASSIC",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1002-audit-047.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1002-audit-047.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "user_supplied_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供画像を名称・衣装・内容で目視照合し、原本をサイト内に保存。",
+      "note": "既存の横長公式CLASSIC衣装告知をユーザー提供画像と目視照合。誤った縦長画像の参照を撤去し、横画像のみ使用。",
       "dimensions": [
-        1080,
-        1920
-      ],
-      "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1002-audit-047.jpg",
-      "detailDimensions": [
         1920,
         1080
-      ]
+      ],
+      "fit": "contain"
     },
     "2024-0530-supplement-4": {
       "name": "LET'S PLAY SODA!",
