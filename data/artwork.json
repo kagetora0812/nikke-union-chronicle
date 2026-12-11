@@ -7313,10 +7313,10 @@
     },
     "2026-costume-window-0319-4": {
       "name": "バイパー：パンキーストリート",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch18/2026-costume-window-0319-4.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch18/viper-punky-street-portrait.webp",
       "dimensions": [
-        1200,
-        675
+        1080,
+        1920
       ],
       "crop": [
         0.5,
@@ -7325,7 +7325,12 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の公式告知画像を照合し原本保存。"
+      "note": "ユーザー提供の公式縦長衣装告知を年表用、横長コラボ告知を詳細用に保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch18/2026-costume-window-0319-4.webp",
+      "detailDimensions": [
+        1200,
+        675
+      ]
     },
     "2026-costume-window-0319-5": {
       "name": "ソラ：スプリングフライト",
