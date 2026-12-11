@@ -550,19 +550,24 @@
     },
     "2026-1029-seed-38": {
       "name": "マリアン：クイーン",
-      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/11/020318-99c08aaa/02.jpg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=5141a077af1475472d5592a24ce9d2b2b6d051317d0f524219f622d6e1a6915f&w=600",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/marian-queen.jpg",
       "crop": [
-        0.55,
-        0.24
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "rights_not_confirmed",
-      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
       "detailUrl": "./assets/anniversary-2026/1029-seed-38-detail.webp",
       "detailDimensions": [
         1920,
         1080
-      ]
+      ],
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain"
     },
     "2026-1105-seed-40": {
       "name": "紅蓮：神殺",
@@ -4703,14 +4708,24 @@
     },
     "2023-1102-audit-005": {
       "name": "ハラン：バンケット・ウィッチ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_44.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/harran-banquet-witch.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/harran-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-1207-seed-51": {
       "name": "エヌ：ミラクルフェアリー",
@@ -6086,14 +6101,19 @@
     },
     "2024-costume-window-0725-10": {
       "name": "ナガ：エレガンスデート",
-      "url": "https://img.game8.jp/10285243/e032e7a96d26bff77f33950c73f18610.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/naga-elegance-date.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-0330-novel-penguin-holmes": {
       "name": "ノベル：ペンギンホームズ",
@@ -6108,14 +6128,19 @@
     },
     "2023-costume-window-0921-17": {
       "name": "ノベル：ディテクティブナース",
-      "url": "https://img.game8.jp/8824533/9bd53e00a28e17fa37a2787c97eec64b.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/novel-detective-nurse.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-costume-window-0427-2": {
       "name": "バイパー：トキシックラビット",
@@ -6981,14 +7006,19 @@
     },
     "2025-costume-window-0529-9": {
       "name": "モラン：オフ・デューティー・クイーン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_109.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/moran-off-duty-queen.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2025-costume-window-0612-16": {
       "name": "センチ：オーシャンリペア",
@@ -8541,14 +8571,19 @@
     },
     "2026-1009-union-45": {
       "name": "第45回 ユニオンレイド",
-      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/10/130612-1f0bfeef/09.jpeg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=385dd648643c864c8d99340c01e4938bd1f827ece2e4546d3837b286831d5806&w=600",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/union-45.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "Level Infinite日本語版LITTLE WITCH TRICK公式プレスリリースのユニオンレイド敵リスト。10月9日開始、ドリアン・フィンガーズ・クリスタルチャンバー・リビルドバルカンR・クラーケンを目視照合。二次制作サムネイルから公式告知に変更。"
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        1920,
+        2560
+      ],
+      "fit": "contain"
     },
     "2026-1204-seed-56": {
       "name": "第47回 ユニオンレイド",
@@ -11025,14 +11060,19 @@
     },
     "20261008-coverage-audit-15": {
       "name": "ノベル：ディテクティブナース",
-      "url": "https://img.game8.jp/8824533/9bd53e00a28e17fa37a2787c97eec64b.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/novel-detective-nurse.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一衣装・イベントの既存素材を再利用。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "20261008-coverage-audit-16": {
       "name": "ABSOLUTE（アーカイブ追加）",
@@ -11068,25 +11108,40 @@
     },
     "20261029-coverage-audit-19": {
       "name": "ハラン：バンケット・ウィッチ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_44.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/harran-banquet-witch.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一衣装・イベントの既存素材を再利用。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/harran-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "20261029-coverage-audit-21": {
       "name": "ナガ：エレガンスデート",
-      "url": "https://img.game8.jp/10285243/e032e7a96d26bff77f33950c73f18610.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/naga-elegance-date.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一衣装・イベントの既存素材を再利用。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "20261029-coverage-audit-22": {
       "name": "D：キラーワイフ：シークレットパーティークリーナー",
@@ -11107,14 +11162,19 @@
     },
     "20261029-coverage-audit-23": {
       "name": "モラン：オフ・デューティー・クイーン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_109.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/moran-off-duty-queen.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一衣装・イベントの既存素材を再利用。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "20261029-coverage-audit-24": {
       "name": "ARK GUARDIAN（アーカイブ追加）",
@@ -11185,15 +11245,24 @@
     },
     "20261008-coverage-audit-14": {
       "name": "シンデレラ：グラスカーテシー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/141/145037-141-aa23d6816fd7aad37c3b9d07cf7d6bcd-1920x1080.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/cinderella-glass-curtsy.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "fit": "contain",
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "公式日本語プレス掲載素材。横長暫定、縦長未取得。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        405,
+        720
+      ],
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/most-beautiful-maid.jpg",
+      "detailDimensions": [
+        4096,
+        2314
+      ]
     },
     "20261029-coverage-audit-20": {
       "name": "リトルマーメイド：ビューティフル・バブル",
@@ -11211,6 +11280,38 @@
         675,
         1200
       ]
+    },
+    "20261008-coverage-audit-17": {
+      "name": "MOST BEAUTIFUL MAID",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/most-beautiful-maid.jpg",
+      "dimensions": [
+        4096,
+        2314
+      ],
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。"
+    },
+    "20261008-coverage-audit-13": {
+      "name": "レーベル：オカルティスト",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/label-occultist.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。"
     }
   }
 }
