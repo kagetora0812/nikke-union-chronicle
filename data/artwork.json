@@ -7281,14 +7281,19 @@
     },
     "2026-costume-window-0129-1": {
       "name": "ベルベット：センシュアルラビット",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_146.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch18/2026-costume-window-0129-1.webp",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知画像を照合し原本保存。"
     },
     "2026-costume-window-0319-3": {
       "name": "ベスティーTU：ピュアビギナー",
@@ -7308,14 +7313,19 @@
     },
     "2026-costume-window-0319-4": {
       "name": "バイパー：パンキーストリート",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_153.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch18/2026-costume-window-0319-4.webp",
+      "dimensions": [
+        1200,
+        675
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知画像を照合し原本保存。"
     },
     "2026-costume-window-0319-5": {
       "name": "ソラ：スプリングフライト",
@@ -9706,14 +9716,19 @@
     },
     "2026-0102-coop-supp": {
       "name": "トーカティブ",
-      "url": "https://img.gamewith.jp/img/3fc53ca84b1081aa5686af906a45be54.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch18/2026-0102-coop-supp.webp",
+      "dimensions": [
+        1920,
+        1080
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "日本語公式協同作戦告知画像を目視確認。トーカティブ、1/2〜1/4。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式告知画像を照合し原本保存。"
     },
     "2023-0511-seed-10": {
       "name": "第1回 ソロレイド",

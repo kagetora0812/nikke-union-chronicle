@@ -1196,7 +1196,7 @@
     },
     {
       "id": "2026-costume-window-0319-4",
-      "date": "2026-03-19",
+      "date": "2026-03-26",
       "datePrecision": "exact",
       "name": "バイパー：パンキーストリート",
       "category": "NIKKE",
@@ -1207,11 +1207,10 @@
         "audit26_mar19"
       ],
       "verification": "date_supported",
-      "startAt": null,
-      "endAt": null,
+      "startAt": "2026-03-26T05:00:00+09:00",
+      "endAt": "2026-04-16T04:59:00+09:00",
       "assetStatus": "pending",
-      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
-      "startRule": "after_maintenance",
+      "notes": "3月19日アップデート告知と3月26日コラボ衣装実装告知を照合。",
       "endKind": "event_pass"
     },
     {
