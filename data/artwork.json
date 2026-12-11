@@ -47,7 +47,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/alice-sweet-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/alice-sweet-detail.webp",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2023-1102-seed-42": {
       "name": "RED ASH",
@@ -93,7 +97,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知素材を原本保存。"
+      "note": "ユーザー提供の告知素材を原本保存。",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2024-0425-seed-25": {
       "name": "LAST KINGDOM",
@@ -213,7 +221,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-42e5aaeaa96a5fedf26bd79a05b267b1-1920x1080.jpg",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2024-costume-window-1031-24": {
       "name": "D：キラーワイフ：シークレットパーティークリーナー",
@@ -226,7 +238,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-a9950777fcbafa128adcba8ca53d2631-1920x1080.jpg",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2025-0424-seed-24": {
       "name": "UNBREAKABLE SPHERE",
@@ -297,7 +313,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-7a3030f18610670c3020cc1b9543e104-1920x1080.jpg",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        415,
+        739
+      ]
     },
     "2025-costume-window-0424-6": {
       "name": "シンデレラ：ビューティフル・ミー",
@@ -310,7 +330,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-849245fbc7b82253e96c5d5d72ac23be-1920x1080.jpg",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2025-costume-window-0424-4": {
       "name": "ミハラ：ボンディングチェーン：ペインイーター",
@@ -405,7 +429,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-1c60c373a965aea8dde8bcae1ddfd3f4-1920x1080.jpg",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2025-1030-audit-014": {
       "name": "リトルマーメイド：ビューティフルバブル",
@@ -418,7 +446,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-f2fd3839c95a1598a9020b52c47b8eae-1920x1080.jpg",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2026-0423-seed-17": {
       "name": "STAR ANIS",
@@ -1952,7 +1984,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/anis-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/anis-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2024-0725-seed-46": {
       "name": "アニス：スパークリングサマー",
@@ -1965,7 +2001,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/anis-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/anis-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2025-0904-audit-036": {
       "name": "アニス：スパークリングサマー",
@@ -1978,7 +2018,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/anis-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/anis-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260611-rerun-roster-audit-5": {
       "name": "アニス：スパークリングサマー",
@@ -1991,7 +2035,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/anis-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/anis-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2023-0810-seed-27": {
       "name": "ヘルム：アクアマリン",
@@ -2004,7 +2052,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/helm-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/helm-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2024-0725-seed-47": {
       "name": "ヘルム：アクアマリン",
@@ -2017,7 +2069,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/helm-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/helm-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2025-0904-audit-037": {
       "name": "ヘルム：アクアマリン",
@@ -2030,7 +2086,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/helm-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/helm-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260611-rerun-roster-audit-6": {
       "name": "ヘルム：アクアマリン",
@@ -2043,7 +2103,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/helm-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/helm-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2023-0803-seed-26": {
       "name": "アンカー",
@@ -2227,7 +2291,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2024-1205-seed-75": {
       "name": "ルドミラ：ウィンターオーナー",
@@ -2240,7 +2308,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2023-1214-seed-52": {
       "name": "ミカ：スノーバディ",
@@ -2253,7 +2325,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2024-1212-seed-77": {
       "name": "ミカ：スノーバディ",
@@ -2266,7 +2342,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2025-0130-seed-5": {
       "name": "ROMANTIC VALENTINE",
@@ -2584,7 +2664,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/alice-sweet-detail.webp",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2025-0904-audit-034": {
       "name": "ルピー：ウィンターショッパー",
@@ -2664,7 +2748,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知素材を原本保存。"
+      "note": "ユーザー提供の告知素材を原本保存。",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2023-0601-seed-14": {
       "name": "Queen's Order",
@@ -3256,7 +3344,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。電撃オンライン掲載の通常衣装。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        720,
+        1280
+      ]
     },
     "2024-costume-window-1003-22": {
       "name": "トーブ：アイラブベースボール",
@@ -3268,7 +3360,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2025-0904-seed-46": {
       "name": "COINS IN RUSH",
@@ -3699,7 +3795,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-00c61ada9ac693c19fc61ae121c6f98d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260702-new_costume-costumeaudit-8": {
       "name": "ティア：シー・リジー",
@@ -3712,7 +3812,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-39f7e64e794c51a1961c07cddf80e753-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2025-0410-seed-21": {
       "name": "TRUE FLAVOR",
@@ -3818,7 +3922,11 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語公式横長開催告知をメイン画像に採用。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0903-supplement-7": {
       "name": "ドレイク：グレイトヴィラン",
@@ -3842,7 +3950,11 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語公式横長開催告知をメイン画像に採用。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        1950,
+        1096
+      ]
     },
     "2026-0917-supplement-8": {
       "name": "ギルティ：マイティバニー",
@@ -3855,7 +3967,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を原本保存。指定の縦長に差し替え。横長維持。"
+      "note": "ユーザー提供の告知画像を原本保存。指定の縦長に差し替え。横長維持。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-0924-supplement-9": {
       "name": "シン：スウィフトバニー",
@@ -3868,7 +3984,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を原本保存。指定の縦長に差し替え。横長維持。"
+      "note": "ユーザー提供の告知画像を原本保存。指定の縦長に差し替え。横長維持。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-0115-seed-2": {
       "name": "SIN EDITOR",
@@ -4019,7 +4139,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/dorothy-serendipity-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/dorothy-serendipity-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2025-0724-supplement-4": {
       "name": "エレグ：ブーム・アンド・ショック",
@@ -4032,7 +4156,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の縦長・横長告知素材を原本保存。初出・復刻共通。"
+      "note": "ユーザー提供の縦長・横長告知素材を原本保存。初出・復刻共通。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2025-costume-window-0717-20": {
       "name": "ラピ：レッドフード：レッドフレーバー",
@@ -4056,7 +4184,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tove-sunblaze-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tove-sunblaze-detail.webp",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2025-0703-seed-39": {
       "name": "ソラ",
@@ -4166,7 +4298,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tove-sunblaze-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tove-sunblaze-detail.webp",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20260702-rerun-roster-audit-11": {
       "name": "ドロシー：セレンディピティ",
@@ -4179,7 +4315,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/dorothy-serendipity-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/dorothy-serendipity-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260709-rerun-roster-audit-12": {
       "name": "エレグ：ブーム・アンド・ショック",
@@ -4192,7 +4332,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の縦長・横長告知素材を原本保存。初出・復刻共通。"
+      "note": "ユーザー提供の縦長・横長告知素材を原本保存。初出・復刻共通。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20250220-rerun-dec04-8": {
       "name": "葛城ミサト",
@@ -4268,7 +4412,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。日本語の開催告知。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        1000,
+        563
+      ]
     },
     "2022-1104-launch": {
       "name": "サービス開始",
@@ -4336,7 +4484,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2022-1215-anne-miracle-fairy": {
       "name": "エヌ：ミラクルフェアリー",
@@ -4349,7 +4501,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2025-0904-audit-035": {
       "name": "エヌ：ミラクルフェアリー",
@@ -4362,7 +4518,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2023-0215-pc-release": {
       "name": "PC版リリース",
@@ -5420,7 +5580,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。通常衣装の縦長に更新。",
       "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/ab0bf08ac37502f69bfd627c319acfe11.jpg?x=767",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-0820-supplement-6": {
       "name": "天城雪子",
@@ -5433,7 +5597,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。通常衣装の縦長に更新。",
       "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/a1ecd5bfed9254befceff0107829d7487.jpg?x=767",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-0813-supplement-5": {
       "name": "アイギス",
@@ -5446,7 +5614,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。通常衣装の縦長に更新。",
       "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/a20d8e0b578859ef95f75e37a1b3b6e84.jpg?x=767",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2022-1104-audit-001": {
       "name": "ラピ：ホワイトプロミス",
@@ -5696,7 +5868,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。単独横長未収集。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2022-1208-brid-costume": {
       "name": "ブリッド：クラシックワーカー",
@@ -5814,7 +5990,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        720,
+        1280
+      ]
     },
     "20250717-costume_rerun-gapaudit-10": {
       "name": "ペッパー：オーシャンビタミン",
@@ -5827,7 +6007,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "2025年の水着コスチューム4種復刻告知を拡大用に登録。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/summer-costumes-2025-rerun-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/summer-costumes-2025-rerun-detail.webp",
+      "dimensions": [
+        720,
+        1280
+      ]
     },
     "20260702-costume_rerun-costumeaudit-1": {
       "name": "ペッパー：オーシャンビタミン",
@@ -5839,7 +6023,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        720,
+        1280
+      ]
     },
     "2024-1205-audit-012": {
       "name": "ベスティー：アークメイジ",
@@ -5929,7 +6117,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。公式縦長に差替、横長未収集。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2025-0130-audit-001": {
       "name": "シン：バックストリートドリーム",
@@ -6170,7 +6362,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        720,
+        1280
+      ]
     },
     "20250717-costume_rerun-gapaudit-13": {
       "name": "ヤン：サンライズマーケット",
@@ -6183,7 +6379,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "2025年の水着コスチューム4種復刻告知を拡大用に登録。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/summer-costumes-2025-rerun-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/summer-costumes-2025-rerun-detail.webp",
+      "dimensions": [
+        720,
+        1280
+      ]
     },
     "20260702-costume_rerun-costumeaudit-2": {
       "name": "ヤン：サンライズマーケット",
@@ -6195,7 +6395,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        720,
+        1280
+      ]
     },
     "2022-1208-maiden-costume": {
       "name": "メイデン：シークレットナース",
@@ -6307,7 +6511,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。単独横長未収集。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2024-0530-audit-006": {
       "name": "フォルクヴァン：モイストラビット",
@@ -6319,7 +6527,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。単独横長未収集。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        720,
+        1280
+      ]
     },
     "2024-0620-audit-007": {
       "name": "メイデン：アンダー・ザ・サン",
@@ -6509,7 +6721,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2025-costume-window-0703-17": {
       "name": "2B：ヨルハ非公式水域活動服・壱",
@@ -6565,7 +6781,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。単独横長未収集。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        644,
+        1133
+      ]
     },
     "2025-0924-audit-043": {
       "name": "D：キラーワイフ：シークレットポリス",
@@ -6711,7 +6931,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2026-1201-seed-45": {
       "name": "デルタ：ニンジャシーフ：アンダーカバーサンタ",
@@ -7405,8 +7629,8 @@
       "usage": "rights_not_confirmed",
       "note": "日本語版12月3日アップデート告知から対象の欄を原寸抽出。見出しと開催期間を保持。",
       "dimensions": [
-        532,
-        144
+        1920,
+        1080
       ]
     },
     "2026-1218-seed-61": {
@@ -7680,7 +7904,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年10月9日開催告知のソロレイド第30シーズンボス情報（ユーザー提供の公式日本語版、969×545）。冷徹な審判者と告知時の開催期間10/9 12:00〜10/16 04:59を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2025年10月9日開催告知のソロレイド第30シーズンボス情報（ユーザー提供の公式日本語版、969×545）。冷徹な審判者と告知時の開催期間10/9 12:00〜10/16 04:59を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        969,
+        545
+      ]
     },
     "2025-1113-solo-supp": {
       "name": "第31回 ソロレイド",
@@ -7703,7 +7931,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "2023年1月27日開催の第1回ユニオンレイド。ユーザー提供の公式日本語版ガイド2枚（01・02：529×955、03・04：428×954）を順番に並べて1開催分として表示。参加方法・遊び方・戦闘方法・コツを目視確認。原画像をサイト内に保存。公式投稿URL未確認。",
-      "secondaryUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/union-raid-20230127-02.jpg"
+      "secondaryUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/union-raid-20230127-02.jpg",
+      "dimensions": [
+        529,
+        955
+      ],
+      "secondaryDimensions": [
+        428,
+        954
+      ]
     },
     "2023-0224-union-02": {
       "name": "第2回 ユニオンレイド",
@@ -7714,7 +7950,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2023年2月24日開催の第2回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミット・ビッグマウス・ブラックスミス・プレート・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2023年2月24日開催の第2回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミット・ビッグマウス・ブラックスミス・プレート・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "20250321-union-gapaudit-2": {
       "name": "ユニオンレイド",
@@ -7725,7 +7965,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年3月21日開催のユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・プレート・ストームブリンガー・リビルドビッグアームズ・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2025年3月21日開催のユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・プレート・ストームブリンガー・リビルドビッグアームズ・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2025-0425-union-supp": {
       "name": "ユニオンレイド",
@@ -7736,7 +7980,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年4月25日開催の第28回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。デュアルリング・ドクター・マテリアルH・リビルドキューカンバー・トーカティブと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2025年4月25日開催の第28回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。デュアルリング・ドクター・マテリアルH・リビルドキューカンバー・トーカティブと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "20250530-union-dec04-4": {
       "name": "第29回 ユニオンレイド",
@@ -7747,7 +7995,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年5月30日開催の第29回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。ドリアン・ヘビーメタル・ランドイーター・リビルドスプーキー・アルトアイゼンと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2025年5月30日開催の第29回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。ドリアン・ヘビーメタル・ランドイーター・リビルドスプーキー・アルトアイゼンと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "20250711-union-dec04-5": {
       "name": "第30回 ユニオンレイド",
@@ -7769,7 +8021,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年8月8日開催の第31回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・ビッグトルソー・マテリアルH・リビルドスプーキー・トーカティブと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2025年8月8日開催の第31回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・ビッグトルソー・マテリアルH・リビルドスプーキー・トーカティブと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "20250905-union-dec04-7": {
       "name": "ユニオンレイド",
@@ -7780,7 +8036,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年9月5日開催の第32回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミットB・クリスタルアーマー・ニヒリスター・リビルドオベリスク・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2025年9月5日開催の第32回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミットB・クリスタルアーマー・ニヒリスター・リビルドオベリスク・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2025-1003-union-supp": {
       "name": "ユニオンレイド",
@@ -7813,7 +8073,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年12月5日開催の第35回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。デュアルリング・スプレッド・ストームブリンガー・リビルドフィンガーズ・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2025年12月5日開催の第35回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。デュアルリング・スプレッド・ストームブリンガー・リビルドフィンガーズ・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2026-0102-union-supp": {
       "name": "第36回 ユニオンレイド",
@@ -7824,7 +8088,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2026年1月2日開催の第36回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。ドクター・ヘビーメタル・クラーケン・リビルドオベリスク・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2026年1月2日開催の第36回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。ドクター・ヘビーメタル・クラーケン・リビルドオベリスク・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2026-0130-union-supp": {
       "name": "第37回 ユニオンレイド",
@@ -7835,7 +8103,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2026年1月30日開催の第37回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・フィンガーズ・グレイブディガー・リビルドビッグトルソー・ブラックスミスと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2026年1月30日開催の第37回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・フィンガーズ・グレイブディガー・リビルドビッグトルソー・ブラックスミスと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2026-0306-union-supp": {
       "name": "第38回 ユニオンレイド",
@@ -7857,7 +8129,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2026年4月10日開催の第39回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。スプレッド・クリスタルアーマー・クラーケン・リビルドキューカンバー・ストームブリンガーと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2026年4月10日開催の第39回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。スプレッド・クリスタルアーマー・クラーケン・リビルドキューカンバー・ストームブリンガーと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2026-0515-union-supp": {
       "name": "第40回 ユニオンレイド",
@@ -7879,7 +8155,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2026年6月12日開催の第41回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。シニスター・レッドシューズ・レプリカ・ニヒリスター・リビルドビッグトルソー・ウルトラと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2026年6月12日開催の第41回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。シニスター・レッドシューズ・レプリカ・ニヒリスター・リビルドビッグトルソー・ウルトラと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2026-0710-union-supp": {
       "name": "第42回 ユニオンレイド",
@@ -7901,7 +8181,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2026年7月31日開催の第43回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・プレート・トーカティブ・リビルドフィンガーズ・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2026年7月31日開催の第43回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・プレート・トーカティブ・リビルドフィンガーズ・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2026-0904-union-44": {
       "name": "第44回 ユニオンレイド",
@@ -7912,7 +8196,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2026年9月4日開催の第44回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・トゥームストーン・モダニア・リビルドビッグトルソー・アニヒリオと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2026年9月4日開催の第44回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・トゥームストーン・モダニア・リビルドビッグトルソー・アニヒリオと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2026-1009-union-45": {
       "name": "第45回 ユニオンレイド",
@@ -7934,7 +8222,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2026年12月4日開催の第47回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。シニスター・ヘビーメタル・マザーホエール・リビルドスプーキー・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式X投稿ID: 2126225048285659513。"
+      "note": "2026年12月4日開催の第47回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。シニスター・ヘビーメタル・マザーホエール・リビルドスプーキー・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式X投稿ID: 2126225048285659513。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2023-0331-union-03": {
       "name": "第3回 ユニオンレイド",
@@ -8011,7 +8303,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2023年9月29日開催の第9回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。オベリスク・ドリアン・ニヒリスター・リビルドキューカンバー・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2023年9月29日開催の第9回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。オベリスク・ドリアン・ニヒリスター・リビルドキューカンバー・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2023-1025-union-media-audit": {
       "name": "ユニオンレイド",
@@ -8033,7 +8329,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2023年11月24日開催の第11回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・ドリアン・マテリアルH・リビルドビッグトルソー・マザーホエールと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2023年11月24日開催の第11回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・ドリアン・マテリアルH・リビルドビッグトルソー・マザーホエールと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2023-1229-union-supp": {
       "name": "ユニオンレイド",
@@ -8132,7 +8432,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年8月23日開催の第20回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。タイピース・エンジェルリング・ニヒリスター・リビルドビッグトルソー・ウルトラと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2024年8月23日開催の第20回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。タイピース・エンジェルリング・ニヒリスター・リビルドビッグトルソー・ウルトラと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2024-0920-union-patch": {
       "name": "ユニオンレイド",
@@ -8143,7 +8447,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年9月20日開催の第21回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・ビッグトルソー・トーカティブ・リビルドスプーキー・ストームブリンガーと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2024年9月20日開催の第21回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・ビッグトルソー・トーカティブ・リビルドスプーキー・ストームブリンガーと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "20241018-union-gapaudit-2": {
       "name": "ユニオンレイド",
@@ -8154,7 +8462,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年10月18日開催の第22回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミットB・ヘビーメタル・ブラックスミス・リビルドキューカンバー・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2024年10月18日開催の第22回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミットB・ヘビーメタル・ブラックスミス・リビルドキューカンバー・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "20241122-union-dec04-5": {
       "name": "ユニオンレイド",
@@ -8176,7 +8488,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年12月27日開催の第24回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レッドシューズ・ランウェイ・ブラックスミス・リビルドビッグアームズ・アルトアイゼンと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2024年12月27日開催の第24回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レッドシューズ・ランウェイ・ブラックスミス・リビルドビッグアームズ・アルトアイゼンと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2025-0124-union-patch": {
       "name": "ユニオンレイド",
@@ -8187,7 +8503,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年1月24日開催の第25回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・ヘビーメタル・ニヒリスター・リビルドオベリスク・グレイブディガーと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2025年1月24日開催の第25回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・ヘビーメタル・ニヒリスター・リビルドオベリスク・グレイブディガーと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2025-0221-union-supp": {
       "name": "ユニオンレイド",
@@ -8198,7 +8518,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年2月21日開催の第26回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミットB・ドリアン・アルトアイゼン・リビルドフィンガーズ・ハーベスターと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2025年2月21日開催の第26回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミットB・ドリアン・アルトアイゼン・リビルドフィンガーズ・ハーベスターと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2026-1030-union-46": {
       "name": "第46回 ユニオンレイド",
@@ -8209,7 +8533,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2026年10月30日開催の第46回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。オベリスク・クリスタルアーマー・アルトアイゼン・リビルドビッグアームズ・ブラックスミスと開催日を目視確認。画像本体をサイト内に保存。公式X投稿ID: 2113544930333479234。"
+      "note": "2026年10月30日開催の第46回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。オベリスク・クリスタルアーマー・アルトアイゼン・リビルドビッグアームズ・ブラックスミスと開催日を目視確認。画像本体をサイト内に保存。公式X投稿ID: 2113544930333479234。",
+      "dimensions": [
+        904,
+        1205
+      ]
     },
     "2023-0224-coop-gatekeeper": {
       "name": "ゲートキーパー",
@@ -8492,7 +8820,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年12月の公式日本語版今後のアップデート告知画像（ユーザー提供、556×1463）。ユニオンレイドハードモード追加を含む4項目を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+      "note": "2024年12月の公式日本語版今後のアップデート告知画像（ユーザー提供、556×1463）。ユニオンレイドハードモード追加を含む4項目を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。",
+      "dimensions": [
+        556,
+        1463
+      ]
     },
     "2025-1010-coop-supp": {
       "name": "ゲートキーパー III",
@@ -9509,7 +9841,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年12月30日メンテナンス後〜2026年1月20日04:59の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=8833169458298571975&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/fbf02f0f-1002-4213-b326-44e533acd38f.jpeg"
+      "note": "2025年12月30日メンテナンス後〜2026年1月20日04:59の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=8833169458298571975&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/fbf02f0f-1002-4213-b326-44e533acd38f.jpeg",
+      "dimensions": [
+        860,
+        214
+      ]
     },
     "20250905-coop-gapaudit-7": {
       "name": "ストームブリンガー",
@@ -9520,7 +9856,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年9月5日〜7日の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=3473540114248904455&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/58748c2b-5da5-4268-831f-e33f825b2194.jpeg"
+      "note": "2025年9月5日〜7日の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=3473540114248904455&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/58748c2b-5da5-4268-831f-e33f825b2194.jpeg",
+      "dimensions": [
+        921,
+        232
+      ]
     },
     "2025-0103-coop-patch": {
       "name": "アルトアイゼン",
@@ -9531,7 +9871,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年1月3日〜5日の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=1252563949737687594&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/588fd42d-eb3c-47ba-bfa6-a3c152e46e5f.jpeg"
+      "note": "2025年1月3日〜5日の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=1252563949737687594&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/588fd42d-eb3c-47ba-bfa6-a3c152e46e5f.jpeg",
+      "dimensions": [
+        865,
+        204
+      ]
     },
     "20241206-coop-dec04-6": {
       "name": "モダニア",
@@ -9542,7 +9886,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年12月6日〜8日の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=3250889510751437595&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/6d46284d-874e-4373-93b1-869bda46e54b.jpeg"
+      "note": "2024年12月6日〜8日の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=3250889510751437595&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/6d46284d-874e-4373-93b1-869bda46e54b.jpeg",
+      "dimensions": [
+        922,
+        218
+      ]
     },
     "20241220-coop-dec04-7": {
       "name": "トーカティブ",
@@ -9553,7 +9901,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年12月20日〜22日の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=3250889510751437595&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/6d46284d-874e-4373-93b1-869bda46e54b.jpeg"
+      "note": "2024年12月20日〜22日の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=3250889510751437595&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/6d46284d-874e-4373-93b1-869bda46e54b.jpeg",
+      "dimensions": [
+        922,
+        218
+      ]
     },
     "20241122-coop-dec04-4": {
       "name": "ハーベスター",
@@ -9564,7 +9916,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年11月22日〜24日の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=3048080595513937530&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/0a266d3e-63bf-4847-b8c7-a2d344db286b.jpeg"
+      "note": "2024年11月22日〜24日の日本語公式アップデート告知に掲載された該当イベント専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=3048080595513937530&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/0a266d3e-63bf-4847-b8c7-a2d344db286b.jpeg",
+      "dimensions": [
+        834,
+        198
+      ]
     },
     "2025-0131-coop-supp": {
       "name": "ブラックスミス",
@@ -9575,7 +9931,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025年1月31日〜2月2日の日本語公式アップデート告知に掲載された該当協同作戦専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=6127321127849353611&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/d810476a-5ab0-4071-b9fa-091d13e73d07.jpeg"
+      "note": "2025年1月31日〜2月2日の日本語公式アップデート告知に掲載された該当協同作戦専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://www.blablalink.com/post/detail?post_uuid=6127321127849353611&lang=ja 原画像: https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/d810476a-5ab0-4071-b9fa-091d13e73d07.jpeg",
+      "dimensions": [
+        922,
+        218
+      ]
     },
     "2023-1020-coop-media-audit": {
       "name": "アルトアイゼン「P.S.I.D.」",
@@ -9586,7 +9946,11 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2023年10月20日〜22日の日本公式Xの10月19日アップデート告知に掲載された該当協同作戦専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://x.com/NIKKE_japan/status/1714887446662729889 原画像: https://pbs.twimg.com/media/F8yAp34bAAA0Q8v.jpg?name=orig"
+      "note": "2023年10月20日〜22日の日本公式Xの10月19日アップデート告知に掲載された該当協同作戦専用バナー。名称・開催日時を原画像で目視照合し、他イベントを含まない完全なバナー部分のみをそのまま抜粋・保存（単独配布画像ではない）。公式投稿: https://x.com/NIKKE_japan/status/1714887446662729889 原画像: https://pbs.twimg.com/media/F8yAp34bAAA0Q8v.jpg?name=orig",
+      "dimensions": [
+        921,
+        217
+      ]
     },
     "2025-0116-audit-022": {
       "name": "簡単シミュレーション機能",
@@ -9654,7 +10018,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/sugar-killer-rabbit-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/sugar-killer-rabbit-detail.webp",
+      "dimensions": [
+        944,
+        2048
+      ]
     },
     "20260917-costume_rerun-imageaudit-11": {
       "name": "アリス：スイートホーム",
@@ -9667,7 +10035,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/alice-sweet-detail.webp",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20260917-costume_rerun-imageaudit-12": {
       "name": "メアリー：メディカルラビット",
@@ -9679,7 +10051,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20260917-costume_rerun-imageaudit-13": {
       "name": "バイパー：トキシックラビット",
@@ -9691,7 +10067,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20260917-costume_rerun-imageaudit-14": {
       "name": "フォルクヴァン：モイストラビット",
@@ -9703,7 +10083,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        720,
+        1280
+      ]
     },
     "20260917-costume_rerun-imageaudit-15": {
       "name": "エクシア：ハッカーラビット",
@@ -9715,7 +10099,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        644,
+        1133
+      ]
     },
     "20260917-rerun-imageaudit-17": {
       "name": "ルピー：ウィンターショッパー",
@@ -9740,7 +10128,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anne-miracle-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260917-rerun-imageaudit-19": {
       "name": "ルドミラ：ウィンターオーナー",
@@ -9753,7 +10145,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260917-rerun-imageaudit-20": {
       "name": "ミカ：スノーバディ",
@@ -9766,7 +10162,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260917-rerun-imageaudit-21": {
       "name": "メイデン：アイスローズ",
@@ -9804,7 +10204,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://x.com/NIKKE_japan/status/2086648738076909859",
       "note": "ユーザー提供の告知画像を原本保存。横長は衣装2種の集合告知、単独版未収集。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/yukiko-costume-pair-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/yukiko-costume-pair-detail.webp",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20260813-new_costume-imageaudit-1": {
       "name": "新島真：秀尽学園生徒会長",
@@ -9817,7 +10221,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://x.com/NIKKE_japan/status/2086988471080804402",
-      "note": "ユーザー提供の日本語公式告知画像を原本保存。横長のみ。縦長未収集。"
+      "note": "ユーザー提供の日本語公式告知画像を原本保存。横長のみ。縦長未収集。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "20260813-new_costume-imageaudit-2": {
       "name": "新島真：クイーンズパジャマ（Ver. NIKKE Collabo）",
@@ -9831,7 +10239,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://x.com/NIKKE_japan/status/2086633633729913090",
       "note": "ユーザー提供の告知画像を原本保存。横長は衣装2種の集合告知、単独版未収集。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/makoto-costume-pair-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/makoto-costume-pair-detail.webp",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260820-new_costume-imageaudit-4": {
       "name": "天城雪子：天城屋旅館の着物",
@@ -9844,7 +10256,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://x.com/NIKKE_japan/status/2087003571304669299",
-      "note": "ユーザー提供の日本語公式告知画像を原本保存。横長のみ。縦長未収集。"
+      "note": "ユーザー提供の日本語公式告知画像を原本保存。横長のみ。縦長未収集。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "20260813-new_costume-imageaudit-3": {
       "name": "ファントム：セイントシーフ",
@@ -9857,7 +10273,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。縦長は英語版、横長は日本語版。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/phantom-saint-thief-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/phantom-saint-thief-detail.webp",
+      "dimensions": [
+        1021,
+        1820
+      ]
     },
     "20260917-event_minigame-imageaudit-23": {
       "name": "THREE COMPANY RUMBLE",
@@ -9869,7 +10289,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を原本保存。タイトル画面。"
+      "note": "ユーザー提供の告知画像を原本保存。タイトル画面。",
+      "dimensions": [
+        1280,
+        720
+      ]
     },
     "20261001-new_costume-imageaudit-10": {
       "name": "クラスト：トリートシェフ",
@@ -9881,7 +10305,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を原本保存。横長未収集。"
+      "note": "ユーザー提供の告知画像を原本保存。横長未収集。",
+      "dimensions": [
+        405,
+        720
+      ]
     },
     "20260917-new_costume-imageaudit-9": {
       "name": "マナ：ドランクンラビット",
@@ -9893,7 +10321,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を原本保存。横長未収集。"
+      "note": "ユーザー提供の告知画像を原本保存。横長未収集。",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20260901-new_costume-imageaudit-6": {
       "name": "フローラ：フェアリーラビット",
@@ -9905,7 +10337,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を原本保存。横長未収集。"
+      "note": "ユーザー提供の告知画像を原本保存。横長未収集。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260611-new_costume-summerimageaudit-1": {
       "name": "モラン：キング・オブ・フラワーズ",
@@ -9918,7 +10354,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/124/145037-124-ebc39aeeec7c6c9c87a2592fe8a7f125-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/124/145037-124-ebc39aeeec7c6c9c87a2592fe8a7f125-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260917-costume_rerun-imageaudit-16": {
       "name": "ベイ：ラディアントラビット",
@@ -9930,7 +10370,11 @@
       "fit": "contain",
       "usage": "official_promotional_material_rights_not_confirmed",
       "status": "image_viewed",
-      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。"
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。単独横長未収集。",
+      "dimensions": [
+        634,
+        1133
+      ]
     },
     "20260801-new_costume-summerimageaudit-7": {
       "name": "マクスウェル：チーフリサーチャー",
@@ -9943,7 +10387,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の縦長・横長告知素材を原本保存。"
+      "note": "ユーザー提供の縦長・横長告知素材を原本保存。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260723-new_costume-summerimageaudit-6": {
       "name": "ラプラス：プロトタイプヒーロー",
@@ -9955,7 +10403,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知素材を原本保存。"
+      "note": "ユーザー提供の告知素材を原本保存。",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20260423-new_costume-imageaudit-luna-light": {
       "name": "ドロシー：ルナーライト",
@@ -9968,7 +10420,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "発行元の日本語プレス告知を照合。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-988e59ac222f2fcc86b0e11c6ac6b876-1920x1080.png"
+      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-988e59ac222f2fcc86b0e11c6ac6b876-1920x1080.png",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20260701-new_costume-summerimageaudit-5": {
       "name": "ナガ：リング・アンサンブル",
@@ -9981,7 +10437,11 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の縦長衣装ポスターと横長告知画像。横長には撮影禁止マークと右下の小さな画像が含まれるため暫定登録。"
+      "note": "ユーザー提供の縦長衣装ポスターと横長告知画像。横長には撮影禁止マークと右下の小さな画像が含まれるため暫定登録。",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20260611-new_costume-summerimageaudit-2": {
       "name": "E.H.：ジャンクヤード・ヴァンガード",
@@ -9994,7 +10454,11 @@
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/eh-card.webp",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。縦長告知と横長紹介映像の画像。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/eh-detail.webp"
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/eh-detail.webp",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20260611-costume_rerun-summerimageaudit-3": {
       "name": "シュガー：ワイルド・バックヤード",
@@ -10006,7 +10470,11 @@
       "status": "image_viewed",
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/sugar-card.webp",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合。公式縦長に差替、横長未収集。"
+      "note": "ユーザー提供の告知画像を目視照合。公式縦長に差替、横長未収集。",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20260611-costume_rerun-summerimageaudit-4": {
       "name": "レオナ：ズーキーパー",
@@ -10018,7 +10486,11 @@
       "status": "image_viewed",
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/leona-card.webp",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合。公式縦長に差替、横長未収集。"
+      "note": "ユーザー提供の告知画像を目視照合。公式縦長に差替、横長未収集。",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "2026-1008-side-story-gingerbread-house": {
       "name": "GINGERBREAD HOUSE",
@@ -10109,7 +10581,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "同一衣装・イベントの既存素材を再利用。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-42e5aaeaa96a5fedf26bd79a05b267b1-1920x1080.jpg",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20261029-coverage-audit-19": {
       "name": "ハラン：バンケット・ウィッチ",
@@ -10144,7 +10620,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "同一衣装・イベントの既存素材を再利用。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-a9950777fcbafa128adcba8ca53d2631-1920x1080.jpg",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     },
     "20261029-coverage-audit-23": {
       "name": "モラン：オフ・デューティー・クイーン",
@@ -10239,7 +10719,11 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-f2fd3839c95a1598a9020b52c47b8eae-1920x1080.jpg",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ]
     }
   }
 }
