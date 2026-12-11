@@ -594,26 +594,31 @@
     },
     "2026-1119-seed-41": {
       "name": "SKY ON THE ROCK",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/149/145037-149-7c9029f4e98d3a6f07f72e2bbf30f6b8-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/sky-on-the-rock.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "rights_not_confirmed",
-      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "fit": "contain"
     },
     "2026-1119-seed-42": {
       "name": "スカイ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/149/145037-149-f73adf2e93be685d7e1feb582fb137c1-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/sky.jpg",
       "crop": [
-        0.59,
-        0.33
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "rights_not_confirmed",
-      "note": "ユーザー提供素材を名称・絵柄と照合。縦画像を年表、横画像を詳細表示に使用。",
-      "detailUrl": "./assets/anniversary-2026/1119-seed-42-detail.webp",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/sky-detail.webp",
       "detailDimensions": [
         680,
         383
@@ -621,44 +626,58 @@
       "dimensions": [
         1080,
         1920
-      ]
+      ],
+      "fit": "contain"
     },
     "2026-1203-seed-46": {
       "name": "A.C.P.U.! HO HO HOLD IT!",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/150/145037-150-8c4782379ae84bc29c0529bf74da5c40-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/acpu-hold-it.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "rights_not_confirmed",
-      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fit": "contain"
     },
     "2026-1203-seed-47": {
       "name": "ブレッディ：サンタシュトーレン",
-      "url": "https://pbs.twimg.com/media/HYIRG4Ba4AAWMnd?format=jpg&name=orig",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/bread-santa.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 縦長は年表用、横長の告知は詳細用。",
-      "detailUrl": "https://pbs.twimg.com/media/HYIOtWXawAIwXfb?format=jpg&name=orig",
-      "fit": "contain"
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/bread-santa-detail.jpg",
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-1210-seed-59": {
       "name": "キリ：ブラインドルドルフ",
-      "url": "https://pbs.twimg.com/media/HYIVPdcaQAAxvAy?format=jpg&name=orig",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/kiri.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 縦長は年表用、横長の告知は詳細用。",
-      "detailUrl": "https://pbs.twimg.com/media/HYIPib9akAAX9oA?format=jpg&name=orig",
-      "fit": "contain"
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/kiri-detail.jpg",
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2026-1203-seed-50": {
       "name": "ロザンナ：ヴェイルド・ピオニー",
@@ -2398,14 +2417,19 @@
     },
     "2026-1203-winter-audit-8": {
       "name": "BLANK TICKET（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/92/145037-92-a2105338ba2f4d43918bfaaedd3c7c5b-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/blank-ticket.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain"
     },
     "2025-1120-seed-56": {
       "name": "ソリン：フロストチケット",
@@ -7779,16 +7803,20 @@
     },
     "2026-1210-seed-60": {
       "name": "ノスタルジア",
-      "url": "https://pbs.twimg.com/media/HYrAvAWb0AAzm8A?format=jpg&name=orig",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/nostalgia.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 2026年12月10日開催の第44シーズン、ノスタルジア。",
+      "note": "ユーザー提供の告知画像を原本保存。",
       "source": "https://x.com/NIKKE_japan/status/2128761229778784328",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0219-solo-supp": {
       "name": "第34回 ソロレイド",
@@ -9223,14 +9251,19 @@
     },
     "2026-1120-coop-supp": {
       "name": "ランドイーター",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/250b8e819947bb1a/be11c28c-e4de-41e6-b440-4a6baffde0c3.jpg?height=1080&width=1920&imageMogr2/thumbnail/1600x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/land-eater.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知投稿（2026/11/20、ランドイーター、11/20〜11/22）に掲載された公式画像。投稿本文と画像を目視照合。 公式投稿: https://www.blablalink.com/post/detail?lang=ja&post_uuid=7087540632365267655"
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain"
     },
     "2026-1106-coop-supp": {
       "name": "ストームブリンガー",
