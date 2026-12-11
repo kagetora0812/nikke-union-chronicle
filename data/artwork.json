@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-11",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供の告知画像や衣装画像の一部はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。 2026年追加項目の公式プレス素材5件、復刻衣装の既存素材1件を登録。 2025年1〜9月の127件について公式告知・公式配布素材・同一画像の共用を確認してサイト内保存。 2025年のユーザー提供画像で9件を追加・差し替え（キャンペーンクイック戦闘は共通告知の代用、ロストセクターEX-11・EX-12は動画切り出し）。 2025年の専用画像未取得システム追加2件には共通お知らせ画像を暫定使用。 2025年の追加ユーザー提供画像34枚を照合し、ニケ・衣装の縦カード画像と横拡大画像を補完。 保存済み公式プレス素材・公式X画像および同一ニケの新登場告知を追加照合し、13件の横画像を補完。 2023年の日本語公式X告知を目視照合し、ニケ7件、協同作戦3件、衣装6件の素材を差し替え・追補。 2023年ニケの縦横画像8件およびユニオンレイド敵リスト4件を公式素材へ補完。 2023年アリスの公式縦型、LICENSE TO KILLの横長告知、シグナル衣装の公式画像を追補。 2023年衣装5件を既存の公式個別衣装画像で補完。 スノーホワイト：イノセントデイズの横長重複を公式縦長画像へ修正。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供の告知画像や衣装画像の一部はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。 2026年追加項目の公式プレス素材5件、復刻衣装の既存素材1件を登録。 2025年1〜9月の127件について公式告知・公式配布素材・同一画像の共用を確認してサイト内保存。 2025年のユーザー提供画像で9件を追加・差し替え（キャンペーンクイック戦闘は共通告知の代用、ロストセクターEX-11・EX-12は動画切り出し）。 2025年の専用画像未取得システム追加2件には共通お知らせ画像を暫定使用。 2025年の追加ユーザー提供画像34枚を照合し、ニケ・衣装の縦カード画像と横拡大画像を補完。 保存済み公式プレス素材・公式X画像および同一ニケの新登場告知を追加照合し、13件の横画像を補完。 2023年の日本語公式X告知を目視照合し、ニケ7件、協同作戦3件、衣装6件の素材を差し替え・追補。 2023年ニケの縦横画像8件およびユニオンレイド敵リスト4件を公式素材へ補完。 2023年アリスの公式縦型、LICENSE TO KILLの横長告知、シグナル衣装の公式画像を追補。 2023年衣装5件を既存の公式個別衣装画像で補完。 スノーホワイト：イノセントデイズの横長重複を公式縦長画像へ修正。 2022年版は既存画像本体の保存と、2022年日本公式X紹介画像・日本語公式告知・同一衣装の高解像度素材を照合して追加・差し替え。横長が見つからないニケは未取得のまま管理。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -1049,13 +1049,18 @@
     },
     "2022-1208-miracle-snow": {
       "name": "MIRACLE SNOW",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-d5e4a5a08e5a17db49eb4db8d5e7d6d5-1452x817.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1208-miracle-snow-card.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1452,
+        817
+      ],
+      "note": " 元画像: https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-d5e4a5a08e5a17db49eb4db8d5e7d6d5-1452x817.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。"
     },
     "2023-1123-archive-5": {
       "name": "MIRACLE SNOW（アーカイブ追加）",
@@ -1070,7 +1075,7 @@
     },
     "2022-1208-rupee-winter-shopper": {
       "name": "ルピー：ウィンターショッパー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-3b992a6e1e70646461ca27529545a0ed-560x995.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1208-rupee-winter-shopper-card.jpg",
       "crop": [
         0.6,
         0.21
@@ -1078,7 +1083,11 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/rupee-winter-detail.webp",
-      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。既存縦長を維持。"
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。既存縦長を維持。 元画像: https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-3b992a6e1e70646461ca27529545a0ed-560x995.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        560,
+        995
+      ]
     },
     "2023-1207-seed-50": {
       "name": "ルピー：ウィンターショッパー",
@@ -1094,23 +1103,35 @@
     },
     "2022-1208-neve": {
       "name": "ネヴェ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-11e95231171c2a2d0673888136b5584a-542x964.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "crop": [
-        0.56,
-        0.23
-      ],
-      "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
-    },
-    "2022-1229-brand-new-year": {
-      "name": "BRAND NEW YEAR",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/70/84968-70-a7a3df6ef36feab19b02234e355a652f-1247x701.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1208-neve-card.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FjCnUshVQAAPiql.jpg。画像本体を取得・照合し保存。",
+      "source": "https://x.com/NIKKE_japan/status/1598962767712899072"
+    },
+    "2022-1229-brand-new-year": {
+      "name": "BRAND NEW YEAR",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1229-brand-new-year-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1247,
+        701
+      ],
+      "note": " 元画像: https://prcdn.freetls.fastly.net/release_image/84968/70/84968-70-a7a3df6ef36feab19b02234e355a652f-1247x701.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。"
     },
     "2024-0425-archive-7": {
       "name": "BRAND NEW YEAR（アーカイブ追加）",
@@ -1142,13 +1163,18 @@
     },
     "2022-1124-hightech-toy": {
       "name": "HIGHTECH TOY",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/63/84968-63-d737377057f6995aa041ca8b108b1d3b-1254x706.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1124-hightech-toy-card.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1254,
+        706
+      ],
+      "note": " 元画像: https://prcdn.freetls.fastly.net/release_image/84968/63/84968-63-d737377057f6995aa041ca8b108b1d3b-1254x706.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。"
     },
     "2024-0516-archive-8": {
       "name": "HIGHTECH TOY（アーカイブ追加）",
@@ -6413,47 +6439,72 @@
     },
     "2022-1104-launch": {
       "name": "サービス開始",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/55/84968-55-922e342345567af3597973b76d0a91bc-1445x813.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1104-launch-card.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "正式リリース当日の公式プレス画像。"
+      "note": "正式リリース当日の公式プレス画像。 元画像: https://prcdn.freetls.fastly.net/release_image/84968/55/84968-55-922e342345567af3597973b76d0a91bc-1445x813.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        1445,
+        813
+      ]
     },
     "20221104-new_character-roster-audit-7": {
       "name": "ディーゼル",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/26_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-7-card.jpg",
       "crop": [
-        0.49,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ディーゼルの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1507003882270265347/pu/img/8D_PnYlGtM9xzy1r.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FOmLbB3agAMkDit.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1506918750540353539。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1507160340840210448",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-7-detail.jpg"
     },
     "2022-1110-helm": {
       "name": "ヘルム",
-      "url": "https://static.inven.co.kr/image_2011/site_image/nikke/charaimage/6401_cos_image.jpg?v=221128a",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1110-helm-card.jpg",
       "crop": [
-        0.48,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ヘルムの500×815縦型ゲームキャラクター画像。INVENの2022年通常衣装画像（後年の宝ものイラストと区別）を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FhALoRLaUAAcX5X.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年11月11日の日本公式キャラクターPV「栄光なる海へ」の専用横長告知サムネイル。 元画像: https://i.ytimg.com/vi/vqinvgiCze0/maxresdefault.jpg。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1589784778374610949",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1110-helm-detail.jpg"
     },
     "2022-1124-laplace": {
       "name": "ラプラス",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/41_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1124-laplace-card.jpg",
       "crop": [
-        0.53,
-        0.17
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ラプラスの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FiFzsbAUcAA1U2A.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年11月21日Level Infinite日本語公式プレスリリースの単独新登場告知。 元画像: https://prcdn.freetls.fastly.net/release_image/84968/61/84968-61-9896fe62878231172d7a5c984b18f788-1255x706.png。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1594858198694961152",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1124-laplace-detail.png"
     },
     "2023-1102-audit-005": {
       "name": "ハラン：バンケット・ウィッチ",
@@ -6619,47 +6670,74 @@
     },
     "20221104-new_character-roster-audit-38": {
       "name": "ソリン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/25_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-38-card.jpg",
       "crop": [
-        0.54,
-        0.22
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ソリンの通常衣装500×900縦型ゲームキャラクター画像。GameWithの個別ページの全身画像を目視照合。紹介動画サムネイルから縦型立ち絵に変更。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-10": {
-      "name": "エマ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/19_cz.jpg",
-      "crop": [
-        0.51,
-        0.19
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "エマの通常衣装500×900縦型ゲームキャラクター画像。GameWithの個別ページの全身画像を目視照合。紹介動画サムネイルから縦型立ち絵に変更。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-45": {
-      "name": "アニス",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/16_cz.jpg",
-      "crop": [
-        0.57,
-        0.17
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アニスの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-53": {
-      "name": "ラピ",
-      "url": "https://nikke-jp.com/assets/swiper6_img3.18d00455.jpg",
-      "crop": [
-        0.24,
-        0.25
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本公式サイトのゲーム紹介画像。単体紹介素材への差し替え候補。"
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1508405113479921669/pu/img/dl_ejjfTKpxy_y3o.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年同時期の国内掲載公式キャラクター紹介画像。日本語公式紹介と衣装・画像仕様を照合（公式個別静止画投稿は未特定）。 元画像: https://livedoor.blogimg.jp/mega_nikke/imgs/7/e/7e92457f.png。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1508609886434828292",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-38-detail.png"
+    },
+    "20221104-new_character-roster-audit-10": {
+      "name": "エマ",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-10-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/Fch6QC6akAQYi30.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1569853563446218753"
+    },
+    "20221104-new_character-roster-audit-45": {
+      "name": "アニス",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-45-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1503319837858480130/pu/img/pbHOg8dvqKIr_YUw.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FNj55xoagAkVY_v.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1503174069801340937。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1503536460410109956",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-45-detail.jpg"
+    },
+    "20221104-new_character-roster-audit-53": {
+      "name": "ラピ",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-53-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "広告の集合・紹介画像から同一ニケ通常衣装の単体全身立ち絵へ差し替え。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/10_cz.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FNdI7_sVgAcqO3K.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1501749621835517955。",
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-53-detail.jpg",
+      "source": "https://x.com/NIKKE_japan/status/1501749621835517955"
     },
     "2024-0425-audit-001": {
       "name": "モダニア：セカンド・アフェクション",
@@ -6823,14 +6901,21 @@
     },
     "20221104-new_character-roster-audit-1": {
       "name": "アドミ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/40_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-1-card.jpg",
       "crop": [
-        0.52,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アドミの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1557645353779834881/pu/img/vqQ-vIgF1YVNrcm-.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FZJyE-OaAAAc2iw.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1554995535001427968。",
+      "dimensions": [
+        889,
+        1200
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1557646034179829760",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-1-detail.jpg"
     },
     "2025-0515-seed-30": {
       "name": "アルカナ",
@@ -6856,14 +6941,21 @@
     },
     "20221104-new_character-roster-audit-32": {
       "name": "プリバティ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/20_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-32-card.jpg",
       "crop": [
-        0.54,
-        0.21
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "プリバティの通常衣装500×900縦型ゲームキャラクター画像。GameWithの個別ページの全身画像を目視照合。紹介動画サムネイルから縦型立ち絵に変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1552887165985517568/pu/img/JFl20yB7Gv15-vLG.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FYk8lirUUAEjh23.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1552096434429779969。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1552942002815111169",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-32-detail.jpg"
     },
     "2023-0921-seed-36": {
       "name": "イベントアーカイブ実装",
@@ -6946,14 +7038,20 @@
     },
     "20221104-new_character-roster-audit-52": {
       "name": "ネオン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/11_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-52-card.jpg",
       "crop": [
         0.53,
         0.22
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ネオンの通常衣装500×900縦型ゲームキャラクター画像。GameWithの個別ページの全身画像を目視照合。紹介動画サムネイルから縦型立ち絵に変更。初出告知画像ではない。"
+      "note": "ネオンの通常衣装500×900縦型ゲームキャラクター画像。GameWithの個別ページの全身画像を目視照合。紹介動画サムネイルから縦型立ち絵に変更。初出告知画像ではない。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FN9nbnwaMAQvYqm.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1504261232022339590。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/11_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-52-detail.jpg",
+      "source": "https://x.com/NIKKE_japan/status/1504261232022339590",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "2023-0112-guilty": {
       "name": "ギルティ",
@@ -6970,25 +7068,38 @@
     },
     "20221104-new_character-roster-audit-9": {
       "name": "ドレイク",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/37_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-9-card.jpg",
       "crop": [
-        0.51,
-        0.13
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ドレイクの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FhwqrJSaUAAYF1J.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1593408649250148361"
     },
     "20221104-new_character-roster-audit-2": {
       "name": "アリス",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/44_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-2-card.jpg",
       "crop": [
         0.5,
-        0.19
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アリスの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1517457263480377345/pu/img/37ikTL5HyLlJ_NZK.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FQ8XCbLUUAALW-b.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1518756752765898759。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1519119138177826819",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-2-detail.jpg"
     },
     "2023-0413-seed-5": {
       "name": "アリス",
@@ -7013,267 +7124,410 @@
     },
     "20221104-new_character-roster-audit-3": {
       "name": "アリア",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/56_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-3-card.jpg",
       "crop": [
         0.49,
         0.12
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アリアの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "アリアの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/56_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-4": {
       "name": "ブリッド",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/24_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-4-card.jpg",
       "crop": [
-        0.46,
-        0.15
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ブリッドの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1504716179604406272/pu/img/3L0X2a6NwjQu-Fd4.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FOHSw3hacAE4gTC.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1505710788014575619。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1506073176043925508",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-4-detail.jpg"
     },
     "20221104-new_character-roster-audit-8": {
       "name": "ドラー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/52_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-8-card.jpg",
       "crop": [
         0.44,
         0.17
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ドラーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "ドラーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/52_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-11": {
       "name": "エピネル",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/54_cz.jpg",
-      "crop": [
-        0.57,
-        0.28
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "エピネルの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-12": {
-      "name": "ウンファ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/28_cz.jpg",
-      "crop": [
-        0.49,
-        0.15
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ウンファの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-13": {
-      "name": "エクシア",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/43_cz.jpg",
-      "crop": [
-        0.5,
-        0.19
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "エクシアの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-16": {
-      "name": "ギロチン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/29_cz.jpg",
-      "crop": [
-        0.5,
-        0.19
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ギロチンの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-17": {
-      "name": "ハラン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/63_cz.jpg",
-      "crop": [
-        0.5,
-        0.19
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ハランの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-21": {
-      "name": "ルドミラ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/49_cz.jpg",
-      "crop": [
-        0.5,
-        0.19
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ルドミラの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-25": {
-      "name": "ミルク",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/47_cz.jpg",
-      "crop": [
-        0.45,
-        0.15
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ミルクの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-26": {
-      "name": "ミランダ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/23_cz.jpg",
-      "crop": [
-        0.43,
-        0.14
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ミランダの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-29": {
-      "name": "ノベル",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/53_cz.jpg",
-      "crop": [
-        0.54,
-        0.17
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ノベルの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-30": {
-      "name": "ペッパー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/39_cz.jpg",
-      "crop": [
-        0.51,
-        0.14
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ペッパーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-31": {
-      "name": "ポリ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/22_cz.jpg",
-      "crop": [
-        0.51,
-        0.25
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ポリの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-33": {
-      "name": "ラプンツェル",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/61_cz.jpg",
-      "crop": [
-        0.53,
-        0.14
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ラプンツェルの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-35": {
-      "name": "紅蓮",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/62_cz.jpg",
-      "crop": [
-        0.46,
-        0.17
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "紅蓮の500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-37": {
-      "name": "スノーホワイト",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/59_cz.jpg",
-      "crop": [
-        0.65,
-        0.33
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "スノーホワイトの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-39": {
-      "name": "シュガー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/42_cz.jpg",
-      "crop": [
-        0.49,
-        0.12
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "シュガーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-40": {
-      "name": "ベスティー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/27_cz.jpg",
-      "crop": [
-        0.49,
-        0.14
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ベスティーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-44": {
-      "name": "ユニ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/33_cz.jpg",
-      "crop": [
-        0.4,
-        0.19
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ユニの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-46": {
-      "name": "ベロータ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/17_cz.jpg",
-      "crop": [
-        0.53,
-        0.2
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ベロータの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-51": {
-      "name": "N102",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/14_cz.jpg",
-      "crop": [
-        0.51,
-        0.2
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "N102の500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "20221104-new_character-roster-audit-54": {
-      "name": "iDOLL・フラワー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/7_cz.jpg",
-      "crop": [
-        0.49,
-        0.19
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "iDOLL・フラワーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
-    },
-    "2022-1110-no-caller-id": {
-      "name": "NO CALLER ID",
-      "url": "https://img.game8.jp/7427135/2920c3822985df29ad4bfb7902866809.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-11-card.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1527194008694697984/pu/img/ckNAVJH3VNLTobck.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FSmfLY6UcAAM_Ot.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1526366894525034496。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1527454059996893187",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-11-detail.jpg"
+    },
+    "20221104-new_character-roster-audit-12": {
+      "name": "ウンファ",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-12-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FcNWET7aQAE-OgF.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1568403886511104001"
+    },
+    "20221104-new_character-roster-audit-13": {
+      "name": "エクシア",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-13-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1547538812934295552/pu/img/DiMO4rI-b2zpdk2R.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FXYTwquUcAEj0BA.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1547143798571950081。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1547747780902367233",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-13-detail.jpg"
+    },
+    "20221104-new_character-roster-audit-16": {
+      "name": "ギロチン",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-16-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FgJ9f0LaEAESTAP.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1586191090473844736"
+    },
+    "20221104-new_character-roster-audit-17": {
+      "name": "ハラン",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-17-card.jpg",
+      "crop": [
+        0.5,
+        0.19
+      ],
+      "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "元イベントの開催画像。"
+      "note": "ハランの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/63_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
+    },
+    "20221104-new_character-roster-audit-21": {
+      "name": "ルドミラ",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-21-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1516395000497844224/pu/img/0gHlUzWYT9Gzuhlh.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FQYKGxBaMAA4kyC.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1516220031855742984。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1516582422011424768",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-21-detail.jpg"
+    },
+    "20221104-new_character-roster-audit-25": {
+      "name": "ミルク",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-25-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1577215082362114048/pu/img/xT7rfNn9yOYaGi6y.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1579275521975848960"
+    },
+    "20221104-new_character-roster-audit-26": {
+      "name": "ミランダ",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-26-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1564557164597096449/pu/img/yg9PzIqiLn1vhb0t.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FbJ8W1dUcAMkolo.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1564055231960211458。",
+      "dimensions": [
+        889,
+        1200
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1564900809392939008",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-26-detail.jpg"
+    },
+    "20221104-new_character-roster-audit-29": {
+      "name": "ノベル",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-29-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1550285402816147456/pu/img/4Aj9SO7-nfvXUzyz.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FXs-lm4agAA9aTz.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1549559715960688641。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1550285537700761601",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-29-detail.jpg"
+    },
+    "20221104-new_character-roster-audit-30": {
+      "name": "ペッパー",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-30-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1574347962502610944/pu/img/zvCgT0C1Mk3Wpxjy.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1574926869962498049"
+    },
+    "20221104-new_character-roster-audit-31": {
+      "name": "ポリ",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-31-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1562701501554135040/pu/img/DEGM0hobQzLHOPIe.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/Faz5-ZaUcAAKUxj.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1562243291944550400。",
+      "dimensions": [
+        889,
+        1200
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1562968066589433857",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-31-detail.jpg"
+    },
+    "20221104-new_character-roster-audit-33": {
+      "name": "ラプンツェル",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-33-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FflwkcLVQAAJnL6.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1584348950387113984"
+    },
+    "20221104-new_character-roster-audit-35": {
+      "name": "紅蓮",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-35-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FfjTXdzUcAAmLzk.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1583261790435102722"
+    },
+    "20221104-new_character-roster-audit-37": {
+      "name": "スノーホワイト",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-37-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FfBmDqcaYAAXRct.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年10月19日日本公式キャラクターPV「巡礼者」の公式サムネイル。黒帯と黒帯内字幕のみ除外（1280×528）。原本: https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-37-detail-original.jpg。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1581812239153102849",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-37-detail.webp"
+    },
+    "20221104-new_character-roster-audit-39": {
+      "name": "シュガー",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-39-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FeMXV2qaMAAGo12.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1578188356634148864"
+    },
+    "20221104-new_character-roster-audit-40": {
+      "name": "ベスティー",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-40-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FcxY8SYagAAulFm.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1571665384716963840"
+    },
+    "20221104-new_character-roster-audit-44": {
+      "name": "ユニ",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-44-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1514171929237745664/pu/img/Lqe8YvIOzEHttR1c.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FQD9jTraAAIsyWg.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1513683318960799750。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1514770484499415042",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-44-detail.jpg"
+    },
+    "20221104-new_character-roster-audit-46": {
+      "name": "ベロータ",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-46-card.jpg",
+      "crop": [
+        0.53,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ベロータの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/17_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
+    },
+    "20221104-new_character-roster-audit-51": {
+      "name": "N102",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-51-card.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1575769206150209537/pu/img/VVc_b5xSPys_62Sk.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1575772440956788736"
+    },
+    "20221104-new_character-roster-audit-54": {
+      "name": "iDOLL・フラワー",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-54-card.jpg",
+      "crop": [
+        0.49,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "iDOLL・フラワーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/7_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
+    },
+    "2022-1110-no-caller-id": {
+      "name": "NO CALLER ID",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1110-no-caller-id-card.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年11月11日日本公式イベント紹介画像の上部専用横長バナー。説明欄のみ除外。原本も保存: https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1110-no-caller-id-original.jpg 元画像: https://pbs.twimg.com/media/FhPQb53VsAAiA67.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1793,
+        710
+      ],
+      "fit": "cover",
+      "source": "https://x.com/NIKKE_japan/status/1590844543783796738"
     },
     "2023-0921-archive-1": {
       "name": "NO CALLER ID（アーカイブ追加）",
@@ -7337,322 +7591,469 @@
     },
     "20221104-new_character-roster-audit-14": {
       "name": "フォルクヴァン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/55_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-14-card.jpg",
       "crop": [
         0.5,
-        0.19
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "フォルクヴァンの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1527194375880835072/pu/img/NRkqc9H0kjCriB9v.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FTCK4YdUEAA_RaJ.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1528903607881551873。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1529990772816109568",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-14-detail.jpg"
     },
     "20221104-new_character-roster-audit-15": {
       "name": "プリム",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/45_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-15-card.jpg",
       "crop": [
-        0.55,
-        0.22
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "プリムの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/Fe8qO1daYAAyUSV.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1580528853084409856"
     },
     "20221104-new_character-roster-audit-18": {
       "name": "イサベル",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/60_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-18-card.jpg",
       "crop": [
         0.5,
         0.19
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "イサベルの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "イサベルの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/60_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-19": {
       "name": "ジュリア",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/35_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-19-card.jpg",
       "crop": [
         0.5,
-        0.19
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ジュリアの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1521002520906448897/pu/img/BhpMVoXn3JuZNdQh.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FRuvXODaAAAQ1-k.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1521293461701513218。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1522380630016765952",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-19-detail.jpg"
     },
     "20221104-new_character-roster-audit-20": {
       "name": "リター",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/34_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-20-card.jpg",
       "crop": [
         0.5,
-        0.19
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "リターの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1557573044641468416/pu/img/1AVa2GYEiOmOLjr_.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FZt2K-XaUAAcuKL.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1557169863818240000。",
+      "dimensions": [
+        720,
+        972
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1557894637607534592",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-20-detail.jpg"
     },
     "20221104-new_character-roster-audit-22": {
       "name": "メイデン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/30_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-22-card.jpg",
       "crop": [
-        0.48,
-        0.15
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "メイデンの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FgcQxXKacAA4Gdz.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1587278257891774464"
     },
     "20221104-new_character-roster-audit-23": {
       "name": "メアリー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/46_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-23-card.jpg",
       "crop": [
-        0.49,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "メアリーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1522411766537367552/pu/img/3xpSvE8JD7WIsl3S.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FSCwYmIVIAE5NQj.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1523830179033845761。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1524917340604727296",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-23-detail.jpg"
     },
     "20221104-new_character-roster-audit-24": {
       "name": "マクスウェル",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/32_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-24-card.jpg",
       "crop": [
-        0.45,
-        0.12
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "マクスウェルの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FhgnrnkVIAA9K0A.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1592321485586284546"
     },
     "20221104-new_character-roster-audit-27": {
       "name": "ノア",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/64_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-27-card.jpg",
       "crop": [
         0.52,
         0.22
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ノアの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "ノアの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/64_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-28": {
       "name": "ノイズ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/57_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-28-card.jpg",
       "crop": [
         0.51,
         0.16
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ノイズの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "ノイズの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/57_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-34": {
       "name": "ルピー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/50_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-34-card.jpg",
       "crop": [
         0.46,
         0.13
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ルピーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "ルピーの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/50_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-36": {
       "name": "シグナル",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/21_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-36-card.jpg",
       "crop": [
-        0.48,
-        0.23
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "シグナルの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1509428372023087111/pu/img/SmLJWTHoUTLx5PSP.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FO7v0xSaQAA8_KW.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1509334667249418245。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1509697056620875782",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-36-detail.jpg"
     },
     "20221104-new_character-roster-audit-41": {
       "name": "ボリューム",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/58_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-41-card.jpg",
       "crop": [
         0.49,
         0.23
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ボリュームの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "ボリュームの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/58_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-42": {
       "name": "ヤン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/51_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-42-card.jpg",
       "crop": [
         0.51,
         0.22
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ヤンの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "ヤンの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/51_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-43": {
       "name": "ユルハ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/48_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-43-card.jpg",
       "crop": [
-        0.42,
-        0.17
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ユルハの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1554360849090850816/pu/img/uwJb-z-SxzTE-CE8.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FZCpb4NaUAA1uYl.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1553928171774701568。",
+      "dimensions": [
+        889,
+        1200
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1554633152781508611",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-43-detail.jpg"
     },
     "20221104-new_character-roster-audit-47": {
       "name": "デルタ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/12_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-47-card.jpg",
       "crop": [
         0.47,
         0.17
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "デルタの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "デルタの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/12_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-48": {
       "name": "エーテル",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/15_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-48-card.jpg",
       "crop": [
-        0.52,
-        0.14
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "エーテルの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1575754843171344384/pu/img/Igw6xYlNlhv39GUj.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1576738805456941056"
     },
     "20221104-new_character-roster-audit-49": {
       "name": "ミカ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/18_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-49-card.jpg",
       "crop": [
         0.45,
         0.14
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ミカの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "ミカの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/18_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-5": {
       "name": "センチ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/36_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-5-card.jpg",
       "crop": [
         0.47,
         0.14
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "センチの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "センチの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FZ9HCSMUsAEVQ-A.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1559706579003326464。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/36_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-5-detail.jpg",
+      "source": "https://x.com/NIKKE_japan/status/1559706579003326464",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-50": {
       "name": "ミハラ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/13_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-50-card.jpg",
       "crop": [
-        0.51,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ミハラの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年日本公式Xの縦長キャラクター紹介動画の公式静止画像（動画サムネイル）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1511649282427789315/pu/img/bGvKi0zityGfIYqc.jpg。画像本体を取得・照合し保存。 横長拡大画像: 2022年日本公式Xキャラクター紹介静止画。 元画像: https://pbs.twimg.com/media/FPQQFHLagAA7CTd.jpg。 公式投稿: https://x.com/NIKKE_japan/status/1511146605256269829。",
+      "dimensions": [
+        800,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1512233772271357955",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-50-detail.jpg"
     },
     "20221104-new_character-roster-audit-55": {
       "name": "iDOLL・オーシャン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/8_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-55-card.jpg",
       "crop": [
         0.48,
         0.17
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "iDOLL・オーシャンの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "iDOLL・オーシャンの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/8_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-56": {
       "name": "iDOLL・サン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/9_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-56-card.jpg",
       "crop": [
         0.54,
         0.15
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "iDOLL・サンの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "iDOLL・サンの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/9_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-57": {
       "name": "プロダクト08",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/4_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-57-card.jpg",
       "crop": [
         0.48,
         0.15
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "プロダクト08の500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "プロダクト08の500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/4_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-58": {
       "name": "プロダクト12",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/5_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-58-card.jpg",
       "crop": [
         0.51,
         0.14
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "プロダクト12の500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "プロダクト12の500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/5_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-59": {
       "name": "プロダクト23",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/6_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-59-card.jpg",
       "crop": [
         0.54,
         0.17
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "プロダクト23の500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "プロダクト23の500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/6_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-6": {
       "name": "クロウ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/38_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-6-card.jpg",
       "crop": [
         0.49,
         0.16
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "クロウの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "クロウの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/38_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-60": {
       "name": "ソルジャーEG",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/1_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-60-card.jpg",
       "crop": [
         0.48,
         0.14
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ソルジャーEGの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "ソルジャーEGの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/1_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-61": {
       "name": "ソルジャーFA",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/2_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-61-card.jpg",
       "crop": [
         0.51,
         0.16
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ソルジャーFAの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "ソルジャーFAの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/2_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "20221104-new_character-roster-audit-62": {
       "name": "ソルジャーOW",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/3_cz.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/20221104-new_character-roster-audit-62-card.jpg",
       "crop": [
         0.51,
         0.16
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ソルジャーOWの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "ソルジャーOWの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/3_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "2023-0112-quency": {
       "name": "クエンシー",
@@ -7754,14 +8155,18 @@
     },
     "2022-1104-audit-001": {
       "name": "ラピ：ホワイトプロミス",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_3.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1104-audit-001-card.jpg",
       "crop": [
         0.5,
         0.25
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_3.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "2023-costume-window-0706-9": {
       "name": "ラピ：クラシックバカンス",
@@ -7776,14 +8181,18 @@
     },
     "2022-1104-audit-002": {
       "name": "ネオン：ブリングバレット",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_2.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1104-audit-002-card.jpg",
       "crop": [
         0.5,
         0.25
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_2.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "2022-1208-emma-darling-red": {
       "name": "エマ：ダーリンレッド",
@@ -7895,14 +8304,19 @@
     },
     "2022-1208-exia-costume": {
       "name": "エクシア：メリー・ナードデー",
-      "url": "https://img.game8.jp/7510413/7aef84c15bb903929138198483e17521.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1208-exia-costume-card.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "日本国内攻略掲載の同一衣装ゲーム公式立ち絵。名称・衣装を目視照合し、低解像度版から500px幅へ差し替え。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_9.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        500,
+        901
+      ],
+      "fit": "contain"
     },
     "2024-costume-window-0222-3": {
       "name": "エクシア：ゲーマーズ",
@@ -8087,14 +8501,19 @@
     },
     "2022-1208-brid-costume": {
       "name": "ブリッド：クラシックワーカー",
-      "url": "https://img.game8.jp/7510387/eb38412ce1bac94331f9dabf8f92b49c.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1208-brid-costume-card.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "日本国内攻略掲載の同一衣装ゲーム公式立ち絵。名称・衣装を目視照合し、低解像度版から500px幅へ差し替え。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_7.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        500,
+        901
+      ],
+      "fit": "contain"
     },
     "2023-costume-window-0615-7": {
       "name": "プリム：レイジーサマー",
@@ -8310,14 +8729,19 @@
     },
     "2022-1208-poli-costume": {
       "name": "ポリ：スイートホリック",
-      "url": "https://img.game8.jp/7510261/656a58ebbabd340797fe99bc8c76c3a2.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1208-poli-costume-card.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "note": "日本国内攻略掲載の同一衣装ゲーム公式立ち絵。名称・衣装を目視照合し、低解像度版から500px幅へ差し替え。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_6.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        500,
+        900
+      ],
+      "fit": "contain"
     },
     "2024-costume-window-0411-9": {
       "name": "ポリ：チアーアップ・ポリス",
@@ -8337,14 +8761,20 @@
     },
     "2022-1229-julia-mild-nocturne": {
       "name": "ジュリア：マイルドノクターン",
-      "url": "https://img.game8.jp/7597270/08f3ef8c9cab37544dcb5ce521d3a4eb.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1229-julia-mild-nocturne-card.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2022年12月27日日本公式コスチューム紹介動画の公式静止画（衣装名一致）。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1607334925702922240/pu/img/W4w-_hziGhmJglP_.jpg。画像本体を取得・照合し保存。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "source": "https://x.com/NIKKE_japan/status/1607572102038671361"
     },
     "2023-0101-sugar-call-me-hard-boiled": {
       "name": "シュガー：コールミー・ハードボイルド",
@@ -8570,14 +9000,19 @@
     },
     "2022-1201-maxwell-mechanic-white": {
       "name": "マクスウェル：メカニックホワイト",
-      "url": "https://img.game8.jp/7510391/c6c621463047cbc59eb19cc8a9c3853c.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-7.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "同一衣装のユーザー提供済み原本（2026年復刻）を初出にも共用。2022年初出カードの日付は維持。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2026-0101-winter-audit-7": {
       "name": "マクスウェル：メカニックホワイト",
@@ -8775,14 +9210,18 @@
     },
     "2022-1208-maiden-costume": {
       "name": "メイデン：シークレットナース",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_8.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1208-maiden-costume-card.jpg",
       "crop": [
         0.5,
         0.2
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_8.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        500,
+        900
+      ]
     },
     "2024-costume-window-0321-6": {
       "name": "レム：ピュアブロッサム",
@@ -9628,47 +10067,63 @@
     },
     "2022-1104-audit-003": {
       "name": "メインストーリー CHAPTER 1〜16",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter01.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1104-audit-003-card.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "対象範囲内のCHAPTER 1のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+      "note": "対象範囲内のCHAPTER 1のゲーム内章サムネイル（代表画像）。画像本体を目視確認。 元画像: https://nikke.projektark.net/wp-content/uploads/img_album_chapter01.webp。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        256,
+        256
+      ]
     },
     "2022-1124-audit-005": {
       "name": "HERO ROAD",
-      "url": "https://img.gamewith.jp/img/d43501921e650564a10d155535db9d76.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1124-audit-005-card.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。 元画像: https://img.gamewith.jp/img/d43501921e650564a10d155535db9d76.png。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        710,
+        373
+      ]
     },
     "2022-1124-chapters17-18": {
       "name": "メインストーリー CHAPTER 17・18",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter17.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1124-chapters17-18-card.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "対象範囲内のCHAPTER 17のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+      "note": "対象範囲内のCHAPTER 17のゲーム内章サムネイル（代表画像）。画像本体を目視確認。 元画像: https://nikke.projektark.net/wp-content/uploads/img_album_chapter17.webp。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        256,
+        256
+      ]
     },
     "2022-1208-audit-006": {
       "name": "Gift Factory",
-      "url": "https://img.gamewith.jp/img/df51b29c278b8ae1128228c06a207d5b.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1208-audit-006-card.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。 元画像: https://img.gamewith.jp/img/df51b29c278b8ae1128228c06a207d5b.png。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        710,
+        373
+      ]
     },
     "2023-0112-chapters19-20": {
       "name": "メインストーリー CHAPTER 19・20",
@@ -12715,7 +13170,7 @@
     },
     "2022-1118-coop-alteisen": {
       "name": "アルトアイゼンMK.VI",
-      "url": "https://pbs.twimg.com/media/Fh0N6QFacAE21Ka.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1118-coop-alteisen-card.jpg",
       "crop": [
         0.5,
         0.5
@@ -12723,11 +13178,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://twitter.com/NIKKE_japan/status/1593445903616339973",
-      "note": "初開催11/18の日本公式協同作戦イベント紹介。アルトアイゼンMK.VIの編成・参加方法を掲載した公式説明画像。 公式投稿と画像を目視確認。"
+      "note": "初開催11/18の日本公式協同作戦イベント紹介。アルトアイゼンMK.VIの編成・参加方法を掲載した公式説明画像。 公式投稿と画像を目視確認。 元画像: https://pbs.twimg.com/media/Fh0N6QFacAE21Ka.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        444,
+        1200
+      ]
     },
     "2022-1209-coop-grave-digger": {
       "name": "グレイブディガー",
-      "url": "https://pbs.twimg.com/media/FjgWfMWUUAAh77G.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1209-coop-grave-digger-card.jpg",
       "crop": [
         0.5,
         0.5
@@ -12735,11 +13194,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://twitter.com/NIKKE_japan/status/1601055443182227457",
-      "note": "12/9日本公式X掲載の開催告知画像。協同作戦メニューにボス名を明記。運営掲載の画面画像であり第三者のプレイ画像ではない。 公式投稿と画像を目視確認。"
+      "note": "12/9日本公式X掲載の開催告知画像。協同作戦メニューにボス名を明記。運営掲載の画面画像であり第三者のプレイ画像ではない。 公式投稿と画像を目視確認。 元画像: https://pbs.twimg.com/media/FjgWfMWUUAAh77G.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        731,
+        1200
+      ]
     },
     "2022-1223-coop-storm-bringer": {
       "name": "ストームブリンガー",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1605131221561810945/pu/img/XSXBw4pSpmzCorhT.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1223-coop-storm-bringer-card.jpg",
       "crop": [
         0.5,
         0.5
@@ -12747,7 +13210,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://twitter.com/NIKKE_japan/status/1605760034553692165",
-      "note": "12/23〜25開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。"
+      "note": "12/23〜25開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。 元画像: https://pbs.twimg.com/ext_tw_video_thumb/1605131221561810945/pu/img/XSXBw4pSpmzCorhT.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        1200,
+        675
+      ]
     },
     "2023-0106-coop-land-eater": {
       "name": "ランドイーター",
@@ -12847,7 +13314,7 @@
     },
     "2022-1222-audit-004": {
       "name": "スペシャルアリーナ実装",
-      "url": "https://pbs.twimg.com/media/FkaRsn3UEAARpIU.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1222-audit-004-card.jpg",
       "crop": [
         0.5,
         0.5
@@ -12855,7 +13322,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://twitter.com/NIKKE_japan/status/1605367451943702528",
-      "note": "12/22開放の日本公式予告ポスター。公式投稿本文の開放日を照合。 公式投稿と画像を目視確認。"
+      "note": "12/22開放の日本公式予告ポスター。公式投稿本文の開放日を照合。 公式投稿と画像を目視確認。 元画像: https://pbs.twimg.com/media/FkaRsn3UEAARpIU.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "dimensions": [
+        723,
+        1200
+      ]
     },
     "2023-0608-solo-media-audit": {
       "name": "第2回 ソロレイド",
