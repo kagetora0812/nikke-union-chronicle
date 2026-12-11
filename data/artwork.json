@@ -1782,27 +1782,45 @@
     },
     "2024-0704-audit-009": {
       "name": "ギルティ：ディスビリーフウェーブ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_66.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/guilty-disbelief-wave.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guilty-disbelief-wave-detail.webp"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/guilty-disbelief-wave-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "20260702-costume_rerun-costumeaudit-4": {
       "name": "ギルティ：ディスビリーフウェーブ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_66.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/guilty-disbelief-wave.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guilty-disbelief-wave-detail.webp"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/guilty-disbelief-wave-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2024-0704-audit-010": {
       "name": "マスト：マスト・ザ・ダイバー",
@@ -6839,15 +6857,24 @@
     },
     "2024-0620-audit-007": {
       "name": "メイデン：アンダー・ザ・サン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_65.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/maiden-under-sun.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maiden-under-sun-detail.webp"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/maiden-under-sun-detail.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0130-audit-002": {
       "name": "トロニー：スイートステップ",
@@ -7220,15 +7247,24 @@
     },
     "20260702-costume_rerun-costumeaudit-3": {
       "name": "メイデン：アンダー・ザ・サン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_65.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/maiden-under-sun.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maiden-under-sun-detail.webp"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/maiden-under-sun-detail.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "20260702-costume_rerun-costumeaudit-5": {
       "name": "センチ：オーシャンリペア",
@@ -7706,14 +7742,19 @@
     },
     "2025-0717-event_minigame-7": {
       "name": "BFG CLEAN UP!",
-      "url": "https://img.gamewith.jp/img/6b1e2f0e1b3b64ed8ee4ca1ed162fd51.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/bfg-clean-up.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        599,
+        2048
+      ],
+      "fit": "contain"
     },
     "2025-0807-seed-45": {
       "name": "メインストーリー CHAPTER 39・40",
@@ -7870,25 +7911,35 @@
     },
     "2026-0611-arcade_addition-2": {
       "name": "BFG CLEAN UP!",
-      "url": "https://img.gamewith.jp/img/6b1e2f0e1b3b64ed8ee4ca1ed162fd51.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/bfg-clean-up.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。",
+      "dimensions": [
+        599,
+        2048
+      ],
+      "fit": "contain"
     },
     "20260611-event_minigame-roster-audit-2": {
       "name": "FIGHT! ARK RANGER!",
-      "url": "https://img.gamewith.jp/img/552dd8ab4c6491651049f20d9dd61f46.PNG",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/fight-ark-ranger.png",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の親イベントARK RANGER公式キービジュアル。ミニゲーム専用画像ではなく関連告知の暫定表示。",
+      "dimensions": [
+        700,
+        394
+      ],
+      "fit": "contain"
     },
     "2026-0813-audit-001": {
       "name": "メインストーリー CHAPTER 47・48",
@@ -11303,6 +11354,22 @@
       "dimensions": [
         675,
         1200
+      ],
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。"
+    },
+    "20260813-collab_minigame-imageaudit-7": {
+      "name": "MIDNIGHT PHANTOM RUNNER",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/midnight-phantom-runner.jpg",
+      "dimensions": [
+        1280,
+        720
       ],
       "crop": [
         0.5,
