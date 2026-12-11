@@ -1231,58 +1231,98 @@
     },
     "2026-0101-seed-1": {
       "name": "スノーホワイト：ヘビーアームズ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/178_cz.jpg",
-      "crop": [
-        0.54,
-        0.24
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-seed-1.jpg",
+      "dimensions": [
+        1080,
+        1920
       ],
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "スノーホワイト：ヘビーアームズの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-seed-1-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0101-winter-audit-1": {
       "name": "ラピ：レッドフード",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/142_cz.jpg",
-      "crop": [
-        0.55,
-        0.14
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-1.jpg",
+      "dimensions": [
+        1920,
+        1080
       ],
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ラピ：レッドフードの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2026年1月1日 新年特別再募集（復刻）告知。初登場告知と区別。"
     },
     "2026-0101-winter-audit-2": {
       "name": "アリス：メルヘンドリーム",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_143.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-2.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-2-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0101-winter-audit-3": {
       "name": "クエンシー：エスケープクイーン：マスカレードスワン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_144.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-3.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "2026-0101-winter-audit-4": {
       "name": "エマ：タクティカルアップ：シークレットセラピー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_145.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-4.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-4-detail.jpg",
+      "detailDimensions": [
+        2048,
+        1152
+      ]
     },
     "2024-0321-seed-15": {
       "name": "Re:CIPE FOR YOU",
@@ -2705,14 +2745,24 @@
     },
     "2025-0101-seed-1": {
       "name": "ラピ：レッドフード",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/142_cz.jpg",
-      "crop": [
-        0.55,
-        0.14
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2025-0101-seed-1.jpg",
+      "dimensions": [
+        1080,
+        1920
       ],
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ラピ：レッドフードの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2025年1月1日 初登場の立ち絵および新ニケ登場告知。2026年復刻と区別。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2025-0101-seed-1-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0101-seed-2": {
       "name": "紅蓮：ブラックシャドウ",
@@ -4095,14 +4145,24 @@
     },
     "2026-costume-window-0319-2": {
       "name": "プリバティ：シャープレッスン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_155.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-costume-window-0319-2.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-costume-window-0319-2-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0903-seed-34": {
       "name": "GREAT VILLAIN UNION",
@@ -4230,16 +4290,23 @@
     },
     "2026-0129-seed-5": {
       "name": "ベルベット",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0129-seed-5.jpg",
-      "crop": [
-        0.46,
-        0.23
-      ],
-      "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0129-seed-5.jpg",
       "dimensions": [
-        759,
-        1350
+        1080,
+        1920
+      ],
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0129-seed-5-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2026-0409-seed-14": {
@@ -6086,14 +6153,19 @@
     },
     "2026-0101-winter-audit-6": {
       "name": "ギロチン：ダークトレーサー",
-      "url": "https://img.game8.jp/9205199/99f210278abecbf45bcef3084863f391.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-6.webp",
+      "dimensions": [
+        720,
+        1280
+      ],
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "2024-0425-audit-004": {
       "name": "クラウン：ネイキッドキング",
@@ -6289,14 +6361,19 @@
     },
     "2026-0101-winter-audit-5": {
       "name": "ヘルム：シャンデリアライト",
-      "url": "https://img.game8.jp/7597376/ceb1ee04bbaf5f8585019c44832f1135.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-5.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "2023-costume-window-0615-6": {
       "name": "ペッパー：オーシャンビタミン",
@@ -6566,14 +6643,19 @@
     },
     "2026-0101-winter-audit-7": {
       "name": "マクスウェル：メカニックホワイト",
-      "url": "https://img.game8.jp/7510391/c6c621463047cbc59eb19cc8a9c3853c.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-7.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "2023-1123-audit-006": {
       "name": "ノワール：ブラックラビット",
@@ -7208,15 +7290,19 @@
     },
     "2026-costume-window-0319-3": {
       "name": "ベスティーTU：ピュアビギナー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_154.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-costume-window-0319-3.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。 日本語公式プレス掲載の横長素材を追加。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/109/145037-109-190bbabf8decbcd73bd4b5df9ffb9c22-1920x1080.jpg"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "2026-costume-window-0319-4": {
       "name": "バイパー：パンキーストリート",
@@ -7231,25 +7317,35 @@
     },
     "2026-costume-window-0319-5": {
       "name": "ソラ：スプリングフライト",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_156.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-costume-window-0319-5.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "2026-costume-window-0319-6": {
       "name": "クレイ：チアーアップトレーニング",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_157.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-costume-window-0319-6.webp",
+      "dimensions": [
+        1080,
+        1920
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "20260702-costume_rerun-costumeaudit-3": {
       "name": "メイデン：アンダー・ザ・サン",
@@ -7797,36 +7893,51 @@
     },
     "2026-0115-archive-1": {
       "name": "Nonsense Red（アーカイブ追加）",
-      "url": "https://img.gamewith.jp/img/217802295b4d7d3ad10dbabd89bb0a37.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0115-archive-1.jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "アーカイブ対象の元イベント告知画像。復刻当日の告知ではない。"
     },
     "2026-0115-archive-2": {
       "name": "OUT OF UNIFORM（アーカイブ追加）",
-      "url": "https://img.gamewith.jp/img/f5b186105a2687dddb33d100c5f3d2f6.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0115-archive-2.jpg",
+      "dimensions": [
+        500,
+        166
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "アーカイブ対象の元イベント告知画像。復刻当日の告知ではない。"
     },
     "2026-0212-seed-7": {
       "name": "メインストーリー CHAPTER 43・44",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter43.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0212-seed-7.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "対象範囲内のCHAPTER 43のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "2026-0319-archive-6": {
       "name": "FOOL BURST DAY（アーカイブ追加）",
@@ -7911,14 +8022,19 @@
     },
     "2026-0423-supplement-1": {
       "name": "TRACING THE STARS",
-      "url": "https://img.gamewith.jp/img/0a09b6e60decd010a3c9af8ae28a9e72.PNG",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0423-supplement-1.jpg",
+      "dimensions": [
+        1681,
+        2560
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "2026-0611-arcade_addition-2": {
       "name": "BFG CLEAN UP!",
@@ -9137,14 +9253,19 @@
     },
     "20240517-coop-dec04-3": {
       "name": "トーカティブ「H.S.T.A.」",
-      "url": "https://img.gamewith.jp/img/8dce36c32477a51b81f2f3e1b9cbb831.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20240517-coop-dec04-3.jpg",
+      "dimensions": [
+        1200,
+        675
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "5月17日～19日の協同作戦告知画像。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "5月17日〜19日開催の告知を照合。2026年1月2日とは別開催。"
     },
     "20250221-coop-dec04-1": {
       "name": "ゲートキーパー I",
@@ -11078,47 +11199,72 @@
     },
     "20260409-coverage-audit-9": {
       "name": "ドレイク：ヴィランレーサー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_29.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260409-coverage-audit-9.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一衣装・イベントの既存素材を再利用。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260409-coverage-audit-9-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "20260409-coverage-audit-10": {
       "name": "リター：キュートサンフラワー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_47.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260409-coverage-audit-10.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一衣装・イベントの既存素材を再利用。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "20260409-coverage-audit-11": {
       "name": "エクシア：ゲーマーズ",
-      "url": "https://img.game8.jp/9583350/8c375db16f2fc4f974825f05dd873f1a.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260409-coverage-audit-11.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一衣装・イベントの既存素材を再利用。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "20260409-coverage-audit-12": {
       "name": "ビスケット：スプリングパピー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_96.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260409-coverage-audit-12.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一衣装・イベントの既存素材を再利用。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     },
     "20261008-coverage-audit-15": {
       "name": "ノベル：ディテクティブナース",
@@ -11255,27 +11401,45 @@
     },
     "20260212-coverage-audit-1": {
       "name": "マスト：ロマンチックメイド：ティーサービス",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/107/145037-107-d3863e37ff5590126163ad7cc6e29a35-1920x1080.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260212-coverage-audit-1.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
         0.5
       ],
       "fit": "contain",
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "公式日本語プレス掲載素材。横長暫定、縦長未取得。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260212-coverage-audit-1-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "20260212-coverage-audit-3": {
       "name": "錦木千束：DAトレーニングウエア（ファースト）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/107/145037-107-775e074e04031f9b32665b77f92a19c8-1920x1080.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260212-coverage-audit-3.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
         0.5
       ],
       "fit": "contain",
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "公式日本語プレス掲載素材。横長暫定、縦長未取得。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260212-coverage-audit-3-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "20260212-coverage-audit-7": {
       "name": "LYCO RECO BEATS",
@@ -11295,15 +11459,24 @@
     },
     "20260219-coverage-audit-5": {
       "name": "井ノ上たきな：DAトレーニングウエア（セカンド）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/107/145037-107-147a7218f6f619edc137866e5905faa3-1920x1080.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260219-coverage-audit-5.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
       "crop": [
         0.5,
         0.5
       ],
       "fit": "contain",
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "公式日本語プレス掲載素材。横長暫定、縦長未取得。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260219-coverage-audit-5-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "20261008-coverage-audit-14": {
       "name": "シンデレラ：グラスカーテシー",
@@ -11406,6 +11579,54 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本公式告知画像から該当バナーを切り出し。"
+    },
+    "20260212-coverage-audit-2": {
+      "name": "錦木千束：レッドスパークギター",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260212-coverage-audit-2.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
+    },
+    "20260219-coverage-audit-4": {
+      "name": "井ノ上たきな：ブルーパルスベース",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260219-coverage-audit-4.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
+    },
+    "20260301-coverage-audit-6": {
+      "name": "ツバイ：スプリング・ストロール",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20260301-coverage-audit-6.jpg",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知・衣装画像を照合し原本保存。"
     }
   }
 }
