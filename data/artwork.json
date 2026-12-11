@@ -105,17 +105,21 @@
     },
     "2024-0425-seed-25": {
       "name": "LAST KINGDOM",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-77439630ebc36d1790baa23495564d91-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0425-seed-25.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2024-0425-seed-27": {
       "name": "クラウン",
-      "url": "https://pbs.twimg.com/media/GLnv7bPawAACC8C?format=jpg&name=orig",
+      "url": "./assets/2024-q2-collected/2024-0425-seed-27.jpg",
       "crop": [
         0.5,
         0.5
@@ -123,32 +127,48 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 縦長は年表用、横長の告知は詳細用。",
-      "detailUrl": "https://pbs.twimg.com/media/GL9oIU5bwAAeQyW?format=jpg&name=orig",
-      "fit": "contain"
+      "detailUrl": "./assets/2024-q2-collected/2024-0425-seed-27-detail.jpg",
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0425-seed-28": {
       "name": "キロ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-9f6ec00526bbffc102a49fc66c14e90a-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0425-seed-28.jpg",
       "crop": [
         0.57,
         0.22
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2024-1031-seed-65": {
       "name": "OLD TALES",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-0773aeedf104a2abeb4839b46c39f1b7-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1031-seed-65.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-1031-seed-67": {
       "name": "シンデレラ",
-      "url": "https://pbs.twimg.com/media/GbK92sjasAA2cGn?format=jpg&name=orig",
+      "url": "./assets/2024-q4-collected/2024-1031-seed-67.jpg",
       "crop": [
         0.5,
         0.5
@@ -156,11 +176,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-1107-seed-70": {
       "name": "グレイブ",
-      "url": "https://pbs.twimg.com/media/Ga1eu1HbQAAaZCs?format=jpg&name=orig",
+      "url": "./assets/2024-q4-collected/2024-1107-seed-70.jpg",
       "crop": [
         0.5,
         0.5
@@ -168,12 +192,20 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 縦長は年表用、横長の告知は詳細用。",
-      "detailUrl": "https://pbs.twimg.com/media/Ga0DpW_bYAAI3iq?format=jpg&name=orig",
-      "fit": "contain"
+      "detailUrl": "./assets/2024-q4-collected/2024-1107-seed-70-detail.jpg",
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-1031-seed-68": {
       "name": "ラプンツェル：ピュアグレイス",
-      "url": "https://pbs.twimg.com/media/Ga73z1gbIAA9r4v?format=jpg&name=orig",
+      "url": "./assets/2024-q4-collected/2024-1031-seed-68.jpg",
       "crop": [
         0.5,
         0.5
@@ -181,12 +213,20 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 縦長は年表用、横長の告知は詳細用。",
-      "detailUrl": "https://pbs.twimg.com/media/Ga0FbQXbgAA_LO6?format=jpg&name=orig",
-      "fit": "contain"
+      "detailUrl": "./assets/2024-q4-collected/2024-1031-seed-68-detail.jpg",
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-costume-window-1031-23": {
       "name": "シンデレラ：ガラスのプリンセス",
-      "url": "https://pbs.twimg.com/media/Ga0H52obwAE2NuP?format=jpg&name=orig",
+      "url": "./assets/2024-q4-collected/2024-costume-window-1031-23.jpg",
       "crop": [
         0.5,
         0.5
@@ -194,11 +234,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-costume-window-1031-26": {
       "name": "紅蓮：ブラックシャドウ：ロンギングフラワー",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1851565852379996160/pu/img/Ws4cFvrmH3_KYSgp.jpg",
+      "url": "./assets/2024-q4-collected/2024-costume-window-1031-26.jpg",
       "crop": [
         0.5,
         0.5
@@ -206,13 +250,21 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 縦は日本語公式Xの動画サムネイル。",
-      "detailUrl": "https://pbs.twimg.com/media/Ga0GwRKbYAAsJ1c?format=jpg&name=orig",
+      "detailUrl": "./assets/2024-q4-collected/2024-costume-window-1031-26-detail.jpg",
       "source": "https://x.com/NIKKE_japan/status/1851572838404337995",
-      "fit": "contain"
+      "fit": "contain",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-costume-window-1031-25": {
       "name": "イサベル：ハネムーンパーティー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/isabel-honeymoon-party-portrait.jpg",
+      "url": "./assets/isabel-honeymoon-party-portrait.jpg",
       "crop": [
         0.5,
         0.5
@@ -220,16 +272,20 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-42e5aaeaa96a5fedf26bd79a05b267b1-1920x1080.jpg",
+      "detailUrl": "./assets/2024-q4-collected/2024-costume-window-1031-25-detail.jpg",
       "fit": "contain",
       "dimensions": [
         675,
         1200
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2024-costume-window-1031-24": {
       "name": "D：キラーワイフ：シークレットパーティークリーナー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/d-secret-party-cleaner-portrait.jpg",
+      "url": "./assets/d-secret-party-cleaner-portrait.jpg",
       "crop": [
         0.5,
         0.5
@@ -237,11 +293,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-a9950777fcbafa128adcba8ca53d2631-1920x1080.jpg",
+      "detailUrl": "./assets/2024-q4-collected/2024-costume-window-1031-24-detail.jpg",
       "fit": "contain",
       "dimensions": [
         675,
         1200
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2025-0424-seed-24": {
@@ -763,34 +823,46 @@
     },
     "20241031-solo-oldtales-1": {
       "name": "第19回 ソロレイド（ベヒモス）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-16fdbd4f285088551945fc11e9afbff5-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/20241031-solo-oldtales-1.jpg",
       "crop": [
         0.23,
         0.57
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "当初の開催予定が印刷された公式ボス紹介。延期・再開履歴は年表データを参照。"
+      "note": "当初の開催予定が印刷された公式ボス紹介。延期・再開履歴は年表データを参照。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-1031-seed-66": {
       "name": "メインストーリー CHAPTER 33・34",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-ac9033af445fcc3cacc0cfaac324b9c7-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1031-seed-66.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-1031-seed-69": {
       "name": "アーケード実装",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-c7dfd1fed54a421d52a439729f4fdd65-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1031-seed-69.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-1228-seed-53": {
       "name": "NEW YEAR, NEW SWORD",
@@ -804,29 +876,38 @@
     },
     "2024-1031-archive-17": {
       "name": "NEW YEAR, NEW SWORD（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-4dac74951f20978a9e0d77327813b144-1380x777.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1031-archive-17.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式KV。アーカイブ追加日の告知画像ではない。"
+      "note": "元イベントの公式KV。アーカイブ追加日の告知画像ではない。",
+      "dimensions": [
+        1380,
+        777
+      ]
     },
     "2024-0101-seed-1": {
       "name": "紅蓮：ブラックシャドウ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/107_cz.jpg",
+      "url": "./assets/2024-q1-collected/2024-0101-seed-1.png",
       "crop": [
-        0.46,
-        0.18
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "紅蓮：ブラックシャドウの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "日本語公式プレス掲載画像。該当カード名・内容を目視照合。",
+      "dimensions": [
+        898,
+        1597
+      ],
+      "fit": "contain"
     },
     "2024-0101-seed-2": {
       "name": "モダニア",
-      "url": "https://pbs.twimg.com/media/Fk5m_HoakAIIeTT?format=jpg&name=orig",
+      "url": "./assets/2024-q1-collected/2024-0101-seed-2.jpg",
       "crop": [
         0.5,
         0.5
@@ -834,8 +915,16 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 同じニケの公式縦長紹介と2024年正月復刻専用の横長告知。",
-      "detailUrl": "https://pbs.twimg.com/media/GCKIbeHbwAA2Ihl?format=jpg&name=orig",
-      "fit": "contain"
+      "detailUrl": "./assets/2024-q1-collected/2024-0101-seed-2-detail.jpg",
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0101-costume-move-008": {
       "name": "ノイズ：クラシックディーバ",
@@ -846,7 +935,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "detailUrl": "./assets/2024-q1-collected/2024-0101-costume-move-008-detail.png",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2023-1228-archive-7": {
       "name": "NYA NYA PARADISE（アーカイブ追加）",
@@ -926,14 +1020,18 @@
     },
     "2024-0425-archive-7": {
       "name": "BRAND NEW YEAR（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/70/84968-70-a7a3df6ef36feab19b02234e355a652f-1247x701.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0425-archive-7.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1247,
+        701
+      ]
     },
     "2023-0101-modernia": {
       "name": "モダニア",
@@ -960,14 +1058,18 @@
     },
     "2024-0516-archive-8": {
       "name": "HIGHTECH TOY（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/63/84968-63-d737377057f6995aa041ca8b108b1d3b-1254x706.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0516-archive-8.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1254,
+        706
+      ]
     },
     "2023-0824-seed-28": {
       "name": "First Affection",
@@ -981,14 +1083,18 @@
     },
     "2024-1031-archive-18": {
       "name": "First Affection（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/121/84968-121-0a3bbcc0bcc07bfb3ac3452bf6a0d1a9-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1031-archive-18.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2023-0824-seed-29": {
       "name": "モダニア：ファースト・アフェクション",
@@ -1086,14 +1192,18 @@
     },
     "2024-0125-archive-2": {
       "name": "D-OUTSIDERS（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/73/84968-73-01d9f423232ef723d9380200041ca5f2-1403x789.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0125-archive-2.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1403,
+        789
+      ]
     },
     "2023-0112-jackal": {
       "name": "ジャッカル",
@@ -1118,14 +1228,18 @@
     },
     "2024-0205-archive-3": {
       "name": "Maid in Valentine（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/77/84968-77-df532e30e21a8e417cf8a0ffda7d663f-1331x749.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0205-archive-3.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1331,
+        749
+      ]
     },
     "2023-0201-cocoa": {
       "name": "ココア",
@@ -1203,14 +1317,18 @@
     },
     "2024-0111-archive-1": {
       "name": "CHERRY BLOSSOM（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/90/84968-90-486b2222069f80a5cf4170b5da1ccb09-549x976.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0111-archive-1.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        549,
+        976
+      ]
     },
     "2026-0212-seed-6": {
       "name": "LIE CAUSE RECOIL",
@@ -1380,63 +1498,87 @@
     },
     "2024-0321-seed-15": {
       "name": "Re:CIPE FOR YOU",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/174/84968-174-a2a05a9deac47b68738e976e32920e27-1396x786.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0321-seed-15.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1396,
+        786
+      ]
     },
     "2024-0822-seed-50": {
       "name": "YOU CAN (NOT) EVADE.",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-aef7916819f7a62f6d5cb5292100cdd3-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0822-seed-50.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0822-seed-51": {
       "name": "アスカ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-53d265b3f7a7bb677b515743036ae31d-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0822-seed-51.jpg",
       "crop": [
         0.55,
         0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2024-0829-seed-53": {
       "name": "レイ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-d93c480bd63125978161062fcb7b830d-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0829-seed-53.jpg",
       "crop": [
         0.59,
         0.21
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2024-0905-seed-54": {
       "name": "マリ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-5999ac54301adab180c9719502c59126-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0905-seed-54.jpg",
       "crop": [
         0.55,
         0.19
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2024-0822-seed-52": {
       "name": "ミサト",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-bdcc80fa296788bdeb1695fb868dd305-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0822-seed-52.jpg",
       "crop": [
         0.7,
         0.21
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2024-costume-window-0822-13": {
       "name": "アスカ：テスト用プラグスーツ",
@@ -1447,17 +1589,26 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0822-13-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-costume-window-0822-14": {
       "name": "アスカ：シニカルストリート",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-922cd8d1d3719d0523429ead28da5700-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-costume-window-0822-14.jpg",
       "crop": [
         0.43,
         0.19
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2024-costume-window-0822-15": {
       "name": "アスカ：アスカの制服",
@@ -1468,17 +1619,26 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0822-15-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-costume-window-0822-16": {
       "name": "レイ：ピースフルバカンス",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-97324c9b3427339fef57a9ac29bf4a58-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-costume-window-0822-16.jpg",
       "crop": [
         0.53,
         0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2024-costume-window-0822-17": {
       "name": "レイ：レイの制服",
@@ -1489,17 +1649,26 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0822-17-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-costume-window-0822-18": {
       "name": "マリ：レジャートラベル",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-d027add78ea0a5480be12afc2d29dfa3-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-costume-window-0822-18.jpg",
       "crop": [
         0.49,
         0.14
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2024-costume-window-0822-19": {
       "name": "マリ：マリの制服",
@@ -1510,7 +1679,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0822-19-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0612-seed-33": {
       "name": "MEMORIES TELLER",
@@ -1622,13 +1796,17 @@
     },
     "2024-0620-seed-35": {
       "name": "CLAY, MORE!",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/197/84968-197-957bca2d913761c9ebefd97dd834abef-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0620-seed-35.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2025-0515-archive-8": {
       "name": "CLAY, MORE!（アーカイブ追加）",
@@ -1643,54 +1821,74 @@
     },
     "2024-0620-seed-36": {
       "name": "クレイ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/197/84968-197-9b50849738489cdb172e9402c31cc468-685x1218.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0620-seed-36.jpg",
       "crop": [
         0.44,
         0.27
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        685,
+        1218
+      ]
     },
     "2024-0516-seed-29": {
       "name": "D.ARK HERO",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/193/84968-193-9f88abcc79a90436e102cdcf1669c870-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
-    },
-    "2024-1205-archive-20": {
-      "name": "D.ARK HERO（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/193/84968-193-9f88abcc79a90436e102cdcf1669c870-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0516-seed-29.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "dimensions": [
+        1379,
+        776
+      ]
     },
-    "2024-0516-seed-30": {
-      "name": "トロニー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/193/84968-193-6529b5ecbe248afdd3b77cfd6f6b9765-692x1231.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "crop": [
-        0.52,
-        0.33
-      ],
-      "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
-    },
-    "2024-0704-seed-37": {
-      "name": "BEAUTY FULL SHOT",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-8efbf9949ec931e9a12e74b4b56a1427-1375x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+    "2024-1205-archive-20": {
+      "name": "D.ARK HERO（アーカイブ追加）",
+      "url": "./assets/2024-q4-collected/2024-1205-archive-20.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1379,
+        776
+      ]
+    },
+    "2024-0516-seed-30": {
+      "name": "トロニー",
+      "url": "./assets/2024-q2-collected/2024-0516-seed-30.jpg",
+      "crop": [
+        0.52,
+        0.33
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        692,
+        1231
+      ]
+    },
+    "2024-0704-seed-37": {
+      "name": "BEAUTY FULL SHOT",
+      "url": "./assets/2024-q3-collected/2024-0704-seed-37.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1375,
+        774
+      ]
     },
     "2025-0717-archive-11": {
       "name": "BEAUTY FULL SHOT（アーカイブ追加）",
@@ -1705,15 +1903,19 @@
     },
     "2024-0704-seed-39": {
       "name": "サクラ：ブルーム・イン・サマー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-aba2bf0b33e78b4e69e45215ce1d8848-926x1646.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0704-seed-39.jpg",
       "crop": [
         0.49,
         0.32
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/sakura-detail.webp",
-      "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。"
+      "detailUrl": "./assets/chronicle/official/sakura-detail.webp",
+      "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "20260611-rerun-roster-audit-9": {
       "name": "サクラ：ブルーム・イン・サマー",
@@ -1733,15 +1935,19 @@
     },
     "2024-0711-seed-42": {
       "name": "ロザンナ：シックオーシャン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-c8669cc368acf3c633003cd328797613-817x1453.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0711-seed-42.jpg",
       "crop": [
         0.64,
         0.26
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/rosanna-detail.webp",
-      "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。"
+      "detailUrl": "./assets/chronicle/official/rosanna-detail.webp",
+      "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "20260611-rerun-roster-audit-10": {
       "name": "ロザンナ：シックオーシャン",
@@ -1773,7 +1979,7 @@
     },
     "2024-0704-seed-40": {
       "name": "メアリー：ベイゴッデス",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-edfa7b06e4fcca7a5103ea0026e38e63-750x1333.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0704-seed-40.jpg",
       "crop": [
         0.58,
         0.29
@@ -1781,7 +1987,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/mary-detail.webp"
+      "detailUrl": "./assets/chronicle/official/mary-detail.webp",
+      "dimensions": [
+        750,
+        1333
+      ]
     },
     "2025-0904-audit-038": {
       "name": "メアリー：ベイゴッデス",
@@ -1825,7 +2035,7 @@
     },
     "2024-0704-seed-41": {
       "name": "ネオン：ブルーオーシャン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-b3290e03091f60b7385c36216090ffce-806x1433.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0704-seed-41.jpg",
       "crop": [
         0.5,
         0.25
@@ -1833,7 +2043,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/neon-detail.webp"
+      "detailUrl": "./assets/chronicle/official/neon-detail.webp",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2025-0904-audit-039": {
       "name": "ネオン：ブルーオーシャン",
@@ -1872,11 +2086,16 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "detailUrl": "./assets/2024-q3-collected/2024-0704-audit-008-detail.png",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2024-0704-audit-009": {
       "name": "ギルティ：ディスビリーフウェーブ",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/guilty-disbelief-wave.jpg",
+      "url": "./assets/2026-user-batch15/guilty-disbelief-wave.jpg",
       "crop": [
         0.5,
         0.5
@@ -1884,7 +2103,7 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/guilty-disbelief-wave-detail.jpg",
+      "detailUrl": "./assets/2026-user-batch15/guilty-disbelief-wave-detail.jpg",
       "detailDimensions": [
         1920,
         1080
@@ -1925,7 +2144,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "detailUrl": "./assets/2024-q3-collected/2024-0704-audit-010-detail.png",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2024-0704-audit-011": {
       "name": "アンカー：アンカー・ザ・ダイバー",
@@ -1936,27 +2160,40 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "detailUrl": "./assets/2024-q3-collected/2024-0704-audit-011-detail.png",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2024-0704-seed-38": {
       "name": "Aegis The Diver",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-3e63372da7e7c17ee48112671cd068fc-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0704-seed-38.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2024-0205-seed-7": {
       "name": "PERFECT MAID",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/168/84968-168-48f5a5b8959ca229a494f61ae0381641-1386x780.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0205-seed-7.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1386,
+        780
+      ]
     },
     "2025-0116-archive-1": {
       "name": "PERFECT MAID（アーカイブ追加）",
@@ -1971,43 +2208,59 @@
     },
     "2024-0205-seed-8": {
       "name": "プリバティ：アンカインドメイド",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/168/84968-168-178505a881c9e2bdd22d40067a99474f-720x1281.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0205-seed-8.jpg",
       "crop": [
         0.74,
         0.25
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        720,
+        1281
+      ]
     },
     "2024-0215-seed-9": {
       "name": "エード",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/168/84968-168-44b8dbe822a04c7c604bd1e527f574c1-683x1215.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0215-seed-9.jpg",
       "crop": [
         0.63,
         0.28
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        683,
+        1215
+      ]
     },
     "2024-0205-supplement-1": {
       "name": "Dessert Rush",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/168/84968-168-ddaf1c8578648efced39372e7935a27e-516x1024.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0205-supplement-1.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        516,
+        1024
+      ]
     },
     "2024-0411-seed-22": {
       "name": "ONE MORE TIME",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/182/84968-182-2a4b7d0901d3cb2dd7a1dff6f5194567-1402x789.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0411-seed-22.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1402,
+        789
+      ]
     },
     "2025-0327-archive-5": {
       "name": "ONE MORE TIME（アーカイブ追加）",
@@ -2022,55 +2275,81 @@
     },
     "2024-0411-seed-24": {
       "name": "ベイ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/117_cz.jpg",
-      "crop": [
-        0.51,
-        0.16
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ベイの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
-    },
-    "2024-0125-seed-5": {
-      "name": "DIRTY BACKYARD",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/164/84968-164-4a9286c46410f2598881bb613674db9b-1319x742.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0411-seed-24-portrait.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式Xの紹介画像を名称・絵柄と目視照合。https://x.com/NIKKE_japan/status/1777260101788983492",
+      "detailUrl": "./assets/2024-q2-collected/2024-0411-seed-24-detail.png",
+      "detailDimensions": [
+        1371,
+        771
+      ],
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain"
     },
-    "2024-0919-archive-14": {
-      "name": "DIRTY BACKYARD（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/164/84968-164-4a9286c46410f2598881bb613674db9b-1319x742.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+    "2024-0125-seed-5": {
+      "name": "DIRTY BACKYARD",
+      "url": "./assets/2024-q1-collected/2024-0125-seed-5.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "dimensions": [
+        1319,
+        742
+      ]
     },
-    "2024-0125-seed-6": {
-      "name": "モラン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/164/84968-164-cb296ce637b931bef82b41500f4d627c-630x1120.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "crop": [
-        0.77,
-        0.25
-      ],
-      "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
-    },
-    "2024-1121-seed-71": {
-      "name": "SECRET GARDEN",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/29/145037-29-3f8d32ed781543a32c28600676888dce-1920x1080.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+    "2024-0919-archive-14": {
+      "name": "DIRTY BACKYARD（アーカイブ追加）",
+      "url": "./assets/2024-q3-collected/2024-0919-archive-14.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1319,
+        742
+      ]
+    },
+    "2024-0125-seed-6": {
+      "name": "モラン",
+      "url": "./assets/2024-q1-collected/2024-0125-seed-6.jpg",
+      "crop": [
+        0.77,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        630,
+        1120
+      ]
+    },
+    "2024-1121-seed-71": {
+      "name": "SECRET GARDEN",
+      "url": "./assets/2024-q4-collected/2024-1121-seed-71.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0212-archive-4": {
       "name": "SECRET GARDEN（アーカイブ追加）",
@@ -2089,13 +2368,17 @@
     },
     "2024-1121-seed-72": {
       "name": "フローラ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/29/145037-29-fd9882595b609302f317012dece4c5d2-1080x1920.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1121-seed-72.jpg",
       "crop": [
         0.5,
         0.24
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2023-0518-seed-11": {
       "name": "Bunny X 777",
@@ -2109,14 +2392,18 @@
     },
     "2024-0222-archive-4": {
       "name": "Bunny X 777（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/99/84968-99-74dad1236ccdaac8cf3aa3874d9e0caa-1405x790.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0222-archive-4.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1405,
+        790
+      ]
     },
     "2023-0518-seed-12": {
       "name": "ブラン",
@@ -2161,14 +2448,18 @@
     },
     "2024-0725-archive-12": {
       "name": "SEA, YOU, AGAIN（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-80c63dd989a9eadb7c684047c1294988-1920x1080.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0725-archive-12.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-0803-seed-25": {
       "name": "アニス：スパークリングサマー",
@@ -2189,7 +2480,7 @@
     },
     "2024-0725-seed-46": {
       "name": "アニス：スパークリングサマー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/anis-card.webp",
+      "url": "./assets/chronicle/official/anis-card.webp",
       "crop": [
         0.5,
         0.5
@@ -2198,7 +2489,7 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/anis-detail.webp",
+      "detailUrl": "./assets/chronicle/official/anis-detail.webp",
       "dimensions": [
         1080,
         1920
@@ -2257,7 +2548,7 @@
     },
     "2024-0725-seed-47": {
       "name": "ヘルム：アクアマリン",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/helm-card.webp",
+      "url": "./assets/chronicle/official/helm-card.webp",
       "crop": [
         0.5,
         0.5
@@ -2266,7 +2557,7 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/helm-detail.webp",
+      "detailUrl": "./assets/chronicle/official/helm-detail.webp",
       "dimensions": [
         1080,
         1920
@@ -2318,13 +2609,17 @@
     },
     "2024-0222-seed-10": {
       "name": "BOOMS DAY",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/169/84968-169-5e67bb86ad9a269627217d12493eb091-1413x795.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0222-seed-10.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1413,
+        795
+      ]
     },
     "2025-0130-archive-2": {
       "name": "BOOMS DAY（アーカイブ追加）",
@@ -2339,13 +2634,17 @@
     },
     "2024-0222-seed-12": {
       "name": "エレグ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/169/84968-169-7f625c1d34ce114264a99c091b50dc2d-638x1134.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0222-seed-12.jpg",
       "crop": [
         0.44,
         0.25
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        638,
+        1134
+      ]
     },
     "2023-0901-seed-30": {
       "name": "OuteR:Automata",
@@ -2468,14 +2767,18 @@
     },
     "2024-1121-archive-19": {
       "name": "NEVERLAND（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-d892c4ed821c7142976e557ab100996f-1491x839.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1121-archive-19.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1491,
+        839
+      ]
     },
     "2023-1207-seed-49": {
       "name": "ルドミラ：ウィンターオーナー",
@@ -2496,7 +2799,7 @@
     },
     "2024-1205-seed-75": {
       "name": "ルドミラ：ウィンターオーナー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-portrait.webp",
+      "url": "./assets/ludmilla-winter-portrait.webp",
       "crop": [
         0.5,
         0.5
@@ -2505,7 +2808,7 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/ludmilla-winter-detail.webp",
+      "detailUrl": "./assets/ludmilla-winter-detail.webp",
       "dimensions": [
         1080,
         1920
@@ -2530,7 +2833,7 @@
     },
     "2024-1212-seed-77": {
       "name": "ミカ：スノーバディ",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-portrait.webp",
+      "url": "./assets/mica-snow-portrait.webp",
       "crop": [
         0.5,
         0.5
@@ -2539,7 +2842,7 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。初出告知を再利用。当該復刻回の告知とは区別。",
       "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mica-snow-detail.webp",
+      "detailUrl": "./assets/mica-snow-detail.webp",
       "dimensions": [
         1080,
         1920
@@ -2809,36 +3112,48 @@
     },
     "2024-0411-archive-6": {
       "name": "RED ASH（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-a6762c5a8105e68b1c9bb9b894d6fe70-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0411-archive-6.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2024-1017-archive-16": {
       "name": "LAST KINGDOM（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-77439630ebc36d1790baa23495564d91-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1017-archive-16.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2024-1226-archive-21": {
       "name": "ALONE SURVIVOR（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/146/84968-146-1cd3733facda9a671c5db101c9a4e1da-1346x757.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1226-archive-21.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1346,
+        757
+      ]
     },
     "2025-0101-seed-1": {
       "name": "ラピ：レッドフード",
@@ -3094,14 +3409,18 @@
     },
     "2024-0704-archive-11": {
       "name": "BLUEWATER ISLAND（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/104/84968-104-cb31ceaecaa794eef2b0ca702046636d-1461x822.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0704-archive-11.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1461,
+        822
+      ]
     },
     "2023-0720-seed-21": {
       "name": "GOLDEN SHIP",
@@ -3115,13 +3434,17 @@
     },
     "2024-0530-archive-9": {
       "name": "GOLDEN SHIP（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-be5010b85aadef7beabed966376ced6a-776x1379.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0530-archive-9.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        760,
+        1350
+      ]
     },
     "2023-0720-seed-23": {
       "name": "マスト",
@@ -3146,14 +3469,18 @@
     },
     "2024-0307-archive-5": {
       "name": "SCHOOL OF LOCK（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/127/84968-127-3976fe639d4de27373ff1f39f24e3762-1336x752.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0307-archive-5.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1336,
+        752
+      ]
     },
     "2023-0921-seed-35": {
       "name": "マルチャーナ",
@@ -3177,14 +3504,18 @@
     },
     "2024-0620-archive-10": {
       "name": "DAZZLING CUPID（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/130/84968-130-466f29160ee340828481154b85b23629-1375x773.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0620-archive-10.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1375,
+        773
+      ]
     },
     "2023-1005-seed-38": {
       "name": "ナガ",
@@ -3218,14 +3549,18 @@
     },
     "2024-0808-archive-13": {
       "name": "A.C.P.U.! FREEZE!（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/136/84968-136-090981a62b5bdd6c14ef8c425ef74fff-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0808-archive-13.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2023-1019-seed-41": {
       "name": "キリ",
@@ -3239,13 +3574,17 @@
     },
     "2024-0919-seed-56": {
       "name": "JINX PLAYER",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/16/145037-16-c5e99c07b3d6e084a1e59c940e2db8b7-1299x731.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C75&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0919-seed-56.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1299,
+        731
+      ]
     },
     "2025-0807-archive-12": {
       "name": "JINX PLAYER（アーカイブ追加）",
@@ -3260,13 +3599,17 @@
     },
     "2024-0919-seed-58": {
       "name": "ルージュ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/16/145037-16-03befb3590d8c38606624320f551f2c3-493x877.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C75&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0919-seed-58.jpg",
       "crop": [
         0.53,
         0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        493,
+        877
+      ]
     },
     "2024-costume-window-0919-20": {
       "name": "レッドフード：ナンセンスレッド",
@@ -3277,17 +3620,26 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0919-20-detail.jpg",
+      "detailDimensions": [
+        1299,
+        731
+      ]
     },
     "2024-1017-seed-62": {
       "name": "LIFE AGAIN",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/21/145037-21-8abc009ed1d6727e503f109609b27834-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1017-seed-62.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-1120-archive-16": {
       "name": "LIFE AGAIN（アーカイブ追加）",
@@ -3307,64 +3659,88 @@
     },
     "2024-1017-seed-64": {
       "name": "ルマニ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/21/145037-21-c20e24d18ddca8f9331fc7d5d9db9979-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1017-seed-64.jpg",
       "crop": [
         0.55,
         0.23
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2024-0111-seed-4": {
       "name": "レオナ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/161/84968-161-f088307d8a3de32d95f03695ed680af9-697x1239.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0111-seed-4.jpg",
       "crop": [
         0.52,
         0.28
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        697,
+        1239
+      ]
     },
     "2024-0111-seed-3": {
       "name": "LION HEART",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/161/84968-161-104b7da0bbf7ca6b858dc093554e2b9d-1376x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
-    },
-    "2024-1003-archive-15": {
-      "name": "LION HEART（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/161/84968-161-104b7da0bbf7ca6b858dc093554e2b9d-1376x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0111-seed-3.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "dimensions": [
+        1376,
+        774
+      ]
     },
-    "2024-0307-seed-14": {
-      "name": "D：キラーワイフ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/171/84968-171-9c1c8c5c90a5f5371fbf2c2f4a95b022-1080x1920.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "crop": [
-        0.59,
-        0.27
-      ],
-      "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
-    },
-    "2024-1226-seed-78": {
-      "name": "FOOTSTEP, WALK, RUN",
-      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2024/12/290738-cecf1acf/01.jpeg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=4eb55036483a8ab2f1f76147028f373e14cfda272a97b4dee39568bd39319bd5&w=700",
+    "2024-1003-archive-15": {
+      "name": "LION HEART（アーカイブ追加）",
+      "url": "./assets/2024-q4-collected/2024-1003-archive-15.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。",
+      "dimensions": [
+        1376,
+        774
+      ]
+    },
+    "2024-0307-seed-14": {
+      "name": "D：キラーワイフ",
+      "url": "./assets/2024-q1-collected/2024-0307-seed-14.jpg",
+      "crop": [
+        0.59,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
+    },
+    "2024-1226-seed-78": {
+      "name": "FOOTSTEP, WALK, RUN",
+      "url": "./assets/2024-q4-collected/2024-1226-seed-78.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        700,
+        394
+      ]
     },
     "2025-1230-archive-18": {
       "name": "FOOTSTEP, WALK, RUN（アーカイブ追加）",
@@ -3441,13 +3817,17 @@
     },
     "2024-1205-seed-73": {
       "name": "ICE DRAGON SAGA",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-334379804e1260ecdfaa618f3a23041d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1205-seed-73.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-1204-archive-17": {
       "name": "ICE DRAGON SAGA（アーカイブ追加）",
@@ -3467,15 +3847,19 @@
     },
     "2024-1205-seed-74": {
       "name": "メイデン：アイスローズ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-cecdade42ca72ebb361f8d6d2dc093ef-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1205-seed-74.jpg",
       "crop": [
         0.54,
         0.29
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/maiden-ice-detail.webp",
-      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。既存縦長を維持。"
+      "detailUrl": "./assets/maiden-ice-detail.webp",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。既存縦長を維持。",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2025-1204-winter-audit-1": {
       "name": "メイデン：アイスローズ",
@@ -3495,15 +3879,19 @@
     },
     "2024-1212-seed-76": {
       "name": "ギロチン：ウィンタースレイヤー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-ce1200f2f56998cccafbe015125f32bc-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1212-seed-76.jpg",
       "crop": [
         0.52,
         0.29
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/guillotine-winter-detail.webp",
-      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。既存縦長を維持。"
+      "detailUrl": "./assets/guillotine-winter-detail.webp",
+      "note": "ユーザー提供の同一キャラ・衣装の告知素材を原本保存。既存縦長を維持。",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2025-1204-winter-audit-2": {
       "name": "ギロチン：ウィンタースレイヤー",
@@ -3523,13 +3911,17 @@
     },
     "2024-1205-supplement-8": {
       "name": "DRAGON DUNGEON RUN",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-f6bf12386e60e8949eef748a40c05857-1124x2700.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1205-supplement-8.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        562,
+        1350
+      ]
     },
     "2025-0116-seed-3": {
       "name": "WISDOM SPRING",
@@ -3596,13 +3988,17 @@
     },
     "2024-0530-seed-31": {
       "name": "GOLDEN COIN RUSH",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-782f9db223e0145cd3d957488d66c7c4-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0530-seed-31.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2025-0904-archive-13": {
       "name": "GOLDEN COIN RUSH（アーカイブ追加）",
@@ -3617,33 +4013,45 @@
     },
     "2024-0530-seed-32": {
       "name": "ソーダ：トゥインクルバニー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-da99fb39d8619a8da8fdd8e53186f5a1-908x1614.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0530-seed-32.jpg",
       "crop": [
         0.48,
         0.27
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2024-0606-seed-34": {
       "name": "アリス：ワンダーランドバニー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-f9d92d9a1fb34f6a1a1d312b383081ad-869x1545.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0606-seed-34.jpg",
       "crop": [
         0.49,
         0.32
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2024-1003-seed-59": {
       "name": "PHANTOM THIEF VS DETECTIVE",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/19/145037-19-77d516083b55f10111b9f6439044ed6e-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/2024-1003-seed-59.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-1030-archive-15": {
       "name": "PHANTOM THIEF VS DETECTIVE（アーカイブ追加）",
@@ -3663,34 +4071,49 @@
     },
     "2024-1003-seed-60": {
       "name": "クエンシー：エスケープクイーン",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/134_cz.jpg",
-      "crop": [
-        0.38,
-        0.26
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "クエンシー：エスケープクイーンの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
-    },
-    "2024-1010-seed-61": {
-      "name": "ファントム",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/phantom-normal-portrait.webp",
+      "url": "./assets/2024-q4-collected/2024-1003-seed-60-portrait.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を原本保存。電撃オンライン掲載の通常衣装。",
+      "note": "日本語公式Xの紹介画像を名称・絵柄と目視照合。https://x.com/NIKKE_japan/status/1839938096638636239",
+      "detailUrl": "./assets/2024-q4-collected/2024-1003-seed-60-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain"
+    },
+    "2024-1010-seed-61": {
+      "name": "ファントム",
+      "url": "./assets/phantom-normal-portrait.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の告知画像を原本保存。電撃オンライン掲載の通常衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
       "fit": "contain",
       "dimensions": [
         720,
         1280
+      ],
+      "detailUrl": "./assets/2024-q4-collected/2024-1010-seed-61-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2024-costume-window-1003-22": {
       "name": "トーブ：アイラブベースボール",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/tove-baseball-portrait.webp",
+      "url": "./assets/tove-baseball-portrait.webp",
       "crop": [
         0.5,
         0.5
@@ -3768,13 +4191,17 @@
     },
     "2024-0530-supplement-4": {
       "name": "LET'S PLAY SODA!",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-87e81fe317eeb61bed394db0c49f6db4-832x2131.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0530-supplement-4.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        527,
+        1350
+      ]
     },
     "20250904-arcade_addition-gapaudit-9": {
       "name": "LET'S PLAY, SODA!",
@@ -3789,23 +4216,31 @@
     },
     "2024-0530-seed-33": {
       "name": "MOG E.X.",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-9e64951d1d0a7fc74b95c025fd7bc18d-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0530-seed-33.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2024-0530-audit-024": {
       "name": "コレクション・宝ものシステム実装",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-55e030ba4b06b77edb80851b45c166e5-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0530-audit-024.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2023-0706-seed-19": {
       "name": "NYA NYA PARADISE",
@@ -3841,13 +4276,17 @@
     },
     "2024-0808-seed-48": {
       "name": "COLORLESS",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/9/145037-9-97953cce3e7032dc4003e446645a99f5-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0808-seed-48.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0703-archive-10": {
       "name": "COLORLESS（アーカイブ追加）",
@@ -3862,14 +4301,24 @@
     },
     "2024-0808-seed-49": {
       "name": "ツバイ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/127_cz.jpg",
+      "url": "./assets/2024-q3-collected/2024-0808-seed-49-portrait.jpg",
       "crop": [
-        0.48,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ツバイの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式Xの紹介画像を名称・絵柄と目視照合。https://x.com/NIKKE_japan/status/1820278555361882186",
+      "detailUrl": "./assets/2024-q3-collected/2024-0808-seed-49-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain"
     },
     "2024-costume-window-0808-12": {
       "name": "マルチャーナ：スクールデイズ",
@@ -3880,7 +4329,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "detailUrl": "./assets/2024-q3-collected/2024-costume-window-0808-12-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0529-seed-31": {
       "name": "LORD, FOR JUSTICE",
@@ -3941,13 +4395,17 @@
     },
     "2024-0725-seed-43": {
       "name": "JUVENILE DAYS",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/6/145037-6-f99aaf76d81a21ab94377de26668500d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0725-seed-43.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0529-archive-9": {
       "name": "JUVENILE DAYS（アーカイブ追加）",
@@ -3962,13 +4420,17 @@
     },
     "2024-0725-seed-45": {
       "name": "アイン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/6/145037-6-0456fd6d886359623e143ee7bc5f1179-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q3-collected/2024-0725-seed-45.jpg",
       "crop": [
         0.52,
         0.27
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2025-0327-seed-18": {
       "name": "NEW FLAVOR",
@@ -5172,15 +5634,24 @@
     },
     "2024-0425-audit-001": {
       "name": "モダニア：セカンド・アフェクション",
-      "url": "https://pbs.twimg.com/media/GLmkdMEboAAnf4P?format=jpg&name=orig",
+      "url": "./assets/anniversary-2026/1119-seed-43-portrait.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。",
-      "fit": "contain"
+      "note": "同一衣装のユーザー提供・照合済み縦長素材を共用。2024年当時の横長告知を詳細用に保持。",
+      "fit": "contain",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "detailUrl": "./assets/2024-q2-collected/2024-0425-audit-001.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0425-audit-002": {
       "name": "スノーホワイト：ホワイトナイト",
@@ -5191,43 +5662,61 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。",
+      "detailUrl": "./assets/2024-q2-collected/2024-0425-audit-002-detail.png",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2024-0425-audit-003": {
       "name": "ディーゼル：ミッドナイトストロベリー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch8/diesel-midnight-strawberry.jpg",
+      "url": "./assets/2026-user-batch8/diesel-midnight-strawberry.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を原本保存。",
+      "note": "ユーザー提供の告知画像を原本保存。 日本語公式プレス掲載の横長告知を詳細用に追加。",
       "dimensions": [
         675,
         1200
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailUrl": "./assets/2024-q2-collected/2024-0425-audit-003-detail.png",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2024-0425-supplement-3": {
       "name": "FOR THE KING",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-d93deb6536beb5e7e5e5077627a678fe-1367x769.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0425-supplement-3.jpg",
       "crop": [
         0.29,
         0.46
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1367,
+        769
+      ]
     },
     "2024-0425-audit-022": {
       "name": "ロストセクター21・EX-07追加",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-fb376e3994322a9a65dfcfaf7ac643bb-1377x775.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q2-collected/2024-0425-audit-022.jpg",
       "crop": [
         0.48,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1377,
+        775
+      ]
     },
     "20260423-costume_rerun-costumeaudit-9": {
       "name": "ディーゼル：ミッドナイトストロベリー",
@@ -5268,14 +5757,18 @@
     },
     "2024-0307-seed-13": {
       "name": "KILL THE LORD",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/171/84968-171-fdd05686f5107c5c03ef6ccaed7f889b-609x1083.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q1-collected/2024-0307-seed-13.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "運営元の2024年3月7日公式告知のイベント画像リンクを確認。画像本体の直接取得に失敗したため表示未確認。 2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
+      "note": "運営元の2024年3月7日公式告知のイベント画像リンクを確認。画像本体の直接取得に失敗したため表示未確認。 2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。",
+      "dimensions": [
+        609,
+        1083
+      ]
     },
     "2025-0424-archive-7": {
       "name": "KILL THE LORD（アーカイブ追加）",
@@ -5356,14 +5849,24 @@
     },
     "2024-0328-seed-18": {
       "name": "レム",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/115_cz.jpg",
+      "url": "./assets/2024-q1-collected/2024-0328-seed-18-portrait.jpg",
       "crop": [
-        0.48,
-        0.17
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "レムの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式Xの紹介画像を名称・絵柄と目視照合。https://x.com/NIKKE_japan/status/1768819474214363355",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "detailUrl": "./assets/2024-q1-collected/2024-0328-seed-18-official-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-0413-seed-4": {
       "name": "D",
@@ -6082,14 +6585,24 @@
     },
     "2024-0321-seed-16": {
       "name": "エミリア",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/114_cz.jpg",
+      "url": "./assets/2024-q1-collected/2024-0321-seed-16-portrait.jpg",
       "crop": [
-        0.58,
-        0.16
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "エミリアの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式Xの紹介画像を名称・絵柄と目視照合。https://x.com/NIKKE_japan/status/1768457091055018147",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "detailUrl": "./assets/2024-q1-collected/2024-0321-seed-16-official-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0813-supplement-4": {
       "name": "新島真（QUEEN）",
@@ -6286,14 +6799,19 @@
     },
     "2024-costume-window-0222-3": {
       "name": "エクシア：ゲーマーズ",
-      "url": "https://img.game8.jp/9583350/8c375db16f2fc4f974825f05dd873f1a.png/show",
+      "url": "./assets/2026-user-batch17/20260409-coverage-audit-11.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "同一ニケ・同一衣装の保存済み公式素材を共用（開催回固有の告知は混用しない）。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2024-costume-window-0321-4": {
       "name": "エミリア：クラムジーメイド",
@@ -6319,14 +6837,19 @@
     },
     "2024-0101-costume-move-009": {
       "name": "ギロチン：ダークトレーサー",
-      "url": "https://img.game8.jp/9205199/99f210278abecbf45bcef3084863f391.jpeg/show",
+      "url": "./assets/2026-user-batch17/2026-0101-winter-audit-6.webp",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "同一ニケ・同一衣装の保存済み公式素材を共用（開催回固有の告知は混用しない）。",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "fit": "contain"
     },
     "2026-0101-winter-audit-6": {
       "name": "ギロチン：ダークトレーサー",
@@ -6346,15 +6869,24 @@
     },
     "2024-0425-audit-004": {
       "name": "クラウン：ネイキッドキング",
-      "url": "https://pbs.twimg.com/media/GMe_qkeacAAywAy?format=jpg&name=orig",
+      "url": "./assets/anniversary-2026/1119-seed-44.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。",
-      "fit": "contain"
+      "note": "同一衣装のユーザー提供・照合済み縦長素材を共用。2024年当時の横長告知を詳細用に保持。",
+      "fit": "contain",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "detailUrl": "./assets/2024-q2-collected/2024-0425-audit-004.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1119-seed-44": {
       "name": "クラウン：ネイキッドキング",
@@ -6374,7 +6906,7 @@
     },
     "2024-costume-window-0725-10": {
       "name": "ナガ：エレガンスデート",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch14/naga-elegance-date.jpg",
+      "url": "./assets/2026-user-batch14/naga-elegance-date.jpg",
       "crop": [
         0.5,
         0.5
@@ -6691,7 +7223,7 @@
     },
     "2024-costume-window-0125-1": {
       "name": "シュガー：ワイルド・バックヤード",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/official/sugar-card.webp",
+      "url": "./assets/chronicle/official/sugar-card.webp",
       "crop": [
         0.5,
         0.5
@@ -6883,14 +7415,19 @@
     },
     "2024-0101-costume-move-010": {
       "name": "リター：キュートサンフラワー",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_47.jpg",
+      "url": "./assets/2026-user-batch17/20260409-coverage-audit-10.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "同一ニケ・同一衣装の保存済み公式素材を共用（開催回固有の告知は混用しない）。",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "20250424-costume_rerun-costumeaudit-2": {
       "name": "リター：キュートサンフラワー",
@@ -7033,7 +7570,7 @@
     },
     "2024-costume-window-0321-8": {
       "name": "ロザンナ：ミス・デンジャラス",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch8/rosanna-miss-dangerous.jpg",
+      "url": "./assets/2026-user-batch8/rosanna-miss-dangerous.jpg",
       "crop": [
         0.5,
         0.5
@@ -7049,14 +7586,19 @@
     },
     "2024-costume-window-0919-21": {
       "name": "ミランダ：シーフ・オブ・ジャスティス",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_82.jpg",
+      "url": "./assets/2024-q4-collected/2024-costume-window-0919-21-portrait.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装名と縦長の全身立ち絵（500×900）を目視照合。復刻は同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式Xの紹介動画の公式サムネイルを名称・絵柄と目視照合。https://x.com/NIKKE_japan/status/1840975295505109344",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "fit": "contain"
     },
     "20260423-costume_rerun-costumeaudit-12": {
       "name": "ロザンナ：ミス・デンジャラス",
@@ -7110,7 +7652,7 @@
     },
     "2024-0530-audit-005": {
       "name": "メアリー：メディカルラビット",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/mary-medical-portrait.webp",
+      "url": "./assets/mary-medical-portrait.webp",
       "crop": [
         0.5,
         0.5
@@ -7126,7 +7668,7 @@
     },
     "2024-0530-audit-006": {
       "name": "フォルクヴァン：モイストラビット",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/folkwang-moist-portrait.webp",
+      "url": "./assets/folkwang-moist-portrait.webp",
       "crop": [
         0.5,
         0.5
@@ -7142,7 +7684,7 @@
     },
     "2024-0620-audit-007": {
       "name": "メイデン：アンダー・ザ・サン",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/maiden-under-sun.jpg",
+      "url": "./assets/2026-user-batch15/maiden-under-sun.jpg",
       "crop": [
         0.5,
         0.5
@@ -7150,7 +7692,7 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/maiden-under-sun-detail.jpg",
+      "detailUrl": "./assets/2026-user-batch15/maiden-under-sun-detail.jpg",
       "dimensions": [
         675,
         1200
@@ -7966,25 +8508,35 @@
     },
     "2024-0919-seed-57": {
       "name": "Nonsense Red",
-      "url": "https://img.gamewith.jp/img/217802295b4d7d3ad10dbabd89bb0a37.png",
+      "url": "./assets/2024-q3-collected/2024-0919-seed-57.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "日本語公式プレス掲載画像。該当カード名・内容を目視照合。",
+      "dimensions": [
+        1299,
+        731
+      ],
+      "fit": "contain"
     },
     "2024-1017-seed-63": {
       "name": "WORDLESS",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_storyline_sidestory_wordless.webp",
+      "url": "./assets/2024-q4-collected/2024-1017-seed-63.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当サイドストーリーのゲーム内タイトルサムネイル。画像本体を目視確認。"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "日本語公式プレス掲載画像。該当カード名・内容を目視照合。",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain"
     },
     "2024-1031-supplement-7": {
       "name": "IN THE MIRROR",
@@ -8417,14 +8969,24 @@
     },
     "2024-0321-seed-17": {
       "name": "ラム",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/116_cz.jpg",
+      "url": "./assets/2024-q1-collected/2024-0321-seed-17-portrait.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ラムの縦長全身画像。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式Xの紹介画像を名称・絵柄と目視照合。https://x.com/NIKKE_japan/status/1769181866769228256",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain",
+      "detailUrl": "./assets/2024-q1-collected/2024-0321-seed-17-official-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-1204-winter-audit-6": {
       "name": "AZX Service Time",
@@ -8561,36 +9123,48 @@
     },
     "2024-0502-solo-patch": {
       "name": "ソロレイド",
-      "url": "https://assets.st-note.com/img/1714906574421-1EvXhXtQnk.jpg?fit=bounds&height=2000&quality=85&width=2000",
+      "url": "./assets/2024-q2-collected/2024-0502-solo-patch.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024-05-02開始・ソロレイド第13シーズン「インディビリア」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
+      "note": "2024-05-02開始・ソロレイド第13シーズン「インディビリア」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0802-solo-supp": {
       "name": "ソロレイド",
-      "url": "https://assets.st-note.com/img/1722662108252-izP3AC1ynF.jpg?fit=bounds&height=2000&quality=85&width=2000",
+      "url": "./assets/2024-q3-collected/2024-0802-solo-supp.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024-08-02開始・ソロレイド第16シーズン「ミラーコンテナ」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
+      "note": "2024-08-02開始・ソロレイド第16シーズン「ミラーコンテナ」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-1003-solo-patch": {
       "name": "ソロレイド",
-      "url": "https://assets.st-note.com/production/uploads/images/155896700/picture_pc_90d10732c4a107a9dd84398f4f5181a3.jpg",
+      "url": "./assets/2024-q4-collected/2024-1003-solo-patch.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024-10-03開始・ソロレイド第18シーズン「ランドイーター」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
+      "note": "2024-10-03開始・ソロレイド第18シーズン「ランドイーター」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1280,
+        720
+      ]
     },
     "20250109-solo-gapaudit-1": {
       "name": "ソロレイド",
@@ -9176,84 +9750,112 @@
     },
     "2024-0119-union-media-audit": {
       "name": "ユニオンレイド",
-      "url": "https://i.imgur.com/TjQ38jQ_d.webp?maxwidth=760&fidelity=grand",
+      "url": "./assets/2024-q1-collected/2024-0119-union-media-audit.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024年1月19日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。"
+      "note": "2024年1月19日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        760,
+        1013
+      ]
     },
     "2024-0223-union-media-audit": {
       "name": "ユニオンレイド",
-      "url": "https://i.imgur.com/Sbbj1KX_d.webp?maxwidth=760&fidelity=grand",
+      "url": "./assets/2024-q1-collected/2024-0223-union-media-audit.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024年2月23日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。"
+      "note": "2024年2月23日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        760,
+        1013
+      ]
     },
     "2024-0322-union-patch": {
       "name": "ユニオンレイド",
-      "url": "https://i.imgur.com/01ytEb7_d.webp?maxwidth=760&fidelity=grand",
+      "url": "./assets/2024-q1-collected/2024-0322-union-patch.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024年3月22日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。"
+      "note": "2024年3月22日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        760,
+        1013
+      ]
     },
     "2024-0419-union-media-audit": {
       "name": "ユニオンレイド",
-      "url": "https://i.imgur.com/hua9eEV_d.webp?maxwidth=760&fidelity=grand",
+      "url": "./assets/2024-q2-collected/2024-0419-union-media-audit.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024年4月19日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。"
+      "note": "2024年4月19日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        760,
+        1013
+      ]
     },
     "20240517-union-dec04-2": {
       "name": "ユニオンレイド",
-      "url": "https://i.imgur.com/UGOiZwC_d.webp?maxwidth=760&fidelity=grand",
+      "url": "./assets/2024-q2-collected/20240517-union-dec04-2.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024年5月17日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。"
+      "note": "2024年5月17日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        760,
+        1013
+      ]
     },
     "20240621-union-gapaudit-1": {
       "name": "ユニオンレイド",
-      "url": "https://i.imgur.com/L3W5v0r_d.webp?maxwidth=760&fidelity=grand",
+      "url": "./assets/2024-q2-collected/20240621-union-gapaudit-1.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024年6月21日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。"
+      "note": "2024年6月21日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        760,
+        1013
+      ]
     },
     "2024-0726-union-supp": {
       "name": "ユニオンレイド",
-      "url": "https://i.imgur.com/gebwVRp_d.webp?maxwidth=760&fidelity=grand",
+      "url": "./assets/2024-q3-collected/2024-0726-union-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024年7月26日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。"
+      "note": "2024年7月26日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載（元の公式投稿URL未確認）。760×1013、画像本体を目視確認。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        760,
+        1013
+      ]
     },
     "2024-0823-union-supp": {
       "name": "ユニオンレイド",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/union-raid-20240823.jpg",
+      "url": "./assets/union-raid-20240823.jpg",
       "crop": [
         0.5,
         0.5
@@ -9268,7 +9870,7 @@
     },
     "2024-0920-union-patch": {
       "name": "ユニオンレイド",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/union-raid-20240920.jpg",
+      "url": "./assets/union-raid-20240920.jpg",
       "crop": [
         0.5,
         0.5
@@ -9283,7 +9885,7 @@
     },
     "20241018-union-gapaudit-2": {
       "name": "ユニオンレイド",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/union-raid-20241018.jpg",
+      "url": "./assets/union-raid-20241018.jpg",
       "crop": [
         0.5,
         0.5
@@ -9298,18 +9900,22 @@
     },
     "20241122-union-dec04-5": {
       "name": "ユニオンレイド",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/29/145037-29-1398307c2d7e23a369734be858f18913-1920x2560.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "./assets/2024-q4-collected/20241122-union-dec04-5.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "2024年11月22日開催の日本語版ユニオンレイド敵リスト。5体を掲載した一枚の告知画像。PR TIMES配信画像CDN、1013×1350、画像本体を目視確認。"
+      "note": "2024年11月22日開催の日本語版ユニオンレイド敵リスト。5体を掲載した一枚の告知画像。PR TIMES配信画像CDN、1013×1350、画像本体を目視確認。",
+      "dimensions": [
+        1013,
+        1350
+      ]
     },
     "2024-1227-union-patch": {
       "name": "ユニオンレイド",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/union-raid-20241227.jpg",
+      "url": "./assets/union-raid-20241227.jpg",
       "crop": [
         0.5,
         0.5
@@ -9537,7 +10143,7 @@
     },
     "20240517-coop-dec04-3": {
       "name": "トーカティブ「H.S.T.A.」",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/20240517-coop-dec04-3.jpg",
+      "url": "./assets/2026-user-batch17/20240517-coop-dec04-3.jpg",
       "dimensions": [
         1200,
         675
@@ -9657,7 +10263,7 @@
     },
     "2024-1226-audit-034": {
       "name": "ユニオンレイド新システム（ベータ）",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/union-raid-hardmode-20241226.jpg",
+      "url": "./assets/union-raid-hardmode-20241226.jpg",
       "crop": [
         0.5,
         0.5
@@ -9815,14 +10421,19 @@
     },
     "2024-0620-clay-audit-login": {
       "name": "THE DAILY FIGHT",
-      "url": "https://img.gamewith.jp/img/74348b2831e915b99a4794a3764bb62d.png",
+      "url": "./assets/2024-q2-collected/2024-0620-clay-audit-login.png",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "Visually verified original NIKKE promotional graphic for CLAY, MORE! 7 DAYS LOGIN, including June 20 to July 3 date and seven daily rewards. Recovered from GameWith guide archived 2024-06-19; no nonofficial navigation link."
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "日本語公式プレス掲載画像。該当カード名・内容を目視照合。",
+      "dimensions": [
+        1379,
+        776
+      ],
+      "fit": "contain"
     },
     "2025-1204-winter-audit-7": {
       "name": "TRAIN PAMPHLET",
@@ -10674,14 +11285,18 @@
     },
     "2024-0209-solo-patch": {
       "name": "ソロレイド",
-      "url": "https://mega-nikke.com/wp-content/uploads/2024/02/1000010562.jpg",
+      "url": "./assets/2024-q1-collected/2024-0209-solo-patch.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年2月9日〜16日開催、第10シーズンの日本語公式ボス紹介ポスター（1920×1080）。開催期間・ボス名・シーズン番号を画像本体で目視確認。当時の公式告知の転載。"
+      "note": "2024年2月9日〜16日開催、第10シーズンの日本語公式ボス紹介ポスター（1920×1080）。開催期間・ボス名・シーズン番号を画像本体で目視確認。当時の公式告知の転載。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-0914-solo-media-audit": {
       "name": "ソロレイド",
@@ -10718,113 +11333,153 @@
     },
     "2024-0104-solo-supp": {
       "name": "ソロレイド",
-      "url": "https://mega-nikke.com/wp-content/uploads/2024/01/20240104_122432.jpg",
+      "url": "./assets/2024-q1-collected/2024-0104-solo-supp.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年1月4日〜11日開催、第9シーズン（マテリアルH）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。"
+      "note": "2024年1月4日〜11日開催、第9シーズン（マテリアルH）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0308-solo-patch": {
       "name": "ソロレイド",
-      "url": "https://mega-nikke.com/wp-content/uploads/2024/03/20240301_211413.jpg",
+      "url": "./assets/2024-q1-collected/2024-0308-solo-patch.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年3月8日〜15日開催、第11シーズン（ストームブリンガー）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。"
+      "note": "2024年3月8日〜15日開催、第11シーズン（ストームブリンガー）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0404-solo-patch": {
       "name": "ソロレイド",
-      "url": "https://mega-nikke.com/wp-content/uploads/2024/04/20240404_121906.jpg",
+      "url": "./assets/2024-q2-collected/2024-0404-solo-patch.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年4月4日〜11日開催、第12シーズン（ニヒリスター）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。"
+      "note": "2024年4月4日〜11日開催、第12シーズン（ニヒリスター）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0606-solo-patch": {
       "name": "ソロレイド",
-      "url": "https://mega-nikke.com/wp-content/uploads/2024/06/1000013561.jpg",
+      "url": "./assets/2024-q2-collected/2024-0606-solo-patch.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年6月6日〜13日開催、第14シーズン（グレイブディガー）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。"
+      "note": "2024年6月6日〜13日開催、第14シーズン（グレイブディガー）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0711-solo-patch": {
       "name": "ソロレイド",
-      "url": "https://mega-nikke.com/wp-content/uploads/2024/07/20240711_122348.jpg",
+      "url": "./assets/2024-q3-collected/2024-0711-solo-patch.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年7月11日〜18日開催、第15シーズン（ゴールデンクラーケン）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。"
+      "note": "2024年7月11日〜18日開催、第15シーズン（ゴールデンクラーケン）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0905-seed-55": {
       "name": "ソロレイド",
-      "url": "https://mega-nikke.com/wp-content/uploads/2024/09/1000015461.jpg",
+      "url": "./assets/2024-q3-collected/2024-0905-seed-55.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年9月5日〜12日開催、第17シーズン（巨大質量体）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。"
+      "note": "2024年9月5日〜12日開催、第17シーズン（巨大質量体）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-1212-solo-patch": {
       "name": "ソロレイド",
-      "url": "https://mega-nikke.com/wp-content/uploads/2024/12/1000017629.jpg",
+      "url": "./assets/2024-q4-collected/2024-1212-solo-patch.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年12月12日〜19日開催、第20シーズン（ホワイトアイスドラゴン）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。"
+      "note": "2024年12月12日〜19日開催、第20シーズン（ホワイトアイスドラゴン）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "20240531-coop-costumeaudit-1": {
       "name": "ハーベスター H.S.T.A.",
-      "url": "https://mega-nikke.com/wp-content/uploads/2024/05/1000013472.jpg",
+      "url": "./assets/2024-q2-collected/20240531-coop-costumeaudit-1.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年5月31日〜6月2日開催、ハーベスターの日本語公式協同作戦告知ポスター（1280×720）。画像本体の開催期間・ボス名を目視確認。当時の公式告知の転載。"
+      "note": "2024年5月31日〜6月2日開催、ハーベスターの日本語公式協同作戦告知ポスター（1280×720）。画像本体の開催期間・ボス名を目視確認。当時の公式告知の転載。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1280,
+        720
+      ]
     },
     "20240614-coop-costumeaudit-2": {
       "name": "アルトアイゼン P.S.I.D.",
-      "url": "https://mega-nikke.com/wp-content/uploads/2024/06/1000013690.png",
+      "url": "./assets/2024-q2-collected/20240614-coop-costumeaudit-2.png",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年6月14日〜16日開催、アルトアイゼンの日本語公式協同作戦告知ポスター（1096×616）。画像本体の開催期間・ボス名を目視確認。当時の公式告知の転載。"
+      "note": "2024年6月14日〜16日開催、アルトアイゼンの日本語公式協同作戦告知ポスター（1096×616）。画像本体の開催期間・ボス名を目視確認。当時の公式告知の転載。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1096,
+        616
+      ]
     },
     "20241025-coop-gapaudit-3": {
       "name": "トーカティブ",
-      "url": "https://mega-nikke.com/wp-content/uploads/2024/10/1000016598.jpg",
+      "url": "./assets/2024-q4-collected/20241025-coop-gapaudit-3.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年10月25日〜27日開催、トーカティブの日本語公式協同作戦告知ポスター（1280×720）。画像本体の開催期間・ボス名を目視確認。当時の公式告知の転載。 公式X投稿ID: 1849331502439678184。"
+      "note": "2024年10月25日〜27日開催、トーカティブの日本語公式協同作戦告知ポスター（1280×720）。画像本体の開催期間・ボス名を目視確認。当時の公式告知の転載。 公式X投稿ID: 1849331502439678184。 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1280,
+        720
+      ]
     },
     "2023-1109-solo-patch": {
       "name": "ソロレイド",
@@ -10839,14 +11494,18 @@
     },
     "20241119-system_update-oldtales-3": {
       "name": "シミュレーションルーム：オーバークロック（シーズン2）",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/49dd9eac-7769-47cf-9782-e6b993efea5e.jpeg",
+      "url": "./assets/2024-q4-collected/20241119-system_update-oldtales-3.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知ポスター（900×506）。シーズン2の開催中告知で、画像に印刷された終了日時2025年2月11日04:59と公式投稿本文を目視照合。2024年11月19日開始の同一シーズン。公式投稿: https://www.blablalink.com/post/detail?post_uuid=3860512932086621410&lang=ja"
+      "note": "日本語公式BlablaLink告知ポスター（900×506）。シーズン2の開催中告知で、画像に印刷された終了日時2025年2月11日04:59と公式投稿本文を目視照合。2024年11月19日開始の同一シーズン。公式投稿: https://www.blablalink.com/post/detail?post_uuid=3860512932086621410&lang=ja",
+      "dimensions": [
+        900,
+        506
+      ]
     },
     "2025-1230-winter-audit-8": {
       "name": "UNTIL CLOSE",
@@ -10895,7 +11554,7 @@
     },
     "20241206-coop-dec04-6": {
       "name": "モダニア",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/modernia-20241206.jpg",
+      "url": "./assets/modernia-20241206.jpg",
       "crop": [
         0.5,
         0.5
@@ -10910,7 +11569,7 @@
     },
     "20241220-coop-dec04-7": {
       "name": "トーカティブ",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/talkative-20241220.jpg",
+      "url": "./assets/talkative-20241220.jpg",
       "crop": [
         0.5,
         0.5
@@ -10925,7 +11584,7 @@
     },
     "20241122-coop-dec04-4": {
       "name": "ハーベスター",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/harvester-20241122.jpg",
+      "url": "./assets/harvester-20241122.jpg",
       "crop": [
         0.5,
         0.5
@@ -10997,14 +11656,18 @@
     },
     "2024-1031-audit-032": {
       "name": "ロストセクター23・24追加",
-      "url": "https://gameo.jp/nikke/wp-content/uploads/sites/50/2024/10/20241026-222307.jpg",
+      "url": "./assets/2024-q4-collected/2024-1031-audit-032.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2024年10月26日の日本語公式2周年記念生放送「星空に輝く祝宴」のアニバーサリーイベント＆アップデートスライド（1920×1080）。ロストセクターとタワーへの新ステージ追加を明記。セクター23・24追加は10月31日付公式プレスリリースと照合。複数項目の公式スライドで、セクター単独の画像ではない。公式発表: https://press.levelinfinite.com/ja-JP/NIKKEOLD-TALES2"
+      "note": "2024年10月26日の日本語公式2周年記念生放送「星空に輝く祝宴」のアニバーサリーイベント＆アップデートスライド（1920×1080）。ロストセクターとタワーへの新ステージ追加を明記。セクター23・24追加は10月31日付公式プレスリリースと照合。複数項目の公式スライドで、セクター単独の画像ではない。公式発表: https://press.levelinfinite.com/ja-JP/NIKKEOLD-TALES2 当時の公式画像の転載を使用。元の公式配信URLは別途確認待ち。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-1102-audit-015": {
       "name": "ロストセクター18・EX-06追加",
