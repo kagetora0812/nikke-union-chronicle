@@ -2493,28 +2493,35 @@
     },
     "2025-0130-seed-5": {
       "name": "ROMANTIC VALENTINE",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/39/145037-39-2ce5ab36c75b01e2dba60eb01c15a2c7-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch20/romantic-valentine.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "元イベントとアーカイブ追加で同じ公式横長告知画像を共用。"
     },
     "2026-0129-archive-3": {
       "name": "ROMANTIC VALENTINE（アーカイブ追加）",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0129-archive-3.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch20/romantic-valentine.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。",
-      "dimensions": [
-        759,
-        1350
-      ]
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "元イベントとアーカイブ追加で同じ公式横長告知画像を共用。"
     },
     "2025-1120-seed-55": {
       "name": "BLANK TICKET",
@@ -4248,17 +4255,19 @@
     },
     "2026-0115-seed-2": {
       "name": "SIN EDITOR",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/2026-0115-seed-2.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch20/sin-editor.webp",
+      "dimensions": [
+        1920,
+        1080
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "dimensions": [
-        759,
-        1350
-      ]
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "公式横長告知画像に差し替え。"
     },
     "2026-0115-seed-3": {
       "name": "レーベル",
@@ -7861,19 +7870,24 @@
     },
     "2025-0717-event_minigame-7": {
       "name": "BFG CLEAN UP!",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/bfg-clean-up.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch20/bfg-clean-up-banner.webp",
+      "dimensions": [
+        531,
+        365
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を原本保存。",
-      "dimensions": [
+      "note": "元イベントとアーケード追加で同じ公式案内の見出しを共用。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/bfg-clean-up.jpg",
+      "detailDimensions": [
         599,
         2048
-      ],
-      "fit": "contain"
+      ]
     },
     "2025-0807-seed-45": {
       "name": "メインストーリー CHAPTER 39・40",
@@ -8055,19 +8069,24 @@
     },
     "2026-0611-arcade_addition-2": {
       "name": "BFG CLEAN UP!",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/bfg-clean-up.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch20/bfg-clean-up-banner.webp",
+      "dimensions": [
+        531,
+        365
+      ],
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を原本保存。",
-      "dimensions": [
+      "note": "元イベントとアーケード追加で同じ公式案内の見出しを共用。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch15/bfg-clean-up.jpg",
+      "detailDimensions": [
         599,
         2048
-      ],
-      "fit": "contain"
+      ]
     },
     "20260611-event_minigame-roster-audit-2": {
       "name": "FIGHT! ARK RANGER!",
@@ -11465,18 +11484,23 @@
     },
     "20260212-coverage-audit-7": {
       "name": "LYCO RECO BEATS",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-jan-may/20260212-coverage-audit-7.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch20/lyco-reco-beats.webp",
+      "dimensions": [
+        591,
+        145
+      ],
       "crop": [
         0.5,
         0.5
       ],
       "fit": "contain",
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "公式日本語プレス掲載素材。ミニゲーム紹介素材。",
-      "dimensions": [
-        700,
-        1244
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "公式2月12日アップデート告知のミニゲーム専用バナーを切り出し。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch20/lyco-reco-beats-guide.jpg",
+      "detailDimensions": [
+        728,
+        2048
       ]
     },
     "20260219-coverage-audit-5": {
