@@ -14250,6 +14250,18 @@
         1080
       ],
       "fit": "contain"
+    },
+    "20230901-coop-nier-2": {
+      "name": "ゲートキーパー",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1697148175386304512/pu/img/Wvy19weXgmqoxGLH.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2023年8月31日日本公式Xの協同作戦開始予告動画サムネイル。ゲートキーパーI、9月1日12:00〜9月3日23:59を画像本体で目視確認。公式投稿 https://x.com/NIKKE_japan/status/1697152409158762809",
+      "fit": "contain"
     }
   }
 }
