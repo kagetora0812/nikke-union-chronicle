@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-11",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供の告知画像や衣装画像の一部はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。 2026年追加項目の公式プレス素材5件、復刻衣装の既存素材1件を登録。 2025年1〜9月の127件について公式告知・公式配布素材・同一画像の共用を確認してサイト内保存。 2025年のユーザー提供画像で9件を追加・差し替え（キャンペーンクイック戦闘は共通告知の代用、ロストセクターEX-11・EX-12は動画切り出し）。 2025年の専用画像未取得システム追加2件には共通お知らせ画像を暫定使用。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供の告知画像や衣装画像の一部はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。 2025年11月7日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年10月の協同作戦日本語公式告知画像2件を追補。 2025年7月25日協同作戦（ブラックスミス）の日本語公式告知画像を追補。 2025年2〜3月の協同作戦日本語公式告知画像3件を追補。 2024年1月オーバークロック（ベータ）の日本語公式案内見出しとソロレイド第10シーズンの日本語公式ポスターを追補。 2023〜2024年のソロレイド第5・6・8・9・11・12・14・15・17・20シーズンの日本語公式ポスターを開催日まで照合して追補。 2024年5月31日・6月14日・10月25日の日本語公式協同作戦告知ポスター3件を開催日まで照合して追補。 ソロレイド第7シーズン（ウルトラ）の日本語公式ポスターを開催日まで照合して追補。 日本語公式アップデート告知に含まれるイベント専用バナー8点（開催日とイベント名が確認できる該当部分の抜粋）をサイト内に保存。 日本語公式プレスリリース掲載の簡単シミュレーション機能の告知スライドを追補（複数項目掲載）。 日本語公式3周年生放送のロストセクターEX-13・EX-14告知スライドを追補。 日本語公式2周年生放送のロストセクター追加告知スライドを追補。 日本語公式1周年生放送のロストセクター・ニケ臨時合流機能の告知スライドを2カードに追補。 ユーザー提供ZIPの告知画像を照合して登録し、detailUrlに詳細用の告知を設定。元投稿が未確認の縦長画像6点を原ファイルのまま保存。 2026年追加項目の公式プレス素材5件、復刻衣装の既存素材1件を登録。 2025年1〜9月の127件について公式告知・公式配布素材・同一画像の共用を確認してサイト内保存。 2025年のユーザー提供画像で9件を追加・差し替え（キャンペーンクイック戦闘は共通告知の代用、ロストセクターEX-11・EX-12は動画切り出し）。 2025年の専用画像未取得システム追加2件には共通お知らせ画像を暫定使用。 2025年の追加ユーザー提供画像34枚を照合し、ニケ・衣装の縦カード画像と横拡大画像を補完。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -364,19 +364,24 @@
     },
     "2025-0424-seed-27": {
       "name": "モリー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0424-seed-27.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0424-seed-27.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0424-seed-27.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-costume-window-0424-3": {
       "name": "リトルマーメイド：アビスフラワー",
@@ -430,16 +435,21 @@
     },
     "2025-costume-window-0424-4": {
       "name": "ミハラ：ボンディングチェーン：ペインイーター",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0424-4.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-costume-window-0424-4.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "fit": "contain",
       "dimensions": [
+        675,
+        1200
+      ],
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0424-4.jpg",
+      "detailDimensions": [
         1920,
         1080
       ]
@@ -1775,20 +1785,20 @@
     },
     "2025-0619-seed-36": {
       "name": "レイヴン",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0619-seed-36.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0619-seed-36.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch8/raven-detail.webp",
       "dimensions": [
-        759,
-        1350
+        405,
+        720
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。"
     },
     "2025-0612-seed-35": {
       "name": "リリー",
@@ -1804,7 +1814,12 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0612-seed-35.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-costume-window-0612-11": {
       "name": "イヴ：スキンスーツ",
@@ -1825,20 +1840,25 @@
     },
     "2025-costume-window-0612-12": {
       "name": "イヴ：ニューロリンクスーツ",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0612-12.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-costume-window-0612-12.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        405,
+        720
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-a56e09971781d3b22661eb9597ce562f-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-a56e09971781d3b22661eb9597ce562f-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0612-12.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-costume-window-0612-13": {
       "name": "イヴ：キーホールドレス",
@@ -1859,20 +1879,25 @@
     },
     "2025-costume-window-0612-14": {
       "name": "レイヴン：ミッドサマーアリス",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0612-14.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-costume-window-0612-14.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        675,
+        1200
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-ea8b65ab8dc8720bdf7c4849fa86bdaa-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-ea8b65ab8dc8720bdf7c4849fa86bdaa-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0612-14.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-costume-window-0612-15": {
       "name": "レイヴン：プラネットダイブスーツ（第6）V2",
@@ -1893,20 +1918,25 @@
     },
     "2025-costume-window-0612-10": {
       "name": "紅蓮：レーサーズハイ",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0612-10.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-costume-window-0612-10.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        675,
+        1200
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-a07aef671d1a203abff0d7dcbef75dbc-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-a07aef671d1a203abff0d7dcbef75dbc-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0612-10.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2024-0620-seed-35": {
       "name": "CLAY, MORE!",
@@ -2833,20 +2863,25 @@
     },
     "2025-0703-seed-40": {
       "name": "2B",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0703-seed-40.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0703-seed-40.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-d5cac1085c424097ef5819a002bbdbfe-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-d5cac1085c424097ef5819a002bbdbfe-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0703-seed-40.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-0908-seed-33": {
       "name": "A2",
@@ -2861,20 +2896,25 @@
     },
     "2025-0703-seed-41": {
       "name": "A2",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0703-seed-41.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0703-seed-41.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-2b09f35f8272fe95bea35c85930116d7-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-2b09f35f8272fe95bea35c85930116d7-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0703-seed-41.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-0901-seed-32": {
       "name": "パスカル",
@@ -2896,13 +2936,18 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-87bfccfb7245b462a9726f54576329ad-1080x1920.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-87bfccfb7245b462a9726f54576329ad-1080x1920.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0703-seed-42.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-costume-window-0901-14": {
       "name": "2B：ヨルハ制式装束・壱",
@@ -3214,7 +3259,12 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0904-audit-032.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0703-seed-37": {
       "name": "OuteR:Automata",
@@ -3389,20 +3439,25 @@
     },
     "2025-0101-seed-2": {
       "name": "紅蓮：ブラックシャドウ",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0101-seed-2.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0101-seed-2.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/33/145037-33-83f9c1979099267771565dbacd8ae8ff-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/33/145037-33-83f9c1979099267771565dbacd8ae8ff-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0101-seed-2.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0220-seed-12": {
       "name": "アスカ",
@@ -3413,12 +3468,17 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。",
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
         759,
         1350
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0220-seed-12.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0227-seed-14": {
       "name": "レイ",
@@ -3429,12 +3489,17 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。",
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
         759,
         1350
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0227-seed-14.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0227-seed-15": {
       "name": "マリ",
@@ -4225,7 +4290,12 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0116-seed-4.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0305-seed-10": {
       "name": "ENTER HEAVEN",
@@ -4431,7 +4501,12 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0911-audit-033.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0924-seed-47": {
       "name": "REBORN EVIL",
@@ -4699,7 +4774,12 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0529-seed-32.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0101-costume-zwei": {
       "name": "ツバイ：ファーストフェスタ",
@@ -4821,7 +4901,12 @@
         1021,
         1820
       ],
-      "note": "ユーザー提供素材を名称・絵柄と照合。"
+      "note": "ユーザー提供素材を名称・絵柄と照合。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0327-seed-19.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0313-seed-16": {
       "name": "FOR REST",
@@ -4867,7 +4952,12 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0313-seed-17.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0220-seed-8": {
       "name": "SECOND QUEST",
@@ -4887,87 +4977,112 @@
     },
     "2025-0220-seed-10": {
       "name": "式波・アスカ・ラングレー：WILLE",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0220-seed-10.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0220-seed-10.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/41/145037-41-89d36c8330c8f9197ddb82003caca32b-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/41/145037-41-89d36c8330c8f9197ddb82003caca32b-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0220-seed-10.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0227-seed-13": {
       "name": "アヤナミレイ（仮称）",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0227-seed-13.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0227-seed-13.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/41/145037-41-192a5459200f3451bfb9e6ff0ecbf160-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/41/145037-41-192a5459200f3451bfb9e6ff0ecbf160-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0227-seed-13.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0220-seed-11": {
       "name": "鈴原サクラ",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0220-seed-11.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0220-seed-11.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0220-seed-11.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0130-seed-6": {
       "name": "マスト：ロマンチックメイド",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0130-seed-6.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0130-seed-6.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/39/145037-39-29cc10f194a2c7ed18914f45e694788d-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/39/145037-39-29cc10f194a2c7ed18914f45e694788d-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0130-seed-6.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0206-seed-7": {
       "name": "アンカー：イノセントメイド",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0206-seed-7.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0206-seed-7.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/39/145037-39-b3473216b93722b48aca3c519eba1407-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/39/145037-39-b3473216b93722b48aca3c519eba1407-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0206-seed-7.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0702-seed-27": {
       "name": "WAVE TO YOU",
@@ -5081,7 +5196,12 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0410-seed-23.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0807-seed-44": {
       "name": "ABSOLUTE",
@@ -5112,7 +5232,12 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0807-supplement-5.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0814-supplement-6": {
       "name": "ウンファ：タクティカルアップ",
@@ -5128,24 +5253,34 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0814-supplement-6.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0821-supplement-7": {
       "name": "ベスティー：タクティカルアップ",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0821-supplement-7.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0821-supplement-7.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/61/145037-61-f1856e27b21d57ecb1667215f00464c4-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/61/145037-61-f1856e27b21d57ecb1667215f00464c4-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0821-supplement-7.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0319-seed-12": {
       "name": "2X2 LOVE",
@@ -5558,37 +5693,47 @@
     },
     "2025-0703-seed-39": {
       "name": "ソラ",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0703-seed-39.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0703-seed-39.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-8e91dcb17a2a29fbdd30ce6f6892100c-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-8e91dcb17a2a29fbdd30ce6f6892100c-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0703-seed-39.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-costume-window-0703-19": {
       "name": "プリバティ：青い絆",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0703-19.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-costume-window-0703-19.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
-        1920,
-        1080
+        675,
+        1200
       ],
       "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-bfdcab30ed3a534e596e20320f1a16e6-1920x1080.jpg"
+      "source": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-bfdcab30ed3a534e596e20320f1a16e6-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0703-19.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1008-seed-36": {
       "name": "LITTLE WITCH TRICK",
@@ -5765,12 +5910,17 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。",
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
         759,
         1350
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/20250220-rerun-dec04-8.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0130-supplement-1": {
       "name": "PIRATE CAFE",
@@ -6300,13 +6450,18 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本公式告知の内容を照合してサイト内保存。",
+      "note": "日本公式告知の内容を照合してサイト内保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "source": "https://pbs.twimg.com/media/Gqtw-E4aUAAilw9.jpg?name=orig"
+      "source": "https://pbs.twimg.com/media/Gqtw-E4aUAAilw9.jpg?name=orig",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0515-seed-30.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "20221104-new_character-roster-audit-32": {
       "name": "プリバティ",
@@ -7508,18 +7663,18 @@
     },
     "20250717-costume_rerun-gapaudit-12": {
       "name": "プリム：レイジーサマー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/20250717-costume_rerun-gapaudit-12.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/20250717-costume_rerun-gapaudit-12.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式水着復刻告知の個別縦長パネルを切り出し。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "公式水着復刻告知の個別縦長パネルを切り出し。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/summer-costumes-2025-rerun-detail.webp",
       "dimensions": [
-        407,
-        709
+        675,
+        1200
       ],
       "fit": "contain",
       "source": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-e860ecd84aa0b32c0dab24549de9dfc4-1920x1080.jpg"
@@ -7809,18 +7964,18 @@
     },
     "20250424-costume_rerun-costumeaudit-3": {
       "name": "ディーゼル：ブラックホリデー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/20250424-costume_rerun-costumeaudit-3-individual.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/20250424-costume_rerun-costumeaudit-3.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同一衣装のゲーム内通常時の個別縦長立ち絵（ゲームウィズ掲載）を取得して衣装一致を目視確認。日本語公式の個別ポスターは未発見。復刻日・分類は維持し、詳細画像には2.5周年の再販集合告知を保持。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "同一衣装のゲーム内通常時の個別縦長立ち絵（ゲームウィズ掲載）を取得して衣装一致を目視確認。日本語公式の個別ポスターは未発見。復刻日・分類は維持し、詳細画像には2.5周年の再販集合告知を保持。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。 拡大用は既存の集合再販告知（個別横長告知は未取得）。",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/20250424-costume_rerun-costumeaudit-2-detail.jpg",
       "dimensions": [
-        500,
-        900
+        720,
+        1280
       ],
       "fit": "contain",
       "source": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-976e01c8bda19941c4e4a8efd8f18cc1-1920x1080.jpg",
