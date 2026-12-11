@@ -557,19 +557,24 @@
     },
     "2025-1030-seed-53": {
       "name": "チャイム",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1030-seed-53.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-last-supplied/chime-portrait.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
       "dimensions": [
-        1920,
-        1080
+        1080,
+        1920
       ],
       "fit": "contain",
-      "note": "登録済み参照元の画像を取得し、画像内容を照合してサイト内へ原本保存。"
+      "note": "ユーザー提供の公式縦長告知画像を元の画質のままサイト内保存。 拡大用は既存の横長告知を維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1030-seed-53.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-1030-audit-013": {
       "name": "レッドフード：レトロデイズ",
@@ -589,16 +594,21 @@
     },
     "2025-1030-audit-012": {
       "name": "ナユタ：無為",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1030-audit-012.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-last-supplied/nayuta-mui.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "ユーザー提供画像と同じ日本語公式プレスリリース掲載の告知ポスター。 登録済み参照元の画像を取得し、画像内容を照合してサイト内へ原本保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式縦長告知画像を元の画質のままサイト内保存。 拡大用は既存の横長告知を維持。",
       "fit": "contain",
       "dimensions": [
+        1080,
+        1920
+      ],
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1030-audit-012.jpg",
+      "detailDimensions": [
         1920,
         1080
       ]
@@ -1954,11 +1964,15 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。"
+      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。",
+      "detailDimensions": [
+        1200,
+        675
+      ]
     },
     "2025-0619-seed-36": {
       "name": "レイヴン",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/2025-0619-seed-36.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-last-supplied/raven-portrait.jpg",
       "crop": [
         0.5,
         0.5
@@ -1967,11 +1981,15 @@
       "usage": "user_supplied_promotional_material_rights_not_confirmed",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch8/raven-detail.webp",
       "dimensions": [
-        405,
-        720
+        1080,
+        1920
       ],
       "fit": "contain",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。 ユーザー提供の個別公式告知画像を照合して追加・差し替え。"
+      "note": "ユーザー提供の公式縦長告知画像を元の画質のままサイト内保存。 拡大用は既存の横長告知を維持。",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0612-seed-35": {
       "name": "リリー",
@@ -2347,7 +2365,11 @@
         750,
         1333
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "20260611-rerun-roster-audit-7": {
       "name": "メアリー：ベイゴッデス",
@@ -2408,7 +2430,11 @@
         759,
         1350
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "20260611-rerun-roster-audit-8": {
       "name": "ネオン：ブルーオーシャン",
@@ -2929,6 +2955,10 @@
       "dimensions": [
         1080,
         1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "20260611-rerun-roster-audit-5": {
@@ -2997,6 +3027,10 @@
       "dimensions": [
         1080,
         1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "20260611-rerun-roster-audit-6": {
@@ -3430,7 +3464,12 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の画像を取得し、画像内容を照合してサイト内へ原本保存。"
+      "note": "既存の縦長公式画像を維持し、ユーザー提供の日本語公式新ニケ登場告知を原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-last-supplied/soline-frost-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-1204-seed-57": {
       "name": "TERMINUS TICKET",
@@ -3815,12 +3854,17 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "登録済み参照元の公式告知画像を取得し、内容を目視照合してサイト内へ保存。",
+      "note": "既存の縦長公式画像を維持し、ユーザー提供の同一人物の初登場時公式横長告知を拡大用に使用。2025年2月27日の復刻日・分類は維持。",
       "dimensions": [
         759,
         1350
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-last-supplied/mari-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-0410-archive-6": {
       "name": "OLD TALES（アーカイブ追加）",
@@ -3870,7 +3914,11 @@
         560,
         995
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-1016-archive-14": {
       "name": "UNBREAKABLE SPHERE（アーカイブ追加）",
@@ -4568,6 +4616,10 @@
       "dimensions": [
         759,
         1350
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2024-1212-seed-76": {
@@ -4600,6 +4652,10 @@
       "dimensions": [
         759,
         1350
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2024-1205-supplement-8": {
@@ -4926,14 +4982,14 @@
     },
     "2025-1002-audit-047": {
       "name": "ジル：CLASSIC",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1002-audit-047.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-last-supplied/jill-classic.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "user_supplied_promotional_material_rights_not_confirmed",
-      "note": "既存の横長公式CLASSIC衣装告知をユーザー提供画像と目視照合。誤った縦長画像の参照を撤去し、横画像のみ使用。",
+      "note": "ユーザー提供の正しい横長CLASSIC衣装告知原本へ差し替え。縦長画像は使用しない。",
       "dimensions": [
         1920,
         1080
@@ -6067,20 +6123,25 @@
     },
     "2025-costume-window-0717-20": {
       "name": "ラピ：レッドフード：レッドフレーバー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0717-20.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-last-supplied/rapi-red-flavor.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式プレスリリースの配布告知画像を目視照合してサイト内へ保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式縦長告知画像を元の画質のままサイト内保存。 拡大用は既存の横長告知を維持。",
       "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0717-20.jpg",
+      "detailDimensions": [
         1920,
         1080
       ],
-      "fit": "contain",
-      "source": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-ba4d9f910a795bf5dccd5fe6688b7562-1920x1080.jpg"
+      "detailSource": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-ba4d9f910a795bf5dccd5fe6688b7562-1920x1080.jpg"
     },
     "2025-costume-window-0717-21": {
       "name": "トーブ：サンブレイズ",
@@ -6208,24 +6269,34 @@
         1350
       ],
       "fit": "contain",
-      "note": "登録済み参照元の画像を取得し、画像内容を照合してサイト内へ原本保存。"
+      "note": "既存の縦長公式画像を維持し、ユーザー提供の日本語公式新ニケ登場告知を原本保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-last-supplied/delta-ninja-detail.jpg",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2025-1016-audit-011": {
       "name": "ラピ：レッドフード：チェリッシュレッド",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1016-audit-011.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-last-supplied/rapi-cherished-red.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 人気投票衣装の公式配布告知（横長、縦長公式告知未収集）。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式縦長告知画像を元の画質のままサイト内保存。 拡大用は既存の横長告知を維持。",
       "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1016-audit-011.jpg",
+      "detailDimensions": [
         1920,
         1080
       ],
-      "fit": "contain",
-      "source": "https://prtimes.jp/main/html/rd/p/000000081.000145037.html"
+      "detailSource": "https://prtimes.jp/main/html/rd/p/000000081.000145037.html"
     },
     "2025-0116-audit-031": {
       "name": "Dessert Rush",
@@ -6572,6 +6643,10 @@
       "dimensions": [
         1080,
         1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2023-0215-pc-release": {
@@ -9426,20 +9501,25 @@
     },
     "2025-0220-audit-003": {
       "name": "ヘルム：アフターシャワー",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0220-audit-003.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-last-supplied/helm-after-shower.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本公式告知の内容を照合してサイト内保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式縦長告知画像を元の画質のままサイト内保存。 拡大用は既存の横長告知を維持。",
       "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0220-audit-003.jpg",
+      "detailDimensions": [
         1920,
         1080
       ],
-      "fit": "contain",
-      "source": "https://pbs.twimg.com/media/Gj8-M3AbIAAEvgu.jpg?name=orig"
+      "detailSource": "https://pbs.twimg.com/media/Gj8-M3AbIAAEvgu.jpg?name=orig"
     },
     "2025-0220-audit-005": {
       "name": "式波・アスカ・ラングレー：WILLE：孤海の楽章",
@@ -9695,20 +9775,19 @@
     },
     "2025-costume-window-0703-17": {
       "name": "2B：ヨルハ非公式水域活動服・壱",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-costume-window-0703-17.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-last-supplied/2b-swimsuit.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式衣装紹介動画のサムネイル中央に掲載された縦長ポスターを切り出し。高解像度の独立告知画像は未取得。 同一コラボの日本語公式X衣装合同告知を拡大用に共用。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式縦長告知画像を元の画質のままサイト内保存。 拡大用は既存の横長告知を維持。",
       "dimensions": [
-        405,
-        720
+        675,
+        1200
       ],
       "fit": "contain",
-      "source": "https://www.youtube.com/watch?v=l_XzzQ7ol5E",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-quality-supplied/nier-costumes.webp",
       "detailDimensions": [
         1600,
