@@ -8241,14 +8241,19 @@
     },
     "2023-0101-sugar-call-me-hard-boiled": {
       "name": "シュガー：コールミー・ハードボイルド",
-      "url": "https://img.game8.jp/7597353/fc215e1750d01f8376a4cbab7eecc21f.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/20250424-costume_rerun-costumeaudit-4-individual.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "既にサイト内に保存済みの同一初出公式画像を再利用。日本語公式Xの初出時コスチューム紹介動画の公式縦長ポスターを原寸取得し衣装一致を目視確認。復刻日・分類は維持し、詳細画像には2.5周年の再販集合告知を保持。",
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20250424-costume_rerun-costumeaudit-4": {
       "name": "シュガー：コールミー・ハードボイルド",
@@ -8367,14 +8372,19 @@
     },
     "2023-0301-dolla-dark-rose": {
       "name": "ドラー：ダークローズ",
-      "url": "https://img.game8.jp/7804919/e70a49bb3025bdb922f188ece0059d53.jpeg/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/20250424-costume_rerun-costumeaudit-5-individual.jpg",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "既にサイト内に保存済みの同一初出公式画像を再利用。日本語公式Xの初出時コスチューム紹介動画の公式縦長ポスターを原寸取得し衣装一致を目視確認。復刻日・分類は維持し、詳細画像には2.5周年の再販集合告知を保持。",
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "20250424-costume_rerun-costumeaudit-5": {
       "name": "ドラー：ダークローズ",
@@ -9552,14 +9562,19 @@
     },
     "2023-0401-seed-2": {
       "name": "シフティー",
-      "url": "https://img.game8.jp/7877744/85168bea1fba3b8601990d91ead4165a.jpeg/original",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0401-seed-21.webp",
       "crop": [
         0.54,
         0.21
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2023年エイプリルフールの公式Twitterイラスト（Game8掲載画像）。1080×1920の縦長画像を取得・目視照合。"
+      "note": "既にサイト内に保存済みの同一初出公式画像を再利用。2023年エイプリルフールの公式Twitterイラスト（Game8掲載画像）。1080×1920の縦長画像を取得・目視照合。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.game8.jp/7877744/85168bea1fba3b8601990d91ead4165a.jpeg/original",
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ]
     },
     "2023-0427-seed-7": {
       "name": "メインストーリー CHAPTER 21・22",
