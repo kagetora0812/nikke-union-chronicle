@@ -4273,17 +4273,21 @@
     },
     "2026-1008-seed-36": {
       "name": "LITTLE WITCH TRICK",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/141/145037-141-9686cefde1ed0daade729431691aebd5-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-oct-nov/2026-1008-seed-36.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1950,
+        1097
+      ]
     },
     "2026-1008-supplement-10": {
       "name": "ベロータ：パンプキンウィッチ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/141/145037-141-ea58cd375255812bd67ee996e61f044e-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-oct-nov/2026-1008-supplement-10.jpg",
       "crop": [
         0.66,
         0.25
@@ -4291,7 +4295,11 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/belorta-pumpkin-witch-detail.webp",
-      "note": "ユーザー提供の日本語公式募集告知画像を横長拡大用に保存。"
+      "note": "ユーザー提供の日本語公式募集告知画像を横長拡大用に保存。",
+      "dimensions": [
+        759,
+        1350
+      ]
     },
     "2025-1016-seed-48": {
       "name": "GO! NINJA THIEF!",
@@ -7698,7 +7706,7 @@
     },
     "2026-1029-audit-003": {
       "name": "メインストーリー CHAPTER 49・50",
-      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/11/020318-99c08aaa/01%EF%BC%86Cover.jpg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=65e8f78b10c85433be3dfd84af0e58051f545aa2069388a0428cd137906d3357&w=600",
+      "url": "./assets/anniversary-2026/1029-audit-003-detail.webp",
       "crop": [
         0.5,
         0.5
@@ -7706,7 +7714,12 @@
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
       "note": "ユーザー確認に基づき周年カードからメインストーリーの告知画像を移動。詳細はCHAPTER 49・50公開記念イラスト。",
-      "detailUrl": "./assets/anniversary-2026/1029-audit-003-detail.webp"
+      "detailUrl": "./assets/anniversary-2026/1029-audit-003-detail.webp",
+      "dimensions": [
+        3840,
+        2010
+      ],
+      "fit": "contain"
     },
     "2026-1029-audit-004": {
       "name": "FADING AFFECTION",
@@ -9174,25 +9187,33 @@
     },
     "2026-1015-solo-supp": {
       "name": "第42回 ソロレイド",
-      "url": "https://mega-nikke.com/wp-content/uploads/2026/10/1000037428.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-oct-nov/2026-1015-solo-supp.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第42シーズン、アルトルイア、2026年10月15日～22日。日本語公式ボス紹介ポスターの転載。1920×1080の画像本体を目視確認し、シーズン・ボス名・期間を照合。"
+      "note": "第42シーズン、アルトルイア、2026年10月15日～22日。日本語公式ボス紹介ポスターの転載。1920×1080の画像本体を目視確認し、シーズン・ボス名・期間を照合。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1112-solo-43": {
       "name": "ソロレイド シーズン43",
-      "url": "https://mega-nikke.com/wp-content/uploads/2026/11/1000037985.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-oct-nov/2026-1112-solo-43.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第43シーズン、勝利の女神、2026年11月12日～19日。日本語公式ボス紹介ポスターの転載。1920×1080の画像本体を目視確認し、シーズン・ボス名・期間を照合。"
+      "note": "第43シーズン、勝利の女神、2026年11月12日～19日。日本語公式ボス紹介ポスターの転載。1920×1080の画像本体を目視確認し、シーズン・ボス名・期間を照合。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-1006-coop-media-audit": {
       "name": "ハーベスター",
@@ -9267,25 +9288,33 @@
     },
     "2026-1106-coop-supp": {
       "name": "ストームブリンガー",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/250b8e819947bb1a/59dcf575-c0ef-4521-886d-4d590876b911.jpg?height=1080&width=1920&imageMogr2/thumbnail/1600x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-oct-nov/2026-1106-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（ストームブリンガー、11/6〜11/8）画像を投稿本文と目視照合。 公式投稿: https://www.blablalink.com/post/detail?lang=ja&post_uuid=3089580294408665430"
+      "note": "日本語公式BlablaLink告知（ストームブリンガー、11/6〜11/8）画像を投稿本文と目視照合。 公式投稿: https://www.blablalink.com/post/detail?lang=ja&post_uuid=3089580294408665430",
+      "dimensions": [
+        1600,
+        900
+      ]
     },
     "2026-1023-coop-supp": {
       "name": "ニヒリスター",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/918dffe3-a0fb-49a5-a3d6-55cafc297e7e.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-oct-nov/2026-1023-coop-supp.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（2026/10/22投稿、ニヒリスター、10/23〜10/25）を拡大表示し、ボス名・開催期間・日本語を目視確認。"
+      "note": "日本語公式BlablaLink告知（2026/10/22投稿、ニヒリスター、10/23〜10/25）を拡大表示し、ボス名・開催期間・日本語を目視確認。",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0206-coop-supp": {
       "name": "モダニア",
@@ -9300,14 +9329,18 @@
     },
     "2026-1009-coop-boss": {
       "name": "モダニア",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/498794c8-91ee-4f6b-bd66-3898f1583737.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-oct-nov/2026-1009-coop-boss.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式BlablaLink告知（モダニア、10/9〜10/11）の画像。日本語・ボス名・開催期間を目視照合。"
+      "note": "日本語公式BlablaLink告知（モダニア、10/9〜10/11）の画像。日本語・ボス名・開催期間を目視照合。",
+      "dimensions": [
+        1423,
+        800
+      ]
     },
     "2026-0925-coop-boss": {
       "name": "ランドイーター",
@@ -10683,14 +10716,18 @@
     },
     "20261008-coverage-audit-16": {
       "name": "ABSOLUTE（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/61/145037-61-a4937c19401ad149ed68baf820478770-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-oct-nov/20261008-coverage-audit-16.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一衣装・イベントの既存素材を再利用。"
+      "note": "同一衣装・イベントの既存素材を再利用。",
+      "dimensions": [
+        1950,
+        1097
+      ]
     },
     "20261029-coverage-audit-18": {
       "name": "イサベル：ハネムーンパーティー",
@@ -10761,14 +10798,18 @@
     },
     "20261029-coverage-audit-24": {
       "name": "ARK GUARDIAN（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-757014ab9896823df384205e02f6198e-3900x2194.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-collected-oct-nov/20261029-coverage-audit-24.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一衣装・イベントの既存素材を再利用。"
+      "note": "同一衣装・イベントの既存素材を再利用。",
+      "dimensions": [
+        1950,
+        1097
+      ]
     },
     "20260212-coverage-audit-1": {
       "name": "マスト：ロマンチックメイド：ティーサービス",
