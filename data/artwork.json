@@ -140,17 +140,24 @@
     },
     "2024-0425-seed-28": {
       "name": "キロ",
-      "url": "./assets/2024-q2-collected/2024-0425-seed-28.jpg",
+      "url": "./assets/2024-character-pairs/2024-0425-seed-28-portrait.webp",
       "crop": [
-        0.57,
-        0.22
+        0.5,
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
+      "usage": "official_promotional_material_rights_not_confirmed",
       "dimensions": [
+        1080,
+        1920
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0425-seed-28-detail.webp",
+      "detailDimensions": [
         1379,
         776
-      ]
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000189.000084968.html 縦長は公式キャラクター紹介画像を照合して保存。出典: https://www.famitsu.com/article/202404/2884",
+      "fit": "contain"
     },
     "2024-1031-seed-65": {
       "name": "OLD TALES",
@@ -168,16 +175,21 @@
     },
     "2024-1031-seed-67": {
       "name": "シンデレラ",
-      "url": "./assets/2024-q4-collected/2024-1031-seed-67.jpg",
+      "url": "./assets/2024-character-pairs/2024-1031-seed-67-portrait.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。",
+      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000026.000145037.html 縦長は公式キャラクター紹介画像を照合して保存。出典: https://x.com/NIKKE_japan/status/1850341644719284506",
       "fit": "contain",
       "dimensions": [
+        1080,
+        1920
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-1031-seed-67-detail.webp",
+      "detailDimensions": [
         1920,
         1080
       ]
@@ -948,12 +960,17 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "日本語公式プレス掲載画像。該当カード名・内容を目視照合。",
+      "note": "日本語公式プレス掲載画像。該当カード名・内容を目視照合。 当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000156.000084968.html",
       "dimensions": [
         898,
         1597
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailUrl": "./assets/2024-character-pairs/2024-0101-seed-1-detail.webp",
+      "detailDimensions": [
+        1379,
+        776
+      ]
     },
     "2024-0101-seed-2": {
       "name": "モダニア",
@@ -1591,7 +1608,13 @@
       "dimensions": [
         759,
         1350
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0822-seed-51-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000014.000145037.html"
     },
     "2024-0829-seed-53": {
       "name": "レイ",
@@ -1605,7 +1628,13 @@
       "dimensions": [
         759,
         1350
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0829-seed-53-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000014.000145037.html"
     },
     "2024-0905-seed-54": {
       "name": "マリ",
@@ -1619,7 +1648,13 @@
       "dimensions": [
         759,
         1350
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0905-seed-54-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000014.000145037.html"
     },
     "2024-0822-seed-52": {
       "name": "ミサト",
@@ -1633,7 +1668,13 @@
       "dimensions": [
         759,
         1350
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0822-seed-52-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000014.000145037.html"
     },
     "2024-costume-window-0822-13": {
       "name": "アスカ：テスト用プラグスーツ",
@@ -1990,7 +2031,13 @@
       "dimensions": [
         685,
         1218
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0620-seed-36-detail.webp",
+      "detailDimensions": [
+        1379,
+        776
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000197.000084968.html"
     },
     "2024-0516-seed-29": {
       "name": "D.ARK HERO",
@@ -2033,7 +2080,13 @@
       "dimensions": [
         692,
         1231
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0516-seed-30-detail.webp",
+      "detailDimensions": [
+        1379,
+        776
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000193.000084968.html"
     },
     "2024-0704-seed-37": {
       "name": "BEAUTY FULL SHOT",
@@ -2412,7 +2465,13 @@
       "dimensions": [
         720,
         1281
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0205-seed-8-detail.webp",
+      "detailDimensions": [
+        1380,
+        776
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000168.000084968.html"
     },
     "2024-0215-seed-9": {
       "name": "エード",
@@ -2426,7 +2485,13 @@
       "dimensions": [
         683,
         1215
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0215-seed-9-detail.webp",
+      "detailDimensions": [
+        1376,
+        774
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000168.000084968.html"
     },
     "2024-0205-supplement-1": {
       "name": "Dessert Rush",
@@ -2534,7 +2599,13 @@
       "dimensions": [
         630,
         1120
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0125-seed-6-detail.webp",
+      "detailDimensions": [
+        1377,
+        775
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000164.000084968.html"
     },
     "2024-1121-seed-71": {
       "name": "SECRET GARDEN",
@@ -2577,7 +2648,13 @@
       "dimensions": [
         759,
         1350
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-1121-seed-72-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000029.000145037.html"
     },
     "2023-0518-seed-11": {
       "name": "Bunny X 777",
@@ -2848,7 +2925,13 @@
       "dimensions": [
         638,
         1134
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0222-seed-12-detail.webp",
+      "detailDimensions": [
+        1379,
+        776
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000169.000084968.html"
     },
     "2023-0901-seed-30": {
       "name": "OuteR:Automata",
@@ -3959,7 +4042,13 @@
       "dimensions": [
         493,
         877
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0919-seed-58-detail.webp",
+      "detailDimensions": [
+        1299,
+        731
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000016.000145037.html"
     },
     "2024-costume-window-0919-20": {
       "name": "レッドフード：ナンセンスレッド",
@@ -4024,7 +4113,13 @@
       "dimensions": [
         759,
         1350
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-1017-seed-64-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000021.000145037.html"
     },
     "2024-0111-seed-4": {
       "name": "レオナ",
@@ -4038,7 +4133,13 @@
       "dimensions": [
         697,
         1239
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0111-seed-4-detail.webp",
+      "detailDimensions": [
+        1378,
+        775
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000161.000084968.html"
     },
     "2024-0111-seed-3": {
       "name": "LION HEART",
@@ -4081,7 +4182,13 @@
       "dimensions": [
         759,
         1350
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0307-seed-14-detail.webp",
+      "detailDimensions": [
+        1386,
+        780
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000171.000084968.html"
     },
     "2024-1226-seed-78": {
       "name": "FOOTSTEP, WALK, RUN",
@@ -4405,7 +4512,13 @@
       "dimensions": [
         759,
         1350
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0530-seed-32-detail.webp",
+      "detailDimensions": [
+        1379,
+        776
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000196.000084968.html"
     },
     "2024-0606-seed-34": {
       "name": "アリス：ワンダーランドバニー",
@@ -4419,7 +4532,13 @@
       "dimensions": [
         759,
         1350
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0606-seed-34-detail.webp",
+      "detailDimensions": [
+        1379,
+        776
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000196.000084968.html"
     },
     "2024-1003-seed-59": {
       "name": "PHANTOM THIEF VS DETECTIVE",
@@ -4894,7 +5013,13 @@
       "dimensions": [
         759,
         1350
-      ]
+      ],
+      "detailUrl": "./assets/2024-character-pairs/2024-0725-seed-45-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ],
+      "note": "当時の日本語公式プレスの横長キャラクター告知を照合し、拡大用にWebPで保存。出典: https://prtimes.jp/main/html/rd/p/000000006.000145037.html"
     },
     "2025-0327-seed-18": {
       "name": "NEW FLAVOR",
