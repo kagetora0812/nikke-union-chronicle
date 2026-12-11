@@ -1412,19 +1412,24 @@
     },
     "2023-0330-sakura": {
       "name": "サクラ",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/81_cz.jpg",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1640530931642679297/pu/img/g2yn9QBAeWb4qg64.jpg",
       "crop": [
         0.5,
-        0.15
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "サクラの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。 拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式Xの初開催・初登場告知画像。 https://x.com/NIKKE_japan/status/1640639868350136320",
       "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/90/84968-90-c9e711a86abf90740b3867afd982ab1e-1375x773.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
       "detailDimensions": [
         1375,
         773
-      ]
+      ],
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain"
     },
     "2023-0330-nihilister": {
       "name": "ニヒリスター",
@@ -6855,12 +6860,17 @@
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1645718686727286785。",
+      "note": "拡大用日本語公式X告知画像。 https://x.com/NIKKE_japan/status/1646085985447587844",
       "dimensions": [
         675,
         1200
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1646084996418121729/pu/img/jVx0vwuCRBkhP_Dd.jpg",
+      "detailDimensions": [
+        1200,
+        675
+      ]
     },
     "20221104-new_character-roster-audit-52": {
       "name": "ネオン",
@@ -6917,7 +6927,12 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アリスの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。"
+      "note": "拡大用日本語公式X告知画像。 https://x.com/NIKKE_japan/status/1646395289538899971",
+      "detailUrl": "https://pbs.twimg.com/media/FtkoKCEacAEGInR.jpg?name=orig",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "20221104-new_character-roster-audit-3": {
       "name": "アリア",
@@ -7196,25 +7211,35 @@
     },
     "2023-0413-seed-3": {
       "name": "LICENSE TO KILL",
-      "url": "https://img.gamewith.jp/img/f202325870f9674a3a5a30a1b58840af.png",
+      "url": "https://pbs.twimg.com/media/FtHoIjzacAAeIpR.jpg?name=orig",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "元イベントの開催画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式Xの初開催・初登場告知画像。 https://x.com/NIKKE_japan/status/1644897925842214912",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain"
     },
     "2023-1102-archive-4": {
       "name": "LICENSE TO KILL（アーカイブ追加）",
-      "url": "https://img.gamewith.jp/img/f202325870f9674a3a5a30a1b58840af.png",
+      "url": "https://pbs.twimg.com/media/FtHoIjzacAAeIpR.jpg?name=orig",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "元イベントの開催画像を再利用。画像内日付は初回開催時のもの。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式Xの初開催・初登場告知画像。 https://x.com/NIKKE_japan/status/1644897925842214912。初回開催時の告知を再利用。",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fit": "contain"
     },
     "2025-0515-seed-29": {
       "name": "ARCANE ARCHIVE",
