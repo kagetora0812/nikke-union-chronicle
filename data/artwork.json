@@ -10477,24 +10477,19 @@
     },
     "2024-0704-supplement-5": {
       "name": "CORAL ISLAND ADVENTURE",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0704-supplement-5.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-user-supplied-dec14/2024-0704-supplement-5-detail.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長のミニゲーム一覧画像を維持し、詳細には提供された遊び方の公式告知を使用。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の公式縦長チュートリアル画像を採用。一覧・拡大ともに同一画像。",
       "dimensions": [
-        710,
-        373
-      ],
-      "fit": "contain",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-user-supplied-dec14/2024-0704-supplement-5-detail.webp",
-      "detailDimensions": [
         738,
         2048
-      ]
+      ],
+      "fit": "contain"
     },
     "2024-0725-seed-44": {
       "name": "メインストーリー CHAPTER 31・32",
