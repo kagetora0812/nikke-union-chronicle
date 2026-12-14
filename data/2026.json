@@ -276,6 +276,14 @@
     "lovePressAudit": {
       "kind": "official",
       "url": "https://prtimes.jp/main/html/rd/p/000000109.000145037.html"
+    },
+    "treasureOfficialFeb26": {
+      "kind": "official",
+      "url": "https://twitter.com/NIKKE_japan/status/2021449118107959804"
+    },
+    "treasureMediaJul26": {
+      "kind": "contemporary_media",
+      "note": "日本公式告知スライドの転載と7月23日アップデート告知を照合。"
     }
   },
   "entries": [
@@ -865,6 +873,24 @@
       "assetStatus": "pending",
       "datePrecision": "exact",
       "startRule": "after_maintenance"
+    },
+    {
+      "id": "2026-0212-favorite-item",
+      "date": "2026-02-12",
+      "name": "宝もの追加（プリバティほか3名）",
+      "category": "EVENT",
+      "subtype": "favorite_item",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "audit26_feb12",
+        "treasureOfficialFeb26"
+      ],
+      "displayStatus": "undecided",
+      "detailNote": "実装対象：プリバティ、モラン、ツバイ、センチ"
     },
     {
       "id": "2026-0213-coop-supp",
@@ -2849,6 +2875,24 @@
       "endKind": "pass",
       "datePrecision": "exact",
       "verification": "date_supported"
+    },
+    {
+      "id": "2026-0723-favorite-item",
+      "date": "2026-07-23",
+      "name": "宝もの追加（シュガーほか3名）",
+      "category": "EVENT",
+      "subtype": "favorite_item",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "audit26_jul23",
+        "treasureMediaJul26"
+      ],
+      "displayStatus": "undecided",
+      "detailNote": "実装対象：シュガー、ロザンナ、フローラ、ファントム"
     },
     {
       "id": "2026-0730-seed-32",

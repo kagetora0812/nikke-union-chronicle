@@ -343,6 +343,14 @@
     },
     "finalUnionPlay": {
       "kind": "contemporary_gameplay"
+    },
+    "treasureOfficialMay24": {
+      "kind": "official",
+      "url": "https://nikke-jp.com/newsdetail.html?col_name=&content_id=35660204a3112a446fa8ce3acce29bddd79c&father_content_id=35660204a3112a446fa8ce3acce29bddd79c&from=index&sid="
+    },
+    "treasureMediaJul24": {
+      "kind": "contemporary_media",
+      "note": "2024年7月4日アップデート告知の転載（ファミ通、2024年7月3日）。バイパーの宝もの追加を確認。"
     }
   },
   "entries": [
@@ -1867,16 +1875,18 @@
       "date": "2024-05-30",
       "name": "コレクション・宝ものシステム実装",
       "category": "EVENT",
-      "subtype": "system_update",
+      "subtype": "favorite_item",
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "treasureOfficialMay24"
       ],
-      "displayStatus": "undecided"
+      "displayStatus": "undecided",
+      "detailNote": "初回実装対象：ラプラス、エクシア、プリム、ディーゼル"
     },
     {
       "id": "2024-0530-seed-31",
@@ -2427,6 +2437,24 @@
       "notes": "パッチ告知で期間確認。",
       "datePrecision": "exact",
       "startRule": "after_maintenance"
+    },
+    {
+      "id": "2024-0704-favorite-item",
+      "date": "2024-07-04",
+      "name": "宝もの追加（バイパー）",
+      "category": "EVENT",
+      "subtype": "favorite_item",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "audit24_jul4Patch",
+        "treasureMediaJul24"
+      ],
+      "displayStatus": "undecided",
+      "detailNote": "実装対象：バイパー"
     },
     {
       "id": "2024-0711-seed-42",

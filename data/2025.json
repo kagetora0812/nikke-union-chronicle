@@ -248,6 +248,14 @@
     },
     "finalRavenArchive": {
       "kind": "official"
+    },
+    "treasureMediaJan25": {
+      "kind": "contemporary_media",
+      "note": "日本公式クリスマス生放送の告知スライドと1月16日アップデート告知の転載を照合。"
+    },
+    "treasureOfficialJul25": {
+      "kind": "official",
+      "url": "https://twitter.com/NIKKE_japan/status/1943273566973366527"
     }
   },
   "entries": [
@@ -451,6 +459,24 @@
       "startRule": "after_maintenance",
       "rarity": "SSR",
       "endKind": "pickup"
+    },
+    {
+      "id": "2025-0116-favorite-item",
+      "date": "2025-01-16",
+      "name": "宝もの追加（ヘルムほか3名）",
+      "category": "EVENT",
+      "subtype": "favorite_item",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "audit25_jan16",
+        "treasureMediaJan25"
+      ],
+      "displayStatus": "undecided",
+      "detailNote": "実装対象：ヘルム、ミランダ、ドレイク、ミルク"
     },
     {
       "id": "2025-0124-union-patch",
@@ -2706,6 +2732,24 @@
       "notes": "販売期間の詳細は追加確認。",
       "endKind": "shop_rerun",
       "datePrecision": "exact"
+    },
+    {
+      "id": "2025-0717-favorite-item",
+      "date": "2025-07-17",
+      "name": "宝もの追加（ポリほか3名）",
+      "category": "EVENT",
+      "subtype": "favorite_item",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "audit25_jul17",
+        "treasureOfficialJul25"
+      ],
+      "displayStatus": "undecided",
+      "detailNote": "実装対象：ポリ、ジュリア、ベイ、トーブ"
     },
     {
       "anniversary": false,
