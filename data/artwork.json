@@ -15137,6 +15137,38 @@
       ],
       "fit": "contain",
       "note": "公式生放送の日本語告知スライド（報道記事掲載画像）。対象ニケを目視確認。"
+    },
+    "2024-0704-favorite-item": {
+      "name": "宝もの追加（バイパー）",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/favorite-items/2024-07-04.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "fit": "contain",
+      "note": "ユーザー提供の公式生放送告知スライド（ファミ通掲載）と同一の高解像度版。2024年7月4日の宝もの実装を目視確認。"
+    },
+    "2026-0212-favorite-item": {
+      "name": "宝もの追加（プリバティほか3名）",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/favorite-items/2026-02-12.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain",
+      "note": "ユーザー提供の日本語公式告知画像。プリバティ、モラン、ツバイ、センチの4名と宝もの追加告知を目視確認。"
     }
   }
 }
