@@ -7878,10 +7878,15 @@
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ベロータの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/17_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "note": "ベロータの500×900縦型ゲームキャラクター画像。GameWithのキャラクター個別ページで取得し、キャラクター・衣装を目視照合。初出告知画像ではない。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/17_cz.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。 横長拡大画像は2022年11月27日の日本公式X特別収録ボイス・サイン色紙キャンペーンの動画公式サムネイル（通常衣装、同一ニケ）。https://x.com/NIKKE_japan/status/1596790934708129792",
       "dimensions": [
         500,
         900
+      ],
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-dec14/belorta-detail.webp",
+      "detailDimensions": [
+        1200,
+        675
       ]
     },
     "20221104-new_character-roster-audit-51": {
@@ -8617,18 +8622,20 @@
     },
     "2022-1104-audit-002": {
       "name": "ネオン：ブリングバレット",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1104-audit-002-card.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-dec14/neon-bling-bullet.webp",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。 元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_2.jpg。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "usage": "official_promotional_material_rights_not_confirmed",
       "dimensions": [
-        500,
-        900
-      ]
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "note": "2022年11月13日の日本公式X衣装紹介動画の公式サムネイル。元画像 https://pbs.twimg.com/ext_tw_video_thumb/1591474955379650562/pu/img/EA7rygvWys6meEBj.jpg。画像内の通常姿・衣装と告知本文を照合。",
+      "source": "https://x.com/NIKKE_japan/status/1591732605883482113"
     },
     "2022-1208-emma-darling-red": {
       "name": "エマ：ダーリンレッド",
@@ -16006,6 +16013,56 @@
       "status": "image_viewed",
       "usage": "user_supplied_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語告知素材。ゲートキーパーIII・電撃、9月15日12:00から9月17日23:59の開催期間を目視照合。"
+    },
+    "2022-1119-diesel-black-holiday": {
+      "name": "ディーゼル：ブラックホリデー（告知）",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-dec14/diesel-black-holiday.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "fit": "contain",
+      "note": "2022年11月19日の日本公式X衣装紹介動画の公式サムネイル。復刻の画像ではない。元画像 https://pbs.twimg.com/ext_tw_video_thumb/1593586152891912192/pu/img/HKxXP_PX2i-vVSW3.jpg。",
+      "source": "https://x.com/NIKKE_japan/status/1593831434241732608"
+    },
+    "2022-1104-day-by-day": {
+      "name": "DAY BY DAY",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-dec14/day-by-day.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "dimensions": [
+        710,
+        246
+      ],
+      "fit": "contain",
+      "note": "ゲーム内の日本語告知バナー。開始2022年11月4日05:15を目視確認。当初画像記載の2023年5月31日04:59は後の継続状況と区別。元画像 https://img.gamewith.jp/img/8d09e5c184fb574cb7e1c6100363db70.jpg。公式発表: https://prtimes.jp/main/html/rd/p/000000054.000084968.html"
+    },
+    "2022-1208-arena": {
+      "name": "アリーナ実装",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-final-supplied/notice-placeholder.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "12月8日実装は確認済み。専用告知画像未取得につき、ユーザー承認済みのシステム用共通お知らせ画像を暫定使用。専用素材が確認できた時点で置き換え。",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain",
+      "source": "https://nikke-jp.com/newsdetail.html?content_id=083fabe4a8e0ba4e1ca98dcac5e2385032ee"
     }
   }
 }

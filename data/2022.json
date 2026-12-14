@@ -103,6 +103,30 @@
     },
     "heroPatch": {
       "kind": "patch_note_republication"
+    },
+    "neonCostumeOfficial": {
+      "kind": "official",
+      "date": "2022-11-13",
+      "note": "日本公式X 1591732605883482113。購入期限11月19日04:59。"
+    },
+    "dieselCostumeOfficial": {
+      "kind": "official",
+      "date": "2022-11-19",
+      "note": "日本公式X 1593831434241732608。ミッションパスSeason 01報酬の衣装紹介。"
+    },
+    "dieselCostumeCorrection": {
+      "kind": "official",
+      "date": "2022-11-30",
+      "note": "日本公式X 1597757303817527297。入手期限を12月1日00:00に訂正。"
+    },
+    "dayByDayLaunch": {
+      "kind": "official",
+      "date": "2022-11-03",
+      "note": "Proxima Beta公式プレスリリース 000000054.000084968。初回リリース特典の初心者ミッション。"
+    },
+    "dayByDayBanner": {
+      "kind": "secondary",
+      "note": "ゲーム内バナー掲載資料。2022-11-04 05:15開始、当初表示期限2023-05-31 04:59。現在まで継続のため終了日は断定しない。"
     }
   },
   "entries": [
@@ -133,15 +157,16 @@
       "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2022-11-19T04:59:00+09:00",
       "assetStatus": "pending",
       "verification": "secondary_corroborated",
       "sources": [
         "timelineAudit",
-        "launchCostumeArchive"
+        "launchCostumeArchive",
+        "neonCostumeOfficial"
       ],
       "datePrecision": "update_window_only",
-      "notes": "初期実装期の衣装と入手方法を複数の二次資料で確認。正確な配布・販売開始時刻と終了日は未確認。",
+      "notes": "初期実装期の有料衣装。日本公式Xの11月13日告知で衣装と11月19日04:59の購入期限を確認。販売開始時刻未確認。",
       "acquisition": "cash_shop"
     },
     {
@@ -159,6 +184,23 @@
         "timelineAudit"
       ],
       "displayStatus": "undecided"
+    },
+    {
+      "id": "2022-1104-day-by-day",
+      "date": "2022-11-04",
+      "name": "DAY BY DAY",
+      "category": "EVENT",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "startAt": "2022-11-04T05:15:00+09:00",
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "dayByDayLaunch",
+        "dayByDayBanner"
+      ],
+      "notes": "初心者向けミッション。70個クリアでSSRプリバティ獲得。画像は当初表示の終了期限を含むが、イベントは後に継続されているため最終終了日は設定しない。"
     },
     {
       "id": "2022-1104-launch",
@@ -1416,6 +1458,27 @@
       "notes": "延期後の日付を採用。秒は未確認。"
     },
     {
+      "id": "2022-1119-diesel-black-holiday",
+      "date": "2022-11-19",
+      "name": "ディーゼル：ブラックホリデー（告知）",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2022-12-01T00:00:00+09:00",
+      "assetStatus": "pending",
+      "verification": "official_announcement_date",
+      "sources": [
+        "dieselCostumeOfficial",
+        "dieselCostumeCorrection",
+        "diesel",
+        "costumes"
+      ],
+      "datePrecision": "announcement_date_only",
+      "acquisition": "mission_pass",
+      "notes": "表示日は日本公式Xで衣装が紹介された日。実装・販売開始日ではない。ミッションパスSeason 01のプレミアム報酬。入手期限は11月30日の公式訂正を適用。開始日は不明。"
+    },
+    {
       "id": "2022-1124-audit-005",
       "date": "2022-11-24",
       "name": "HERO ROAD",
@@ -1534,6 +1597,24 @@
       "assetStatus": "pending",
       "endKind": "mission_pass",
       "notes": "11月24日告知の実装日ではなく12月1日パス更新日を採用。"
+    },
+    {
+      "id": "2022-1208-arena",
+      "date": "2022-12-08",
+      "name": "アリーナ実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "dec8",
+        "dec8detail"
+      ],
+      "startRule": "after_maintenance",
+      "notes": "12月8日新規PvPコンテンツ開放。初期はルーキーアリーナ。12月22日のスペシャルアリーナとは別実装。"
     },
     {
       "id": "2022-1208-audit-006",
@@ -1817,9 +1898,11 @@
       "sources": [
         "diesel",
         "costumes",
-        "timeline"
+        "timeline",
+        "dieselCostumeOfficial",
+        "dieselCostumeCorrection"
       ],
-      "reason": "11月ミッションパス報酬は確認。開始日未確認、年表サイト間で名称・日付が一致しない。"
+      "reason": "2022年11月19日の公式告知記録を追加済み。初出の正確な販売開始日は未確認。入手期限は公式訂正の12月1日00:00。"
     },
     {
       "topic": "11月〜12月の全協同作戦、復刻有無",
@@ -1828,14 +1911,6 @@
         "timeline"
       ],
       "reason": "3回確認済み、網羅性を別資料で照合する。"
-    },
-    {
-      "topic": "アリーナ12月8日、スペシャルアリーナ12月22日5時",
-      "sources": [
-        "dec8detail",
-        "dec20"
-      ],
-      "reason": "新コンテンツ実装として記録候補。3種カードへの表示分類は未決定。"
     },
     {
       "topic": "2023年1月1日 モダニア・ヘルム：シャンデリアライト・シュガー：コールミー・ハードボイルド、1月6日協同作戦ランドイーター",
