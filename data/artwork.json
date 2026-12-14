@@ -12180,19 +12180,27 @@
     },
     "2024-0307-audit-018": {
       "name": "プロフィールフレーム機能実装",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0307-audit-018.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-user-supplied-dec14/2024-0307-profile-frame.webp",
+      "secondaryUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-user-supplied-dec14/2024-0307-profile-frame-record.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/img/718ce1c78f5540b7a06d9ee2b88a3e64.png",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供のフレーム表示とフレーム記録選択画面。別機能である4月25日のプロフィールデザイン告知は使用しない。",
       "dimensions": [
-        710,
-        244
+        946,
+        2048
       ],
-      "fit": "contain"
+      "secondaryDimensions": [
+        946,
+        2048
+      ],
+      "fit": "contain",
+      "source": "https://nikke-jp.com/newsdetail.html?content_id=c32627bdac7eea40ffa9904a3d422976dda8",
+      "mainAlt": "プロフィールのフレーム表示画面",
+      "secondaryAlt": "フレーム記録の選択画面"
     },
     "2024-0704-audit-025": {
       "name": "称号システム実装",
