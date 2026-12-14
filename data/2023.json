@@ -274,6 +274,10 @@
     "coop23_0505": {
       "kind": "official",
       "note": "日本公式X協同作戦開始予告。ボス名と日時を照合。 https://x.com/NIKKE_japan/status/1653595237632315393"
+    },
+    "coop23_0324": {
+      "kind": "media_with_official_post",
+      "note": "2023年3月23日12時のNIKKE日本公式X協同作戦開始予告を転載された記録で確認。トーカティブ、3月24日12:00〜3月26日23:59。元投稿ID・専用画像未取得。"
     }
   },
   "entries": [
@@ -938,6 +942,21 @@
       "assetStatus": "pending",
       "startRule": "after_maintenance",
       "acquisition": "permanent_shop"
+    },
+    {
+      "id": "20230324-coop-dec14",
+      "date": "2023-03-24",
+      "name": "トーカティブ",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-03-24T12:00:00+09:00",
+      "endAt": "2023-03-26T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coop23_0324"
+      ]
     },
     {
       "id": "2023-0330-cherry-blossom",
