@@ -262,6 +262,18 @@
     "summer23OfficialPR": {
       "kind": "official",
       "note": "2023年8月3日付運営プレスリリース（PR TIMES 000000116.000084968）。クラーケン協同作戦の3開催期間を明記。"
+    },
+    "coop23_0407": {
+      "kind": "official",
+      "note": "日本公式X協同作戦開始予告。ボス名と日時を照合。 https://x.com/NIKKE_japan/status/1643810761003929605"
+    },
+    "coop23_0421": {
+      "kind": "official",
+      "note": "日本公式X協同作戦開始予告。ボス名と日時を照合。 https://x.com/NIKKE_japan/status/1648884202526449664"
+    },
+    "coop23_0505": {
+      "kind": "official",
+      "note": "日本公式X協同作戦開始予告。ボス名と日時を照合。 https://x.com/NIKKE_japan/status/1653595237632315393"
     }
   },
   "entries": [
@@ -1098,6 +1110,21 @@
       "notes": "4月1日限定イベントの当時報道とコミュニティ記録を照合。開始終了の正確な時刻は未確定。"
     },
     {
+      "id": "20230407-coop-dec14",
+      "date": "2023-04-07",
+      "name": "グレイブディガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-04-07T12:00:00+09:00",
+      "endAt": "2023-04-09T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coop23_0407"
+      ]
+    },
+    {
       "id": "2023-0413-seed-3",
       "date": "2023-04-13",
       "name": "LICENSE TO KILL",
@@ -1158,6 +1185,21 @@
       "endKind": "pickup",
       "rarity": "SSR",
       "playableUntilExclusive": "2023-04-27T00:00:00+09:00"
+    },
+    {
+      "id": "20230421-coop-dec14",
+      "date": "2023-04-21",
+      "name": "モダニア",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-04-21T12:00:00+09:00",
+      "endAt": "2023-04-23T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coop23_0421"
+      ]
     },
     {
       "id": "2023-0427-audit-013",
@@ -1339,6 +1381,21 @@
       "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
       "endKind": "mission_pass",
       "publishable": false
+    },
+    {
+      "id": "20230505-coop-dec14",
+      "date": "2023-05-05",
+      "name": "ランドイーター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-05-05T12:00:00+09:00",
+      "endAt": "2023-05-07T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "coop23_0505"
+      ]
     },
     {
       "id": "2023-0511-seed-10",
