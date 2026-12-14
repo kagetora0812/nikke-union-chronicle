@@ -15169,6 +15169,23 @@
       ],
       "fit": "contain",
       "note": "ユーザー提供の日本語公式告知画像。プリバティ、モラン、ツバイ、センチの4名と宝もの追加告知を目視確認。"
+    },
+    "20241108-coop-oldtales-2": {
+      "name": "ランドイーター P.S.I.D.",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-q4-collected/2024-1108-coop-land-eater-reconstruction.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "edited_official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "fit": "contain",
+      "note": "2026年11月20日開催の日本語公式告知画像を基に、2024年11月8日〜10日の開催日時にAI加工した再現画像。該当開催回の公式原本ではない。ユーザー確認済み。",
+      "referenceImage": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/land-eater.webp"
     }
   }
 }

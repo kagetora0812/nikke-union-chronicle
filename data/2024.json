@@ -4002,7 +4002,8 @@
       "verification": "single_contemporary_source",
       "sources": [
         "patchOldTales"
-      ]
+      ],
+      "detailNote": "再現画像（別開催回の公式告知を基に開催日時をAI加工）"
     },
     {
       "id": "20241119-system_update-oldtales-3",
