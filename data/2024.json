@@ -351,6 +351,9 @@
     "treasureMediaJul24": {
       "kind": "contemporary_media",
       "note": "2024年7月4日アップデート告知の転載（ファミ通、2024年7月3日）。バイパーの宝もの追加を確認。"
+    },
+    "userProvided20241214": {
+      "kind": "user_supplied_promotional_material"
     }
   },
   "entries": [
@@ -537,11 +540,12 @@
       "startAt": "2024-01-12T12:00:00+09:00",
       "endAt": "2024-01-14T23:59+09:00",
       "sources": [
-        "audit_jan24"
+        "audit_jan24",
+        "userProvided20241214"
       ],
       "verification": "single_contemporary_source",
       "assetStatus": "pending",
-      "notes": "当時記事の告知日時。終了は分精度。"
+      "notes": "当時記事と提供された開催日入り協同作戦告知で照合。終了は分精度。"
     },
     {
       "id": "2024-0111-audit-016",
@@ -886,6 +890,26 @@
       "startRule": "after_maintenance",
       "endKind": "pickup",
       "rarity": "SSR"
+    },
+    {
+      "id": "2024-0222-login-retro-game-week",
+      "date": "2024-02-22",
+      "name": "RETRO GAME WEEK",
+      "category": "EVENT",
+      "subtype": "event_reward",
+      "parentEventName": "BOOMS DAY",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": "2024-03-06T23:59:59+09:00",
+      "sources": [
+        "audit24_feb22",
+        "userProvided20241214"
+      ],
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "assetStatus": "pending",
+      "notes": "7日間ログインボーナス。告知と提供画像で期間確認。"
     },
     {
       "id": "2024-0223-union-media-audit",
@@ -1674,6 +1698,26 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
+      "id": "2024-0425-profile-design",
+      "date": "2024-04-25",
+      "name": "プロフィールデザイン機能実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "verifiedPatch_apr25",
+        "audit24_apr25JP",
+        "userProvided20241214"
+      ],
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "assetStatus": "pending",
+      "notes": "1.5周年更新にて背景やステッカーでプロフィールカードをデザインする機能が追加。3月7日のプロフィールフレームとは別内容。"
+    },
+    {
       "id": "2024-0425-audit-003",
       "date": "2024-05-01",
       "name": "ディーゼル：ミッドナイトストロベリー",
@@ -1730,7 +1774,7 @@
     {
       "id": "20240503-coop-dec04-1",
       "date": "2024-05-03",
-      "name": "協同作戦",
+      "name": "モダニア",
       "category": "RAID",
       "subtype": "coop",
       "anniversary": false,
@@ -1739,8 +1783,10 @@
       "assetStatus": "pending",
       "verification": "date_supported",
       "sources": [
-        "half24"
-      ]
+        "half24",
+        "userProvided20241214"
+      ],
+      "notes": "提供された開催日入り協同作戦告知画像でボス名と期間を照合。"
     },
     {
       "id": "2024-0516-archive-8",
