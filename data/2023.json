@@ -258,6 +258,10 @@
     },
     "audit26_oct19Official": {
       "kind": "official"
+    },
+    "summer23OfficialPR": {
+      "kind": "official",
+      "note": "2023年8月3日付運営プレスリリース（PR TIMES 000000116.000084968）。クラーケン協同作戦の3開催期間を明記。"
     }
   },
   "entries": [
@@ -2115,6 +2119,23 @@
       "acquisition": "permanent_shop"
     },
     {
+      "id": "20230804-coop-summer-1",
+      "date": "2023-08-04",
+      "name": "クラーケン",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-08-04T12:00:00+09:00",
+      "endAt": "2023-08-06T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "summer23OfficialPR"
+      ],
+      "part": 1,
+      "relatedEventId": "2023-0803-seed-24"
+    },
+    {
       "id": "2023-0810-seed-27",
       "date": "2023-08-10",
       "name": "ヘルム：アクアマリン",
@@ -2150,6 +2171,40 @@
       "assetStatus": "pending",
       "verification": "single_contemporary_source",
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "20230811-coop-summer-2",
+      "date": "2023-08-11",
+      "name": "クラーケン",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-08-11T12:00:00+09:00",
+      "endAt": "2023-08-13T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "summer23OfficialPR"
+      ],
+      "part": 2,
+      "relatedEventId": "2023-0803-seed-24"
+    },
+    {
+      "id": "20230818-coop-summer-3",
+      "date": "2023-08-18",
+      "name": "クラーケン",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-08-18T12:00:00+09:00",
+      "endAt": "2023-08-20T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "summer23OfficialPR"
+      ],
+      "part": 3,
+      "relatedEventId": "2023-0803-seed-24"
     },
     {
       "id": "2023-0824-seed-28",

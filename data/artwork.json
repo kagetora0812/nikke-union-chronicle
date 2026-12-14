@@ -1247,13 +1247,18 @@
     },
     "2023-0824-seed-28": {
       "name": "First Affection",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/121/84968-121-0a3bbcc0bcc07bfb3ac3452bf6a0d1a9-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0824-seed-28.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1379,
+        776
+      ],
+      "note": "画像内容を目視確認しWebP形式でサイト内保存。"
     },
     "2024-1031-archive-18": {
       "name": "First Affection（アーカイブ追加）",
@@ -1272,16 +1277,24 @@
     },
     "2023-0824-seed-29": {
       "name": "モダニア：ファースト・アフェクション",
-      "url": "https://pbs.twimg.com/media/F4SggdbbAAAtC9t?format=jpg&name=orig",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0824-seed-29.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 詳細は同じ衣装のログインイベントの獲得案内。",
-      "detailUrl": "https://pbs.twimg.com/media/F4DWZSdaYAAGooD?format=jpg&name=orig",
-      "fit": "contain"
+      "note": "ユーザー提供の告知画像を目視照合し、画像配信元の原本を参照。 詳細は同じ衣装のログインイベントの獲得案内。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0824-seed-29-detail.webp",
+      "fit": "contain",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "detailDimensions": [
+        1200,
+        675
+      ]
     },
     "2023-0222-makima": {
       "name": "マキマ",
@@ -2928,13 +2941,18 @@
     },
     "2023-0803-seed-24": {
       "name": "SEA, YOU, AGAIN",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-80c63dd989a9eadb7c684047c1294988-1920x1080.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0803-seed-24.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "note": "画像内容を目視確認しWebP形式でサイト内保存。"
     },
     "2024-0725-archive-12": {
       "name": "SEA, YOU, AGAIN（アーカイブ追加）",
@@ -2966,6 +2984,10 @@
       "dimensions": [
         1080,
         1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2024-0725-seed-46": {
@@ -3038,6 +3060,10 @@
       "dimensions": [
         1080,
         1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2024-0725-seed-47": {
@@ -3097,14 +3123,14 @@
     },
     "2023-0803-seed-26": {
       "name": "アンカー",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1685914418583093249/pu/img/-m2WktekDuGQFz8G.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0803-seed-26.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-2d746eead1cf77d5d341fd3957c5f8da-1920x1080.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0803-seed-26-detail.webp",
       "detailDimensions": [
         1920,
         1080
@@ -3114,7 +3140,7 @@
         1200
       ],
       "fit": "contain",
-      "note": "初登場時の日本語公式X縦長紹介画像を目視照合。 https://x.com/NIKKE_japan/status/1685938354821738498 拡大用は初登場時の公式プレス素材を参照。"
+      "note": "初登場時の日本語公式X縦長紹介画像を目視照合。 https://x.com/NIKKE_japan/status/1685938354821738498 拡大用は初登場時の公式プレス素材を参照。 画像内容を目視確認しWebP形式でサイト内保存。"
     },
     "2024-0222-seed-10": {
       "name": "BOOMS DAY",
@@ -3168,30 +3194,35 @@
     },
     "2023-0901-seed-30": {
       "name": "OuteR:Automata",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-1d382ae7e847ab7f218769e17fab9a28-1472x826.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0901-seed-30.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1472,
+        826
+      ],
+      "note": "画像内容を目視確認しWebP形式でサイト内保存。"
     },
     "2023-0901-seed-31": {
       "name": "2B",
-      "url": "https://pbs.twimg.com/media/F4XiZeCaIAAxeQ0.jpg?name=orig",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0901-seed-31.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "初登場時の日本語公式X縦長紹介画像を目視照合。 https://x.com/NIKKE_japan/status/1695269847083499987 拡大用新キャラ募集予告も目視照合。 https://x.com/NIKKE_japan/status/1694907450070073627",
+      "note": "初登場時の日本語公式X縦長紹介画像を目視照合。 https://x.com/NIKKE_japan/status/1695269847083499987 拡大用新キャラ募集予告も目視照合。 https://x.com/NIKKE_japan/status/1694907450070073627 画像内容を目視確認しWebP形式でサイト内保存。",
       "dimensions": [
         1080,
         1920
       ],
       "fit": "contain",
-      "detailUrl": "https://pbs.twimg.com/media/F4TJpQdakAAp9CE.jpg?name=orig",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0901-seed-31-detail.webp",
       "detailDimensions": [
         1920,
         1080
@@ -3221,15 +3252,15 @@
     },
     "2023-0908-seed-33": {
       "name": "A2",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-65ae457d172f3b670fc6c13095aba960-640x1138.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0908-seed-33.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "初登場時の配信元Level Infiniteの日本語発表に掲載された縦長キャラクター画像。 横長は同発表のキャラクター紹介画像。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-367f42d2524aaea227485f14da09a1fd-1443x812.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "note": "初登場時の配信元Level Infiniteの日本語発表に掲載された縦長キャラクター画像。 横長は同発表のキャラクター紹介画像。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0908-seed-33-detail.webp",
       "detailDimensions": [
         1443,
         812
@@ -3264,15 +3295,15 @@
     },
     "2023-0901-seed-32": {
       "name": "パスカル",
-      "url": "https://pbs.twimg.com/media/F4sfzeia0AAymkD.jpg?name=orig",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0901-seed-32.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "初登場時の日本語公式X縦長紹介画像を目視照合。 https://x.com/NIKKE_japan/status/1696794885049713041 拡大用は初登場時の公式プレス素材を参照。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-4e0a398a6dfe21f697b3258014c07501-1464x824.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "note": "初登場時の日本語公式X縦長紹介画像を目視照合。 https://x.com/NIKKE_japan/status/1696794885049713041 拡大用は初登場時の公式プレス素材を参照。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0901-seed-32-detail.webp",
       "detailDimensions": [
         1464,
         824
@@ -3307,36 +3338,56 @@
     },
     "2023-costume-window-0901-14": {
       "name": "2B：ヨルハ制式装束・壱",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_36.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-costume-window-0901-14.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式コスチューム紹介動画の縦長ポスター部分を切り出し。拡大用は当時の運営プレスリリースの公式横長画像。 出典: https://www.youtube.com/watch?v=GEfwqv2ll90",
+      "dimensions": [
+        404,
+        720
+      ],
+      "fit": "contain",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-costume-window-0901-14-detail.webp",
+      "detailDimensions": [
+        1470,
+        827
+      ]
     },
     "2023-costume-window-0901-13": {
       "name": "2B：中破状態",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_37.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-costume-window-0901-13.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "当時の運営プレスリリースに掲載された公式衣装紹介画像。横長のみ。",
+      "dimensions": [
+        1473,
+        829
+      ],
+      "fit": "contain"
     },
     "2023-costume-window-0901-15": {
       "name": "A2：中破状態",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_39.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-costume-window-0901-15.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "当時の運営プレスリリースに掲載された公式衣装紹介画像。横長のみ。",
+      "dimensions": [
+        1470,
+        827
+      ],
+      "fit": "contain"
     },
     "2023-1207-seed-48": {
       "name": "NEVERLAND",
@@ -3764,14 +3815,18 @@
     },
     "2023-0921-archive-2": {
       "name": "OVER ZONE（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-f5834288da15532d085806c3be2f5c20-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0921-archive-2.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "note": "元イベントの公式画像。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "dimensions": [
+        1379,
+        776
+      ]
     },
     "2024-0411-archive-6": {
       "name": "RED ASH（アーカイブ追加）",
@@ -4156,13 +4211,18 @@
     },
     "2023-0720-seed-21": {
       "name": "GOLDEN SHIP",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/113/84968-113-512065ebd6bb4170b92cc547725ddcc2-1350x759.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0720-seed-21.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1350,
+        759
+      ],
+      "note": "画像内容を目視確認しWebP形式でサイト内保存。"
     },
     "2024-0530-archive-9": {
       "name": "GOLDEN SHIP（アーカイブ追加）",
@@ -4182,15 +4242,15 @@
     },
     "2023-0720-seed-23": {
       "name": "マスト",
-      "url": "https://pbs.twimg.com/media/F0_j38KaUAMjRwZ.jpg?name=orig",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0720-seed-23.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "初登場時の日本語公式X縦長紹介画像を目視照合。 https://x.com/NIKKE_japan/status/1680849827683266560 拡大用は初登場時の公式プレス素材を参照。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/113/84968-113-a52cceb411106b2f3904f738bf702f6a-1333x750.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "note": "初登場時の日本語公式X縦長紹介画像を目視照合。 https://x.com/NIKKE_japan/status/1680849827683266560 拡大用は初登場時の公式プレス素材を参照。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0720-seed-23-detail.webp",
       "detailDimensions": [
         1333,
         750
@@ -4203,13 +4263,18 @@
     },
     "2023-0921-seed-34": {
       "name": "SCHOOL OF LOCK",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/127/84968-127-3976fe639d4de27373ff1f39f24e3762-1336x752.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0921-seed-34.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1336,
+        752
+      ],
+      "note": "画像内容を目視確認しWebP形式でサイト内保存。"
     },
     "2024-0307-archive-5": {
       "name": "SCHOOL OF LOCK（アーカイブ追加）",
@@ -4228,19 +4293,23 @@
     },
     "2023-0921-seed-35": {
       "name": "マルチャーナ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/127/84968-127-c2c20d1707ce93753e7246d03d08a964-680x1209.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0921-seed-35.webp",
       "crop": [
         0.52,
         0.26
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/127/84968-127-42805c9aa5eb5b9fd1991a8e4d966aac-1365x768.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0921-seed-35-detail.webp",
       "detailDimensions": [
         1365,
         768
       ],
-      "note": "拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。"
+      "note": "拡大用画像は初登場時の配信元Level Infiniteの日本語発表に掲載されたキャラクター紹介画像。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "dimensions": [
+        680,
+        1209
+      ]
     },
     "2023-1005-seed-37": {
       "name": "DAZZLING CUPID",
@@ -5150,25 +5219,31 @@
     },
     "2023-0706-seed-19": {
       "name": "NYA NYA PARADISE",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/109/84968-109-fa2beead51d0909ae562c9b82ec2a9bf-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q4-dec14/2023-1228-archive-7.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "dimensions": [
+        1379,
+        776
+      ],
+      "fit": "contain",
+      "note": "元イベントの日本語公式画像をサイト内保存済みの同一素材から共用。"
     },
     "2023-0706-seed-20": {
       "name": "ネロ",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1676039983168372736/pu/img/6AVkjprnGhKoSk4o.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0706-seed-20.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1676153888108363778。拡大用は配信元の日本語公式紹介素材。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/84968/109/84968-109-29c3d06b55e1f0f82ae0e307d67011a5-1376x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "note": "初登場時の日本語公式X紹介動画の縦型告知サムネイル。https://x.com/NIKKE_japan/status/1676153888108363778。拡大用は配信元の日本語公式紹介素材。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0706-seed-20-detail.webp",
       "detailDimensions": [
         1376,
         774
@@ -7129,14 +7204,18 @@
     },
     "2023-0921-seed-36": {
       "name": "イベントアーカイブ実装",
-      "url": "https://pbs.twimg.com/media/F6dxJBHa4AAez0O.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0921-seed-36.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "英語公式Xのアーカイブ機能実装告知。"
+      "note": "公式英語版イベントアーカイブ告知画像。日本語版取得時に差し替え。",
+      "dimensions": [
+        1200,
+        675
+      ]
     },
     "2023-0119-viper": {
       "name": "バイパー",
@@ -7711,14 +7790,19 @@
     },
     "2023-0921-archive-1": {
       "name": "NO CALLER ID（アーカイブ追加）",
-      "url": "https://img.game8.jp/7427135/2920c3822985df29ad4bfb7902866809.png/show",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1110-no-caller-id-card.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "元イベントの開催画像を再利用。画像内日付は初回開催時のもの。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "元イベントの日本語公式画像をサイト内保存済みの同一素材から共用。",
+      "dimensions": [
+        1793,
+        710
+      ],
+      "fit": "cover"
     },
     "2023-0413-seed-3": {
       "name": "LICENSE TO KILL",
@@ -8355,14 +8439,19 @@
     },
     "2023-costume-window-0706-9": {
       "name": "ラピ：クラシックバカンス",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_30.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-costume-window-0706-9.webp",
       "crop": [
         0.5,
-        0.25
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式コスチューム紹介動画の縦長ポスター部分を切り出し。 出典: https://www.youtube.com/watch?v=e4ZBkcVfLeY",
+      "dimensions": [
+        404,
+        720
+      ],
+      "fit": "contain"
     },
     "2022-1104-audit-002": {
       "name": "ネオン：ブリングバレット",
@@ -9522,25 +9611,35 @@
     },
     "2023-costume-window-0803-12": {
       "name": "マスト：パイレーツハート",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_33.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-costume-window-0803-12.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式コスチューム紹介動画の縦長ポスター部分を切り出し。 出典: https://www.youtube.com/watch?v=eb2mXZpnLTs",
+      "dimensions": [
+        404,
+        720
+      ],
+      "fit": "contain"
     },
     "2023-costume-window-0901-16": {
       "name": "A2：ヨルハ制式装束・試作",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_38.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-costume-window-0901-16.webp",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式コスチューム紹介動画の縦長ポスター部分を切り出し。 出典: https://www.youtube.com/watch?v=7s1wIW104iM",
+      "dimensions": [
+        404,
+        720
+      ],
+      "fit": "contain"
     },
     "2024-0530-audit-005": {
       "name": "メアリー：メディカルラビット",
@@ -10402,36 +10501,48 @@
     },
     "2023-0720-seed-22": {
       "name": "メインストーリー CHAPTER 23・24",
-      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter23.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0720-seed-22.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "対象範囲内のCHAPTER 23のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+      "note": "チャプター23のゲーム内サムネイル。低解像度の暫定表示、23・24専用横長画像未取得。",
+      "dimensions": [
+        256,
+        256
+      ]
     },
     "2023-0803-supplement-2": {
       "name": "BBQ MASTER",
-      "url": "https://img.gamewith.jp/img/dfa63665394527603822bdd376c64d08.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0803-supplement-2.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "dimensions": [
+        710,
+        373
+      ]
     },
     "2023-0901-supplement-3": {
       "name": "HACKING GAME",
-      "url": "https://img.gamewith.jp/img/7aa697e8e05e118cc7ab6a19b1b4fea0.png",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0901-supplement-3.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "dimensions": [
+        710,
+        438
+      ]
     },
     "2023-1102-seed-43": {
       "name": "メインストーリー CHAPTER 25・26",
@@ -11943,25 +12054,33 @@
     },
     "2023-0728-union-media-audit": {
       "name": "ユニオンレイド",
-      "url": "https://pbs.twimg.com/media/F2B_nC4aAAEnj9o.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0728-union-media-audit.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2023年7月28日開催の日本語版ユニオンレイド敵リスト。公式X投稿（https://twitter.com/NIKKE_japan/status/1684488881184595968）の添付画像、900×1200。画像本体を目視確認。"
+      "note": "2023年7月28日開催の日本語版ユニオンレイド敵リスト。公式X投稿（https://twitter.com/NIKKE_japan/status/1684488881184595968）の添付画像、900×1200。画像本体を目視確認。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "dimensions": [
+        900,
+        1200
+      ]
     },
     "20230825-union-dec04-4": {
       "name": "第8回 ユニオンレイド",
-      "url": "https://pbs.twimg.com/media/F4WU2X6bgAAz0Eu.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/20230825-union-dec04-4.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2023年8月25日開催の日本語版ユニオンレイド敵リスト。X画像CDN、900×1200。公式告知と同形式の5体掲載画像を目視確認。"
+      "note": "2023年8月25日開催の日本語版ユニオンレイド敵リスト。X画像CDN、900×1200。公式告知と同形式の5体掲載画像を目視確認。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "dimensions": [
+        900,
+        1200
+      ]
     },
     "20230929-union-gapaudit-1": {
       "name": "第9回 ユニオンレイド",
@@ -12519,14 +12638,18 @@
     },
     "20230901-system_update-nier-5": {
       "name": "ニケのボイス閲覧機能追加",
-      "url": "https://i0.wp.com/nikke.gg/wp-content/uploads/image-512.png?resize=683%2C983&ssl=1",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/20230901-system_update-nier-5.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "VIEW MODEのボイス再生画面の例（実装初日の画像ではない）。画像本体を目視確認。"
+      "note": "ボイス閲覧機能の英語版ゲーム内画面。日本語版取得時に差し替え。",
+      "dimensions": [
+        683,
+        983
+      ]
     },
     "2024-0307-audit-019": {
       "name": "遺失物探索機能実装",
@@ -13548,7 +13671,7 @@
     },
     "2023-0714-coop-media-audit": {
       "name": "モダニア",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1678336674315784194/pu/img/u6vs9MxcRWd0dKLY.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0714-coop-media-audit.webp",
       "crop": [
         0.5,
         0.5
@@ -13556,7 +13679,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://twitter.com/NIKKE_japan/status/1678584894824275968",
-      "note": "7/14〜16開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。"
+      "note": "7/14〜16開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "dimensions": [
+        1200,
+        675
+      ]
     },
     "2022-1222-audit-004": {
       "name": "スペシャルアリーナ実装",
@@ -13588,7 +13715,7 @@
     },
     "2023-0713-solo-media-audit": {
       "name": "第3回 ソロレイド",
-      "url": "https://pbs.twimg.com/media/F0Zhpk4aYAEaxW0.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0713-solo-media-audit.webp",
       "crop": [
         0.5,
         0.5
@@ -13596,7 +13723,11 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "source": "https://twitter.com/NIKKE_japan/status/1677135480935305217",
-      "note": "7/13〜20開催の第三シーズン日本公式予告画像。画像自体は共通デザインでボス名・開催日なし、該当回公式投稿の本文で照合。 公式投稿と画像を目視確認。"
+      "note": "当時の公式ソロレイド予告画像。ボス固有画像ではないため専用画像取得時に差し替え。",
+      "dimensions": [
+        1200,
+        675
+      ]
     },
     "2025-1107-coop-supp": {
       "name": "ブラックスミス",
@@ -13743,14 +13874,18 @@
     },
     "2023-0914-solo-media-audit": {
       "name": "ソロレイド",
-      "url": "https://mega-nikke.com/wp-content/uploads/2023/09/20230914_151844.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/2023-0914-solo-media-audit.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2023年9月14日〜21日開催、第5シーズン（9810811510911663）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。"
+      "note": "2023年9月14日〜21日開催、第5シーズン（9810811510911663）の日本語公式ボス紹介ポスター（1920×1080）。画像本体の開催期間・ボス名を目視確認。当時の告知画像の転載。 画像内容を目視確認しWebP形式でサイト内保存。",
+      "dimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-1012-solo-media-audit": {
       "name": "ソロレイド",
@@ -15255,15 +15390,19 @@
     },
     "20230901-coop-nier-2": {
       "name": "ゲートキーパー",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1697148175386304512/pu/img/Wvy19weXgmqoxGLH.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/20230901-coop-nier-2.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2023年8月31日日本公式Xの協同作戦開始予告動画サムネイル。ゲートキーパーI、9月1日12:00〜9月3日23:59を画像本体で目視確認。公式投稿 https://x.com/NIKKE_japan/status/1697152409158762809",
-      "fit": "contain"
+      "note": "2023年8月31日日本公式Xの協同作戦開始予告動画サムネイル。ゲートキーパーI、9月1日12:00〜9月3日23:59を画像本体で目視確認。公式投稿 https://x.com/NIKKE_japan/status/1697152409158762809 画像内容を目視確認しWebP形式でサイト内保存。",
+      "fit": "contain",
+      "dimensions": [
+        1200,
+        675
+      ]
     },
     "2025-0116-favorite-item": {
       "name": "宝もの追加（ヘルムほか3名）",
@@ -15441,6 +15580,57 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "fit": "contain",
       "note": "ユーザー提供画像。ボス名・開催期間12月15日12:00〜12月17日23:59が年表記録と一致することを目視確認して原ファイル保存。元の公式投稿URLは未確認。"
+    },
+    "20230804-coop-summer-1": {
+      "name": "クラーケン",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/kraken-official-introduction.webp",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://x.com/NIKKE_japan/status/1687289754683887616",
+      "note": "各開催専用ポスターではなく、同時期の日本公式ボス紹介画像（日付表示なし）を共用。開催期間は当時の運営プレスリリースで照合。"
+    },
+    "20230811-coop-summer-2": {
+      "name": "クラーケン",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/kraken-official-introduction.webp",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://x.com/NIKKE_japan/status/1687289754683887616",
+      "note": "各開催専用ポスターではなく、同時期の日本公式ボス紹介画像（日付表示なし）を共用。開催期間は当時の運営プレスリリースで照合。"
+    },
+    "20230818-coop-summer-3": {
+      "name": "クラーケン",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q3-dec14/kraken-official-introduction.webp",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fit": "contain",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://x.com/NIKKE_japan/status/1687289754683887616",
+      "note": "各開催専用ポスターではなく、同時期の日本公式ボス紹介画像（日付表示なし）を共用。開催期間は当時の運営プレスリリースで照合。"
     }
   }
 }
