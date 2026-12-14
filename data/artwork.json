@@ -8499,22 +8499,22 @@
     "2023-0208-soda": {
       "name": "ソーダ",
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q1-dec14/2023-0208-soda.webp",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q1-dec14/2023-0208-soda-detail.webp",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-user-dec14/20230208-soda.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "fit": "contain",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本公式Xのニケ紹介・モーション紹介動画の縦横サムネイルを目視照合。縦 https://x.com/NIKKE_japan/status/1622520476160638983 横 https://x.com/NIKKE_japan/status/1622883220030369792 画像内容を目視照合しWebP形式でサイト内保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "一覧用の縦長ニケ紹介画像は維持（https://x.com/NIKKE_japan/status/1622520476160638983）。拡大用はユーザー提供の日本語新ニケPICK UP募集告知の横長画像、名前・衣装を目視照合。2023年2月8日の通常ソーダであり、2024年トゥインクルバニーとは別。WebP原本をサイト内保存。",
       "dimensions": [
         675,
         1200
       ],
       "detailDimensions": [
-        1200,
-        675
+        1920,
+        1080
       ]
     },
     "2024-0321-seed-16": {
