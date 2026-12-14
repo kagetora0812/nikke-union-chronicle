@@ -10435,17 +10435,17 @@
     },
     "2023-1102-seed-43": {
       "name": "メインストーリー CHAPTER 25・26",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q4-dec14/2023-1102-seed-43.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q4-dec14/2023-1102-seed-43-user.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本語公式YouTubeの新チャプター予告（ID: OyXqPHq7H9M）の告知画像を使用。CHAPTER 25・26対象の公式動画。",
+      "usage": "user_provided_official_style_game_artwork_rights_not_confirmed",
+      "note": "ユーザー指定のゴッデス部隊横長イラスト（F90T-HWaYAA12aO.webp）を代表画像として原ファイル保存。チャプター25・26専用告知画像としての元投稿は未確認。章の追加は日本語公式YouTube新チャプター予告（ID: OyXqPHq7H9M）で確認。",
       "dimensions": [
-        1280,
-        720
+        1920,
+        1080
       ],
       "fit": "contain"
     },
