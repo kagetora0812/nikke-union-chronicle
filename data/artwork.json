@@ -12180,17 +12180,17 @@
     },
     "2024-0307-audit-018": {
       "name": "プロフィールフレーム機能実装",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-0307-audit-018.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-user-supplied-dec14/2024-0425-profile-design.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/img/718ce1c78f5540b7a06d9ee2b88a3e64.png",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー指定の参考画像。2024年4月25日プロフィールデザイン機能の公式告知であり、2024年3月7日のプロフィールフレーム機能の実装当日の画像ではない。",
       "dimensions": [
-        710,
-        244
+        1920,
+        1080
       ],
       "fit": "contain"
     },
