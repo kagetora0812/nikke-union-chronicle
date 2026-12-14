@@ -1880,22 +1880,17 @@
     },
     "2024-costume-window-0822-17": {
       "name": "レイ：レイの制服",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-final-collected/2024-costume-window-0822-17.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-q3-collected/2024-costume-window-0822-17-detail.jpg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。 日本語公式プレス掲載の横長告知を詳細用に追加。 画像本体を再確認してWebP形式でサイト内保存。元画像: https://img.gamewith.jp/article_tools/nikke/gacha/sz_74.jpg",
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-q3-collected/2024-costume-window-0822-17-detail.jpg",
-      "detailDimensions": [
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式プレス掲載の横長衣装告知（1920×1080）。レイの制服と名称を目視照合。公式縦長画像がないため、一覧・詳細とも横長告知に統一。",
+      "dimensions": [
         1920,
         1080
-      ],
-      "dimensions": [
-        500,
-        900
       ],
       "fit": "contain"
     },
