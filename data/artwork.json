@@ -15425,6 +15425,22 @@
         1080
       ],
       "fit": "contain"
+    },
+    "2023-1215-coop-media-audit": {
+      "name": "ランドイーター[P.S.I.D.]",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2023-q4-dec14/2023-1215-coop-media-audit-boss.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "dimensions": [
+        1200,
+        552
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "fit": "contain",
+      "note": "ユーザー提供の別開催回（1月16〜18日）のランドイーター公式告知画像から期間・弱点等の情報欄を除き、ボスの姿のみを代表画像として使用。2023年12月15日12:00〜17日23:59開催は当時のアップデート告知で確認。当該開催回の公式ポスターは未取得。"
     }
   }
 }
