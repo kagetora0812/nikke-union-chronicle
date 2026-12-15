@@ -470,13 +470,14 @@ function lowerSquadMaxSize(stackLeft=Infinity){
  const halfWidth=Math.min(W/2-Math.max(8,menuInset),stackLeft-W/2-5);
  return Math.max(0,Math.min((settingsToggle.offsetHeight+8)/(above+below),2*halfWidth/squadWidth));
 }
-function homeScreenDeckLift(baseLift,liftRoom,baseFrontBottom,yearSize,daySize){
+function homeScreenDeckLift(baseLift,liftRoom,baseFrontBottom,yearSize,daySize,layout){
  const [, ,above,below]=desktopSingleExtents;
- const dateGap=splitDateTop(yearSize,daySize)-baseFrontBottom;
- // Reserve the lower squad's full visible band where room permits.
- // Share remaining vertical space above and below the existing two-row stack.
- const reserve=miniSquad?lowerSquadMaxSize()*(above+below)+11:0;
- return Math.min(liftRoom,Math.max(baseLift,reserve-dateGap,(liftRoom+reserve-dateGap)/2));
+ const dateTop=splitDateTop(yearSize,daySize);
+ // Center the foreground deck in the space above the actual lower rail.
+ const lowerEdge=miniSquad?dateTop-lowerSquadMaxSize(layout.stackLeft)*(above+below)-11
+  :Math.min(dateTop,layout.useSide?Infinity:layout.miniBottom-depthMiniExtents[2]*layout.miniSize)-5;
+ const gap=lowerEdge-baseFrontBottom;
+ return Math.min(liftRoom,Math.max(baseLift,-gap,(liftRoom-gap)/2));
 }
 function cardFactor(r){return isAnniversary(r)&&!compactDevice()?anniversaryScale:1}
 function cardLimit(){return Math.max(40,Math.min(W-12,showcaseWidth||W*.9))}
@@ -652,7 +653,8 @@ function draw3(){
  const liftForMini=baseFrontBottom+3+wanted*miniSlotAbove-bottomIndicatorEdge();
  const baseLift=compact?Math.min(liftRoom,Math.max(preferredLift,Math.min(preferredLift+36,liftForMini))):0;
  const homeScreen=compact&&compactHomeScreen();
- const lift=homeScreen?homeScreenDeckLift(baseLift,liftRoom,baseFrontBottom,yearSize,daySize):baseLift;
+ const compactDate=compact?compact3DateLayout(yearSize,daySize,baseFrontBottom-baseLift,limit,wanted):null;
+ const lift=homeScreen?homeScreenDeckLift(baseLift,liftRoom,baseFrontBottom,yearSize,daySize,compactDate):baseLift;
  const frontBottom=baseFrontBottom-lift;
  const metrics=depth=>{
   const p=project(depth),scale=Math.min(1,p.s);
@@ -661,7 +663,9 @@ function draw3(){
  // Anchor the previews to the full two-row stack, even on dates with one row.
  const depthCount=compact?1:4,stackTop=frontBottom-height*(1+upperScale)-between;
  const topRoom=Math.max(0,stackTop);
- const firstPeek=Math.min(22,topRoom*(compact?1:.6));
+ // Tall portrait home-screen layouts reveal a larger part of the rear card,
+ // while leaving the original card dimensions and depth scale unchanged.
+ const firstPeek=homeScreen?Math.min(topRoom,Math.max(22,Math.min(64,topRoom*.58))):Math.min(22,topRoom*(compact?1:.6));
  const deeperStep=Math.min(22,(topRoom-firstPeek)/Math.max(1,depthCount-1));
  const sideways=compact&&W<=600?0:Math.min(10,W*.008);
  for(let i=Math.min(list.length-1,nearest+depthCount);i>nearest;i--){
@@ -687,10 +691,10 @@ function draw3(){
  // Center a lower-only row within the usual two-row area without resizing its cards.
  const mainBottom=upper.cards.length?bottom:bottom-Math.max(0,((height*(1+upperScale)+between)*m.scale-main.height)/2);
  drawPack(main,center,mainBottom,{focus:true,interactive:true});
- if(compact)drawCompact3Date(g.date,yearSize,daySize,baseFrontBottom-baseLift,limit,wanted,homeScreen);
+ if(compact)drawCompact3Date(g.date,yearSize,daySize,compactDate,homeScreen);
  else drawDesktop3Date(g.date,yearSize,daySize,frontBottom,height,between,limit,gap,wanted);
 }
-function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wanted,homeScreen){
+function compact3DateLayout(yearSize,daySize,frontBottom,cardWidthLimit,wanted){
  const inset=Math.max(8,menuInset);
  const dateBottom=bottomIndicatorEdge();
  const yearGap=W<=600?10:17,miniGap=8,buttonGap=7;
@@ -712,13 +716,7 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wante
  const stackLeft=miniX+miniSlotWidth*size+buttonGap;
  const dateLeft=miniSquad?(W-textWidth)/2:centeredLeft;
  const dateCenter=dateLeft+yearWidth+yearGap;
- const dateTop=paintSplitDate(date,dateCenter,dateBottom,yearSize,daySize,yearGap);
- placeTimeArrows(dateBottom,stackLeft);
- if(miniSquad){
-  if(homeScreen||document.documentElement.classList.contains('tablet-device'))placeLowerSquad(dateTop,homeScreen?stackLeft:Infinity);
-  else placeToolbarSquad();
-  return;
- }
+ if(miniSquad)return {dateBottom,yearGap,dateCenter,stackLeft,useSide};
  const center=miniX+miniSlotLeft*size;
  const railLeft=useSide?besideDeck:centeredLeft+textWidth+2;
  const railRight=stackLeft-3;
@@ -727,8 +725,20 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wante
  const railBottom=H-2;
  const fit=Math.max(0,Math.min(size*1.2*mini3DEnlargement,
   (railRight-railLeft)/(left+right),(railBottom-railTop)/(above+below)));
- placeMini(clamp(center,railLeft+left*fit,railRight-right*fit),
-  clamp(dateBottom,railTop+above*fit,railBottom-below*fit),fit);
+ const miniCenter=clamp(center,railLeft+left*fit,railRight-right*fit);
+ const miniBottom=clamp(dateBottom,railTop+above*fit,railBottom-below*fit);
+ return {dateBottom,yearGap,dateCenter,stackLeft,useSide,miniCenter,miniBottom,miniSize:fit};
+}
+function drawCompact3Date(date,yearSize,daySize,layout,homeScreen){
+ const {dateBottom,yearGap,dateCenter,stackLeft}=layout;
+ const dateTop=paintSplitDate(date,dateCenter,dateBottom,yearSize,daySize,yearGap);
+ placeTimeArrows(dateBottom,stackLeft);
+ if(miniSquad){
+  if(homeScreen||document.documentElement.classList.contains('tablet-device'))placeLowerSquad(dateTop,homeScreen?stackLeft:Infinity);
+  else placeToolbarSquad();
+  return;
+ }
+ placeMini(layout.miniCenter,layout.miniBottom,layout.miniSize);
 }
 function placeSquadRow(x,bottom,size,host=stage){
  placeMiniActors(miniCharacters.map((character,i)=>({
