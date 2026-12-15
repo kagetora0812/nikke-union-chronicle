@@ -10553,17 +10553,17 @@
     },
     "2022-1104-audit-003": {
       "name": "メインストーリー CHAPTER 1〜16",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-collected/2022-1104-audit-003-card.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2022-user-dec15/chapters-1-16.webp",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "対象範囲内のCHAPTER 1のゲーム内章サムネイル（代表画像）。画像本体を目視確認。 元画像: https://nikke.projektark.net/wp-content/uploads/img_album_chapter01.webp。画像本体を取得し、従来画像・切り抜き設定を維持して原本保存。",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "ユーザー提供の初期NIKKEキービジュアルをメインストーリーCHAPTER 1〜16の代表画像として採用。章専用告知ではない。原寸・原ファイルのまま保存。",
       "dimensions": [
-        256,
-        256
+        879,
+        452
       ]
     },
     "2022-1124-audit-005": {
