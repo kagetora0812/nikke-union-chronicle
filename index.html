@@ -1,7 +1,8 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Teko:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@700&display=swap"><title>NIKKE CHRONICLE | NIKKE UNION MATCH</title><meta name="theme-color" content="#080b12"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/subpage-nav.css?v=20261203-showcase-width-v2"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/shared/navigation.css?v=20261203-nav-single-source-v3"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.css?v=20261121-visual-align-v2"><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Teko:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@700&display=swap"><title>NIKKE CHRONICLE | NIKKE UNION MATCH</title><meta name="theme-color" content="#080b12"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="canonical" href="https://kagetora0812.github.io/nikke-union-chronicle/"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/subpage-nav.css?v=20261203-showcase-width-v2"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/shared/navigation.css?v=20261203-nav-single-source-v3"><link rel="stylesheet" href="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.css?v=20261121-visual-align-v2"><style>
 *{box-sizing:border-box}
-html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#f8fafb;color:#344653;font-family:'Noto Sans JP',sans-serif}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#080b12;color:#344653;font-family:'Noto Sans JP',sans-serif}
 body{height:100dvh;display:flex;flex-direction:column;padding:var(--index-header-height,64px) 0 var(--um-nav-footer-space,0px)}
+body.um-chronicle-page::before{content:"";position:fixed;inset:0;background:#f8fafb;z-index:0;pointer-events:none}
 /* Preserve the original toolbar's space so menu controls cannot move the stage. */
 .chronicle-bar {
   flex:none; position:relative; z-index:2; align-self:flex-start;
@@ -177,7 +178,7 @@ html.tablet-device #chronicle-settings {inset:var(--settings-top,72px) 0 auto;ma
 #time-controls[hidden],.row-arrow[hidden]{display:none}
 #mini-toolbar{position:absolute;inset:0;pointer-events:none}
 .timeline-mini{position:absolute;top:0;left:0;object-fit:contain;object-position:center bottom;pointer-events:none;-webkit-user-select:none;user-select:none}
-</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261215-chronicle-pwa-v1"></script><div class="chronicle-bar">
+</style></head><body class="um-chronicle-page"><div id="umSharedNavigation" data-um-nav-root="https://kagetora0812.github.io/nikke-union-match/" data-um-page="chronicle"></div><script src="https://kagetora0812.github.io/nikke-union-match/shared/navigation.js?v=20261215-chronicle-direct-v1"></script><div class="chronicle-bar">
 <div class="settings-stack" role="group" aria-label="年表の操作">
 <button type="button" id="mode-toggle" aria-label="現在3D表示。通常表示に切替">3D</button>
 <button type="button" class="settings-toggle" id="settings-toggle" aria-label="年表の表示設定を開く" aria-controls="chronicle-settings" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f8fa"/><circle cx="15" cy="12" r="2" fill="#f5f8fa"/><circle cx="9" cy="18" r="2" fill="#f5f8fa"/></svg></button>
@@ -369,7 +370,7 @@ for(const a of Object.values(artwork)){
  if(a.dimensions?.length===2&&a.dimensions.every(n=>Number.isFinite(n)&&n>0))artRatios.set(a.url,a.dimensions[0]/a.dimensions[1]);
  if(a.secondaryDimensions?.length===2&&a.secondaryDimensions.every(n=>Number.isFinite(n)&&n>0))artRatios.set(a.secondaryUrl,a.secondaryDimensions[0]/a.secondaryDimensions[1]);
 }
-const localArtPrefix=new URL('./assets/',location.href).href;
+const localArtPrefix=new URL('./assets/',document.baseURI).href;
 const isLocalArt=url=>url?.startsWith('./assets/')||url?.startsWith(localArtPrefix)||url?.startsWith('https://kagetora0812.github.io/nikke-union-chronicle/assets/');
 const artworkPaused=(r,url)=>Boolean(url)&&pausedExternalArtworkYears.has(r.date.slice(0,4))&&!isLocalArt(url);
 function imageFinished(image){return image?.hasAttribute('src')&&image.complete}
