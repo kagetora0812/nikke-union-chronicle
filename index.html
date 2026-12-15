@@ -452,6 +452,32 @@ function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.mi
 const anniversaryScale=1.30,upperScale=.8;
 const anniversaryDates=new Set(rows.filter(r=>r.major&&['event','story','collab'].includes(r.cat)).map(r=>r.date));
 function compactDevice(){return W<=1024||document.documentElement.classList.contains('tablet-device')||matchMedia('(pointer:coarse)').matches}
+function compactHomeScreen(){
+ return compactDevice()&&(document.documentElement.classList.contains('tablet-device')||matchMedia('(pointer:coarse)').matches)
+  &&matchMedia('(orientation: portrait)').matches
+  &&(navigator.standalone===true||matchMedia('(display-mode: standalone)').matches);
+}
+function splitDateTop(yearSize,daySize){
+ const glyphHeight=(value,size,weight)=>{
+  ctx.save();ctx.font=weight+' '+size+'px Teko, Arial, sans-serif';ctx.textBaseline='alphabetic';
+  const m=ctx.measureText(value);ctx.restore();
+  return (m.actualBoundingBoxAscent??size*.8)+(m.actualBoundingBoxDescent??0);
+ };
+ return bottomIndicatorEdge()-Math.max(glyphHeight('8888',yearSize,600),glyphHeight('88.88',daySize,500));
+}
+function lowerSquadMaxSize(stackLeft=Infinity){
+ const [, ,above,below]=desktopSingleExtents;
+ const halfWidth=Math.min(W/2-Math.max(8,menuInset),stackLeft-W/2-5);
+ return Math.max(0,Math.min((settingsToggle.offsetHeight+8)/(above+below),2*halfWidth/squadWidth));
+}
+function homeScreenDeckLift(baseLift,liftRoom,baseFrontBottom,yearSize,daySize){
+ const [, ,above,below]=desktopSingleExtents;
+ const dateGap=splitDateTop(yearSize,daySize)-baseFrontBottom;
+ // Reserve the lower squad's full visible band where room permits.
+ // Share remaining vertical space above and below the existing two-row stack.
+ const reserve=miniSquad?lowerSquadMaxSize()*(above+below)+11:0;
+ return Math.min(liftRoom,Math.max(baseLift,reserve-dateGap,(liftRoom+reserve-dateGap)/2));
+}
 function cardFactor(r){return isAnniversary(r)&&!compactDevice()?anniversaryScale:1}
 function cardLimit(){return Math.max(40,Math.min(W-12,showcaseWidth||W*.9))}
 function arrowWidth(){return compactDevice()?32:30}
@@ -624,7 +650,9 @@ function draw3(){
  const liftRoom=Math.max(0,frontSpace-between-height*(1+upperScale));
  const preferredLift=Math.min(32,H*.055);
  const liftForMini=baseFrontBottom+3+wanted*miniSlotAbove-bottomIndicatorEdge();
- const lift=compact?Math.min(liftRoom,Math.max(preferredLift,Math.min(preferredLift+36,liftForMini))):0;
+ const baseLift=compact?Math.min(liftRoom,Math.max(preferredLift,Math.min(preferredLift+36,liftForMini))):0;
+ const homeScreen=compact&&compactHomeScreen();
+ const lift=homeScreen?homeScreenDeckLift(baseLift,liftRoom,baseFrontBottom,yearSize,daySize):baseLift;
  const frontBottom=baseFrontBottom-lift;
  const metrics=depth=>{
   const p=project(depth),scale=Math.min(1,p.s);
@@ -659,10 +687,10 @@ function draw3(){
  // Center a lower-only row within the usual two-row area without resizing its cards.
  const mainBottom=upper.cards.length?bottom:bottom-Math.max(0,((height*(1+upperScale)+between)*m.scale-main.height)/2);
  drawPack(main,center,mainBottom,{focus:true,interactive:true});
- if(compact)drawCompact3Date(g.date,yearSize,daySize,frontBottom,limit,wanted);
+ if(compact)drawCompact3Date(g.date,yearSize,daySize,baseFrontBottom-baseLift,limit,wanted,homeScreen);
  else drawDesktop3Date(g.date,yearSize,daySize,frontBottom,height,between,limit,gap,wanted);
 }
-function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wanted){
+function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wanted,homeScreen){
  const inset=Math.max(8,menuInset);
  const dateBottom=bottomIndicatorEdge();
  const yearGap=W<=600?10:17,miniGap=8,buttonGap=7;
@@ -687,7 +715,7 @@ function drawCompact3Date(date,yearSize,daySize,frontBottom,cardWidthLimit,wante
  const dateTop=paintSplitDate(date,dateCenter,dateBottom,yearSize,daySize,yearGap);
  placeTimeArrows(dateBottom,stackLeft);
  if(miniSquad){
-  if(document.documentElement.classList.contains('tablet-device'))placeTabletSquad(dateTop);
+  if(homeScreen||document.documentElement.classList.contains('tablet-device'))placeLowerSquad(dateTop,homeScreen?stackLeft:Infinity);
   else placeToolbarSquad();
   return;
  }
@@ -707,13 +735,11 @@ function placeSquadRow(x,bottom,size,host=stage){
   character,center:x+squadSlots[i]*size,bottom,size
  })),host);
 }
-function placeTabletSquad(dateTop){
+function placeLowerSquad(dateTop,stackLeft=Infinity){
  const [, ,above,below]=desktopSingleExtents;
  const cardBottom=hits.reduce((edge,hit)=>hit.r?Math.max(edge,hit.y+hit.h):edge,0);
  const lineBottom=dateTop-6;
- const maxSquadSize=(settingsToggle.offsetHeight+8)/(above+below);
- const size=Math.max(0,Math.min(maxSquadSize,(W-2*Math.max(8,menuInset))/squadWidth,
-  (lineBottom-cardBottom-5)/(above+below)));
+ const size=Math.max(0,Math.min(lowerSquadMaxSize(stackLeft),(lineBottom-cardBottom-5)/(above+below)));
  placeSquadRow((W-squadWidth*size)/2,lineBottom-below*size,size);
 }
 function placeToolbarSquad(){
