@@ -1736,9 +1736,9 @@
       ]
     },
     {
-      "id": "2022-1208-neve",
+      "id": "2022-1208-rupee-winter-shopper",
       "date": "2022-12-08",
-      "name": "ネヴェ",
+      "name": "ルピー：ウィンターショッパー",
       "category": "NIKKE",
       "subtype": "new_character",
       "anniversary": false,
@@ -1751,8 +1751,8 @@
       "endAt": "2022-12-28T23:59:59+09:00",
       "assetStatus": "pending",
       "startRule": "after_maintenance",
-      "endKind": "event_acquisition",
-      "acquisition": "event_reward"
+      "endKind": "pickup",
+      "limited": true
     },
     {
       "id": "2022-1208-poli-costume",
@@ -1773,9 +1773,9 @@
       "acquisition": "permanent_shop"
     },
     {
-      "id": "2022-1208-rupee-winter-shopper",
+      "id": "2022-1208-neve",
       "date": "2022-12-08",
-      "name": "ルピー：ウィンターショッパー",
+      "name": "ネヴェ",
       "category": "NIKKE",
       "subtype": "new_character",
       "anniversary": false,
@@ -1788,8 +1788,8 @@
       "endAt": "2022-12-28T23:59:59+09:00",
       "assetStatus": "pending",
       "startRule": "after_maintenance",
-      "endKind": "pickup",
-      "limited": true
+      "endKind": "event_acquisition",
+      "acquisition": "event_reward"
     },
     {
       "id": "2022-1209-coop-grave-digger",
