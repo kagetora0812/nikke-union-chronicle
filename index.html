@@ -362,7 +362,8 @@ let artworkRedraw=0,layoutVersion=0,normalCache=null;
 function invalidateLayout(){layoutVersion++;normalCache=null}
 const pendingPreviews=new Map();
 const activePreviews=new Set();
-const previewLimit=4;
+const failedArtImages=new WeakSet(),retriedArtUrls=new Set();
+const previewLimit=4,speculativeLimit=2;
 const visibleArt=new Set();
 const artRatios=new Map(),layoutArt=new Set();
 for(const a of Object.values(artwork)){
@@ -379,18 +380,40 @@ function startArtImage(url,image,priority){
  if(!image.hasAttribute('src'))image.src=url;
 }
 function flushPreviews(){
- // The queue is ordered after the foreground and nearby cards are identified.
- for(const [url,image] of pendingPreviews){
-  if(activePreviews.size>=previewLimit)break;
+ // The visible rear cards have priority over speculative date/carousel loads.
+ // Leave part of the request budget free so an arrow step is never queued
+ // behind a full set of invisible neighbours.
+ const waiting=[...pendingPreviews].filter(([url,image])=>visibleArt.has(url)&&!image.hasAttribute('src')).length;
+ if(waiting)for(const url of activePreviews){
+  if(previewLimit-activePreviews.size>=waiting)break;
+  if(visibleArt.has(url))continue;
+  const image=imageCache.get(url);
+  if(!image||image.complete||image.fetchPriority==='high')continue;
+  // Only discard obsolete unfinished previews; never cancel foreground loads.
+  image.onload=image.onerror=null;
+  image.removeAttribute('src');
+  activePreviews.delete(url);
+  imageCache.delete(url);
+ }
+ for(const visible of [true,false])for(const [url,image] of pendingPreviews){
+  if(visibleArt.has(url)!==visible)continue;
   if(image.hasAttribute('src')){pendingPreviews.delete(url);continue}
+  if(activePreviews.size>=(visible?previewLimit:speculativeLimit))break;
   pendingPreviews.delete(url);
   activePreviews.add(url);
-  startArtImage(url,image,'low');
+  startArtImage(url,image,visible?'auto':'low');
  }
 }
 function getArtImage(r,url=artwork[r.id]?.url,priority='high'){
  if(!url||artworkPaused(r,url))return null;
  let im=imageCache.get(url);
+ // A transient local-image failure must not permanently poison the cache.
+ // Retry only when the card is visible (or opened), at most once per failure.
+ if(im&&failedArtImages.has(im)&&priority!=='low'&&isLocalArt(url)&&!retriedArtUrls.has(url)){
+  retriedArtUrls.add(url);
+  imageCache.delete(url);
+  im=null;
+ }
  if(im)imageCache.delete(url);
  else{
   im=new Image();
@@ -406,6 +429,7 @@ function getArtImage(r,url=artwork[r.id]?.url,priority='high'){
    }else flushPreviews();
   };
   im.onload=()=>{
+   retriedArtUrls.delete(url);
    const ratio=im.naturalWidth/im.naturalHeight;
    if(Number.isFinite(ratio)&&Math.abs((imageRatios.get(url)||artRatios.get(url)||0)-ratio)>.001){
     imageRatios.set(url,ratio);
@@ -413,7 +437,7 @@ function getArtImage(r,url=artwork[r.id]?.url,priority='high'){
    }
    settled();
   };
-  im.onerror=settled;
+  im.onerror=()=>{failedArtImages.add(im);settled()};
  }
  imageCache.set(url,im);
  // Retain recent completed images, and let queued previews go when they leave the visible area.
@@ -422,12 +446,14 @@ function getArtImage(r,url=artwork[r.id]?.url,priority='high'){
  }
  if(priority==='high'){
   pendingPreviews.delete(url);
+  activePreviews.delete(url);
   if(im.fetchPriority!=='high'||!im.hasAttribute('src'))startArtImage(url,im,priority);
  }else if(!im.hasAttribute('src'))pendingPreviews.set(url,im);
+ else if(priority==='auto'&&im.fetchPriority==='low')im.fetchPriority='auto';
  return im;
 }
 function pic(r,x,y,w,h,focus){
- const art=artwork[r.id],priority=focus?'high':'low';
+ const art=artwork[r.id],priority=focus?'high':'auto';
  const urls=[art?.url,art?.secondaryUrl].filter(url=>url&&!artworkPaused(r,url));
  const pages=urls.map(url=>{visibleArt.add(url);return getArtImage(r,url,priority)});
  if(pages.length&&pages.every(p=>imageFinished(p)&&p.naturalWidth)){
@@ -1062,11 +1088,11 @@ function queueNearbyArt(){
    }
   }
  }
- // Keep the nearest painted previews first; nearby local files outrank distant ones.
+ // Painted previews first; only then fill spare slots with nearby cards.
  const painted=[...pendingPreviews].reverse();
  pendingPreviews.clear();
- for(const [url,image] of queued)pendingPreviews.set(url,image);
- for(const [url,image] of painted)if(visibleArt.has(url)&&!pendingPreviews.has(url))pendingPreviews.set(url,image);
+ for(const [url,image] of painted)if(visibleArt.has(url))pendingPreviews.set(url,image);
+ for(const [url,image] of queued)if(!pendingPreviews.has(url))pendingPreviews.set(url,image);
 }
 function draw(){
  if(!W||!H)return;
