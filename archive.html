@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NIKKE 年表一覧｜ニケの歴史 - NIKKE CHRONICLE</title>
+<meta name="description" content="勝利の女神：NIKKEのサービス開始からのイベント、ニケ実装日、衣装、復刻、レイド、ストーリーなどを年月順に確認できるテキスト版年表。">
+<link rel="canonical" href="https://kagetora0812.github.io/nikke-union-chronicle/archive.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="NIKKE CHRONICLE">
+<meta property="og:title" content="NIKKE 年表一覧｜ニケの歴史 - NIKKE CHRONICLE">
+<meta property="og:description" content="勝利の女神：NIKKEのサービス開始からのイベント、ニケ実装日、衣装、復刻、レイド、ストーリーなどを年月順に確認できるテキスト版年表。">
+<meta property="og:url" content="https://kagetora0812.github.io/nikke-union-chronicle/archive.html">
+<meta property="og:image" content="https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NIKKE CHRONICLE - ニケの歴史・イベント年表">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NIKKE 年表一覧｜ニケの歴史 - NIKKE CHRONICLE">
+<meta name="twitter:description" content="勝利の女神：NIKKEのサービス開始からのイベント、ニケ実装日、衣装、復刻、レイド、ストーリーなどを年月順に確認できるテキスト版年表。">
+<meta name="twitter:image" content="https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle-share.jpg">
+<meta name="twitter:image:alt" content="NIKKE CHRONICLE - ニケの歴史・イベント年表">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"NIKKE 年表一覧｜ニケの歴史 - NIKKE CHRONICLE","description":"勝利の女神：NIKKEのサービス開始からのイベント、ニケ実装日、衣装、復刻、レイド、ストーリーなどを年月順に確認できるテキスト版年表。","url":"https://kagetora0812.github.io/nikke-union-chronicle/archive.html","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"NIKKE UNION MATCH","url":"https://kagetora0812.github.io/nikke-union-match/"}}</script>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:#f5f8fa;color:#344e5e;font:16px/1.65 system-ui,-apple-system,"Noto Sans JP",sans-serif}main{max-width:960px;margin:auto;padding:26px 18px 60px}a{color:#196989;text-underline-offset:3px}header{border-bottom:1px solid #b9cbd4;padding-bottom:20px}h1{font-size:clamp(22px,4vw,32px);margin:12px 0 6px;line-height:1.35}header p{margin:7px 0}nav{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}nav a{display:inline-block;padding:5px 12px;border:1px solid #b9cbd4;border-radius:7px;background:white}h2{margin:28px 0 8px;font-size:24px}ol{padding:0;margin:0;list-style:none;background:#fff;border:1px solid #d4dfe5;border-radius:10px;overflow:hidden}li{display:grid;grid-template-columns:108px minmax(100px,145px) minmax(0,1fr);gap:14px;padding:10px 14px;align-items:baseline}li+li{border-top:1px solid #e2eaef}time,.kind{font-size:13px;color:#536975}.entry{font-weight:500;overflow-wrap:anywhere}.entry small{font-weight:400;color:#536975;display:block;font-size:12px}#status{color:#536975}.back{display:inline-block;margin-top:26px}
+@media(max-width:560px){li{grid-template-columns:1fr 1fr;gap:2px 10px;padding:9px 12px}.entry{grid-column:1/-1}.kind{text-align:right}}
+</style></head><body><main>
+<header><a href="./">NIKKE CHRONICLE に戻る</a><h1>ニケの歴史・イベント年表一覧</h1>
+<p>勝利の女神：NIKKEのサービス開始（2022年11月4日）から、新ニケの実装・復刻募集、衣装、イベント、ストーリー、ユニオンレイド・ソロレイド・協同作戦、ミニゲームなどをまとめた非公式の年表です。</p>
+<p>画像付きの3D・通常表示は<a href="./">クロニクル本編</a>で閲覧できます。</p></header>
+<nav id="years" aria-label="掲載年"></nav><p id="status" role="status"></p><noscript><p>一覧の読み込みにはJavaScriptが必要です。</p></noscript><div id="entries"></div>
+<a class="back" href="./">クロニクル本編へ戻る</a>
+</main><script type="module">
+import {loadArchive,subtypeLabels} from './archive-data.js';
+const status=document.querySelector('#status'),nav=document.querySelector('#years'),entries=document.querySelector('#entries');
+status.textContent='年表データを読み込んでいます。';
+function node(tag,text,className){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(className)el.className=className;return el}
+try{
+ const res=await fetch('./index.html',{cache:'no-cache'});
+ if(!res.ok)throw Error('Year manifest HTTP '+res.status);
+ // The publisher updates this manifest at year rollover. Do not maintain another year list.
+ const match=(await res.text()).match(/const archiveYears=\[(\d{4}(?:,\d{4})*)\];/);
+ if(!match)throw Error('Year manifest missing');
+ const years=match[1].split(',').map(Number);
+ const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+ const rows=(await loadArchive(years,today)).filter(r=>r.date<=today);
+ const byYear=new Map();
+ for(const r of rows){const y=r.date.slice(0,4);if(!byYear.has(y))byYear.set(y,[]);byYear.get(y).push(r)}
+ for(const [year,records] of [...byYear].reverse()){
+  const a=node('a',year+'年');a.href='#year-'+year;nav.append(a);
+  const section=node('section');section.id='year-'+year;
+  section.append(node('h2',year+'年'));
+  const list=node('ol');
+  for(const r of records.slice().reverse()){
+   const li=node('li');li.dataset.recordId=r.id;
+   const date=r.datePrecision==='month_only'?r.date.slice(0,7):r.date;
+   const time=node('time',date.replaceAll('-','.'));time.dateTime=date;
+   const entry=node('div',r.name,'entry');
+   if(r.detailNote)entry.append(node('small',r.detailNote));
+   li.append(time,node('span',subtypeLabels[r.subtype]||r.subtype,'kind'),entry);
+   list.append(li);
+  }
+  section.append(list);entries.append(section);
+ }
+ status.textContent='掲載 '+rows.length+'件';
+ if(location.hash.startsWith('#year-'))document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}catch(error){status.textContent='年表データの読み込みに失敗しました。再読み込みしてください。';console.error('CHRONICLE text archive:',error)}
+</script></body></html>
