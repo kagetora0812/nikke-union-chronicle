@@ -584,9 +584,12 @@ function getArtImage(r,url=artwork[r.id]?.url,priority='high'){
 }
 function orderedYearArt(year,focusDate){
  const bucket=annualArtByYear.get(year);if(!bucket)return [];
- const distance=entry=>Math.abs(Date.parse(entry.row.date)-Date.parse(focusDate));
- const sort=(a,b)=>distance(a)-distance(b)||(order==='latest'?b.row.date.localeCompare(a.row.date):a.row.date.localeCompare(b.row.date));
- return [...[...bucket.main.values()].sort(sort),...[...bucket.detail.values()].filter(e=>!bucket.main.has(e.key)).sort(sort)];
+ const focusTime=Date.parse(focusDate);
+ // Compute each distance once instead of parsing dates repeatedly inside sort comparisons.
+ const nearest=entries=>[...entries].map(entry=>({entry,distance:Math.abs(Date.parse(entry.row.date)-focusTime)}))
+  .sort((a,b)=>a.distance-b.distance||(order==='latest'?b.entry.row.date.localeCompare(a.entry.row.date):a.entry.row.date.localeCompare(b.entry.row.date)))
+  .map(({entry})=>entry);
+ return [...nearest(bucket.main.values()),...nearest([...bucket.detail.values()].filter(e=>!bucket.main.has(e.key)))];
 }
 function planArtLoads(){
  if(!list.length){nearbyPlan=annualPlan=null;nearbyArt.clear();nearbyAttempted.clear();return}
@@ -599,6 +602,9 @@ function planArtLoads(){
   }
   for(const key of nearbyArt.keys())promoteArt(key,'nearby');
  }
+ // Do not rebuild an annual work queue in the middle of normal-mode continuous scrolling.
+ // Nearby/visible artwork stays prioritized, including across the year boundary.
+ if(normalHoldActive())return;
  if(annualPlan?.year!==year||annualPlan.order!==order){
   const nextYear=archiveYears[archiveYears.indexOf(year)+(order==='latest'?-1:1)];
   const nextDate=nextYear+(order==='latest'?'-12-31':'-01-01');
@@ -630,7 +636,7 @@ function flushArtLoads(){
   if(foregroundCount()>=limits.foreground)break;
   pendingVisibleArt.delete(key);startArtImage(key,im,'auto');
  }
- if(!limits.allow||pendingVisibleArt.size||!annualPlan)return;
+ if(!limits.allow||pendingVisibleArt.size||(!annualPlan&&!nearbyArt.size))return;
  const backgroundCount=()=>[...loadingArt.values()].filter(a=>a.priority==='nearby'||a.priority==='annual').length;
  while(backgroundCount()<limits.background&&loadingArt.size<limits.foreground){
   let nearby=null;
@@ -641,6 +647,7 @@ function flushArtLoads(){
    nearby=e;break;
   }
   if(nearby){getArtImage(nearby.row,nearby.key,'nearby');continue}
+  if(normalHoldActive())break;
   const annual=nextAnnualArt(limits.next);if(!annual)break;
   getArtImage(annual.row,annual.key,'annual');
  }
@@ -1178,8 +1185,16 @@ function drawNormal(){
  const layout=normalLayout(),{span,groups,centers,axisY,axisGap,pagerY,lowerEdge,labelWidth,miniCenter,miniSize}=layout;
  const mid=span/2,origin=normalOffset(pos,layout);
  line(0,axisY,W,axisY,'#a4b6c1',1.25);
- for(let i=0;i<groups.length;i++){
-  const {g,top,bottom,cardBottom,before,after}=groups[i],a=mid+centers[i]-origin;if(a+after<0||a-before>span)continue;
+ // Date groups cannot overlap: find the first one on screen in logarithmic time,
+ // and stop at the right edge instead of scanning the entire archive on every frame.
+ let lo=0,hi=groups.length;
+ while(lo<hi){
+  const i=(lo+hi)>>1;
+  if(mid+centers[i]-origin+groups[i].after<0)lo=i+1;else hi=i;
+ }
+ for(let i=lo;i<groups.length;i++){
+  const {g,top,bottom,cardBottom,before,after}=groups[i],a=mid+centers[i]-origin;
+  if(a-before>span)break;
   const cx=a,cy=axisY,focus=i===Math.round(pos);
   drawPack(top,cx,cy-axisGap,{interactive:true,focus});
   drawPack(bottom,cx,cardBottom,{interactive:true,focus,pagerY});
@@ -1229,6 +1244,7 @@ function hideMini(){
  miniAnchor=null;
  miniImages.forEach(hideMiniImage);
 }
+const normalMiniStyle=new WeakMap();
 function updateMiniMotion(){
  if(!miniAnchor)return;
  const {actors,host}=miniAnchor;
@@ -1245,10 +1261,16 @@ function updateMiniMotion(){
   const src='./assets/mini/'+character.name+id+(reducedMotion?'-still':'')+'.webp?v=20261210-aligned-v4';
   if(img.getAttribute('src')!==src)img.src=src;
   const scale=size/miniFrame.pixelsPerUnit;
-  img.style.width=miniFrame.width*scale+'px';
-  img.style.height=miniFrame.height*scale+'px';
-  img.style.transform='translate('+(center-miniFrame.center*scale)+'px,'+(bottom-miniFrame.sole*scale)+'px)';
-  img.hidden=false;
+  const width=miniFrame.width*scale+'px',height=miniFrame.height*scale+'px';
+  const transform='translate('+(center-miniFrame.center*scale)+'px,'+(bottom-miniFrame.sole*scale)+'px)';
+  // Normal-mode actors are anchored to the viewport, so their geometry usually does not change.
+  const previous=mode==='normal'?normalMiniStyle.get(img):null;
+  if(!previous||previous.width!==width||previous.height!==height||previous.transform!==transform){
+   img.style.width=width;img.style.height=height;img.style.transform=transform;
+   if(mode==='normal')normalMiniStyle.set(img,{width,height,transform});
+  }
+  if(mode!=='normal')normalMiniStyle.delete(img);
+  if(img.hidden)img.hidden=false;
  });
  for(let i=actors.length;i<miniImages.length;i++)hideMiniImage(miniImages[i]);
 }
@@ -1268,6 +1290,7 @@ function draw(){
 const timeControls=$('#time-controls'),timeArrows=[...timeControls.querySelectorAll('.time-arrow')];
 const normalHoldDatesPerSecond=2,depthHoldDatesPerSecond=1300/440;
 let timeHold=null;
+function normalHoldActive(){return mode==='normal'&&Boolean(timeHold)}
 function timeDirection(button){
  const side=Number(button.dataset.timeDir);
  // In 3D, larger indices sit farther back in the preview stack, in either date order.
@@ -1282,7 +1305,7 @@ function placeTimeArrows(anchorY,stackLeft){
  const normal=mode==='normal',inset=dateArrowInset(),width=normalArrowWidth;
  timeControls.hidden=false;
  timeControls.classList.toggle('stacked',!normal);
- if(normal)timeControls.style.cssText='';
+ if(normal){if(timeControls.style.cssText)timeControls.style.cssText=''}
  else{
   const height=stackHeight(),x=Math.round(stackLeft),y=stackTop(anchorY);
   timeControls.style.cssText='left:'+x+'px;top:'+y+'px;width:'+stackWidth+'px;height:'+height+'px';
@@ -1290,13 +1313,16 @@ function placeTimeArrows(anchorY,stackLeft){
  for(const button of timeArrows){
   const side=Number(button.dataset.timeDir),direction=timeDirection(button);
   const x=Math.round(side<0?inset:W-width-inset),y=Math.round(anchorY-width/2);
-  button.style.cssText=normal?'left:'+x+'px;top:'+y+'px;width:'+width+'px;height:'+width+'px':'';
-  button.querySelector('svg').style.transform='rotate('+(normal?(side<0?0:180):(side<0?90:-90))+'deg)';
+  if(!normal||button.style.left!==x+'px'||button.style.top!==y+'px'||button.style.width!==width+'px'||button.style.height!==width+'px')
+   button.style.cssText=normal?'left:'+x+'px;top:'+y+'px;width:'+width+'px;height:'+width+'px':'';
+  const svg=button.querySelector('svg'),rotation='rotate('+(normal?(side<0?0:180):(side<0?90:-90))+'deg)';
+  if(!normal||svg.style.transform!==rotation)svg.style.transform=rotation;
   const label=normal?(side<0?'前の日付へ移動':'次の日付へ移動'):(side<0?'奥の日付へ移動':'手前の日付へ移動');
   if(button.getAttribute('aria-label')!==label)button.setAttribute('aria-label',label);
   const unavailable=direction<0?pos<=0:pos>=list.length-1;
   // Keep the pressed button available until pointer capture is released.
-  button.disabled=unavailable&&timeHold?.button!==button;
+  const disabled=unavailable&&timeHold?.button!==button;
+  if(!normal||button.disabled!==disabled)button.disabled=disabled;
  }
 }
 function advanceTimeHold(now){
@@ -1305,7 +1331,9 @@ function advanceTimeHold(now){
  if(mode==='normal'){
   // A fixed distance per second keeps narrow and wide date groups moving at the same speed.
   const layout=normalLayout();
-  pos=target=normalPosition(normalOffset(pos,layout)+direction*travel.speed*elapsed,layout);
+  // A slow frame must not make the following frame jump ahead by the lost time.
+  const step=Math.min(elapsed,.04);
+  pos=target=normalPosition(normalOffset(pos,layout)+direction*travel.speed*step,layout);
   travel.at=Math.max(travel.at,now);
   return;
  }
@@ -1319,7 +1347,7 @@ function stopTimeHold(snap=false){
  timeHold=null;
  if(hold.button?.hasPointerCapture(hold.pointer))hold.button.releasePointerCapture(hold.pointer);
  if(snap&&hold.travel)snapTo(pos);
- else if(snap&&mode==='3d'&&!compactDevice())requestDraw();
+ else if(snap&&(mode==='normal'||!compactDevice()))requestDraw();
 }
 function beginTimeHold(button,pointer,direction){
  stopMotion();
