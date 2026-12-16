@@ -139,7 +139,10 @@ html.tablet-device #chronicle-settings {inset:var(--settings-top,72px) 0 auto;ma
   .settings-columns{margin:8px 0 5px}
 }
 #stage{flex:1;min-height:0;position:relative;overflow:hidden;touch-action:pinch-zoom;cursor:grab;background:radial-gradient(ellipse at 50% 25%,white 0%,#f5f8fa 65%,#edf2f5 100%)}
-#canvas,.time-arrow,#detail-art,#detail-pair img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+/* Prevent accidental selection/callouts across Chronicle, including shared navigation.
+   The expanded record is the only copy-enabled surface. */
+body.um-chronicle-page,body.um-chronicle-page *{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+body.um-chronicle-page #sheet,body.um-chronicle-page #sheet *{-webkit-touch-callout:default;-webkit-user-select:text;user-select:text}
 #stage:active{cursor:grabbing}#canvas{width:100%;height:100%;display:block}
 /* The same responsive width token used by MARKET and CREATOR. */
 #card-width-reference{position:absolute;top:0;left:0;width:var(--um-showcase-card-width);height:0;visibility:hidden;pointer-events:none}
@@ -204,7 +207,7 @@ html.tablet-device #chronicle-settings {inset:var(--settings-top,72px) 0 auto;ma
 </div>
 <div class="settings-footer"><span>NIKKE CHRONICLE</span><button type="button" class="settings-reset">リセット</button></div>
 </div>
-</dialog><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" fetchpriority="low" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
+</dialog><main id="stage"><div id="card-width-reference" aria-hidden="true"></div><canvas id="canvas" aria-label="NIKKE年表。縦スクロールまたは上下の長押しで日付移動、カードを選択して詳細表示" tabindex="0"></canvas><img id="timeline-mini" class="timeline-mini" fetchpriority="low" alt="" draggable="false" hidden><div id="row-arrow-layer" aria-hidden="true"></div><div id="time-controls" hidden><button type="button" class="time-arrow" data-time-dir="-1" aria-label="前の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button><button type="button" class="time-arrow" data-time-dir="1" aria-label="次の日付へ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-7 7 7 7"/></svg></button></div><div class="legend" id="legend">データ読込中…</div><aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true"><div class="detail-inner"><button id="close" type="button" aria-label="閉じる"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button><canvas id="detail-art" width="760" height="430"></canvas><div id="detail-pair" hidden aria-label="ユニオンレイド解説画像2枚"></div><small id="kind"></small><h2 id="name"></h2><p id="date"></p><div id="detail-sources" hidden></div></div></aside></main><script src="https://kagetora0812.github.io/nikke-union-match/push-notifications/notification-ui.js?v=20261120-menu-single-handler-v1" defer></script><script type="module">
 const categories={nikke:['NIKKE'],event:['EVENT'],costume:['COSTUME'],rerun:['復刻'],story:['STORY'],side_story:['SIDE STORY'],collab:['COLLAB'],union:['UNION RAID'],solo:['SOLO RAID'],coop:['CO-OP'],arena:['ARENA'],mini:['MINI GAME'],update:['UPDATE'],favorite:['宝もの']};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const archiveYears=[2022,2023,2024,2025,2026];
@@ -1204,24 +1207,27 @@ function stopTimeHold(snap=false){
  clearTimeout(hold.timer);
  if(snap&&hold.travel)advanceTimeHold(performance.now());
  timeHold=null;
- if(hold.button.hasPointerCapture(hold.pointer))hold.button.releasePointerCapture(hold.pointer);
+ if(hold.button?.hasPointerCapture(hold.pointer))hold.button.releasePointerCapture(hold.pointer);
  if(snap&&hold.travel)snapTo(pos);
  else if(snap&&mode==='3d'&&!compactDevice())requestDraw();
 }
+function beginTimeHold(button,pointer,direction){
+ stopMotion();
+ if(button)button.setPointerCapture(pointer);
+ const hold=timeHold={button,pointer,direction};
+ snapTo(Math.round(pos)+direction);
+ hold.timer=setTimeout(()=>{
+  if(timeHold!==hold)return;
+  hold.travel={start:pos,at:performance.now()};
+  if(mode==='normal')hold.travel.speed=normalHoldDatesPerSecond*normalLayout().centers.at(-1)/Math.max(1,list.length-1);
+  requestDraw();
+ },300);
+}
 for(const button of timeArrows){
  button.addEventListener('pointerdown',e=>{
-  if(e.button!==0||!$('#sheet').hidden||!list.length||timeHold)return;
-  e.preventDefault();stopMotion();
-  const direction=timeDirection(button);
-  button.setPointerCapture(e.pointerId);
-  const hold=timeHold={button,pointer:e.pointerId,direction};
-  snapTo(Math.round(pos)+direction);
-  hold.timer=setTimeout(()=>{
-   if(timeHold!==hold)return;
-   hold.travel={start:pos,at:performance.now()};
-   if(mode==='normal')hold.travel.speed=normalHoldDatesPerSecond*normalLayout().centers.at(-1)/Math.max(1,list.length-1);
-   requestDraw();
-  },300);
+  if(e.button!==0||!$('#sheet').hidden||!list.length||timeHold||pointers.size)return;
+  e.preventDefault();
+  beginTimeHold(button,e.pointerId,timeDirection(button));
  });
  for(const type of ['pointerup','pointercancel','lostpointercapture'])button.addEventListener(type,e=>{if(timeHold?.button===button&&timeHold.pointer===e.pointerId)stopTimeHold(true)});
  button.addEventListener('click',e=>{
@@ -1277,7 +1283,7 @@ function resize(){
 new ResizeObserver(resize).observe(stage);
 function setMode(m){
  if(!$('#sheet').hidden||!['3d','normal'].includes(m))return;
- stopMotion();desktopMiniX=null;pos=target=Math.round(pos);mode=m;cv.setAttribute('aria-label',m==='normal'?'NIKKE年表。縦横のスワイプで日付移動、カードを選択して詳細表示':'NIKKE年表。縦スクロールで日付移動、カードを選択して詳細表示');resetPages();invalidateLayout();expansion=1;
+ stopMotion();desktopMiniX=null;pos=target=Math.round(pos);mode=m;cv.setAttribute('aria-label',m==='normal'?'NIKKE年表。縦横のスワイプまたは左右の長押しで日付移動、カードを選択して詳細表示':'NIKKE年表。縦スクロールまたは上下の長押しで日付移動、カードを選択して詳細表示');resetPages();invalidateLayout();expansion=1;
  for(const button of modeChoices)button.setAttribute('aria-pressed',String(button.dataset.mode===m));
  const toggle=$('#mode-toggle');
  toggle.textContent=m==='3d'?'3D':'通常';
@@ -1355,6 +1361,7 @@ function renderOptions(focusValue){
 }
 function openSettings(){
  if(!$('#sheet').hidden||settingsDialog.open)return;
+ cancelInput();
  const bar=settingsToggle.parentElement.getBoundingClientRect();
  settingsDialog.style.setProperty('--settings-top',Math.round(bar.top)+'px');
  settingsDialog.style.setProperty('--settings-left',Math.round(bar.right+12)+'px');
@@ -1451,24 +1458,44 @@ function clearGesture(){
  if(down)clearTimeout(down.timer);
  down=null;draggingTime=false;
 }
-for(const event of ['contextmenu','dragstart','selectstart'])stage.addEventListener(event,e=>{
- if(e.target.closest('#canvas,.time-arrow,#detail-art,#detail-pair img'))e.preventDefault();
-});
+function detailAllowsCopy(e){
+ const sheet=$('#sheet');
+ if(sheet.hidden)return false;
+ if(e.type==='copy'){
+  const selection=window.getSelection();
+  if(selection&&!selection.isCollapsed)return sheet.contains(selection.anchorNode)&&sheet.contains(selection.focusNode);
+ }
+ return sheet.contains(e.target);
+}
+for(const event of ['contextmenu','dragstart','selectstart','copy'])document.addEventListener(event,e=>{
+ if(!detailAllowsCopy(e))e.preventDefault();
+},{capture:true});
+function canvasHoldDirection(x,y){
+ // Match the existing time-arrow directions, not the selected chronological order.
+ return mode==='3d'?(y<H/2?1:-1):(x<W/2?-1:1);
+}
+function armCanvasHold(gesture,direction){
+ gesture.timer=setTimeout(()=>{
+  if(down!==gesture||pointers.size!==1||multiTouch||gesture.axis||!$('#sheet').hidden||settingsDialog.open||!list.length||timeHold)return;
+  gesture.action='time-hold';
+  beginTimeHold(null,gesture.pointer,direction);
+ },340);
+}
 cv.addEventListener('pointerdown',e=>{
- if(!$('#sheet').hidden||!list.length||timeHold||(e.pointerType==='mouse'&&e.button!==0))return;
+ if(!$('#sheet').hidden||settingsDialog.open||!list.length||timeHold?.button||(e.pointerType==='mouse'&&e.button!==0))return;
  cv.setPointerCapture(e.pointerId);pointers.add(e.pointerId);
  if(pointers.size>1){multiTouch=true;clearGesture();stopMotion();target=pos;return}
  const moving=target!==pos;
  if(moving){stopMotion();target=pos}
  const {x,y}=localPoint(e);
- down={x:e.clientX,y:e.clientY,p:pos,anchor:Math.round(pos),axis:null,action:null,zone:findZone(x,y),stopOnly:moving};
+ down={pointer:e.pointerId,x:e.clientX,y:e.clientY,p:pos,anchor:Math.round(pos),axis:null,action:null,zone:findZone(x,y),stopOnly:moving};
  const hit=hitAt(x,y);
  if(hit?.dir&&!moving){
   const gesture=down;
   gesture.action='arrow';gesture.arrow=hit;gesture.point={x,y};
   gesture.timer=setTimeout(()=>repeatArrow(gesture),340);
   requestDraw();
- }
+ }else if(!hit?.dir)armCanvasHold(down,canvasHoldDirection(x,y));
 });
 cv.addEventListener('pointermove',e=>{
  if(!down||multiTouch||!pointers.has(e.pointerId)||!list.length)return;
@@ -1480,7 +1507,12 @@ cv.addEventListener('pointermove',e=>{
   return;
  }
  const dx=e.clientX-down.x,dy=e.clientY-down.y;
+ if(down.action==='time-hold'){
+  if(Math.hypot(dx,dy)>16){stopTimeHold(true);down.action='cancel';requestDraw()}
+  return;
+ }
  if(!down.axis&&Math.hypot(dx,dy)>8){
+  clearTimeout(down.timer);
   down.axis=Math.abs(dx)>Math.abs(dy)?'x':'y';
   if(down.axis==='x'&&down.zone)down.action='cards';
   else if(mode==='normal'||down.axis==='y')down.action='time';
@@ -1497,6 +1529,10 @@ function release(e){
  if(multiTouch){if(!pointers.size){multiTouch=false;snapTo(pos)}clearGesture();return}
  if(!down)return;
  const gesture=down;clearGesture();
+ if(gesture.action==='time-hold'){
+  if(timeHold?.pointer===e.pointerId)stopTimeHold(true);
+  return;
+ }
  if(gesture.action==='arrow'||gesture.action==='cancel')requestDraw();
  if(e.type!=='pointerup'){snapTo(pos);return}
  if(gesture.action==='cancel')return;
