@@ -392,8 +392,17 @@ function nikkeNamesFromRow(row){
  return [];
 }
 function createNikkeIndex(records){
- const choices=new Map(),byId=new Map(),exact=new Map();
+ const choices=new Map(),byId=new Map(),exact=new Map(),unitNames=new Map();
  function addTerm(terms,value){const key=normalizeNikkeName(value);if(key)terms.add(key)}
+ // Only actual character/pickup records establish unit names. Costume titles are not names.
+ for(const row of records){
+  if(!['nikke','rerun'].includes(row.cat))continue;
+  for(const raw of nikkeNamesFromRow(row)){
+   const label=canonicalNikkeName(raw);
+   if(!unitNames.has(label))unitNames.set(label,new Set());
+   addTerm(unitNames.get(label),row.name);
+  }
+ }
  function nameTerms(label,raw){
   const terms=new Set();
   for(const name of [label,raw,...[...nikkeNameAliases].filter(([,canonical])=>canonical===label).map(([alias])=>alias)]){
@@ -415,10 +424,17 @@ function createNikkeIndex(records){
     if(!exact.has(term))exact.set(term,new Set());
     exact.get(term).add(label);
    }
-   // A costume/variant title belongs only to its own character, not to the other treasure recipients.
-   if(row.subtype!=='favorite_item')addTerm(choice.terms,row.name);
+   // Match registered unit names, including their variants, but never costume titles.
+   // A costume can inherit a verified unit-name prefix (e.g. ラピ：レッドフード).
+   if(row.subtype!=='favorite_item'){
+    const title=normalizeNikkeName(row.name);
+    for(const unit of unitNames.get(label)||[]){
+     if(title===unit||title.startsWith(unit+':')){
+      terms.add(unit);choice.terms.add(unit);
+     }
+    }
+   }
   }
-  if(row.subtype!=='favorite_item')addTerm(terms,row.name);
   byId.set(row.id,{names,terms});
  }
  const sorted=[...choices.values()].sort((a,b)=>{
