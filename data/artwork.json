@@ -751,12 +751,16 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-98a71c8ae5890ce84e73abfda02703b9-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0430-supplement-3-detail.webp",
       "dimensions": [
         1080,
         1920
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0430-costume-tt-star": {
       "name": "アニス：スター：T.T. STAR",
@@ -768,12 +772,16 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-28de41326f1b1855e014e2f03566cd09-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0430-costume-tt-star-detail.webp",
       "dimensions": [
         675,
         1200
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1029-seed-37": {
       "name": "MARIA-n",
@@ -875,8 +883,8 @@
       "note": "ユーザー提供の告知画像を原本保存。",
       "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch9/sky-detail.webp",
       "detailDimensions": [
-        680,
-        383
+        1920,
+        1080
       ],
       "dimensions": [
         1080,
@@ -4808,11 +4816,15 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/129/145037-129-559cf5894c39c6ec77992c96d8c3840c-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0723-seed-31-detail.webp",
       "note": " 日本語公式プレス横長告知を追加。",
       "dimensions": [
         759,
         1350
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2026-0730-seed-32": {
@@ -4824,11 +4836,15 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/129/145037-129-2f2746822b6f57c25dba46e97f6fc1b0-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0730-seed-32-detail.webp",
       "note": " 日本語公式プレス横長告知を追加。",
       "dimensions": [
         759,
         1350
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2024-1205-seed-73": {
@@ -5881,11 +5897,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-00c61ada9ac693c19fc61ae121c6f98d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/20260702-new_costume-costumeaudit-7-detail.webp",
       "fit": "contain",
       "dimensions": [
         1080,
         1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "20260702-new_costume-costumeaudit-8": {
@@ -5898,11 +5918,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の公式告知素材を原本保存。未提供の方向は既存画像維持。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-39f7e64e794c51a1961c07cddf80e753-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/20260702-new_costume-costumeaudit-8-detail.webp",
       "fit": "contain",
       "dimensions": [
         675,
         1200
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2025-0410-seed-21": {
@@ -6047,11 +6071,15 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/109/145037-109-d8aaf18909b1fe5591a1ccc029f64498-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0319-seed-13-detail.webp",
       "note": " 日本語公式プレス掲載の横長素材を追加。",
       "dimensions": [
         759,
         1350
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2026-costume-window-0319-2": {
@@ -6248,12 +6276,16 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/113/145037-113-897becc0521700f4fab2b88c4eb6799c-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0409-seed-16-detail.webp",
       "dimensions": [
         1080,
         1920
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0514-seed-21": {
       "name": "B-SIDE IDOL",
@@ -6279,12 +6311,16 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/121/145037-121-7daba392af6db9a69ee7450b0a208a4e-1920x1080.png",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0514-seed-22-detail.webp",
       "dimensions": [
         1080,
         1920
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-0528-seed-23": {
       "name": "BITTER SPICE",
@@ -6311,11 +6347,15 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/122/145037-122-b47efe19fc257f2af4cf4e3410344138-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0528-seed-24-detail.webp",
       "note": "発行元の日本語プレス告知を照合。",
       "dimensions": [
         759,
         1350
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2026-0611-seed-25": {
@@ -6341,11 +6381,15 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/124/145037-124-af3ee66fa5b26cb0980be4789dff0414-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0611-seed-26-detail.webp",
       "note": " 日本語公式プレス横長告知を追加。",
       "dimensions": [
         759,
         1350
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2025-0717-seed-43": {
@@ -7215,12 +7259,16 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-1a1a9c678e5d97e564640a68c1ea5a69-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0423-costume-rerun-detail.webp",
       "dimensions": [
         675,
         1200
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2026-1119-seed-43": {
       "name": "モダニア：セカンド・アフェクション",
@@ -8558,11 +8606,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。通常衣装の縦長に更新。",
-      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/ab0bf08ac37502f69bfd627c319acfe11.jpg?x=767",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0813-supplement-4-detail.webp",
       "fit": "contain",
       "dimensions": [
         1080,
         1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2026-0820-supplement-6": {
@@ -8575,11 +8627,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。通常衣装の縦長に更新。",
-      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/a1ecd5bfed9254befceff0107829d7487.jpg?x=767",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0820-supplement-6-detail.webp",
       "fit": "contain",
       "dimensions": [
         1080,
         1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2026-0813-supplement-5": {
@@ -8592,11 +8648,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。通常衣装の縦長に更新。",
-      "detailUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/83848/a20d8e0b578859ef95f75e37a1b3b6e84.jpg?x=767",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0813-supplement-5-detail.webp",
       "fit": "contain",
       "dimensions": [
         1080,
         1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2022-1104-audit-001": {
@@ -8705,12 +8765,16 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-1a1a9c678e5d97e564640a68c1ea5a69-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0423-costume-rerun-detail.webp",
       "dimensions": [
         675,
         1200
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-0201-privaty-government-normal": {
       "name": "プリバティ：ガバメントノーマル",
@@ -9038,12 +9102,16 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-1a1a9c678e5d97e564640a68c1ea5a69-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0423-costume-rerun-detail.webp",
       "dimensions": [
         675,
         1200
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-1207-audit-007": {
       "name": "ブラン：ホワイトラビット",
@@ -9071,10 +9139,14 @@
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
       "note": "ユーザー提供素材を名称・絵柄と照合。年表は衣装別の縦画像、詳細は同開催回の復刻告知。",
-      "detailUrl": "https://pbs.twimg.com/media/HYqkdghbYAE_zhO?format=jpg&name=orig",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-1203-costume-rerun-detail.webp",
       "dimensions": [
         675,
         1200
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2023-0101-helm-chandelier-light": {
@@ -9524,10 +9596,14 @@
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
       "note": "ユーザー提供素材を名称・絵柄と照合。年表は衣装別の縦画像、詳細は同開催回の復刻告知。",
-      "detailUrl": "https://pbs.twimg.com/media/HYqkdghbYAE_zhO?format=jpg&name=orig",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-1203-costume-rerun-detail.webp",
       "dimensions": [
         675,
         1200
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2024-0101-costume-move-010": {
@@ -9769,12 +9845,16 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を原本保存。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-1a1a9c678e5d97e564640a68c1ea5a69-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-0423-costume-rerun-detail.webp",
       "dimensions": [
         675,
         1200
       ],
-      "fit": "contain"
+      "fit": "contain",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
     },
     "2023-0330-audit-001": {
       "name": "ノイズ：チェリーブロッサム",
@@ -10530,10 +10610,14 @@
       "status": "image_viewed",
       "usage": "rights_not_confirmed",
       "note": "ユーザー提供素材を名称・絵柄と照合。年表は衣装別の縦画像、詳細は同開催回の復刻告知。",
-      "detailUrl": "https://pbs.twimg.com/media/HYqkdghbYAE_zhO?format=jpg&name=orig",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/2026-1203-costume-rerun-detail.webp",
       "dimensions": [
         1103,
         1917
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "2026-1208-seed-58": {
@@ -14905,10 +14989,14 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の告知画像を目視照合。初出・復刻の同一衣装に適用。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/124/145037-124-ebc39aeeec7c6c9c87a2592fe8a7f125-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/20260611-new_costume-summerimageaudit-1-detail.webp",
       "dimensions": [
         1080,
         1920
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "20260917-costume_rerun-imageaudit-16": {
@@ -14971,10 +15059,14 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "発行元の日本語プレス告知を照合。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-988e59ac222f2fcc86b0e11c6ac6b876-1920x1080.png",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-external-details/20260423-new_costume-imageaudit-luna-light-detail.webp",
       "dimensions": [
         675,
         1200
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "20260701-new_costume-summerimageaudit-5": {
@@ -15169,11 +15261,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "同一衣装・イベントの既存素材を再利用。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-42e5aaeaa96a5fedf26bd79a05b267b1-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-q4-collected/2024-costume-window-1031-25-detail.webp",
       "fit": "contain",
       "dimensions": [
         675,
         1200
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "20261029-coverage-audit-19": {
@@ -15223,11 +15319,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "同一衣装・イベントの既存素材を再利用。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-a9950777fcbafa128adcba8ca53d2631-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-q4-collected/2024-costume-window-1031-24-detail.webp",
       "fit": "contain",
       "dimensions": [
         675,
         1200
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "20261029-coverage-audit-23": {
@@ -15376,11 +15476,15 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "ユーザー提供の日本語版縦長ポスターを原ファイルのまま保存（元投稿URL未確認）。 縦長は年表用、横長の告知は詳細用。",
-      "detailUrl": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-f2fd3839c95a1598a9020b52c47b8eae-1920x1080.jpg",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-collected/2025-1030-audit-014-detail.jpg",
       "fit": "contain",
       "dimensions": [
         675,
         1200
+      ],
+      "detailDimensions": [
+        1920,
+        1080
       ]
     },
     "20261008-coverage-audit-17": {
