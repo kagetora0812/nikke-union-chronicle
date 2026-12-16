@@ -355,114 +355,194 @@ let list=groupRows(sourceRows());pos=target=0;const colors=['#b7a7ae','#a3b3b8',
 function text(t,x,y,size=12,col='#555',align='left',weight=400,family='Arial, sans-serif'){ctx.font=`${weight} ${size}px ${family}`;ctx.fillStyle=col;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(t,x,y)}function line(x,y,X,Y,col='#aaa',w=1){ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(X,Y);ctx.strokeStyle=col;ctx.lineWidth=w;ctx.stroke()}
 function placeholder(r,x,y,w,h,opacity=1){ctx.save();ctx.globalAlpha*=opacity;ctx.fillStyle=colors[r.i%colors.length];ctx.fillRect(x,y,w,h);ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();ctx.fillStyle='#ffffff35';ctx.beginPath();ctx.arc(x+w*.69,y+h*.28,h*.32,0,Math.PI*2);ctx.fill();ctx.fillStyle='#64747d65';ctx.beginPath();ctx.moveTo(x,y+h);ctx.lineTo(x+w*.32,y+h*.28);ctx.lineTo(x+w*.57,y+h*.68);ctx.lineTo(x+w*.8,y+h*.17);ctx.lineTo(x+w,y+h);ctx.fill();ctx.restore()}
 let openedRow=null;
-// Temporary external-art hold; remove 2026 from this set to restore external images.
-const pausedExternalArtworkYears=new Set(['2026']);
 const imageCache=new Map(),imageRatios=new Map();
 let artworkRedraw=0,layoutVersion=0,normalCache=null;
 function invalidateLayout(){layoutVersion++;normalCache=null}
-const pendingPreviews=new Map();
-const activePreviews=new Set();
-const failedArtImages=new WeakSet(),retriedArtUrls=new Set();
-const previewLimit=4,speculativeLimit=2;
-const visibleArt=new Set();
+const artKey=url=>{try{return url?new URL(url,document.baseURI).href:''}catch{return ''}};
+const localArtPrefix=new URL('./assets/',document.baseURI).href;
+const publishedArtPrefix='https://kagetora0812.github.io/nikke-union-chronicle/assets/';
+const isLocalArt=url=>Boolean(url)&&(artKey(url).startsWith(localArtPrefix)||artKey(url).startsWith(publishedArtPrefix));
+const visibleArt=new Set(),pendingVisibleArt=new Map(),loadingArt=new Map();
+const warmedArt=new Set(),failedArtImages=new Map(),retriedArtUrls=new Set();
 const artRatios=new Map(),layoutArt=new Set();
 for(const a of Object.values(artwork)){
- layoutArt.add(a.url);if(a.secondaryUrl)layoutArt.add(a.secondaryUrl);
- if(a.dimensions?.length===2&&a.dimensions.every(n=>Number.isFinite(n)&&n>0))artRatios.set(a.url,a.dimensions[0]/a.dimensions[1]);
- if(a.secondaryDimensions?.length===2&&a.secondaryDimensions.every(n=>Number.isFinite(n)&&n>0))artRatios.set(a.secondaryUrl,a.secondaryDimensions[0]/a.secondaryDimensions[1]);
+ layoutArt.add(artKey(a.url));if(a.secondaryUrl)layoutArt.add(artKey(a.secondaryUrl));
+ if(a.dimensions?.length===2&&a.dimensions.every(n=>Number.isFinite(n)&&n>0))artRatios.set(artKey(a.url),a.dimensions[0]/a.dimensions[1]);
+ if(a.secondaryDimensions?.length===2&&a.secondaryDimensions.every(n=>Number.isFinite(n)&&n>0))artRatios.set(artKey(a.secondaryUrl),a.secondaryDimensions[0]/a.secondaryDimensions[1]);
 }
-const localArtPrefix=new URL('./assets/',document.baseURI).href;
-const isLocalArt=url=>url?.startsWith('./assets/')||url?.startsWith(localArtPrefix)||url?.startsWith('https://kagetora0812.github.io/nikke-union-chronicle/assets/');
-const artworkPaused=(r,url)=>Boolean(url)&&pausedExternalArtworkYears.has(r.date.slice(0,4))&&!isLocalArt(url);
+// All published artwork in an archive year, irrespective of the menu's category/month filters.
+// Use the exact catalogue URL as the identity; shared images only have one request.
+const annualArtByYear=new Map();
+for(const row of rows){
+ if(row.date>today)continue;
+ const year=Number(row.date.slice(0,4)),a=artwork[row.id];
+ if(!a)continue;
+ let bucket=annualArtByYear.get(year);
+ if(!bucket)annualArtByYear.set(year,bucket={main:new Map(),detail:new Map()});
+ for(const url of [a.url,a.secondaryUrl])if(isLocalArt(url)&&!bucket.main.has(artKey(url)))bucket.main.set(artKey(url),{row,key:artKey(url)});
+ if(isLocalArt(a.detailUrl)&&!bucket.detail.has(artKey(a.detailUrl)))bucket.detail.set(artKey(a.detailUrl),{row,key:artKey(a.detailUrl)});
+}
+let annualPlan=null,nearbyPlan=null,nearbyArt=new Map(),nearbyAttempted=new Set();
+function artLimits(){
+ const connection=navigator.connection,compact=compactDevice()||(navigator.deviceMemory>0&&navigator.deviceMemory<=2);
+ const slow=connection?.effectiveType==='3g';
+ return {foreground:compact?4:6,background:compact||slow?1:2,
+  count:compact?24:48,bytes:(compact?64:128)*1024*1024,
+  allow:!document.hidden&&navigator.onLine!==false&&!connection?.saveData&&!['slow-2g','2g'].includes(connection?.effectiveType),
+  next:!slow&&connection?.type!=='cellular'};
+}
 function imageFinished(image){return image?.hasAttribute('src')&&image.complete}
-function startArtImage(url,image,priority){
- image.fetchPriority=priority;
- if(!image.hasAttribute('src'))image.src=url;
+function detailArtKeys(){
+ const entry=!$('#sheet').hidden&&artwork[openedRow?.id];
+ return entry?[entry.url,entry.secondaryUrl,entry.detailUrl].filter(Boolean).map(artKey):[];
 }
-function flushPreviews(){
- // The visible rear cards have priority over speculative date/carousel loads.
- // Leave part of the request budget free so an arrow step is never queued
- // behind a full set of invisible neighbours.
- const waiting=[...pendingPreviews].filter(([url,image])=>visibleArt.has(url)&&!image.hasAttribute('src')).length;
- if(waiting)for(const url of activePreviews){
-  if(previewLimit-activePreviews.size>=waiting)break;
-  if(visibleArt.has(url))continue;
-  const image=imageCache.get(url);
-  if(!image||image.complete||image.fetchPriority==='high')continue;
-  // Only discard obsolete unfinished previews; never cancel foreground loads.
+function touchArt(key,image){imageCache.delete(key);imageCache.set(key,image)}
+function trimArtCache(){
+ const limits=artLimits(),protectedKeys=new Set([...visibleArt,...detailArtKeys()]);
+ let count=0,bytes=0;
+ for(const [key,im] of imageCache){
+  if(!im.hasAttribute('src')&&!loadingArt.has(key)&&!visibleArt.has(key)){
+   imageCache.delete(key);pendingVisibleArt.delete(key);continue;
+  }
+  if(imageFinished(im)&&im.naturalWidth){count++;bytes+=im.naturalWidth*im.naturalHeight*4}
+ }
+ for(const [key,im] of imageCache){
+  if(count<=limits.count&&bytes<=limits.bytes)break;
+  if(protectedKeys.has(key)||loadingArt.has(key)||!imageFinished(im)||!im.naturalWidth)continue;
+  imageCache.delete(key);count--;bytes-=im.naturalWidth*im.naturalHeight*4;
+ }
+}
+function updateArtRatio(key,im){
+ const ratio=im.naturalWidth/im.naturalHeight;
+ if(Number.isFinite(ratio)&&Math.abs((imageRatios.get(key)||artRatios.get(key)||0)-ratio)>.001){
+  imageRatios.set(key,ratio);
+  if(layoutArt.has(key))invalidateLayout();
+ }
+}
+function promoteArt(key,priority){
+ const load=loadingArt.get(key);
+ if(!load)return;
+ const ranks={annual:0,nearby:1,auto:2,high:3};
+ if(ranks[priority]>ranks[load.priority]){
+  load.priority=priority;
+  load.image.fetchPriority=priority==='nearby'?'low':priority;
+ }
+}
+function startArtImage(key,image,priority){
+ if(image.hasAttribute('src')){promoteArt(key,priority);return}
+ const load={image,priority};loadingArt.set(key,load);
+ image.fetchPriority=priority==='annual'||priority==='nearby'?'low':priority;
+ const settled=ok=>{
+  if(loadingArt.get(key)!==load)return;
+  loadingArt.delete(key);pendingVisibleArt.delete(key);
   image.onload=image.onerror=null;
-  image.removeAttribute('src');
-  activePreviews.delete(url);
-  imageCache.delete(url);
- }
- for(const visible of [true,false])for(const [url,image] of pendingPreviews){
-  if(visibleArt.has(url)!==visible)continue;
-  if(image.hasAttribute('src')){pendingPreviews.delete(url);continue}
-  if(activePreviews.size>=(visible?previewLimit:speculativeLimit))break;
-  pendingPreviews.delete(url);
-  activePreviews.add(url);
-  startArtImage(url,image,visible?'auto':'low');
- }
+  if(ok){
+   warmedArt.add(key);failedArtImages.delete(key);retriedArtUrls.delete(key);
+   // Annual warming keeps only the network cache; nearby and displayed images retain their decoder.
+   if(load.priority==='annual'&&!visibleArt.has(key)&&!nearbyArt.has(key)&&!detailArtKeys().includes(key))imageCache.delete(key);
+   else updateArtRatio(key,image);
+  }else{
+   failedArtImages.set(key,image);imageCache.delete(key);
+  }
+  if(detailArtKeys().includes(key))paintDetail(openedRow);
+  if(visibleArt.has(key)&&!raf&&!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;if(!raf)draw()});
+  trimArtCache();flushArtLoads();
+ };
+ image.onload=()=>settled(Boolean(image.naturalWidth));
+ image.onerror=()=>settled(false);
+ image.src=key;
 }
 function getArtImage(r,url=artwork[r.id]?.url,priority='high'){
- if(!url||artworkPaused(r,url))return null;
- let im=imageCache.get(url);
- // A transient local-image failure must not permanently poison the cache.
- // Retry only when the card is visible (or opened), at most once per failure.
- if(im&&failedArtImages.has(im)&&priority!=='low'&&isLocalArt(url)&&!retriedArtUrls.has(url)){
-  retriedArtUrls.add(url);
-  imageCache.delete(url);
-  im=null;
+ const key=artKey(url);if(!key)return null;
+ let im=imageCache.get(key)||failedArtImages.get(key);
+ if(failedArtImages.has(key)&&priority!=='nearby'&&priority!=='annual'&&isLocalArt(key)&&!retriedArtUrls.has(key)){
+  retriedArtUrls.add(key);failedArtImages.delete(key);imageCache.delete(key);im=null;
  }
- if(im)imageCache.delete(url);
- else{
-  im=new Image();
-  im.decoding='async';
-  const settled=()=>{
-   activePreviews.delete(url);
-   const entry=artwork[openedRow?.id];
-   if(!$('#sheet').hidden&&[entry?.url,entry?.secondaryUrl,entry?.detailUrl].includes(url))paintDetail(openedRow);
-   // Coalesce image arrivals with the active animation; background-only images
-   // simply free a queue slot and do not repaint the canvas.
-   if(visibleArt.has(url)){
-    if(!raf&&!artworkRedraw)artworkRedraw=requestAnimationFrame(()=>{artworkRedraw=0;if(!raf)draw()});
-   }else flushPreviews();
-  };
-  im.onload=()=>{
-   retriedArtUrls.delete(url);
-   const ratio=im.naturalWidth/im.naturalHeight;
-   if(Number.isFinite(ratio)&&Math.abs((imageRatios.get(url)||artRatios.get(url)||0)-ratio)>.001){
-    imageRatios.set(url,ratio);
-    if(layoutArt.has(url))invalidateLayout();
-   }
-   settled();
-  };
-  im.onerror=()=>{failedArtImages.add(im);settled()};
- }
- imageCache.set(url,im);
- // Retain recent completed images, and let queued previews go when they leave the visible area.
- if(imageCache.size>120)for(const [old,entry] of imageCache){
-  if(old!==url&&entry.complete&&!pendingPreviews.has(old)&&!visibleArt.has(old)&&!activePreviews.has(old)){imageCache.delete(old);break}
- }
+ if(failedArtImages.has(key))return im;
+ if(!im){im=new Image();im.decoding='async'}
+ touchArt(key,im);
  if(priority==='high'){
-  pendingPreviews.delete(url);
-  activePreviews.delete(url);
-  if(im.fetchPriority!=='high'||!im.hasAttribute('src'))startArtImage(url,im,priority);
- }else if(!im.hasAttribute('src'))pendingPreviews.set(url,im);
- else if(priority==='auto'&&im.fetchPriority==='low')im.fetchPriority='auto';
+  pendingVisibleArt.delete(key);startArtImage(key,im,priority);
+ }else if(priority==='auto'){
+  if(!im.hasAttribute('src'))pendingVisibleArt.set(key,im);
+  else promoteArt(key,priority);
+ }else startArtImage(key,im,priority);
  return im;
+}
+function orderedYearArt(year,focusDate){
+ const bucket=annualArtByYear.get(year);if(!bucket)return [];
+ const distance=entry=>Math.abs(Date.parse(entry.row.date)-Date.parse(focusDate));
+ const sort=(a,b)=>distance(a)-distance(b)||(order==='latest'?b.row.date.localeCompare(a.row.date):a.row.date.localeCompare(b.row.date));
+ return [...[...bucket.main.values()].sort(sort),...[...bucket.detail.values()].filter(e=>!bucket.main.has(e.key)).sort(sort)];
+}
+function planArtLoads(){
+ if(!list.length){nearbyPlan=annualPlan=null;nearbyArt.clear();nearbyAttempted.clear();return}
+ const index=clamp(Math.round(target),0,list.length-1),date=list[index].date,year=Number(date.slice(0,4));
+ if(nearbyPlan?.list!==list||nearbyPlan.index!==index){
+  nearbyPlan={list,index};nearbyArt=new Map();nearbyAttempted=new Set();
+  for(const i of [index,index+1,index-1,index+2,index-2])if(i>=0&&i<list.length)for(const {r} of list[i].members){
+   const a=artwork[r.id];
+   for(const url of [a?.url,a?.secondaryUrl])if(isLocalArt(url)&&!nearbyArt.has(artKey(url)))nearbyArt.set(artKey(url),{row:r,key:artKey(url)});
+  }
+  for(const key of nearbyArt.keys())promoteArt(key,'nearby');
+ }
+ if(annualPlan?.year!==year||annualPlan.order!==order){
+  const nextYear=archiveYears[archiveYears.indexOf(year)+(order==='latest'?-1:1)];
+  const nextDate=nextYear+(order==='latest'?'-12-31':'-01-01');
+  annualPlan={year,order,current:orderedYearArt(year,date),next:nextYear?orderedYearArt(nextYear,nextDate):[],currentAt:0,nextAt:0};
+ }
+}
+function nextAnnualArt(allowNext){
+ if(!annualPlan)return null;
+ const p=annualPlan;
+ const take=(items,at)=>{
+  while(p[at]<items.length){
+   const e=items[p[at]++];
+   if(!warmedArt.has(e.key)&&!failedArtImages.has(e.key)&&!loadingArt.has(e.key))return e;
+  }
+  return null;
+ };
+ const current=take(p.current,'currentAt');if(current)return current;
+ // The next archive cannot begin until all current-year requests have settled.
+ if(!allowNext||p.current.some(e=>loadingArt.has(e.key)))return null;
+ return take(p.next,'nextAt');
+}
+function flushArtLoads(){
+ const limits=artLimits();
+ const foregroundCount=()=>[...loadingArt.values()].filter(a=>a.priority==='high'||a.priority==='auto').length;
+ // Front/visible cards always outrank preloading; a slow background request cannot block them.
+ for(const [key,im] of [...pendingVisibleArt].reverse()){
+  if(!visibleArt.has(key)){pendingVisibleArt.delete(key);continue}
+  if(im.hasAttribute('src')){pendingVisibleArt.delete(key);continue}
+  if(foregroundCount()>=limits.foreground)break;
+  pendingVisibleArt.delete(key);startArtImage(key,im,'auto');
+ }
+ if(!limits.allow||pendingVisibleArt.size||!annualPlan)return;
+ const backgroundCount=()=>[...loadingArt.values()].filter(a=>a.priority==='nearby'||a.priority==='annual').length;
+ while(backgroundCount()<limits.background&&loadingArt.size<limits.foreground){
+  let nearby=null;
+  for(const e of nearbyArt.values()){
+   if(nearbyAttempted.has(e.key))continue;
+   nearbyAttempted.add(e.key);
+   if(failedArtImages.has(e.key)||loadingArt.has(e.key)||imageFinished(imageCache.get(e.key)))continue;
+   nearby=e;break;
+  }
+  if(nearby){getArtImage(nearby.row,nearby.key,'nearby');continue}
+  const annual=nextAnnualArt(limits.next);if(!annual)break;
+  getArtImage(annual.row,annual.key,'annual');
+ }
 }
 function pic(r,x,y,w,h,focus){
  const art=artwork[r.id],priority=focus?'high':'auto';
- const urls=[art?.url,art?.secondaryUrl].filter(url=>url&&!artworkPaused(r,url));
- const pages=urls.map(url=>{visibleArt.add(url);return getArtImage(r,url,priority)});
+ const urls=[art?.url,art?.secondaryUrl].filter(artKey);
+ const pages=urls.map(url=>{visibleArt.add(artKey(url));return getArtImage(r,url,priority)});
  if(pages.length&&pages.every(p=>imageFinished(p)&&p.naturalWidth)){
   const ratios=pages.map(p=>p.naturalWidth/p.naturalHeight),ratio=ratios.reduce((a,b)=>a+b,0),ph=Math.min(h,w/ratio);
   let px=x+(w-ph*ratio)/2;const py=y+(h-ph)/2;
   ctx.fillStyle='#edf1f3';ctx.fillRect(x,y,w,h);
   pages.forEach((p,i)=>{const pw=ph*ratios[i];ctx.drawImage(p,px,py,pw,ph);px+=pw});return true
  }
- placeholder(r,x,y,w,h);text(art?(!urls.length?'外部画像一時停止中':pages.some(p=>imageFinished(p)&&!p.naturalWidth)?'画像読込不可':'画像読込中…'):'素材未収集',x+w/2,y+h/2,Math.max(7,Math.min(10,w*.08)),'#fff','center',700);return false
+ placeholder(r,x,y,w,h);text(art?(pages.some(p=>imageFinished(p)&&!p.naturalWidth)?'画像読込不可':'画像読込中…'):'素材未収集',x+w/2,y+h/2,Math.max(7,Math.min(10,w*.08)),'#fff','center',700);return false
 }
 function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.min(13,th*.24)),edge=cardEdge(th);ctx.save();ctx.globalAlpha=opacity;
  const rr=(a,b,c,d,r)=>{ctx.beginPath();ctx.roundRect(a,b,c,d,r)};
@@ -534,9 +614,9 @@ function maxCardHeight(limit,gap){
 }
 function ratioOf(r){
  const a=artwork[r.id];
- if(a?.secondaryUrl)return (imageRatios.get(a.url)||artRatios.get(a.url)||529/955)+(imageRatios.get(a.secondaryUrl)||artRatios.get(a.secondaryUrl)||428/954);
+ if(a?.secondaryUrl)return (imageRatios.get(artKey(a.url))||artRatios.get(artKey(a.url))||529/955)+(imageRatios.get(artKey(a.secondaryUrl))||artRatios.get(artKey(a.secondaryUrl))||428/954);
  const hint=a?.url?.match(/(\d{2,5})x(\d{2,5})\.(?:jpg|jpeg|png|webp)/i);
- return imageRatios.get(a?.url)||(a?.dimensions?.[0]/a?.dimensions?.[1])||(hint?+hint[1]/+hint[2]:portrait.has(r.cat)?9/16:squareCards.has(r.cat)?1:16/9);
+ return imageRatios.get(artKey(a?.url))||(a?.dimensions?.[0]/a?.dimensions?.[1])||(hint?+hint[1]/+hint[2]:portrait.has(r.cat)?9/16:squareCards.has(r.cat)?1:16/9);
 }
 function geometry(r,height,scale,limit,gap){
  const ratio=ratioOf(r);
@@ -1059,52 +1139,17 @@ function updateMiniMotion(){
  });
  for(let i=actors.length;i<miniImages.length;i++)hideMiniImage(miniImages[i]);
 }
-function queueNearbyArt(){
- // Prefetch the two nearest dates in each direction and adjacent carousel pages.
- // No extra third-party requests: visible external previews keep their existing behavior.
- const queued=new Map();
- const add=r=>{
-  const a=artwork[r.id];
-  for(const url of [a?.url,a?.secondaryUrl])if(queued.size<12&&isLocalArt(url)&&!queued.has(url)){
-   const image=getArtImage(r,url,'low');
-   if(image&&!image.hasAttribute('src'))queued.set(url,image);
-  }
- };
- const index=clamp(Math.round(pos),0,list.length-1);
- if(pos===target&&!draggingTime&&!timeHold?.travel){
-  for(const zone of rowZones){
-   if(zone.pack.key.split(':')[1]!==list[index].date)continue;
-   const pack=zone.pack,n=pack.maxStart+1;
-   for(const dir of [1,-1])for(const d of pack.windowAt((pack.start+dir+n)%n).cards)add(d.r);
-  }
-  for(const i of [index+1,index-1,index+2,index-2]){
-   if(i<0||i>=list.length)continue;
-   if(mode==='normal'){
-    const {top,bottom}=normalLayout().groups[i];
-    for(const d of [...top.cards,...bottom.cards])add(d.r);
-   }else{
-    const {core,extras}=frontRows(list[i]);
-    for(const r of [...core,...extras.slice(0,compactDevice()?4:8)])add(r);
-   }
-  }
- }
- // Painted previews first; only then fill spare slots with nearby cards.
- const painted=[...pendingPreviews].reverse();
- pendingPreviews.clear();
- for(const [url,image] of painted)if(visibleArt.has(url))pendingPreviews.set(url,image);
- for(const [url,image] of queued)if(!pendingPreviews.has(url))pendingPreviews.set(url,image);
-}
 function draw(){
  if(!W||!H)return;
- visibleArt.clear();pendingPreviews.clear();
+ visibleArt.clear();pendingVisibleArt.clear();
  ctx.setTransform(cv.width/W,0,0,cv.height/H,0,0);
  ctx.imageSmoothingQuality=pos===target&&!timeHold?.travel&&!draggingTime&&!rowAnimations.size?'high':'medium';
  ctx.clearRect(0,0,W,H);hits=[];rowZones.length=0;usedRowArrows=0;
  const legend=$('#legend');
  if(list.length){if(mode==='3d')draw3();else drawNormal();legend.hidden=true}
  else{active=null;desktopMiniX=null;stopMiniWalk();hideMini();timeControls.hidden=true;legend.textContent='条件に一致する記録がありません';legend.hidden=false}
- if(list.length)queueNearbyArt();
- flushPreviews();
+ planArtLoads();
+ trimArtCache();flushArtLoads();
  for(let i=usedRowArrows;i<rowArrows.length;i++)rowArrows[i].hidden=true;
 }
 const timeControls=$('#time-controls'),timeArrows=[...timeControls.querySelectorAll('.time-arrow')];
@@ -1347,10 +1392,10 @@ settingsDialog.querySelector('.settings-reset').onclick=()=>{
  activeFilter=null;renderOptions();rebuild();
 };
 $('#close').onclick=()=>$('#sheet').hidden=true;
-function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(entry?.secondaryUrl&&!artworkPaused(r,entry.url)&&!artworkPaused(r,entry.secondaryUrl));art.hidden=paired;pair.hidden=!paired;const inner=art.closest('.detail-inner');inner.classList.toggle('detail-paired',paired);if(paired){inner.classList.remove('detail-landscape');const urls=[entry.url,entry.secondaryUrl];if(pair.dataset.record!==r.id){pair.replaceChildren(...urls.map((url,i)=>{const img=document.createElement('img');img.fetchPriority='high';img.src=url;img.alt=i===0?(entry.mainAlt||'ユニオンレイドの参加方法・遊び方'):(entry.secondaryAlt||'ユニオンレイドの戦闘方法・コツ');return img}));pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
- const detailUrl=[entry?.detailUrl,entry?.url,entry?.secondaryUrl].find(url=>url&&!artworkPaused(r,url));
+function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(artKey(entry?.secondaryUrl)&&artKey(entry?.url));art.hidden=paired;pair.hidden=!paired;const inner=art.closest('.detail-inner');inner.classList.toggle('detail-paired',paired);if(paired){inner.classList.remove('detail-landscape');const urls=[entry.url,entry.secondaryUrl];const images=urls.map((url,i)=>{const img=getArtImage(r,url);img.alt=i===0?(entry.mainAlt||'ユニオンレイドの参加方法・遊び方'):(entry.secondaryAlt||'ユニオンレイドの戦闘方法・コツ');return img});if(pair.dataset.record!==r.id||images.some((img,i)=>pair.children[i]!==img)){pair.replaceChildren(...images);pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
+ const detailUrl=[entry?.detailUrl,entry?.url,entry?.secondaryUrl].find(artKey);
  let im=detailUrl?getArtImage(r,detailUrl):null;
- if(im?.complete&&!im.naturalWidth&&detailUrl!==entry?.url)im=getArtImage(r,entry?.url);if(im&&im.naturalWidth){const trimRight=im.src===entry?.detailUrl&&Number.isInteger(entry.detailTrimRight)&&entry.detailTrimRight>0&&entry.detailTrimRight<im.naturalWidth?entry.detailTrimRight:0;const imageWidth=im.naturalWidth-trimRight;art.width=Math.min(1800,imageWidth);art.height=Math.round(art.width*im.naturalHeight/imageWidth);ac.drawImage(im,0,0,imageWidth,im.naturalHeight,0,0,art.width,art.height)}else{art.width=760;art.height=430;ac.fillStyle='#d8e1e7';ac.fillRect(0,0,art.width,art.height);ac.fillStyle='#586a78';ac.font='24px Arial';ac.textAlign='center';ac.fillText(entry?(!detailUrl?'外部画像一時停止中':im&&!im.complete?'画像読込中…':'画像を読み込めません'):'素材未収集',380,215)}inner.classList.toggle('detail-landscape',art.width>art.height);inner.style.setProperty('--detail-image-ratio',String(art.width/art.height))}
+ if(im?.complete&&!im.naturalWidth&&detailUrl!==entry?.url)im=getArtImage(r,entry?.url);if(im&&im.naturalWidth){const trimRight=im.src===artKey(entry?.detailUrl)&&Number.isInteger(entry.detailTrimRight)&&entry.detailTrimRight>0&&entry.detailTrimRight<im.naturalWidth?entry.detailTrimRight:0;const imageWidth=im.naturalWidth-trimRight;art.width=Math.min(1800,imageWidth);art.height=Math.round(art.width*im.naturalHeight/imageWidth);ac.drawImage(im,0,0,imageWidth,im.naturalHeight,0,0,art.width,art.height)}else{art.width=760;art.height=430;ac.fillStyle='#d8e1e7';ac.fillRect(0,0,art.width,art.height);ac.fillStyle='#586a78';ac.font='24px Arial';ac.textAlign='center';ac.fillText(entry?(im&&!im.complete?'画像読込中…':'画像を読み込めません'):'素材未収集',380,215)}inner.classList.toggle('detail-landscape',art.width>art.height);inner.style.setProperty('--detail-image-ratio',String(art.width/art.height))}
 function formatTime(value){
  if(!value)return '';
  const date=value.slice(0,10).replaceAll('-','.');
@@ -1482,7 +1527,9 @@ function cancelInput(){
  clearGesture();pointers.clear();multiTouch=false;snapTo(pos);
 }
 window.addEventListener('blur',cancelInput);
-document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelInput()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelInput();else flushArtLoads()});
+window.addEventListener('online',flushArtLoads);
+navigator.connection?.addEventListener?.('change',flushArtLoads);
 let wheelAt=-Infinity,wheelDistance=0,wheelStepped=false;
 cv.addEventListener('wheel',e=>{
  if(e.ctrlKey||e.metaKey||!$('#sheet').hidden||!list.length||pointers.size||timeHold)return;
