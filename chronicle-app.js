@@ -1561,7 +1561,6 @@ resize();clearTimeout(chronicleStartupDeadline);
 if(document.fonts){
  const refreshFonts=()=>document.fonts.load('600 48px Teko').then(()=>{invalidateLayout();draw()}).catch(()=>{});
  refreshFonts();
- const fontStyle=document.querySelector('link[href^="https://fonts.googleapis.com/"]');
- if(fontStyle?.media==='print')fontStyle.addEventListener('load',refreshFonts,{once:true});
+ window.addEventListener('um:fontstylesready',refreshFonts,{once:true});
 }
 
