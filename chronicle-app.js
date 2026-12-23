@@ -97,7 +97,7 @@ function nextMiniSelection(){
 }
 const miniSelection=nextMiniSelection(),miniSquad=miniSelection==='squad';
 const miniCharacter=miniCharacters.find(character=>character.name===miniSelection);
-let miniDirection=0,miniAnchor=null,miniArtworkReady=false,miniArtworkTimer=0;
+let miniDirection=0,miniAnchor=null;
 const miniImages=[mini];
 mini.addEventListener('load',updateMiniMotion);
 const squadGap=.08;
@@ -240,7 +240,7 @@ function matchesNikke(row,selection=nikkeFilter){
  return selection.kind==='name'?record.names.has(selection.value):[...record.terms].some(t=>t.includes(selection.value));
 }
 function sourceRows(){return rows.filter(r=>r.date<=today&&(yearFilter==='all'||r.date.startsWith(yearFilter))&&(monthFilter==='all'||r.date.slice(5,7)===monthFilter)&&(filter==='all'||filterCategory(r)===filter)&&matchesNikke(r))}
-let list=[];pos=target=0;const colors=['#b7a7ae','#a3b3b8','#c1b7a5','#a7aab9','#b0bbb1','#b7a9a0'];
+let list=groupRows(sourceRows());pos=target=0;const colors=['#b7a7ae','#a3b3b8','#c1b7a5','#a7aab9','#b0bbb1','#b7a9a0'];
 function text(t,x,y,size=12,col='#555',align='left',weight=400,family='Arial, sans-serif'){ctx.font=`${weight} ${size}px ${family}`;ctx.fillStyle=col;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(t,x,y)}function line(x,y,X,Y,col='#aaa',w=1){ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(X,Y);ctx.strokeStyle=col;ctx.lineWidth=w;ctx.stroke()}
 function placeholder(r,x,y,w,h,opacity=1){ctx.save();ctx.globalAlpha*=opacity;ctx.fillStyle=colors[r.i%colors.length];ctx.fillRect(x,y,w,h);ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();ctx.fillStyle='#ffffff35';ctx.beginPath();ctx.arc(x+w*.69,y+h*.28,h*.32,0,Math.PI*2);ctx.fill();ctx.fillStyle='#64747d65';ctx.beginPath();ctx.moveTo(x,y+h);ctx.lineTo(x+w*.32,y+h*.28);ctx.lineTo(x+w*.57,y+h*.68);ctx.lineTo(x+w*.8,y+h*.17);ctx.lineTo(x+w,y+h);ctx.fill();ctx.restore()}
 let openedRow=null;
@@ -290,7 +290,7 @@ function trimArtCache(){
  const limits=artLimits(),protectedKeys=new Set([...visibleArt,...detailArtKeys()]);
  let count=0,bytes=0;
  for(const [key,im] of imageCache){
-  if(!im.hasAttribute('src')&&!loadingArt.has(key)&&!protectedKeys.has(key)){
+  if(!im.hasAttribute('src')&&!loadingArt.has(key)&&!visibleArt.has(key)){
    imageCache.delete(key);pendingVisibleArt.delete(key);continue;
   }
   if(imageFinished(im)&&im.naturalWidth){count++;bytes+=im.naturalWidth*im.naturalHeight*4}
@@ -350,9 +350,11 @@ function getArtImage(r,url=artwork[r.id]?.url,priority='high'){
  if(failedArtImages.has(key))return im;
  if(!im){im=new Image();im.decoding='async'}
  touchArt(key,im);
- if(priority==='high'||priority==='auto'){
-  if(!im.hasAttribute('src'))pendingVisibleArt.set(key,{image:im,priority});
-  else{pendingVisibleArt.delete(key);promoteArt(key,priority)}
+ if(priority==='high'){
+  pendingVisibleArt.delete(key);startArtImage(key,im,priority);
+ }else if(priority==='auto'){
+  if(!im.hasAttribute('src'))pendingVisibleArt.set(key,im);
+  else promoteArt(key,priority);
  }else startArtImage(key,im,priority);
  return im;
 }
@@ -402,32 +404,15 @@ function nextAnnualArt(allowNext){
 }
 function flushArtLoads(){
  const limits=artLimits();
- const detailKeys=new Set(detailArtKeys());
- const wanted=key=>visibleArt.has(key)||detailKeys.has(key);
  const foregroundCount=()=>[...loadingArt.values()].filter(a=>a.priority==='high'||a.priority==='auto').length;
- // Both front cards and previews use the same bounded queue. Detail and front cards go first.
- for(const [key,{image}] of pendingVisibleArt)if(!wanted(key)||image.hasAttribute('src'))pendingVisibleArt.delete(key);
- const rank=([key,job])=>detailKeys.has(key)?2:job.priority==='high'?1:0;
- const queued=[...pendingVisibleArt].reverse().sort((a,b)=>rank(b)-rank(a));
- for(const [key,{image,priority}] of queued){
-  if(loadingArt.size>=limits.foreground){
-   if(!rank([key,{priority}]))break;
-   // Release a superseded foreground request rather than stalling a newly selected card.
-   // Do not cancel artwork that is still on screen or part of an open detail.
-   const obsolete=[...loadingArt].find(([url,load])=>!wanted(url)&&(load.priority==='high'||load.priority==='auto'));
-   if(!obsolete)break;
-   const [url,load]=obsolete;loadingArt.delete(url);
-   load.image.onload=load.image.onerror=null;load.image.removeAttribute('src');
-   imageCache.delete(url);nearbyAttempted.delete(url);
-   // A promoted annual request may have been superseded before it reached the cache.
-   if(annualPlan){annualPlan.currentAt=0;annualPlan.nextAt=0}
-  }
-  pendingVisibleArt.delete(key);startArtImage(key,image,detailKeys.has(key)?'high':priority);
+ // Front/visible cards always outrank preloading; a slow background request cannot block them.
+ for(const [key,im] of [...pendingVisibleArt].reverse()){
+  if(!visibleArt.has(key)){pendingVisibleArt.delete(key);continue}
+  if(im.hasAttribute('src')){pendingVisibleArt.delete(key);continue}
+  if(foregroundCount()>=limits.foreground)break;
+  pendingVisibleArt.delete(key);startArtImage(key,im,'auto');
  }
- // Finish the first visible artwork before starting the optional mascot and annual warming.
- if(pendingVisibleArt.size||foregroundCount())return;
- if(miniAnchor)allowMiniArtwork();
- if(!limits.allow||(!annualPlan&&!nearbyArt.size))return;
+ if(!limits.allow||pendingVisibleArt.size||(!annualPlan&&!nearbyArt.size))return;
  const backgroundCount=()=>[...loadingArt.values()].filter(a=>a.priority==='nearby'||a.priority==='annual').length;
  while(backgroundCount()<limits.background&&loadingArt.size<limits.foreground){
   let nearby=null;
@@ -1036,18 +1021,8 @@ function hideMini(){
  miniImages.forEach(hideMiniImage);
 }
 const normalMiniStyle=new WeakMap();
-function allowMiniArtwork(){
- if(miniArtworkReady)return;
- miniArtworkReady=true;clearTimeout(miniArtworkTimer);miniArtworkTimer=0;
- requestAnimationFrame(updateMiniMotion);
-}
 function updateMiniMotion(){
  if(!miniAnchor)return;
- if(!miniArtworkReady){
-  // Reserve the approved geometry immediately; delay only the animated artwork.
-  if(!miniArtworkTimer)miniArtworkTimer=setTimeout(allowMiniArtwork,2500);
-  return;
- }
  const {actors,host}=miniAnchor;
  let pose='idle';
  if(!reducedMotion){
@@ -1077,7 +1052,7 @@ function updateMiniMotion(){
 }
 function draw(){
  if(!W||!H)return;
- visibleArt.clear();
+ visibleArt.clear();pendingVisibleArt.clear();
  ctx.setTransform(cv.width/W,0,0,cv.height/H,0,0);
  ctx.imageSmoothingQuality=pos===target&&!timeHold?.travel&&!draggingTime&&!rowAnimations.size?'high':'medium';
  ctx.clearRect(0,0,W,H);hits=[];rowZones.length=0;usedRowArrows=0;
@@ -1199,20 +1174,14 @@ function snapTo(index){
  target=clamp(Math.round(index),0,list.length-1);
  requestDraw();
 }
-let lastResizeCompact=null;
 function resize(){
- const r=stage.getBoundingClientRect(),oldW=W,oldH=H,oldInset=menuInset,oldShowcase=showcaseWidth;
+ const r=stage.getBoundingClientRect();
  if(W!==r.width||H!==r.height){desktopMiniX=null;stopMiniWalk()}
  W=r.width;H=r.height;
  if(W<1||H<1)return;
  const compact=compactDevice();
  menuInset=compact?Math.max(0,settingsToggle.getBoundingClientRect().left-r.left):0;
  showcaseWidth=$('#card-width-reference').getBoundingClientRect().width;
- const resolutionCap=compact?Math.max(2,Math.min(3,Math.sqrt(3500000/(W*H)))):2;
- const pixelRatio=Math.min(devicePixelRatio||1,resolutionCap);
- const width=Math.round(W*pixelRatio),height=Math.round(H*pixelRatio);
- if(oldW===W&&oldH===H&&oldInset===menuInset&&oldShowcase===showcaseWidth&&lastResizeCompact===compact&&cv.width===width&&cv.height===height)return;
- lastResizeCompact=compact;
  settingsBar.toggleAttribute('data-mirror',!compact);
  if(!compact){
   const right=W-Math.round(desktopDateStackLeft(cardLimit(),depthMiniSize()))-stackWidth;
@@ -1220,8 +1189,9 @@ function resize(){
   settingsBar.style.setProperty('--settings-stack-width',stackWidth+'px');
   settingsBar.style.setProperty('--settings-stack-height',stackHeight()+'px');
  }
- if(cv.width!==width)cv.width=width;
- if(cv.height!==height)cv.height=height;
+ const resolutionCap=compact?Math.max(2,Math.min(3,Math.sqrt(3500000/(W*H)))):2;
+ const pixelRatio=Math.min(devicePixelRatio||1,resolutionCap);
+ cv.width=Math.round(W*pixelRatio);cv.height=Math.round(H*pixelRatio);
  invalidateLayout();draw()
 }
 new ResizeObserver(resize).observe(stage);
@@ -1398,7 +1368,7 @@ $('#close').onclick=()=>$('#sheet').hidden=true;
 function paintDetail(r){const art=$('#detail-art'),pair=$('#detail-pair'),entry=artwork[r.id],paired=Boolean(artKey(entry?.secondaryUrl)&&artKey(entry?.url));art.hidden=paired;pair.hidden=!paired;const inner=art.closest('.detail-inner');inner.classList.toggle('detail-paired',paired);if(paired){inner.classList.remove('detail-landscape');const urls=[entry.url,entry.secondaryUrl];const images=urls.map((url,i)=>{const img=getArtImage(r,url);img.alt=i===0?(entry.mainAlt||'ユニオンレイドの参加方法・遊び方'):(entry.secondaryAlt||'ユニオンレイドの戦闘方法・コツ');return img});if(pair.dataset.record!==r.id||images.some((img,i)=>pair.children[i]!==img)){pair.replaceChildren(...images);pair.dataset.record=r.id}return}if(pair.dataset.record){pair.replaceChildren();delete pair.dataset.record}const ac=art.getContext('2d');
  const detailUrl=[entry?.detailUrl,entry?.url,entry?.secondaryUrl].find(artKey);
  let im=detailUrl?getArtImage(r,detailUrl):null;
- if(imageFinished(im)&&!im.naturalWidth&&detailUrl!==entry?.url)im=getArtImage(r,entry?.url);if(im&&im.naturalWidth){const trimRight=im.src===artKey(entry?.detailUrl)&&Number.isInteger(entry.detailTrimRight)&&entry.detailTrimRight>0&&entry.detailTrimRight<im.naturalWidth?entry.detailTrimRight:0;const imageWidth=im.naturalWidth-trimRight;art.width=Math.min(1800,imageWidth);art.height=Math.round(art.width*im.naturalHeight/imageWidth);ac.drawImage(im,0,0,imageWidth,im.naturalHeight,0,0,art.width,art.height)}else{art.width=760;art.height=430;ac.fillStyle='#d8e1e7';ac.fillRect(0,0,art.width,art.height);ac.fillStyle='#586a78';ac.font='24px Arial';ac.textAlign='center';ac.fillText(entry?(im&&!imageFinished(im)?'画像読込中…':'画像を読み込めません'):'素材未収集',380,215)}inner.classList.toggle('detail-landscape',art.width>art.height);inner.style.setProperty('--detail-image-ratio',String(art.width/art.height))}
+ if(im?.complete&&!im.naturalWidth&&detailUrl!==entry?.url)im=getArtImage(r,entry?.url);if(im&&im.naturalWidth){const trimRight=im.src===artKey(entry?.detailUrl)&&Number.isInteger(entry.detailTrimRight)&&entry.detailTrimRight>0&&entry.detailTrimRight<im.naturalWidth?entry.detailTrimRight:0;const imageWidth=im.naturalWidth-trimRight;art.width=Math.min(1800,imageWidth);art.height=Math.round(art.width*im.naturalHeight/imageWidth);ac.drawImage(im,0,0,imageWidth,im.naturalHeight,0,0,art.width,art.height)}else{art.width=760;art.height=430;ac.fillStyle='#d8e1e7';ac.fillRect(0,0,art.width,art.height);ac.fillStyle='#586a78';ac.font='24px Arial';ac.textAlign='center';ac.fillText(entry?(im&&!im.complete?'画像読込中…':'画像を読み込めません'):'素材未収集',380,215)}inner.classList.toggle('detail-landscape',art.width>art.height);inner.style.setProperty('--detail-image-ratio',String(art.width/art.height))}
 function formatTime(value){
  if(!value)return '';
  const date=value.slice(0,10).replaceAll('-','.');
@@ -1422,7 +1392,7 @@ function open(r){
   a.href=url;a.target='_blank';a.rel='noopener noreferrer';
   a.textContent=officialSourceLabel(url)+' ↗';sourceBox.appendChild(a);
  }
- $('#sheet').hidden=false;paintDetail(r);flushArtLoads()
+ paintDetail(r);$('#sheet').hidden=false
 }
 function normalOffset(p,layout=normalLayout()){
  const centers=layout.centers,at=clamp(p,0,centers.length-1),i=Math.floor(at);
