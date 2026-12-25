@@ -11,7 +11,7 @@ async function loadArtwork(){
  const artwork=Object.create(null);
  try{
   const catalog=await readChronicleJson('./data/artwork.json');
-  const validArt=url=>typeof url==="string"&&(/^https:\/\//i.test(url)||/^\.\/assets\/anniversary-2026\/[a-z0-9-]+\.webp$/.test(url));
+  const validArt=url=>typeof url==="string"&&(/^https:\/\//i.test(url)||/^\.\/assets\/(?:anniversary-\d{4}|chronicle\/auto)\/[a-z0-9-]+\.webp$/.test(url));
   for(const [id,a] of Object.entries(catalog.assets||{})){
    if(!validArt(a.url)||!Array.isArray(a.crop)||a.crop.length!==2||a.crop.some(v=>!Number.isFinite(v)||v<0||v>1))continue;
    if(a.secondaryUrl!==undefined&&(!validArt(a.secondaryUrl)))continue;
@@ -1209,7 +1209,8 @@ const optionList=$('#settings-options'),filterTabs=[...settingsDialog.querySelec
 const modeChoices=[...settingsDialog.querySelectorAll('[data-mode]')];
 let activeFilter=null;
 const dateFilterKey='chronicle.date-filter';
-const yearOptions=archiveYears.slice().reverse().map(year=>[String(year),year+'年']);
+// A prepared next-year archive is not a selectable history year before January 1 (JST).
+const yearOptions=archiveYears.filter(year=>year<=Number(today.slice(0,4))).reverse().map(year=>[String(year),year+'年']);
 const categoryOptions=Object.entries(categories)
  .filter(([key])=>rows.some(row=>row.date<=today&&filterCategory(row)===key))
  .map(([key,[label]])=>[key,label]);

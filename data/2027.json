@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "region": "JP",
+  "timezone": "Asia/Tokyo",
+  "year": 2027,
+  "coverage": {
+    "status": "partial",
+    "months": {},
+    "note": "公式情報の自動収集。未確認項目は管理BOTで確認。"
+  },
+  "sources": {},
+  "entries": []
+}
