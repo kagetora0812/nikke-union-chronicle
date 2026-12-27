@@ -8,6 +8,29 @@
     "months": {},
     "note": "公式情報の自動収集。未確認項目は管理BOTで確認。"
   },
-  "sources": {},
-  "entries": []
+  "sources": {
+    "chronicle_auto_6f76fe19a3af1376565e80d3": {
+      "kind": "official",
+      "url": "https://x.com/NIKKE_japan/status/2137132927653912852"
+    }
+  },
+  "entries": [
+    {
+      "id": "2027-0101-auto-f4df2fb77befd704d5d0a6d8",
+      "date": "2027-01-01",
+      "name": "ドロシー：ゴッデス：勝利の女神",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_6f76fe19a3af1376565e80d3"
+      ],
+      "verification": "date_supported",
+      "startAt": "2027-01-01T00:00:00+09:00",
+      "endAt": "2027-01-22T04:59:00+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "chronicleAuto": true
+    }
+  ]
 }

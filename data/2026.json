@@ -4946,7 +4946,8 @@
       "endAt": "2027-01-21T04:59:00+09:00",
       "assetStatus": "available",
       "datePrecision": "exact",
-      "chronicleAuto": true
+      "chronicleAuto": true,
+      "startRule": "after_maintenance"
     }
   ],
   "reviewQueue": [
