@@ -16255,6 +16255,29 @@
       ],
       "source": "https://x.com/NIKKE_japan/status/2137132927653912852",
       "note": "ユーザー提供の公式告知画像を目視照合し、縦長素材未提供のため横長画像を使用。WebP最適化・サイト内保存。"
+    },
+    "2026-1227-auto-85a7b596fd89ebb00667ade1": {
+      "name": "ドロシー：ゴッデス",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/auto/2026-1227-auto-85a7b596fd89ebb00667ade1-main-haiul6haoaexspl.webp",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/auto/2026-1227-auto-85a7b596fd89ebb00667ade1-detail-haiufueacaawajr.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "detailDimensions": [
+        1200,
+        675
+      ],
+      "source": "https://x.com/NIKKE_japan/status/2137130462384656832",
+      "detailSource": "https://x.com/NIKKE_japan/status/2137130182360420523",
+      "note": "ユーザー提供の公式キャラクター紹介縦長画像（翼あり）・募集予告横長画像を目視照合。日程確定まで発表日を年表上の表示位置に使用。画像はWebP形式・再圧縮なしで保存。"
     }
   }
 }

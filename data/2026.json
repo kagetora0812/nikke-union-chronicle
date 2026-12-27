@@ -288,6 +288,18 @@
     "chronicle_auto_10aa47fb847b18bc334c5d5c": {
       "kind": "official",
       "url": "https://x.com/NIKKE_japan/status/2137132653497532922"
+    },
+    "chronicle_auto_6062a613a6c51368ca4c015d": {
+      "kind": "official",
+      "url": "https://x.com/NIKKE_japan/status/2137130462384656832"
+    },
+    "chronicle_auto_f1a95d8d9a0d8316e4c0226b": {
+      "kind": "official",
+      "url": "https://x.com/NIKKE_japan/status/2137130182360420523"
+    },
+    "chronicle_auto_cf328114f35849750a9b1f31": {
+      "kind": "official",
+      "url": "https://x.com/NIKKE_japan/status/2137130883786428907"
     }
   },
   "entries": [
@@ -4930,6 +4942,26 @@
       "assetStatus": "pending",
       "status": "scheduled",
       "datePrecision": "exact"
+    },
+    {
+      "id": "2026-1227-auto-85a7b596fd89ebb00667ade1",
+      "date": "2026-12-27",
+      "name": "ドロシー：ゴッデス",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_6062a613a6c51368ca4c015d",
+        "chronicle_auto_f1a95d8d9a0d8316e4c0226b",
+        "chronicle_auto_cf328114f35849750a9b1f31"
+      ],
+      "verification": "announced_date_pending",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "available",
+      "datePrecision": "announcement_only",
+      "announcedDate": "2026-12-27",
+      "chronicleAuto": true
     },
     {
       "id": "2026-1231-auto-37696174e0f9b6665854dd64",

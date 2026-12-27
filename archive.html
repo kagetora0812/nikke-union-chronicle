@@ -52,10 +52,11 @@ try{
   for(const r of records.slice().reverse()){
    const li=node('li');li.dataset.recordId=r.id;
    const date=r.datePrecision==='month_only'?r.date.slice(0,7):r.date;
-   const time=node('time',date.replaceAll('-','.'));time.dateTime=date;
+   const pending=r.datePrecision==='announcement_only';
+   const time=node('time',(pending?'発表 ':'')+date.replaceAll('-','.'));time.dateTime=date;
    const entry=node('div',r.name,'entry');
    if(r.detailNote)entry.append(node('small',r.detailNote));
-   li.append(time,node('span',(r.date>today?'開催・実装予定 / ':'')+(subtypeLabels[r.subtype]||r.subtype),'kind'),entry);
+   li.append(time,node('span',(pending?'日程確認待ち / ':r.date>today?'開催・実装予定 / ':'')+(subtypeLabels[r.subtype]||r.subtype),'kind'),entry);
    list.append(li);
   }
   section.append(list);entries.append(section);

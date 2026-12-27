@@ -444,10 +444,10 @@ function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.mi
  ctx.shadowColor='#526b802b';ctx.shadowBlur=focus?17:6;ctx.shadowOffsetY=focus?7:3;rr(x,y,w,ht,rad);let g=ctx.createLinearGradient(x,y,x+w,y+ht);g.addColorStop(0,'#ffffffef');g.addColorStop(.42,'#ebf8ffc2');g.addColorStop(.59,'#dbedf6ad');g.addColorStop(1,'#b2cbdc99');ctx.fillStyle=g;ctx.fill();ctx.shadowColor='transparent';
  ctx.save();rr(x+edge,y+edge,w-edge*2,h-edge*2,Math.max(1,rad-edge));ctx.clip();pic(r,x+edge,y+edge,w-edge*2,h-edge*2,focus);ctx.restore();
  // The same glass surface continues beneath the image. Every card has a caption.
- const label=(r.date>today?'予定 / ':'')+cardLabel(r),cx=x+w/2,usable=Math.max(1,w-edge*2-6);
+ const pending=r.datePrecision==='announcement_only',label=pending?'日程確認待ち':(r.date>today?'予定 / ':'')+cardLabel(r),cx=x+w/2,usable=Math.max(1,w-edge*2-6);
  ctx.save();ctx.beginPath();ctx.rect(x+edge,y+h,w-edge*2,th);ctx.clip();
  const caption=(str,yy,fs,color,weight)=>{ctx.font=`${weight} ${fs}px Arial, sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=color;let label=str;while(label.length>1&&ctx.measureText(label).width>usable)label=label.slice(0,-2)+'…';ctx.fillText(label,cx,yy,usable)};
- caption(label,y+h+th*.25,Math.max(6,Math.min(12,th*.24,usable/(label.length*.59))),r.date>today?'#176794':'#60737e',400);
+ caption(label,y+h+th*.25,Math.max(6,Math.min(12,th*.24,usable/(label.length*.59))),pending?'#9b6417':r.date>today?'#176794':'#60737e',400);
  caption(r.name,y+h+th*.67,Math.max(7,Math.min(19,th*.39)),'#273d49',700);ctx.restore();
  rr(x+.5,y+.5,w-1,ht-1,rad);ctx.lineWidth=1;ctx.strokeStyle='#a8c0cc';ctx.stroke();rr(x+edge*.48,y+edge*.48,w-edge*.96,ht-edge*.96,Math.max(1,rad-edge*.48));ctx.strokeStyle='#ffffffdb';ctx.stroke();ctx.restore();hits.push({x,y,w,h:ht,r})}
 const anniversaryScale=1.30,upperScale=.8;
@@ -1376,12 +1376,13 @@ function formatTime(value){
 }
 function open(r){
  stopMotion();target=pos;openedRow=r;
- $('#kind').textContent=(r.date>today?'開催・実装予定 / ':'')+(r.subtype==='side_story'?cardLabel(r):cardLabel(r)+' / '+(subtypeLabels[r.subtype]||r.subtype));
+ const pending=r.datePrecision==='announcement_only';
+ $('#kind').textContent=(pending?'日程確認待ち / ':r.date>today?'開催・実装予定 / ':'')+(r.subtype==='side_story'?cardLabel(r):cardLabel(r)+' / '+(subtypeLabels[r.subtype]||r.subtype));
  $('#name').textContent=r.name;
  const date=r.datePrecision==='month_only'?r.date.slice(0,7).replace('-','.'):r.date.replaceAll('-','.');
  const start=r.startAt?formatTime(r.startAt):date+(r.startRule==='after_maintenance'?' メンテナンス終了後':'');
  const end=formatTime(r.endAt||r.announcedEndAt);
- $('#date').textContent=(end?start+' 〜 '+end:start)+(r.detailNote?'\n'+r.detailNote:'');
+ $('#date').textContent=(pending?'実装・開始日未確定（発表日：'+date+'）':end?start+' 〜 '+end:start)+(r.detailNote?'\n'+r.detailNote:'');
  $('#date').style.whiteSpace=r.detailNote?'pre-line':'';
  const sourceBox=$('#detail-sources');
  sourceBox.replaceChildren();
