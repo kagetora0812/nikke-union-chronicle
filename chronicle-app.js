@@ -220,7 +220,7 @@ function createNikkeIndex(records){
  });
  return {choices:sorted,byId,exact};
 }
-const nikkeIndex=createNikkeIndex(rows.filter(r=>r.date<=today));
+const nikkeIndex=createNikkeIndex(rows);
 let nikkeFilter=null;
 function nikkeNameSelection(label){return {kind:'name',value:label,label}}
 function nikkeSearchSelection(text){
@@ -239,7 +239,7 @@ function matchesNikke(row,selection=nikkeFilter){
  if(!record)return false;
  return selection.kind==='name'?record.names.has(selection.value):[...record.terms].some(t=>t.includes(selection.value));
 }
-function sourceRows(){return rows.filter(r=>r.date<=today&&(yearFilter==='all'||r.date.startsWith(yearFilter))&&(monthFilter==='all'||r.date.slice(5,7)===monthFilter)&&(filter==='all'||filterCategory(r)===filter)&&matchesNikke(r))}
+function sourceRows(){return rows.filter(r=>(yearFilter==='all'||r.date.startsWith(yearFilter))&&(monthFilter==='all'||r.date.slice(5,7)===monthFilter)&&(filter==='all'||filterCategory(r)===filter)&&matchesNikke(r))}
 let list=groupRows(sourceRows());pos=target=0;const colors=['#b7a7ae','#a3b3b8','#c1b7a5','#a7aab9','#b0bbb1','#b7a9a0'];
 function text(t,x,y,size=12,col='#555',align='left',weight=400,family='Arial, sans-serif'){ctx.font=`${weight} ${size}px ${family}`;ctx.fillStyle=col;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(t,x,y)}function line(x,y,X,Y,col='#aaa',w=1){ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(X,Y);ctx.strokeStyle=col;ctx.lineWidth=w;ctx.stroke()}
 function placeholder(r,x,y,w,h,opacity=1){ctx.save();ctx.globalAlpha*=opacity;ctx.fillStyle=colors[r.i%colors.length];ctx.fillRect(x,y,w,h);ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();ctx.fillStyle='#ffffff35';ctx.beginPath();ctx.arc(x+w*.69,y+h*.28,h*.32,0,Math.PI*2);ctx.fill();ctx.fillStyle='#64747d65';ctx.beginPath();ctx.moveTo(x,y+h);ctx.lineTo(x+w*.32,y+h*.28);ctx.lineTo(x+w*.57,y+h*.68);ctx.lineTo(x+w*.8,y+h*.17);ctx.lineTo(x+w,y+h);ctx.fill();ctx.restore()}
@@ -263,7 +263,6 @@ for(const a of Object.values(artwork)){
 // Use the exact catalogue URL as the identity; shared images only have one request.
 const annualArtByYear=new Map();
 for(const row of rows){
- if(row.date>today)continue;
  const year=Number(row.date.slice(0,4)),a=artwork[row.id];
  if(!a)continue;
  let bucket=annualArtByYear.get(year);
@@ -445,10 +444,10 @@ function card(r,x,y,w,h,th,focus,opacity=1){const ht=h+th,rad=Math.max(3,Math.mi
  ctx.shadowColor='#526b802b';ctx.shadowBlur=focus?17:6;ctx.shadowOffsetY=focus?7:3;rr(x,y,w,ht,rad);let g=ctx.createLinearGradient(x,y,x+w,y+ht);g.addColorStop(0,'#ffffffef');g.addColorStop(.42,'#ebf8ffc2');g.addColorStop(.59,'#dbedf6ad');g.addColorStop(1,'#b2cbdc99');ctx.fillStyle=g;ctx.fill();ctx.shadowColor='transparent';
  ctx.save();rr(x+edge,y+edge,w-edge*2,h-edge*2,Math.max(1,rad-edge));ctx.clip();pic(r,x+edge,y+edge,w-edge*2,h-edge*2,focus);ctx.restore();
  // The same glass surface continues beneath the image. Every card has a caption.
- const label=cardLabel(r),cx=x+w/2,usable=Math.max(1,w-edge*2-6);
+ const label=(r.date>today?'予定 / ':'')+cardLabel(r),cx=x+w/2,usable=Math.max(1,w-edge*2-6);
  ctx.save();ctx.beginPath();ctx.rect(x+edge,y+h,w-edge*2,th);ctx.clip();
  const caption=(str,yy,fs,color,weight)=>{ctx.font=`${weight} ${fs}px Arial, sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=color;let label=str;while(label.length>1&&ctx.measureText(label).width>usable)label=label.slice(0,-2)+'…';ctx.fillText(label,cx,yy,usable)};
- caption(label,y+h+th*.25,Math.max(6,Math.min(12,th*.24,usable/(label.length*.59))),'#60737e',400);
+ caption(label,y+h+th*.25,Math.max(6,Math.min(12,th*.24,usable/(label.length*.59))),r.date>today?'#176794':'#60737e',400);
  caption(r.name,y+h+th*.67,Math.max(7,Math.min(19,th*.39)),'#273d49',700);ctx.restore();
  rr(x+.5,y+.5,w-1,ht-1,rad);ctx.lineWidth=1;ctx.strokeStyle='#a8c0cc';ctx.stroke();rr(x+edge*.48,y+edge*.48,w-edge*.96,ht-edge*.96,Math.max(1,rad-edge*.48));ctx.strokeStyle='#ffffffdb';ctx.stroke();ctx.restore();hits.push({x,y,w,h:ht,r})}
 const anniversaryScale=1.30,upperScale=.8;
@@ -1209,14 +1208,14 @@ const optionList=$('#settings-options'),filterTabs=[...settingsDialog.querySelec
 const modeChoices=[...settingsDialog.querySelectorAll('[data-mode]')];
 let activeFilter=null;
 const dateFilterKey='chronicle.date-filter';
-// A prepared next-year archive is not a selectable history year before January 1 (JST).
-const yearOptions=archiveYears.filter(year=>year<=Number(today.slice(0,4))).reverse().map(year=>[String(year),year+'年']);
+// Future years become selectable when an actual published card exists.
+const yearOptions=archiveYears.filter(year=>year<=Number(today.slice(0,4))||rows.some(row=>row.date.startsWith(year+'-'))).reverse().map(year=>[String(year),year+'年']);
 const categoryOptions=Object.entries(categories)
- .filter(([key])=>rows.some(row=>row.date<=today&&filterCategory(row)===key))
+ .filter(([key])=>rows.some(row=>filterCategory(row)===key))
  .map(([key,[label]])=>[key,label]);
 
 function monthOptions(){
- const months=[...new Set(rows.filter(row=>row.date<=today&&(yearFilter==='all'||row.date.startsWith(yearFilter)))
+ const months=[...new Set(rows.filter(row=>(yearFilter==='all'||row.date.startsWith(yearFilter)))
   .map(row=>row.date.slice(5,7)))].sort();
  return months.map(month=>[month,Number(month)+'月']);
 }
@@ -1377,7 +1376,7 @@ function formatTime(value){
 }
 function open(r){
  stopMotion();target=pos;openedRow=r;
- $('#kind').textContent=r.subtype==='side_story'?cardLabel(r):cardLabel(r)+' / '+(subtypeLabels[r.subtype]||r.subtype);
+ $('#kind').textContent=(r.date>today?'開催・実装予定 / ':'')+(r.subtype==='side_story'?cardLabel(r):cardLabel(r)+' / '+(subtypeLabels[r.subtype]||r.subtype));
  $('#name').textContent=r.name;
  const date=r.datePrecision==='month_only'?r.date.slice(0,7).replace('-','.'):r.date.replaceAll('-','.');
  const start=r.startAt?formatTime(r.startAt):date+(r.startRule==='after_maintenance'?' メンテナンス終了後':'');
