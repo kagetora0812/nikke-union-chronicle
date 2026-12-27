@@ -284,6 +284,10 @@
     "treasureMediaJul26": {
       "kind": "contemporary_media",
       "note": "日本公式告知スライドの転載と7月23日アップデート告知を照合。"
+    },
+    "chronicle_auto_10aa47fb847b18bc334c5d5c": {
+      "kind": "official",
+      "url": "https://x.com/NIKKE_japan/status/2137132653497532922"
     }
   },
   "entries": [
@@ -1221,25 +1225,6 @@
       "endKind": "event_pass"
     },
     {
-      "id": "2026-costume-window-0319-4",
-      "date": "2026-03-26",
-      "datePrecision": "exact",
-      "name": "バイパー：パンキーストリート",
-      "category": "NIKKE",
-      "subtype": "new_costume",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory",
-        "audit26_mar19"
-      ],
-      "verification": "date_supported",
-      "startAt": "2026-03-26T05:00:00+09:00",
-      "endAt": "2026-04-16T04:59:00+09:00",
-      "assetStatus": "pending",
-      "notes": "3月19日アップデート告知と3月26日コラボ衣装実装告知を照合。",
-      "endKind": "event_pass"
-    },
-    {
       "id": "20260319-coverage-audit-8",
       "date": "2026-03-19",
       "name": "2X2 LOVE",
@@ -1275,6 +1260,25 @@
         "audit_soloHub"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
+    },
+    {
+      "id": "2026-costume-window-0319-4",
+      "date": "2026-03-26",
+      "datePrecision": "exact",
+      "name": "バイパー：パンキーストリート",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit26_mar19"
+      ],
+      "verification": "date_supported",
+      "startAt": "2026-03-26T05:00:00+09:00",
+      "endAt": "2026-04-16T04:59:00+09:00",
+      "assetStatus": "pending",
+      "notes": "3月19日アップデート告知と3月26日コラボ衣装実装告知を照合。",
+      "endKind": "event_pass"
     },
     {
       "id": "2026-0327-coop-supp",
@@ -4926,6 +4930,23 @@
       "assetStatus": "pending",
       "status": "scheduled",
       "datePrecision": "exact"
+    },
+    {
+      "id": "2026-1231-auto-37696174e0f9b6665854dd64",
+      "date": "2026-12-31",
+      "name": "FAIRY TALE'S END",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_10aa47fb847b18bc334c5d5c"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2027-01-21T04:59:00+09:00",
+      "assetStatus": "available",
+      "datePrecision": "exact",
+      "chronicleAuto": true
     }
   ],
   "reviewQueue": [
