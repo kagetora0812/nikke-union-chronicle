@@ -42,9 +42,12 @@ async function scenario({today,years,include2027=true,withEntry=true,broken2027=
 }
 const before=await scenario({today:'2026-12-31',years:listed});
 assert.equal(before.years.at(-1),2027);
-assert.equal(before.rows.length,2); // Load the announced data, but do not show history early.
-assert.deepEqual(Array.from(before.visible),['previous']);
-assert.equal(before.menu.includes('2027'),false);
+assert.equal(before.rows.length,2); // Announced future entries are published before their start.
+assert.deepEqual(Array.from(before.visible),['previous','next']);
+assert.equal(before.menu[0],'2027');
+const emptyFuture=await scenario({today:'2026-12-31',years:listed,withEntry:false});
+assert.deepEqual(Array.from(emptyFuture.visible),['previous']);
+assert.equal(emptyFuture.menu.includes('2027'),false);
 const atNewYear=await scenario({today:'2027-01-01',years:listed});
 assert.deepEqual(Array.from(atNewYear.visible),['previous','next']);
 assert.equal(atNewYear.menu[0],'2027');
@@ -63,4 +66,5 @@ assert.ok(atNewYear.artwork.old&&atNewYear.artwork.future&&atNewYear.artwork.aut
 assert.ok(atNewYear.artwork.auto.detailUrl);
 assert.equal(atNewYear.artwork.invalid,undefined);
 assert.equal(atNewYear.artwork.invalidDetail.detailUrl,undefined);
-console.log('CHRONICLE_YEAR_ROLLOVER_OK: prepared archive, Dec31/Jan1, future hidden, cached shell, missing year 404, strict validation, relative/absolute artwork');
+console.log('CHRONICLE_YEAR_ROLLOVER_OK: prepared archive, Dec31/Jan1, future visible, empty future hidden, cached shell, missing year 404, strict validation, relative/absolute artwork');
+

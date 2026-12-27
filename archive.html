@@ -41,7 +41,7 @@ try{
  if(!match)throw Error('Year manifest missing');
  const years=match[1].split(',').map(Number);
  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
- const rows=(await loadArchive(years,today)).filter(r=>r.date<=today);
+ const rows=await loadArchive(years,today);
  const byYear=new Map();
  for(const r of rows){const y=r.date.slice(0,4);if(!byYear.has(y))byYear.set(y,[]);byYear.get(y).push(r)}
  for(const [year,records] of [...byYear].reverse()){
@@ -55,7 +55,7 @@ try{
    const time=node('time',date.replaceAll('-','.'));time.dateTime=date;
    const entry=node('div',r.name,'entry');
    if(r.detailNote)entry.append(node('small',r.detailNote));
-   li.append(time,node('span',subtypeLabels[r.subtype]||r.subtype,'kind'),entry);
+   li.append(time,node('span',(r.date>today?'開催・実装予定 / ':'')+(subtypeLabels[r.subtype]||r.subtype),'kind'),entry);
    list.append(li);
   }
   section.append(list);entries.append(section);
@@ -64,3 +64,4 @@ try{
  if(location.hash.startsWith('#year-'))document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }catch(error){status.textContent='年表データの読み込みに失敗しました。再読み込みしてください。';console.error('CHRONICLE text archive:',error)}
 </script><script defer src="https://kagetora0812.github.io/nikke-union-match/shared/page-access.js?v=20261222-1" data-page="chronicle"></script></body></html>
+
