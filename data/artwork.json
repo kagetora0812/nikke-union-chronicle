@@ -16278,6 +16278,147 @@
       "source": "https://x.com/NIKKE_japan/status/2137130462384656832",
       "detailSource": "https://x.com/NIKKE_japan/status/2137130182360420523",
       "note": "ユーザー提供の公式キャラクター紹介縦長画像（翼あり）・募集予告横長画像を目視照合。日程確定まで発表日を年表上の表示位置に使用。画像はWebP形式・再圧縮なしで保存。"
+    },
+    "2027-0101-auto-dec166abc1af7ba741f19b2a": {
+      "name": "スノーホワイト：ヘビーアームズ",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "reused_previous",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-seed-1.webp",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "reusedFrom": {
+        "main": "2026-0101-seed-1",
+        "detail": "2026-0101-seed-1"
+      },
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-seed-1-detail.webp",
+      "detailDimensions": [
+        1920,
+        1080
+      ]
+    },
+    "2027-0101-auto-97d670e4fb1c1b35fbcc5da4": {
+      "name": "ヘルム：シャンデリアライト",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "reused_previous",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-5.webp",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "reusedFrom": {
+        "main": "2026-0101-winter-audit-5"
+      }
+    },
+    "2027-0101-auto-b9a112553b4397c8d15ef6ae": {
+      "name": "ドラー：ダークローズ",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "reused_previous",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://x.com/NIKKE_japan/status/1632244547530129409",
+      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/20250424-costume_rerun-costumeaudit-5-individual.webp",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "reusedFrom": {
+        "main": "20250424-costume_rerun-costumeaudit-5"
+      }
+    },
+    "2027-0101-auto-e2c756510f9ef0b773b53274": {
+      "name": "ツバイ：ファーストフェスタ",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "reused_previous",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://www.youtube.com/watch?v=hZexDp2pTSs",
+      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0101-costume-zwei.webp",
+      "dimensions": [
+        405,
+        720
+      ],
+      "reusedFrom": {
+        "main": "2025-0101-costume-zwei"
+      }
+    },
+    "2027-0101-auto-a6273446750d5c54b5438cd7": {
+      "name": "アイン：ハンドメイドフェスタ",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "reused_previous",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-user-supplied-dec14/2024-1226-audit-014.webp",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "reusedFrom": {
+        "main": "2024-1226-audit-014"
+      }
+    },
+    "2027-0101-auto-002fb861089ce9adf86ce708": {
+      "name": "クエンシー：エスケープクイーン：マスカレードスワン",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "reused_previous",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-3.webp",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "reusedFrom": {
+        "main": "2026-0101-winter-audit-3"
+      }
+    },
+    "2027-0101-auto-589057eac3caaaef493effdd": {
+      "name": "エマ：タクティカル・アップ：シークレットセラピー",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "reused_previous",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-4.webp",
+      "dimensions": [
+        675,
+        1200
+      ],
+      "reusedFrom": {
+        "main": "2026-0101-winter-audit-4"
+      }
     }
   }
 }

@@ -94,7 +94,7 @@
       "verification": "date_supported",
       "startAt": "2027-01-01T00:00:00+09:00",
       "endAt": "2027-01-22T04:59:59+09:00",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
     },
@@ -111,7 +111,7 @@
       "verification": "date_supported",
       "startAt": "2027-01-01T00:00:00+09:00",
       "endAt": "2027-01-22T04:59:59+09:00",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
     },
@@ -128,7 +128,7 @@
       "verification": "date_supported",
       "startAt": "2027-01-01T00:00:00+09:00",
       "endAt": "2027-01-22T04:59:59+09:00",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
     },
@@ -197,7 +197,7 @@
       "verification": "date_supported",
       "startAt": "2027-01-01T00:00:00+09:00",
       "endAt": "2027-01-22T04:59:59+09:00",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
     },
@@ -214,7 +214,7 @@
       "verification": "date_supported",
       "startAt": "2027-01-01T00:00:00+09:00",
       "endAt": "2027-01-22T04:59:59+09:00",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
     },
@@ -231,7 +231,7 @@
       "verification": "date_supported",
       "startAt": "2027-01-01T00:00:00+09:00",
       "endAt": "2027-01-22T04:59:59+09:00",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
     },
@@ -248,7 +248,7 @@
       "verification": "date_supported",
       "startAt": "2027-01-01T00:00:00+09:00",
       "endAt": "2027-01-22T04:59:59+09:00",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
     }
