@@ -309,6 +309,10 @@
       "kind": "official",
       "url": "https://nikke-jp.com/newsdetail.html?col_name=%E9%87%8D%E8%A6%81&content_id=b4663c95a90c5a402aaa702a77ab954c1cf9&father_content_id=b4663c95a90c5a402aaa702a77ab954c1cf9&from=list&sid=494",
       "note": "11月23日デベロッパーノート（開催概要）。上記の開催告知画像が正確な終了日時の根拠。"
+    },
+    "chronicle_auto_851c4c83fca5a7b8e2e787a0": {
+      "kind": "official",
+      "url": "https://nikke-jp.com/newsdetail_m.html?content_id=82d4731da420ba47cfa8285a91bf24a03ec7"
     }
   },
   "entries": [
@@ -4953,6 +4957,24 @@
       "datePrecision": "exact"
     },
     {
+      "id": "2026-1228-auto-b4712020c5382276e70af0a6",
+      "date": "2026-12-28",
+      "name": "ドレイク：グレイトヴィラン - デーモンロード",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_851c4c83fca5a7b8e2e787a0"
+      ],
+      "verification": "announced_date_pending",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "datePrecision": "announcement_only",
+      "chronicleAuto": true,
+      "announcedDate": "2026-12-28"
+    },
+    {
       "id": "2026-1231-auto-37696174e0f9b6665854dd64",
       "date": "2026-12-31",
       "name": "FAIRY TALE'S END",
@@ -4988,6 +5010,24 @@
       "datePrecision": "exact",
       "chronicleAuto": true,
       "startRule": "after_maintenance"
+    },
+    {
+      "id": "2026-1231-auto-1a5dd2b3d5b913bd2dbb480c",
+      "date": "2026-12-31",
+      "name": "TERMINUS TICKET（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_851c4c83fca5a7b8e2e787a0"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "startRule": "after_maintenance",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "chronicleAuto": true
     }
   ],
   "reviewQueue": [

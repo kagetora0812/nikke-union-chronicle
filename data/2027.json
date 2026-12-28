@@ -33,6 +33,10 @@
       "kind": "contemporary_media",
       "url": "https://www.gamsgo.com/ja/blog/nikke-gift-codes",
       "note": "新年募集スケジュールの開始日時を照合。終了日時は公式の個別告知待ち。"
+    },
+    "chronicle_auto_851c4c83fca5a7b8e2e787a0": {
+      "kind": "official",
+      "url": "https://nikke-jp.com/newsdetail_m.html?content_id=82d4731da420ba47cfa8285a91bf24a03ec7"
     }
   },
   "entries": [
@@ -65,16 +69,85 @@
         "chronicle_auto_f1a95d8d9a0d8316e4c0226b",
         "chronicle_auto_cf328114f35849750a9b1f31",
         "dorothyGoddessPickupStartUserDec28",
-        "dorothyGoddessPickupStartMediaDec28"
+        "dorothyGoddessPickupStartMediaDec28",
+        "chronicle_auto_851c4c83fca5a7b8e2e787a0"
       ],
       "verification": "date_supported",
       "startAt": "2027-01-01T00:00:00+09:00",
-      "endAt": null,
+      "endAt": "2027-01-22T04:59:59+09:00",
       "assetStatus": "available",
       "datePrecision": "exact",
       "announcedDate": "2026-12-27",
       "chronicleAuto": true,
       "endKind": "pickup"
+    },
+    {
+      "id": "2027-0101-auto-dec166abc1af7ba741f19b2a",
+      "date": "2027-01-01",
+      "name": "スノーホワイト：ヘビーアームズ",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_851c4c83fca5a7b8e2e787a0"
+      ],
+      "verification": "date_supported",
+      "startAt": "2027-01-01T00:00:00+09:00",
+      "endAt": "2027-01-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "chronicleAuto": true
+    },
+    {
+      "id": "2027-0101-auto-002fb861089ce9adf86ce708",
+      "date": "2027-01-01",
+      "name": "クエンシー：エスケープクイーン - マスカレードスワン",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_851c4c83fca5a7b8e2e787a0"
+      ],
+      "verification": "date_supported",
+      "startAt": "2027-01-01T00:00:00+09:00",
+      "endAt": "2027-01-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "chronicleAuto": true
+    },
+    {
+      "id": "2027-0101-auto-589057eac3caaaef493effdd",
+      "date": "2027-01-01",
+      "name": "エマ：タクティカル・アップ - シークレットセラピー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_851c4c83fca5a7b8e2e787a0"
+      ],
+      "verification": "date_supported",
+      "startAt": "2027-01-01T00:00:00+09:00",
+      "endAt": "2027-01-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "chronicleAuto": true
+    },
+    {
+      "id": "2027-0101-auto-05cb4f1f0e6135010fe59a78",
+      "date": "2027-01-01",
+      "name": "トーカティブ",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_851c4c83fca5a7b8e2e787a0"
+      ],
+      "verification": "date_supported",
+      "startAt": "2027-01-01T12:00:00+09:00",
+      "endAt": "2027-01-03T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "chronicleAuto": true
     }
   ]
 }
