@@ -300,6 +300,15 @@
     "chronicle_auto_cf328114f35849750a9b1f31": {
       "kind": "official",
       "url": "https://x.com/NIKKE_japan/status/2137130883786428907"
+    },
+    "raidRushDec26Notice": {
+      "kind": "official_notice_screenshot",
+      "note": "ユーザー提供の開催告知画像（項目10 レイドラッシュ）。開始：2026年12月31日メンテナンス終了後、終了：2027年1月28日04:59:59 JST。"
+    },
+    "raidRushNov26DeveloperNote": {
+      "kind": "official",
+      "url": "https://nikke-jp.com/newsdetail.html?col_name=%E9%87%8D%E8%A6%81&content_id=b4663c95a90c5a402aaa702a77ab954c1cf9&father_content_id=b4663c95a90c5a402aaa702a77ab954c1cf9&from=list&sid=494",
+      "note": "11月23日デベロッパーノート（開催概要）。上記の開催告知画像が正確な終了日時の根拠。"
     }
   },
   "entries": [
@@ -4977,6 +4986,25 @@
       "startAt": null,
       "endAt": "2027-01-21T04:59:00+09:00",
       "assetStatus": "available",
+      "datePrecision": "exact",
+      "chronicleAuto": true,
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2026-1231-raid-rush",
+      "date": "2026-12-31",
+      "name": "レイドラッシュ",
+      "category": "EVENT",
+      "subtype": "special_event",
+      "anniversary": false,
+      "sources": [
+        "raidRushDec26Notice",
+        "raidRushNov26DeveloperNote"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2027-01-28T04:59:59+09:00",
+      "assetStatus": "pending",
       "datePrecision": "exact",
       "chronicleAuto": true,
       "startRule": "after_maintenance"
