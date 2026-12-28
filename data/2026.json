@@ -4953,26 +4953,6 @@
       "datePrecision": "exact"
     },
     {
-      "id": "2026-1227-auto-85a7b596fd89ebb00667ade1",
-      "date": "2026-12-27",
-      "name": "ドロシー：ゴッデス",
-      "category": "NIKKE",
-      "subtype": "new_character",
-      "anniversary": false,
-      "sources": [
-        "chronicle_auto_6062a613a6c51368ca4c015d",
-        "chronicle_auto_f1a95d8d9a0d8316e4c0226b",
-        "chronicle_auto_cf328114f35849750a9b1f31"
-      ],
-      "verification": "announced_date_pending",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "available",
-      "datePrecision": "announcement_only",
-      "announcedDate": "2026-12-27",
-      "chronicleAuto": true
-    },
-    {
       "id": "2026-1231-auto-37696174e0f9b6665854dd64",
       "date": "2026-12-31",
       "name": "FAIRY TALE'S END",

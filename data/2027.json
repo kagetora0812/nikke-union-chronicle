@@ -12,6 +12,27 @@
     "chronicle_auto_6f76fe19a3af1376565e80d3": {
       "kind": "official",
       "url": "https://x.com/NIKKE_japan/status/2137132927653912852"
+    },
+    "chronicle_auto_6062a613a6c51368ca4c015d": {
+      "kind": "official",
+      "url": "https://x.com/NIKKE_japan/status/2137130462384656832"
+    },
+    "chronicle_auto_f1a95d8d9a0d8316e4c0226b": {
+      "kind": "official",
+      "url": "https://x.com/NIKKE_japan/status/2137130182360420523"
+    },
+    "chronicle_auto_cf328114f35849750a9b1f31": {
+      "kind": "official",
+      "url": "https://x.com/NIKKE_japan/status/2137130883786428907"
+    },
+    "dorothyGoddessPickupStartUserDec28": {
+      "kind": "user_report",
+      "note": "ユーザー提供：ドロシー：ゴッデスのピックアップ募集開始は2027年1月1日00:00 JST。終了日時は公式の個別告知で確認予定。"
+    },
+    "dorothyGoddessPickupStartMediaDec28": {
+      "kind": "contemporary_media",
+      "url": "https://www.gamsgo.com/ja/blog/nikke-gift-codes",
+      "note": "新年募集スケジュールの開始日時を照合。終了日時は公式の個別告知待ち。"
     }
   },
   "entries": [
@@ -31,6 +52,29 @@
       "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
+    },
+    {
+      "id": "2026-1227-auto-85a7b596fd89ebb00667ade1",
+      "date": "2027-01-01",
+      "name": "ドロシー：ゴッデス",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_6062a613a6c51368ca4c015d",
+        "chronicle_auto_f1a95d8d9a0d8316e4c0226b",
+        "chronicle_auto_cf328114f35849750a9b1f31",
+        "dorothyGoddessPickupStartUserDec28",
+        "dorothyGoddessPickupStartMediaDec28"
+      ],
+      "verification": "date_supported",
+      "startAt": "2027-01-01T00:00:00+09:00",
+      "endAt": null,
+      "assetStatus": "available",
+      "datePrecision": "exact",
+      "announcedDate": "2026-12-27",
+      "chronicleAuto": true,
+      "endKind": "pickup"
     }
   ]
 }
