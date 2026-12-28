@@ -4957,24 +4957,6 @@
       "datePrecision": "exact"
     },
     {
-      "id": "2026-1228-auto-b4712020c5382276e70af0a6",
-      "date": "2026-12-28",
-      "name": "ドレイク：グレイトヴィラン - デーモンロード",
-      "category": "NIKKE",
-      "subtype": "new_costume",
-      "anniversary": false,
-      "sources": [
-        "chronicle_auto_851c4c83fca5a7b8e2e787a0"
-      ],
-      "verification": "announced_date_pending",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "datePrecision": "announcement_only",
-      "chronicleAuto": true,
-      "announcedDate": "2026-12-28"
-    },
-    {
       "id": "2026-1231-auto-37696174e0f9b6665854dd64",
       "date": "2026-12-31",
       "name": "FAIRY TALE'S END",
@@ -5017,6 +4999,42 @@
       "name": "TERMINUS TICKET（アーカイブ追加）",
       "category": "EVENT",
       "subtype": "archive_addition",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_851c4c83fca5a7b8e2e787a0"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "startRule": "after_maintenance",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "chronicleAuto": true
+    },
+    {
+      "id": "2026-1231-auto-b4f138735499d6bba56b5570",
+      "date": "2026-12-31",
+      "name": "SCHEDULE IN THE ARK",
+      "category": "EVENT",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "sources": [
+        "chronicle_auto_851c4c83fca5a7b8e2e787a0"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2027-01-21T04:59:59+09:00",
+      "startRule": "after_maintenance",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "chronicleAuto": true
+    },
+    {
+      "id": "2026-1231-auto-6fa2f0257f52b56cdef03bf3",
+      "date": "2026-12-31",
+      "name": "AZX SERVICE TIME",
+      "category": "EVENT",
+      "subtype": "arcade_addition",
       "anniversary": false,
       "sources": [
         "chronicle_auto_851c4c83fca5a7b8e2e787a0"
