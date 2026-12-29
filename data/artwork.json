@@ -16422,10 +16422,10 @@
     },
     "2027-0101-auto-4ee12c65ed58238d6ea99f14": {
       "name": "シラツル：ホワイトモーメント",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/auto/2027-0101-auto-4ee12c65ed58238d6ea99f14-main-e9ae48f6147f.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/auto/2027-0101-auto-4ee12c65ed58238d6ea99f14-portrait-d5a4c8085474.webp",
       "dimensions": [
-        1800,
-        1013
+        405,
+        720
       ],
       "crop": [
         0.5,
@@ -16434,8 +16434,14 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "user_supplied_promotional_material_rights_not_confirmed",
-      "source": "https://x.com/nikke_japan/status/2137730618318557186",
-      "note": "ユーザー提供の日本語公式衣装告知横画像。縦の衣装画像取得までは横画像を使用。WebP最適化。"
+      "source": "https://www.youtube.com/shorts/szLY_wVVrkU",
+      "note": "日本語公式YouTube Shorts一覧の縦サムネイル（405×720）を名称・衣装と目視照合しWebP化。拡大用はユーザー提供の公式X横画像（1800×1013）を維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/auto/2027-0101-auto-4ee12c65ed58238d6ea99f14-main-e9ae48f6147f.webp",
+      "detailDimensions": [
+        1800,
+        1013
+      ],
+      "detailSource": "https://x.com/nikke_japan/status/2137730618318557186"
     }
   }
 }
