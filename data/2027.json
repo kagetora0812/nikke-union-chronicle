@@ -37,6 +37,10 @@
     "chronicle_auto_851c4c83fca5a7b8e2e787a0": {
       "kind": "official",
       "url": "https://nikke-jp.com/newsdetail_m.html?content_id=82d4731da420ba47cfa8285a91bf24a03ec7"
+    },
+    "chronicle_user_shiratsuru_2137730618318557186": {
+      "kind": "official",
+      "url": "https://x.com/nikke_japan/status/2137730618318557186"
     }
   },
   "entries": [
@@ -157,12 +161,13 @@
       "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "chronicle_auto_851c4c83fca5a7b8e2e787a0"
+        "chronicle_auto_851c4c83fca5a7b8e2e787a0",
+        "chronicle_user_shiratsuru_2137730618318557186"
       ],
       "verification": "date_supported",
       "startAt": "2027-01-01T00:00:00+09:00",
       "endAt": "2027-01-22T04:59:59+09:00",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
     },
