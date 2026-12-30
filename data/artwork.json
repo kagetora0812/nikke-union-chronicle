@@ -16286,22 +16286,21 @@
         0.5
       ],
       "fit": "contain",
-      "status": "reused_previous",
+      "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "note": "年表用は初登場時の照合済み縦長画像を維持。拡大表示はユーザー提供の日本語公式新年特別再募集告知（スノーホワイト：ヘビーアームズ）に差し替え。WebP原ファイルを再圧縮せず保存。元投稿URL未確認。",
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-seed-1.webp",
       "dimensions": [
         1080,
         1920
       ],
       "reusedFrom": {
-        "main": "2026-0101-seed-1",
-        "detail": "2026-0101-seed-1"
+        "main": "2026-0101-seed-1"
       },
-      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-seed-1-detail.webp",
+      "detailUrl": "./assets/anniversary-2027/0101-snow-white-heavy-arms-rerun-detail.webp",
       "detailDimensions": [
-        1920,
-        1080
+        1536,
+        864
       ]
     },
     "2027-0101-auto-97d670e4fb1c1b35fbcc5da4": {
@@ -16311,9 +16310,9 @@
         0.5
       ],
       "fit": "contain",
-      "status": "reused_previous",
+      "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "note": "年表用は同一衣装の照合済み縦長画像を維持。拡大表示はユーザー提供の日本語公式新年コスチューム復刻告知（6着共通）を使用。衣装名・キャラクターを目視照合しWebP原ファイルを再圧縮せず保存。元投稿URL未確認。",
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-5.webp",
       "dimensions": [
         675,
@@ -16321,7 +16320,12 @@
       ],
       "reusedFrom": {
         "main": "2026-0101-winter-audit-5"
-      }
+      },
+      "detailUrl": "./assets/anniversary-2027/0101-new-year-costume-rerun-detail.webp",
+      "detailDimensions": [
+        1536,
+        864
+      ]
     },
     "2027-0101-auto-b9a112553b4397c8d15ef6ae": {
       "name": "ドラー：ダークローズ",
@@ -16330,10 +16334,9 @@
         0.5
       ],
       "fit": "contain",
-      "status": "reused_previous",
+      "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "source": "https://x.com/NIKKE_japan/status/1632244547530129409",
-      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "note": "年表用は同一衣装の照合済み縦長画像を維持。拡大表示はユーザー提供の日本語公式新年コスチューム復刻告知（6着共通）を使用。衣装名・キャラクターを目視照合しWebP原ファイルを再圧縮せず保存。元投稿URL未確認。",
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/20250424-costume_rerun-costumeaudit-5-individual.webp",
       "dimensions": [
         1080,
@@ -16341,7 +16344,13 @@
       ],
       "reusedFrom": {
         "main": "20250424-costume_rerun-costumeaudit-5"
-      }
+      },
+      "mainSource": "https://x.com/NIKKE_japan/status/1632244547530129409",
+      "detailUrl": "./assets/anniversary-2027/0101-new-year-costume-rerun-detail.webp",
+      "detailDimensions": [
+        1536,
+        864
+      ]
     },
     "2027-0101-auto-e2c756510f9ef0b773b53274": {
       "name": "ツバイ：ファーストフェスタ",
@@ -16350,10 +16359,9 @@
         0.5
       ],
       "fit": "contain",
-      "status": "reused_previous",
+      "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "source": "https://www.youtube.com/watch?v=hZexDp2pTSs",
-      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "note": "年表用は同一衣装の照合済み縦長画像を維持。拡大表示はユーザー提供の日本語公式新年コスチューム復刻告知（6着共通）を使用。衣装名・キャラクターを目視照合しWebP原ファイルを再圧縮せず保存。元投稿URL未確認。",
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-rest-collected/2025-0101-costume-zwei.webp",
       "dimensions": [
         405,
@@ -16361,7 +16369,13 @@
       ],
       "reusedFrom": {
         "main": "2025-0101-costume-zwei"
-      }
+      },
+      "mainSource": "https://www.youtube.com/watch?v=hZexDp2pTSs",
+      "detailUrl": "./assets/anniversary-2027/0101-new-year-costume-rerun-detail.webp",
+      "detailDimensions": [
+        1536,
+        864
+      ]
     },
     "2027-0101-auto-a6273446750d5c54b5438cd7": {
       "name": "アイン：ハンドメイドフェスタ",
@@ -16370,9 +16384,9 @@
         0.5
       ],
       "fit": "contain",
-      "status": "reused_previous",
-      "usage": "user_supplied_promotional_material_rights_not_confirmed",
-      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "年表用は同一衣装の照合済み縦長画像を維持。拡大表示はユーザー提供の日本語公式新年コスチューム復刻告知（6着共通）を使用。衣装名・キャラクターを目視照合しWebP原ファイルを再圧縮せず保存。元投稿URL未確認。",
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2024-user-supplied-dec14/2024-1226-audit-014.webp",
       "dimensions": [
         675,
@@ -16380,7 +16394,12 @@
       ],
       "reusedFrom": {
         "main": "2024-1226-audit-014"
-      }
+      },
+      "detailUrl": "./assets/anniversary-2027/0101-new-year-costume-rerun-detail.webp",
+      "detailDimensions": [
+        1536,
+        864
+      ]
     },
     "2027-0101-auto-002fb861089ce9adf86ce708": {
       "name": "クエンシー：エスケープクイーン：マスカレードスワン",
@@ -16389,9 +16408,9 @@
         0.5
       ],
       "fit": "contain",
-      "status": "reused_previous",
+      "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "note": "年表用は同一衣装の照合済み縦長画像を維持。拡大表示はユーザー提供の日本語公式新年コスチューム復刻告知（6着共通）を使用。衣装名・キャラクターを目視照合しWebP原ファイルを再圧縮せず保存。元投稿URL未確認。",
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-3.webp",
       "dimensions": [
         675,
@@ -16399,7 +16418,12 @@
       ],
       "reusedFrom": {
         "main": "2026-0101-winter-audit-3"
-      }
+      },
+      "detailUrl": "./assets/anniversary-2027/0101-new-year-costume-rerun-detail.webp",
+      "detailDimensions": [
+        1536,
+        864
+      ]
     },
     "2027-0101-auto-589057eac3caaaef493effdd": {
       "name": "エマ：タクティカル・アップ：シークレットセラピー",
@@ -16408,9 +16432,9 @@
         0.5
       ],
       "fit": "contain",
-      "status": "reused_previous",
+      "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "過去の同一ニケ・衣装の照合済み画像を再利用。今回の告知画像ではありません。",
+      "note": "年表用は同一衣装の照合済み縦長画像を維持。拡大表示はユーザー提供の日本語公式新年コスチューム復刻告知（6着共通）を使用。衣装名・キャラクターを目視照合しWebP原ファイルを再圧縮せず保存。元投稿URL未確認。",
       "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2026-user-batch17/2026-0101-winter-audit-4.webp",
       "dimensions": [
         675,
@@ -16418,7 +16442,12 @@
       ],
       "reusedFrom": {
         "main": "2026-0101-winter-audit-4"
-      }
+      },
+      "detailUrl": "./assets/anniversary-2027/0101-new-year-costume-rerun-detail.webp",
+      "detailDimensions": [
+        1536,
+        864
+      ]
     },
     "2027-0101-auto-4ee12c65ed58238d6ea99f14": {
       "name": "シラツル：ホワイトモーメント",
