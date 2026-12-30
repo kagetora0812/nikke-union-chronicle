@@ -5043,7 +5043,7 @@
       "startAt": null,
       "endAt": null,
       "startRule": "after_maintenance",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
     }

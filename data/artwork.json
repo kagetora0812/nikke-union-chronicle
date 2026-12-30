@@ -16487,6 +16487,31 @@
         2048
       ],
       "fit": "contain"
+    },
+    "2026-1231-auto-6fa2f0257f52b56cdef03bf3": {
+      "name": "AZX SERVICE TIME",
+      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-6.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "reused_previous",
+      "usage": "user_supplied_promotional_material_rights_not_confirmed",
+      "note": "2025年12月4日初開催時の日本語公式告知バナーと遊び方案内を2026年12月31日のアーケード追加に再利用。今回の追加専用画像ではない。画像ファイルは重複保存しない。",
+      "dimensions": [
+        668,
+        161
+      ],
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/2025-q4-supplied/2025-1204-winter-audit-6-guide.webp",
+      "detailDimensions": [
+        900,
+        3188
+      ],
+      "reusedFrom": {
+        "main": "2025-1204-winter-audit-6",
+        "detail": "2025-1204-winter-audit-6"
+      }
     }
   }
 }
