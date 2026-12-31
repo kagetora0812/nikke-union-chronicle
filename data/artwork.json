@@ -16480,19 +16480,24 @@
     },
     "2026-1231-raid-rush": {
       "name": "レイドラッシュ",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anniversary-2026/1231-raid-rush.jpg",
+      "url": "./assets/anniversary-2026/1231-raid-rush-banner.webp",
       "crop": [
         0.5,
         0.5
       ],
+      "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "ユーザー提供の日本語公式告知画像（RAID RUSH MAYHEM）。2026年12月31日メンテナンス後〜2027年1月28日04:59の開催期間を目視照合。縦長の告知全文を原本のJPEG形式でサイト内に保存。元投稿URLは未確認。",
       "dimensions": [
+        786,
+        195
+      ],
+      "note": "ユーザー提供の2026年12月31日日本語公式アップデート告知から当該バナーと日付表示を原寸で抜粋。レイドラッシュの開催期間を目視照合。従来の縦長公式告知全文は拡大用に維持。 WebP可逆圧縮で保存。元投稿URL未確認。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/anniversary-2026/1231-raid-rush.jpg",
+      "detailDimensions": [
         603,
         2048
-      ],
-      "fit": "contain"
+      ]
     },
     "2026-1231-auto-6fa2f0257f52b56cdef03bf3": {
       "name": "AZX SERVICE TIME",
@@ -16534,6 +16539,54 @@
         449
       ],
       "note": "ユーザー提供の日本語公式衣装予告画像（デーモンロード）を名称・絵柄と目視照合。縦長素材未取得のため一覧と拡大に同一の横長画像を使用。WebP可逆圧縮により元の画素を維持して保存。元投稿URL未確認。"
+    },
+    "2026-1231-auto-1a5dd2b3d5b913bd2dbb480c": {
+      "name": "TERMINUS TICKET（アーカイブ追加）",
+      "url": "./assets/anniversary-2026/1231-terminus-ticket-archive.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        786,
+        208
+      ],
+      "note": "ユーザー提供の2026年12月31日日本語公式アップデート告知から当該バナーと日付表示を原寸で抜粋。アーカイブ追加の名称・開始日を目視照合。 WebP可逆圧縮で保存。元投稿URL未確認。"
+    },
+    "2026-1231-auto-b4f138735499d6bba56b5570": {
+      "name": "SCHEDULE IN THE ARK",
+      "url": "./assets/anniversary-2026/1231-schedule-in-the-ark.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        786,
+        208
+      ],
+      "note": "ユーザー提供の2026年12月31日日本語公式アップデート告知から当該バナーと日付表示を原寸で抜粋。14日間ログインボーナスの名称・開催期間を目視照合。 WebP可逆圧縮で保存。元投稿URL未確認。"
+    },
+    "2027-0101-auto-05cb4f1f0e6135010fe59a78": {
+      "name": "トーカティブ",
+      "url": "./assets/anniversary-2027/0101-talkative-coop.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "fit": "contain",
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "dimensions": [
+        786,
+        195
+      ],
+      "note": "ユーザー提供の2026年12月31日日本語公式アップデート告知から当該バナーと日付表示を原寸で抜粋。トーカティブのボス名と今回の開催期間を目視照合。開催回専用の個別告知画像取得まではこのバナーを使用。 WebP可逆圧縮で保存。元投稿URL未確認。"
     }
   }
 }

@@ -5007,7 +5007,7 @@
       "startAt": null,
       "endAt": null,
       "startRule": "after_maintenance",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
     },
@@ -5025,7 +5025,7 @@
       "startAt": null,
       "endAt": "2027-01-21T04:59:59+09:00",
       "startRule": "after_maintenance",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true
     },
