@@ -16241,7 +16241,11 @@
     },
     "2027-0101-auto-f4df2fb77befd704d5d0a6d8": {
       "name": "ドロシー：ゴッデス：勝利の女神",
-      "url": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/auto/2027-0101-auto-f4df2fb77befd704d5d0a6d8-main-haiwp-gbaanwxq.webp",
+      "url": "./assets/anniversary-2027/0101-dorothy-goddess-goddess-of-victory-portrait.webp",
+      "dimensions": [
+        405,
+        720
+      ],
       "crop": [
         0.5,
         0.5
@@ -16249,12 +16253,14 @@
       "fit": "contain",
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "dimensions": [
+      "source": "https://www.youtube.com/shorts/nXuJf2uIceY",
+      "note": "日本語公式YouTube Shorts一覧の縦長サムネイル（405×720）を名称と勝利の女神衣装の絵柄まで目視照合。WebP可逆圧縮で保存。従来のユーザー提供公式横長画像は拡大用に維持。",
+      "detailUrl": "https://kagetora0812.github.io/nikke-union-chronicle/assets/chronicle/auto/2027-0101-auto-f4df2fb77befd704d5d0a6d8-main-haiwp-gbaanwxq.webp",
+      "detailDimensions": [
         1800,
         1013
       ],
-      "source": "https://x.com/NIKKE_japan/status/2137132927653912852",
-      "note": "ユーザー提供の公式告知画像を目視照合し、縦長素材未提供のため横長画像を使用。WebP最適化・サイト内保存。"
+      "detailSource": "https://x.com/NIKKE_japan/status/2137132927653912852"
     },
     "2026-1227-auto-85a7b596fd89ebb00667ade1": {
       "name": "ドロシー：ゴッデス",
