@@ -184,7 +184,7 @@
       "verification": "date_supported",
       "startAt": "2027-01-01T00:00:00+09:00",
       "endAt": "2027-01-31T23:59:59+09:00",
-      "assetStatus": "pending",
+      "assetStatus": "available",
       "datePrecision": "exact",
       "chronicleAuto": true,
       "announcedDate": "2026-12-28"
